@@ -41405,5 +41405,1274 @@
     "image": "/images/merch/3-in-1-multifunctional-rain-poncho-65233.webp",
     "imageAlt": "3 in 1 Multifunctional Rain Poncho",
     "colors": ["Black", "Gray", "Yellow", "Orange", "Brown", "Dark Brown", "Military Green"]
+  },
+  {
+    "id": "guardian-rfid-card-wallet-seek-set-35801",
+    "name": "Guardian RFID Card Wallet Seek Set",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Guardian RFID wallet Seek set that pairs with your phone and uses an app to keep track of your valuables.",
+    "tiers": [
+      [25, 31.4],
+      [50, 27.3],
+      [100, 23.74],
+      [250, 20.64],
+      [500, 17.95]
+    ],
+    "image": "/images/merch/guardian-rfid-card-wallet-seek-set-35801.webp",
+    "imageAlt": "Guardian RFID Card Wallet Seek Set",
+    "colors": ["Black", "Brown", "White"]
+  },
+  {
+    "id": "tracksmart-remote-tracker-with-keyring-00693",
+    "name": "TrackSmart Remote Tracker With Keyring",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "PU plastic TrackSmart remote tag with keyring. Compatible with Apple® tracking tags.",
+    "tiers": [
+      [100, 9.63],
+      [250, 8.37],
+      [500, 7.28],
+      [1000, 6.33],
+      [2500, 5.5]
+    ],
+    "image": "/images/merch/tracksmart-remote-tracker-with-keyring-00693.webp",
+    "imageAlt": "TrackSmart Remote Tracker With Keyring",
+    "colors": ["Black", "Brown"]
+  },
+  {
+    "id": "seek-lite-two-way-tracker-96071",
+    "name": "Seek Lite Two-Way Tracker",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Seek Lite two-way tracker that pairs to an app on your phone to help you find valuable items.",
+    "tiers": [
+      [25, 13.98],
+      [50, 12.16],
+      [100, 10.57],
+      [250, 9.19],
+      [500, 7.99]
+    ],
+    "image": "/images/merch/seek-lite-two-way-tracker-96071.webp",
+    "imageAlt": "Seek Lite Two-Way Tracker",
+    "colors": ["Black", "White", "Lime", "Orange", "Red", "Royal Blue"]
+  },
+  {
+    "id": "digital-business-smart-nfc-keyfob-style-3-66274",
+    "name": "Digital Business Smart NFC Keyfob - Style 3",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Digital business smart NFC keyfob - style 3 plus 1 color silkscreen on 1 location plus shipping to 1 US location.",
+    "tiers": [
+      [100, 2.433],
+      [200, 2.033],
+      [300, 1.383],
+      [500, 1],
+      [1000, 0.867]
+    ],
+    "image": "/images/merch/digital-business-smart-nfc-keyfob-style-3-66274.webp",
+    "imageAlt": "Digital Business Smart NFC Keyfob - Style 3",
+    "colors": ["Blue", "Black", "Red", "Gray", "Yellow", "Pink", "Green", "Orange", "Violet"]
+  },
+  {
+    "id": "duallink-smart-tracker-72227",
+    "name": "DualLink Smart Tracker",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Smart tracking device powered by a CR2032 lithium battery. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [50, 19.12],
+      [100, 18.57],
+      [250, 18.02],
+      [500, 17.5],
+      [1000, 16.99]
+    ],
+    "image": "/images/merch/duallink-smart-tracker-72227.webp",
+    "imageAlt": "DualLink Smart Tracker",
+    "colors": ["White"]
+  },
+  {
+    "id": "air-tracker-tags-63024",
+    "name": "Air Tracker Tags",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "The Bluetooth Smart Tag helps you locate lost items using Apple's \"Find My\" network, with privacy protection.",
+    "tiers": [
+      [50, 6.333],
+      [500, 5.5],
+      [1000, 5],
+      [5000, 4.583],
+      [10000, 3.833]
+    ],
+    "image": "/images/merch/air-tracker-tags-63024.webp",
+    "imageAlt": "Air Tracker Tags",
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray",
+      "Green",
+      "Orange",
+      "Pink",
+      "Purple",
+      "Red",
+      "White",
+      "Yellow"
+    ]
+  },
+  {
+    "id": "leeman-pebble-grain-airtag-luggage-tag-74763",
+    "name": "Leeman Pebble Grain AirTag Luggage Tag",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Leeman Pebble Grain AirTag Luggage Tag.",
+    "tiers": [
+      [50, 5.59],
+      [100, 5.19],
+      [250, 4.79],
+      [500, 4.39],
+      [1000, 3.99]
+    ],
+    "image": "/images/merch/leeman-pebble-grain-airtag-luggage-tag-74763.webp",
+    "imageAlt": "Leeman Pebble Grain AirTag Luggage Tag",
+    "colors": ["Black", "Tan"]
+  },
+  {
+    "id": "apple-airtag-gen-2-65428",
+    "name": "Apple Airtag Gen 2",
+    "category": "Tech Accessories",
+    "brand": "Apple",
+    "description": "The next generation of AirTag has its loudest speaker yet and an expanded Precision Finding range.",
+    "tiers": [
+      [12, 48],
+      [24, 47],
+      [48, 46]
+    ],
+    "image": "/images/merch/apple-airtag-gen-2-65428.webp",
+    "imageAlt": "Apple Airtag Gen 2",
+    "colors": ["White"]
+  },
+  {
+    "id": "apple-airtag-leatherette-case-gift-set-43448",
+    "name": "Apple AirTag Leatherette Case Gift Set",
+    "category": "Tech Accessories",
+    "brand": "Apple",
+    "description": "Most requested custom AirTag and custom leather case in one package.",
+    "tiers": [
+      [4, 48.23],
+      [8, 40.91],
+      [24, 38.29],
+      [48, 37.15],
+      [96, 36.16]
+    ],
+    "image": "/images/merch/apple-airtag-leatherette-case-gift-set-43448.webp",
+    "imageAlt": "Apple AirTag Leatherette Case Gift Set",
+    "colors": ["Dark White - White C"]
+  },
+  {
+    "id": "protective-leather-case-for-apple-air-tag-49540",
+    "name": "Protective Leather Case for Apple Air Tag",
+    "category": "Tech Accessories",
+    "brand": "Apple",
+    "description": "Protective leather case for an Apple Air Tag. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [100, 8.12],
+      [250, 7.73],
+      [500, 7.37],
+      [1000, 7.02],
+      [2500, 6.68]
+    ],
+    "image": "/images/merch/protective-leather-case-for-apple-air-tag-49540.webp",
+    "imageAlt": "Protective Leather Case for Apple Air Tag",
+    "colors": ["Black", "Blue", "Brown", "Green", "Red", "Yellow"]
+  },
+  {
+    "id": "airtag-and-key-tag-quickship-premium-set-71384",
+    "name": "AirTag & Key Tag Premium Set",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Most requested custom AirTag and custom leather case in one premium gift box.",
+    "tiers": [
+      [4, 52.53],
+      [8, 44.2],
+      [24, 40.59],
+      [48, 39.04],
+      [96, 38.1]
+    ],
+    "image": "/images/merch/airtag-and-key-tag-quickship-premium-set-71384.webp",
+    "imageAlt": "AirTag & Key Tag Premium Set",
+    "colors": ["Medium Black - Black C", "Dark White - White C"]
+  },
+  {
+    "id": "wireless-smart-anti-lost-tracker-32063",
+    "name": "Wireless Smart Anti-Lost Tracker",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Wireless smart anti-lost key tracker plus 1 color silkscreen imprint on 1 location plus shipping to 1 US commercial location.",
+    "tiers": [
+      [100, 6.3],
+      [200, 5.883],
+      [300, 5.6],
+      [500, 5.183],
+      [1000, 4.917]
+    ],
+    "image": "/images/merch/wireless-smart-anti-lost-tracker-32063.webp",
+    "imageAlt": "Wireless Smart Anti-Lost Tracker",
+    "colors": ["White", "Black"]
+  },
+  {
+    "id": "aerotag-smart-tracker-61245",
+    "name": "AeroTag Smart Tracker",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Smart tracker, compatible with the Apple Find My app. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [100, 11.13],
+      [250, 10.81],
+      [500, 10.49],
+      [1000, 10.19],
+      [2500, 9.89]
+    ],
+    "image": "/images/merch/aerotag-smart-tracker-61245.webp",
+    "imageAlt": "AeroTag Smart Tracker",
+    "colors": ["White"]
+  },
+  {
+    "id": "trackslim-smart-wallet-tag-31528",
+    "name": "TrackSlim Smart Wallet Tag",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Wireless rechargeable wallet smart tracker. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [50, 20.81],
+      [100, 20.2],
+      [250, 19.62],
+      [500, 19.04],
+      [1000, 18.49]
+    ],
+    "image": "/images/merch/trackslim-smart-wallet-tag-31528.webp",
+    "imageAlt": "TrackSlim Smart Wallet Tag",
+    "colors": ["Black"]
+  },
+  {
+    "id": "magnetic-grip-phone-holder-11862",
+    "name": "Magnetic Grip Phone Holder",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Phone holder with magnetic grip.",
+    "tiers": [
+      [150, 5.78],
+      [250, 5.03],
+      [500, 4.37],
+      [1000, 3.8],
+      [2500, 3.3]
+    ],
+    "image": "/images/merch/magnetic-grip-phone-holder-11862.webp",
+    "imageAlt": "Magnetic Grip Phone Holder",
+    "colors": ["Black", "Royal Blue", "White"]
+  },
+  {
+    "id": "the-twister-cell-phone-metal-ring-holder-and-stand-44610",
+    "name": "The Twister Cell Phone Metal Ring Holder and Stand",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "1 1/2\" x 2 3/8\" metal ring-style rotating cellphone holder and stand. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [100, 2.5],
+      [250, 2.25],
+      [500, 1.99]
+    ],
+    "image": "/images/merch/the-twister-cell-phone-metal-ring-holder-and-stand-44610.webp",
+    "imageAlt": "The Twister Cell Phone Metal Ring Holder and Stand",
+    "colors": ["Black-Silver"]
+  },
+  {
+    "id": "clip-and-stand-magnetic-phone-holder-72674",
+    "name": "Clip & Stand Magnetic Phone Holder",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Made from durable ABS with silicone accents, it features a built-in magnet and included magnetic ring for secure phone attachment. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [150, 4.49],
+      [250, 4.36],
+      [500, 4.23],
+      [1000, 4.11],
+      [2500, 3.99]
+    ],
+    "image": "/images/merch/clip-and-stand-magnetic-phone-holder-72674.webp",
+    "imageAlt": "Clip & Stand Magnetic Phone Holder",
+    "colors": ["White", "Black"]
+  },
+  {
+    "id": "360-rotating-metal-phone-ring-stand-with-magnetic-mount-40775",
+    "name": "360 Rotating Metal Phone Ring Stand With Magnetic Mount",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "360 rotating metal phone stand with magnetic mount and strong grip.",
+    "tiers": [
+      [250, 3.867],
+      [500, 3.5],
+      [1000, 3.2],
+      [2500, 3.1],
+      [5000, 3.05]
+    ],
+    "image": "/images/merch/360-rotating-metal-phone-ring-stand-with-magnetic-mount-40775.webp",
+    "imageAlt": "360 Rotating Metal Phone Ring Stand With Magnetic Mount",
+    "colors": ["Gold", "Silver", "Pink", "Black"]
+  },
+  {
+    "id": "phone-ring-stand-with-loop-00783",
+    "name": "Phone Ring Stand with Loop",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "1.25\" phone ring stand with loop. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [150, 0.96],
+      [250, 0.89],
+      [1000, 0.84],
+      [2500, 0.78]
+    ],
+    "image": "/images/merch/phone-ring-stand-with-loop-00783.webp",
+    "imageAlt": "Phone Ring Stand with Loop",
+    "colors": ["Black", "Blue", "Lime Green", "Orange", "Purple", "Red", "Teal", "White", "Yellow"]
+  },
+  {
+    "id": "eclipse-plastic-ring-cellphone-holder-19603",
+    "name": "Eclipse Plastic Ring Cellphone Holder",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Plastic ring cellphone holder with 360 degree rotation and easily removable adhesive. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [100, 2.05],
+      [250, 1.75],
+      [500, 1.45],
+      [1000, 1.29],
+      [2500, 1.15]
+    ],
+    "image": "/images/merch/eclipse-plastic-ring-cellphone-holder-19603.webp",
+    "imageAlt": "Eclipse Plastic Ring Cellphone Holder",
+    "colors": ["Black", "Lime Green", "Red", "White"]
+  },
+  {
+    "id": "magsafe-magnetic-wallet-card-holder-phone-stand-71337",
+    "name": "MagSafe Magnetic Wallet Card Holder Phone Stand",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Magnetic PU leather phone wallet, holds cards and cash, includes phone stand for daily use.",
+    "tiers": [
+      [100, 9.378],
+      [300, 8.15],
+      [500, 6.577],
+      [1000, 6.4],
+      [3000, 5.183]
+    ],
+    "image": "/images/merch/magsafe-magnetic-wallet-card-holder-phone-stand-71337.webp",
+    "imageAlt": "MagSafe Magnetic Wallet Card Holder Phone Stand",
+    "colors": ["Brown", "Black"]
+  },
+  {
+    "id": "metal-phone-ring-holder-stand-for-smartphones-13066",
+    "name": "Metal Phone Ring Holder Stand for Smartphones",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Durable metal phone ring holder with 360 degree rotation. Provides secure grip, kickstand function, and supports multiple colors.",
+    "tiers": [
+      [1000, 0.933],
+      [1500, 0.883],
+      [2000, 0.817],
+      [2500, 0.783],
+      [3500, 0.767]
+    ],
+    "image": "/images/merch/metal-phone-ring-holder-stand-for-smartphones-13066.webp",
+    "imageAlt": "Metal Phone Ring Holder Stand for Smartphones",
+    "colors": ["Black", "Silver", "Gold", "Rose Gold"]
+  },
+  {
+    "id": "railith-phone-ring-stand-25458",
+    "name": "Railith Phone Ring Stand",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Railith Phone Ring Stand is made of sturdy zinc alloy, can be 360 degree rotatable and 180 degree foldable.",
+    "tiers": [
+      [100, 2.64],
+      [250, 2.04],
+      [500, 1.85],
+      [1000, 1.7],
+      [2500, 1.64]
+    ],
+    "image": "/images/merch/railith-phone-ring-stand-25458.webp",
+    "imageAlt": "Railith Phone Ring Stand",
+    "colors": ["Gold", "Silver", "Rose Gold", "Black"]
+  },
+  {
+    "id": "jacobi-ring-phone-stand-39373",
+    "name": "Jacobi Ring Phone Stand",
+    "category": "Tech Accessories",
+    "brand": "Essentials",
+    "description": "Jacobi Ring Phone Stand is made of high-quality alloy with 360-degree rotating design,available with Laser or full color imprint.",
+    "tiers": [
+      [100, 2.95],
+      [250, 2.78],
+      [500, 2.59],
+      [1000, 2.41],
+      [2500, 2.19]
+    ],
+    "image": "/images/merch/jacobi-ring-phone-stand-39373.webp",
+    "imageAlt": "Jacobi Ring Phone Stand",
+    "colors": ["Black", "Blue", "Green", "Orange", "Pink", "Purple", "Red", "Yellow"]
+  },
+  {
+    "id": "custom-rainbow-stripe-fanny-pack-waist-bag-88008",
+    "name": "Custom Rainbow Stripe Fanny Pack Waist Bag",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "Vibrant rainbow stripe fanny pack with secure zippered pocket and adjustable strap. Ideal for pride events, festivals.",
+    "tiers": [
+      [50, 5.833],
+      [250, 5.45],
+      [500, 5.1],
+      [1000, 4.8],
+      [2000, 4.583]
+    ],
+    "image": "/images/merch/custom-rainbow-stripe-fanny-pack-waist-bag-88008.webp",
+    "imageAlt": "Custom Rainbow Stripe Fanny Pack Waist Bag",
+    "colors": ["Rainbow"]
+  },
+  {
+    "id": "running-belt-fanny-pack-84642",
+    "name": "Running Belt Fanny Pack",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "Running Belt Fanny Pack. Lg Zippered Front Pocket. Inside Key Pocket. Built-In Slot For Ear Buds.",
+    "tiers": [
+      [100, 10.24],
+      [250, 8.9],
+      [500, 7.74],
+      [1000, 6.73],
+      [2500, 5.85]
+    ],
+    "image": "/images/merch/running-belt-fanny-pack-84642.webp",
+    "imageAlt": "Running Belt Fanny Pack",
+    "colors": ["Black", "Red", "Royal Blue"]
+  },
+  {
+    "id": "budget-fanny-pack-25875",
+    "name": "Fanny Pack",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "Fanny pack with 44\" maximum belt size, made of 210 Denier Polyester.",
+    "tiers": [
+      [100, 5.93],
+      [250, 5.16],
+      [500, 4.49],
+      [1000, 3.9],
+      [2500, 3.39]
+    ],
+    "image": "/images/merch/budget-fanny-pack-25875.webp",
+    "imageAlt": "Fanny Pack",
+    "colors": [
+      "Black",
+      "Lime/Black",
+      "Orange/Black",
+      "Purple/Black",
+      "Red/Black",
+      "Royal Blue/Black"
+    ]
+  },
+  {
+    "id": "heather-3-zipper-fanny-waist-pack-88161",
+    "name": "Heather 3-Zipper Fanny Waist Pack",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "Polyester fanny pack with a main zippered compartment, two zippered pockets, waist strap, buckle, and inner compartment.",
+    "tiers": [
+      [50, 9.95],
+      [100, 9.75],
+      [250, 9.6],
+      [500, 9.45],
+      [1000, 9.3]
+    ],
+    "image": "/images/merch/heather-3-zipper-fanny-waist-pack-88161.webp",
+    "imageAlt": "Heather 3-Zipper Fanny Waist Pack",
+    "colors": ["Gray", "Navy Blue", "Charcoal"]
+  },
+  {
+    "id": "600-denier-polyester-fanny-waist-pack-58226",
+    "name": "600 Denier Polyester Fanny Waist Pack",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "600 denier polyester fanny pack with heavy vinyl backing, one zippered compartment, adjustable poly-web strap and plastic buckle.",
+    "tiers": [
+      [50, 6.5],
+      [100, 5.9],
+      [250, 5.65],
+      [500, 5.35],
+      [1000, 5.25]
+    ],
+    "image": "/images/merch/600-denier-polyester-fanny-waist-pack-58226.webp",
+    "imageAlt": "600 Denier Polyester Fanny Waist Pack",
+    "colors": ["Red", "Black", "Royal Blue", "Navy Blue"]
+  },
+  {
+    "id": "fanny-pack-with-organizer-66536",
+    "name": "Fanny Pack With Organizer",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "600 denier polyester fanny pack with an adjustable waist strap, zippered main compartment, and front flap organizer.",
+    "tiers": [
+      [50, 15.72],
+      [100, 13.67],
+      [250, 11.89],
+      [500, 10.34],
+      [1000, 8.99]
+    ],
+    "image": "/images/merch/fanny-pack-with-organizer-66536.webp",
+    "imageAlt": "Fanny Pack With Organizer",
+    "colors": ["Black", "Royal Blue"]
+  },
+  {
+    "id": "full-color-polyester-fanny-pack-w-adjustable-strap-92490",
+    "name": "Full Color Polyester Fanny Pack W/ Adjustable Strap",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "Polyester crossbody belt bag w/ zipper & adjustable strap, size 13.4\" x 5.5\" x 6\", digital printing full color custom pattern on front.",
+    "tiers": [
+      [100, 2.817],
+      [300, 2.367],
+      [500, 2.217],
+      [800, 2.1],
+      [1000, 1.967]
+    ],
+    "image": "/images/merch/full-color-polyester-fanny-pack-w-adjustable-strap-92490.webp",
+    "imageAlt": "Full Color Polyester Fanny Pack W/ Adjustable Strap",
+    "colors": [
+      "Camouflage Blue",
+      "Bright Blue",
+      "Metallic Brown",
+      "Bright Green",
+      "Metallic Green",
+      "Bronze Metal"
+    ]
+  },
+  {
+    "id": "ll-crossbody-belt-bag-fanny-pack-with-plastic-zipper-05516",
+    "name": "LL Crossbody Belt Bag Fanny Pack With Plastic Zipper",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "This retail-inspired belt bag fanny pack is the perfect combination of style, function and affordability.",
+    "tiers": [
+      [25, 23.397],
+      [50, 22.077],
+      [75, 20.449],
+      [100, 18.414]
+    ],
+    "image": "/images/merch/ll-crossbody-belt-bag-fanny-pack-with-plastic-zipper-05516.webp",
+    "imageAlt": "LL Crossbody Belt Bag Fanny Pack With Plastic Zipper",
+    "colors": ["Black", "Gray"]
+  },
+  {
+    "id": "polyester-cross-body-belt-bag-w-adjustable-strap-95633",
+    "name": "Polyester Cross Body Belt Bag W/ Adjustable Strap",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "Adjustable anywhere fanny pack is made of waterproof 290T polyester twill fabric w/ quick release buckle, heat transfer custom.",
+    "tiers": [
+      [100, 4.133],
+      [200, 3.6],
+      [300, 3.583],
+      [500, 3.367],
+      [750, 3.25]
+    ],
+    "image": "/images/merch/polyester-cross-body-belt-bag-w-adjustable-strap-95633.webp",
+    "imageAlt": "Polyester Cross Body Belt Bag W/ Adjustable Strap",
+    "colors": [
+      "Dark Brown",
+      "Gray/Black",
+      "Platinum Metal",
+      "Light Blue",
+      "Camouflage Black",
+      "Medium Orange",
+      "Black/Red/Khaki",
+      "Bright Purple"
+    ]
+  },
+  {
+    "id": "lululemon-everywhere-belt-bag-1l-49015",
+    "name": "Lululemon Everywhere Belt Bag 1L",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "Phone, keys, wallet. Keep them close in this versatile belt bag that helps you get out the door and on to your next adventure.",
+    "tiers": [
+      [25, 39.57],
+      [50, 36.95],
+      [100, 35.85],
+      [250, 33.5],
+      [500, 31.65]
+    ],
+    "image": "/images/merch/lululemon-everywhere-belt-bag-1l-49015.webp",
+    "imageAlt": "Lululemon Everywhere Belt Bag 1L",
+    "colors": [
+      "Black",
+      "White",
+      "Blaze Orange",
+      "Crimson Red",
+      "Electric Neon",
+      "Lemon Chiffon",
+      "Lunar Glow",
+      "Minty Turquoise",
+      "Mossy Olive",
+      "Sakura Pink",
+      "Soft Amethyst",
+      "Sonic Pink",
+      "True Navy"
+    ]
+  },
+  {
+    "id": "large-capacity-fanny-packs-with-4-zipper-pockets-96069",
+    "name": "Large Capacity Fanny Packs With 4-Zipper Pockets",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "11.03\" x 3.93\" x 5.9\" fanny pack with a waterproof design, adjustable strap and a headphone hole.",
+    "tiers": [
+      [300, 4.383],
+      [3000, 4.083],
+      [5000, 3.717],
+      [10000, 3.35],
+      [30000, 3.1]
+    ],
+    "image": "/images/merch/large-capacity-fanny-packs-with-4-zipper-pockets-96069.webp",
+    "imageAlt": "Large Capacity Fanny Packs With 4-Zipper Pockets",
+    "colors": [
+      "Yellow",
+      "Green",
+      "Blue",
+      "Black",
+      "Orange",
+      "Red",
+      "Navy Blue",
+      "Pink",
+      "Gray",
+      "Purple"
+    ]
+  },
+  {
+    "id": "stadium-approved-clear-fanny-pack-w-zipper-27799",
+    "name": "Stadium Approved Clear Fanny Pack W/ Zipper",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "Clear stadium waist pack made of 0.3mm thick PVC, 11.4\" x 5.5\", waist range 33\"-45\" crossbody bag, silkscreen custom logo.",
+    "tiers": [
+      [100, 4.15],
+      [250, 3.383],
+      [500, 2.983],
+      [1000, 2.933],
+      [3000, 2.583]
+    ],
+    "image": "/images/merch/stadium-approved-clear-fanny-pack-w-zipper-27799.webp",
+    "imageAlt": "Stadium Approved Clear Fanny Pack W/ Zipper",
+    "colors": [
+      "Camouflage Pink",
+      "Iridescent Gray",
+      "Metallic Green",
+      "Dark Blue",
+      "Iridescent Red"
+    ]
+  },
+  {
+    "id": "mobile-office-laptop-tote-56170",
+    "name": "Mobile Office Laptop Tote",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "Mobile computer tote with large main compartment, hook and loop fastener, multiple front pockets & laptop compartment (up to 17\").",
+    "tiers": [
+      [25, 27.76],
+      [50, 23.81],
+      [100, 20.78],
+      [300, 19.98]
+    ],
+    "image": "/images/merch/mobile-office-laptop-tote-56170.webp",
+    "imageAlt": "Mobile Office Laptop Tote",
+    "colors": ["Black", "Navy"]
+  },
+  {
+    "id": "skyler-recycled-rpet-work-to-weekend-laptop-tote-04421",
+    "name": "Skyler Recycled rPET Work to Weekend Laptop Tote",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "rPET laptop bag with padded 17\" laptop sleeve, shoulder straps and removable strap.",
+    "tiers": [
+      [12, 62.48],
+      [25, 53.59],
+      [50, 46.78],
+      [100, 44.98]
+    ],
+    "image": "/images/merch/skyler-recycled-rpet-work-to-weekend-laptop-tote-04421.webp",
+    "imageAlt": "Skyler Recycled rPET Work to Weekend Laptop Tote",
+    "colors": ["Black", "Birch"]
+  },
+  {
+    "id": "mobile-office-commuter-sleeve-56183",
+    "name": "Mobile Office Commuter Sleeve",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "Commuter sleeve with top flap with hook and loop fasteners, interior front slash pocket, padded laptop compartment, etc.",
+    "tiers": [
+      [30, 27.77],
+      [50, 23.81],
+      [100, 20.79],
+      [300, 19.98]
+    ],
+    "image": "/images/merch/mobile-office-commuter-sleeve-56183.webp",
+    "imageAlt": "Mobile Office Commuter Sleeve",
+    "colors": ["Black", "Navy", "Granite Heather Grey"]
+  },
+  {
+    "id": "travlr-laptop-sleeve-16731",
+    "name": "Travlr Laptop Sleeve",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "Travlr Dual Function Sleeve transforms from laptop sleeve into a desk mat, fits most 16\" laptops, & made from recycled PU.",
+    "tiers": [
+      [1, 63.6],
+      [10, 58.3],
+      [25, 56.98],
+      [50, 55.65],
+      [100, 53]
+    ],
+    "image": "/images/merch/travlr-laptop-sleeve-16731.webp",
+    "imageAlt": "Travlr Laptop Sleeve",
+    "colors": ["Black", "Brown"]
+  },
+  {
+    "id": "alba-recycled-rpet-16-laptop-sleeve-58314",
+    "name": "Alba Recycled rPET 16\" Laptop Sleeve",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "16\" laptop sleeve with zippered and padded main compartment.",
+    "tiers": [
+      [30, 20.81],
+      [50, 17.85],
+      [100, 15.58],
+      [300, 14.98]
+    ],
+    "image": "/images/merch/alba-recycled-rpet-16-laptop-sleeve-58314.webp",
+    "imageAlt": "Alba Recycled rPET 16\" Laptop Sleeve",
+    "colors": ["Black Sand"]
+  },
+  {
+    "id": "rejuve-milano-recycled-heather-business-16-laptop-bag-96868",
+    "name": "RejuVe® Milano Recycled Heather Business 16\" Laptop Bag",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "Durable RPET 600D with PU coating, 16\" laptop bag, organizer pockets, 10\" zip pocket, luggage strap, 1.25\" handle, 50\" shoulder. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [12, 16.26],
+      [50, 15.81],
+      [100, 15.19],
+      [250, 14.9],
+      [500, 14.59]
+    ],
+    "image": "/images/merch/rejuve-milano-recycled-heather-business-16-laptop-bag-96868.webp",
+    "imageAlt": "RejuVe® Milano Recycled Heather Business 16\" Laptop Bag",
+    "colors": ["Graphite", "Charcoal", "Black", "Navy Blue"]
+  },
+  {
+    "id": "travis-and-wells-lennox-recycled-nylon-laptop-tote-99168",
+    "name": "Travis & Wells® Lennox Recycled Nylon Laptop Tote",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "Size: 19\" x 13\".",
+    "tiers": [
+      [8, 76.37],
+      [25, 65.5],
+      [50, 57.18],
+      [100, 54.98]
+    ],
+    "image": "/images/merch/travis-and-wells-lennox-recycled-nylon-laptop-tote-99168.webp",
+    "imageAlt": "Travis & Wells® Lennox Recycled Nylon Laptop Tote",
+    "colors": ["Black", "Taupe"]
+  },
+  {
+    "id": "niagara-canyon-duffel-bag-43073",
+    "name": "Niagara Canyon Duffel Bag",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "18\" x 11 1/2\" x 10 1/2\" brown leather duffel bag with matching luggage tag and two 18\" carry handles.",
+    "tiers": [
+      [1, 285],
+      [5, 267.27],
+      [25, 239.4],
+      [50, 228]
+    ],
+    "image": "/images/merch/niagara-canyon-duffel-bag-43073.webp",
+    "imageAlt": "Niagara Canyon Duffel Bag",
+    "colors": ["Brown"]
+  },
+  {
+    "id": "rejuve-executive-laptop-and-titus-insulated-tumbler-gift-set-55963",
+    "name": "RejuVe® Executive Laptop & TiTUS® Insulated Tumbler Gift Set",
+    "category": "Bags",
+    "brand": "Titus",
+    "description": "Gift Set: RejuVe® Milano Recycled Executive Business 16\" Laptop Bag & 20 oz TiTUS® Double Wall Stainless Steel Insulated Tumbler.",
+    "tiers": [
+      [25, 53.97],
+      [50, 52.33],
+      [100, 51],
+      [250, 50.25]
+    ],
+    "image": "/images/merch/rejuve-executive-laptop-and-titus-insulated-tumbler-gift-set-55963.webp",
+    "imageAlt": "RejuVe® Executive Laptop & TiTUS® Insulated Tumbler Gift Set",
+    "colors": ["Black", "Navy Blue", "Gray"]
+  },
+  {
+    "id": "hancock-heathered-laptop-backpack-79745",
+    "name": "Hancock Heathered Laptop Backpack",
+    "category": "Bags",
+    "brand": "Essentials",
+    "description": "Hancock heathered laptop backpack for storing your computer and other school/work essentials.",
+    "tiers": [
+      [25, 34.72],
+      [50, 30.19],
+      [100, 26.25],
+      [250, 22.83],
+      [500, 19.85]
+    ],
+    "image": "/images/merch/hancock-heathered-laptop-backpack-79745.webp",
+    "imageAlt": "Hancock Heathered Laptop Backpack",
+    "colors": ["Black/Gray"]
+  },
+  {
+    "id": "one-color-print-can-cooler-20069",
+    "name": "One Color Print Can Cooler",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "Polyurethane foam beverage sleeve designed to fit most 12 oz. cans and bottles. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [100, 0.96],
+      [200, 0.9],
+      [250, 0.672],
+      [500, 0.658]
+    ],
+    "image": "/images/merch/one-color-print-can-cooler-20069.webp",
+    "imageAlt": "One Color Print Can Cooler",
+    "colors": [
+      "Strawberry Ice",
+      "Black",
+      "Blue",
+      "Gray",
+      "Green",
+      "Orange",
+      "Purple",
+      "Yellow",
+      "White",
+      "Red",
+      "Burgundy",
+      "Gold",
+      "Light Blue",
+      "Maroon",
+      "Teal",
+      "Silver",
+      "Royal Blue",
+      "Navy Blue"
+    ]
+  },
+  {
+    "id": "neoprene-kan-kooler-02053",
+    "name": "Neoprene Kan Kooler",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "Neoprene Kan Kooler. Size: 4\".",
+    "tiers": [
+      [200, 1.91],
+      [500, 1.66],
+      [1000, 1.44],
+      [2500, 1.25]
+    ],
+    "image": "/images/merch/neoprene-kan-kooler-02053.webp",
+    "imageAlt": "Neoprene Kan Kooler",
+    "colors": ["Black", "Camouflage", "Lime", "Navy Blue", "Orange", "Red", "Royal Blue"]
+  },
+  {
+    "id": "full-color-digital-foam-collapsible-coolies-90239",
+    "name": "Full Color Digital Foam Collapsible Coolies",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "Can cooler with imprint options.",
+    "tiers": [
+      [100, 1.86],
+      [150, 1.82],
+      [200, 1.76],
+      [250, 1.58],
+      [300, 1.5]
+    ],
+    "image": "/images/merch/full-color-digital-foam-collapsible-coolies-90239.webp",
+    "imageAlt": "Full Color Digital Foam Collapsible Coolies",
+    "colors": [
+      "Black",
+      "Blush",
+      "Brown",
+      "Burgundy",
+      "Camel",
+      "Camo",
+      "Camo Pink",
+      "Cerulean",
+      "Champagne",
+      "Charcoal",
+      "Coral",
+      "Crimson",
+      "Dusty Rose",
+      "Eggplant",
+      "Emerald",
+      "Frost",
+      "Fuchsia",
+      "Gold",
+      "Grey",
+      "Hunter Green",
+      "Kelly Green",
+      "Marigold",
+      "Mint",
+      "Navy Blue",
+      "Neon Blue",
+      "Neon Green",
+      "Neon Orange",
+      "Neon Pink",
+      "Olive",
+      "Orchid"
+    ]
+  },
+  {
+    "id": "premium-collapsible-foam-can-insulator-91134",
+    "name": "Premium Collapsible Foam Can Insulator",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "Premium Collapsible Foam Can Insulator Made in USA.",
+    "tiers": [
+      [25, 2.54],
+      [50, 1.84],
+      [100, 1.34],
+      [200, 1.04],
+      [500, 0.99]
+    ],
+    "image": "/images/merch/premium-collapsible-foam-can-insulator-91134.webp",
+    "imageAlt": "Premium Collapsible Foam Can Insulator",
+    "colors": [
+      "Black",
+      "Burgundy",
+      "Forest Green",
+      "Green Camo",
+      "Kelly Green",
+      "Khaki",
+      "Navy Blue",
+      "Neon Green",
+      "Neon Orange",
+      "Neon Pink",
+      "Purple",
+      "Red",
+      "Royal Blue",
+      "Tan Camo",
+      "Teal",
+      "White",
+      "Yellow",
+      "Texas Orange",
+      "Brown",
+      "Crimson",
+      "Pale Pink",
+      "Gray",
+      "Neon Blue",
+      "Sky Blue",
+      "Magenta"
+    ]
+  },
+  {
+    "id": "12-oz-full-color-slim-seltzer-cooler-10765",
+    "name": "12 oz. Full-Color Slim Seltzer Cooler",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "Size: 3\" x 4\".",
+    "tiers": [
+      [100, 2.09],
+      [250, 1.91],
+      [500, 1.89],
+      [1000, 1.79],
+      [2500, 1.54]
+    ],
+    "image": "/images/merch/12-oz-full-color-slim-seltzer-cooler-10765.webp",
+    "imageAlt": "12 oz. Full-Color Slim Seltzer Cooler",
+    "colors": ["White"]
+  },
+  {
+    "id": "premium-full-color-dye-sub-collapsible-foam-can-insulator-94620",
+    "name": "Premium Full Color Dye Sub Collapsible Foam Can Insulator",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "Premium Full Color Dye Sublimated Collapsible Foam Can Insulator Made in USA.",
+    "tiers": [
+      [25, 2.96],
+      [50, 2.26],
+      [100, 1.76],
+      [200, 1.46],
+      [500, 1.39]
+    ],
+    "image": "/images/merch/premium-full-color-dye-sub-collapsible-foam-can-insulator-94620.webp",
+    "imageAlt": "Premium Full Color Dye Sub Collapsible Foam Can Insulator",
+    "colors": ["Multi color"]
+  },
+  {
+    "id": "foam-and-neoprene-can-cooler-holder-46480",
+    "name": "Foam and Neoprene Can Cooler Holder",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "PU foam beverage sleeve designed to fit most 12 oz. cans and bottles. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [100, 0.96],
+      [200, 0.9],
+      [250, 0.672],
+      [500, 0.658]
+    ],
+    "image": "/images/merch/foam-and-neoprene-can-cooler-holder-46480.webp",
+    "imageAlt": "Foam and Neoprene Can Cooler Holder",
+    "colors": [
+      "Placid Blue",
+      "Teal",
+      "Red",
+      "Royal Blue",
+      "Green",
+      "Black",
+      "Brown",
+      "White",
+      "Orange",
+      "Light Blue",
+      "Gray"
+    ]
+  },
+  {
+    "id": "promix-26-oz-vacuum-insulated-shaker-bottle-73799",
+    "name": "Promix 26 oz. Vacuum Insulated Shaker Bottle",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "26-ounce stainless steel insulated bottle with a lid and hook loop.",
+    "tiers": [
+      [25, 21.25],
+      [50, 20.85],
+      [100, 20.25],
+      [250, 19.75],
+      [500, 19.45]
+    ],
+    "image": "/images/merch/promix-26-oz-vacuum-insulated-shaker-bottle-73799.webp",
+    "imageAlt": "Promix 26 oz. Vacuum Insulated Shaker Bottle",
+    "colors": ["Black", "White", "Red", "Navy Blue", "Gray"]
+  },
+  {
+    "id": "electric-mixing-fitness-sports-milk-protein-powder-shake-cup-89476",
+    "name": "Electric Mixing Fitness Sports Milk Protein Powder Shake Cup",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "Mix your protein shakes and pre-workout drinks effortlessly with this classic shaker bottle.",
+    "tiers": [
+      [20, 25.5],
+      [100, 24.433],
+      [250, 23.7],
+      [500, 22.983],
+      [1000, 18.317]
+    ],
+    "image": "/images/merch/electric-mixing-fitness-sports-milk-protein-powder-shake-cup-89476.webp",
+    "imageAlt": "Electric Mixing Fitness Sports Milk Protein Powder Shake Cup",
+    "colors": ["Black", "Blue", "Pink"]
+  },
+  {
+    "id": "13-5oz-rechargeable-self-stirring-cup-03402",
+    "name": "13.5oz. Rechargeable Self Stirring Cup",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "Self Stirring Mug With Lid 13.5oz. Electric High Speed Mixing Cup 400ML Rechargeable Automatic Stirring Coffee Mixer Cup.",
+    "tiers": [
+      [60, 19.633],
+      [120, 18.15],
+      [300, 16.5],
+      [600, 13],
+      [1200, 12.25]
+    ],
+    "image": "/images/merch/13-5oz-rechargeable-self-stirring-cup-03402.webp",
+    "imageAlt": "13.5oz. Rechargeable Self Stirring Cup",
+    "colors": ["Green", "Pink", "White", "Beige"]
+  },
+  {
+    "id": "24-oz-usa-sport-blender-shaker-bottle-01361",
+    "name": "24 oz. USA Sport Blender Shaker Bottle",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "24 oz. shaker bottle with flip-top lid and shaker top design to break up powders. Made in USA.",
+    "tiers": [
+      [150, 5.65],
+      [250, 5.55],
+      [500, 5.45],
+      [1000, 5.35],
+      [2500, 5.25]
+    ],
+    "image": "/images/merch/24-oz-usa-sport-blender-shaker-bottle-01361.webp",
+    "imageAlt": "24 oz. USA Sport Blender Shaker Bottle",
+    "colors": ["Clear-Black", "Clear-Blue", "Clear-Red", "Clear-White"]
+  },
+  {
+    "id": "27-oz-usa-made-protein-sport-shaker-bottle-75600",
+    "name": "27 oz USA Made Protein Sport Shaker Bottle",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "27-ounce shaker bottle with a cap, handle, and lid. Made in USA.",
+    "tiers": [
+      [72, 9],
+      [144, 8.8],
+      [288, 8.6],
+      [576, 8.4],
+      [1152, 8.2]
+    ],
+    "image": "/images/merch/27-oz-usa-made-protein-sport-shaker-bottle-75600.webp",
+    "imageAlt": "27 oz USA Made Protein Sport Shaker Bottle",
+    "colors": ["Slate Grey", "Ghost White", "Onyx Black"]
+  },
+  {
+    "id": "26-oz-ice-shaker-stainless-insulated-protein-shaker-bottle-38832",
+    "name": "26 oz Ice Shaker® Stainless Insulated Protein Shaker Bottle",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "26-ounce stainless steel shaker bottle with an agitator and insulation. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [1, 34.99],
+      [12, 34.5],
+      [72, 34],
+      [144, 33],
+      [288, 32]
+    ],
+    "image": "/images/merch/26-oz-ice-shaker-stainless-insulated-protein-shaker-bottle-38832.webp",
+    "imageAlt": "26 oz Ice Shaker® Stainless Insulated Protein Shaker Bottle",
+    "colors": [
+      "Black",
+      "Green",
+      "Navy Blue",
+      "Purple",
+      "White",
+      "Caribbean Blue",
+      "Maroon",
+      "Orange",
+      "Red",
+      "Yellow",
+      "Dragon Green",
+      "Mint",
+      "Pink",
+      "Royal Blue"
+    ]
+  },
+  {
+    "id": "15oz-electric-protein-shaker-bottle-33705",
+    "name": "15oz Electric Protein Shaker Bottle",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "Perfect for protein shakes, pre and post workout drinks and meal replacements.",
+    "tiers": [
+      [100, 13.317],
+      [300, 12.633],
+      [1000, 11.65],
+      [3000, 9.983],
+      [5000, 7.867]
+    ],
+    "image": "/images/merch/15oz-electric-protein-shaker-bottle-33705.webp",
+    "imageAlt": "15oz Electric Protein Shaker Bottle",
+    "colors": ["White", "Pink", "Light Gray"]
+  },
+  {
+    "id": "32-oz-ice-shaker-stainless-insulated-protein-shaker-bottle-38863",
+    "name": "32 oz Ice Shaker® Stainless Insulated Protein Shaker Bottle",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "32-ounce stainless steel shaker bottle with insulation. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [1, 43.99],
+      [12, 43.5],
+      [72, 43],
+      [144, 42],
+      [288, 41]
+    ],
+    "image": "/images/merch/32-oz-ice-shaker-stainless-insulated-protein-shaker-bottle-38863.webp",
+    "imageAlt": "32 oz Ice Shaker® Stainless Insulated Protein Shaker Bottle",
+    "colors": ["Black", "Red", "White", "Green", "Navy Black Ombre", "Red Black Ombre"]
+  },
+  {
+    "id": "20-oz-blender-shaker-bottles-for-protein-mixes-10499",
+    "name": "20 oz Blender Shaker Bottles for Protein Mixes",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "All Plastic Protein Shaker Protein Shake Bottles Are Bpa-Free.Dishwasher Safe.Mix & Match Design Protein Shakers.",
+    "tiers": [
+      [100, 7.617],
+      [300, 7.483],
+      [500, 7.05],
+      [1000, 6.767],
+      [5000, 6.6]
+    ],
+    "image": "/images/merch/20-oz-blender-shaker-bottles-for-protein-mixes-10499.webp",
+    "imageAlt": "20 oz Blender Shaker Bottles for Protein Mixes",
+    "colors": ["Black", "Red", "White", "Blue", "Green", "Purple", "Orange", "Yellow", "Pink"]
+  },
+  {
+    "id": "24oz-simple-modern-stainless-insulated-rally-protein-shaker-63231",
+    "name": "24oz Simple Modern® Stainless Insulated Rally Protein Shaker",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "24-ounce stainless steel protein shaker bottle with double-wall insulation, a lid, handle loop, and spout. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [1, 28.99],
+      [12, 28],
+      [72, 27],
+      [144, 25.5],
+      [288, 24.5]
+    ],
+    "image": "/images/merch/24oz-simple-modern-stainless-insulated-rally-protein-shaker-63231.webp",
+    "imageAlt": "24oz Simple Modern® Stainless Insulated Rally Protein Shaker",
+    "colors": [
+      "Black",
+      "Almond Birch",
+      "Meadow Mist",
+      "Nantucket Tides",
+      "Green Apple",
+      "Canary",
+      "Buttercup",
+      "Blue Dune",
+      "Blush",
+      "80S Mix",
+      "Kaleidoscope",
+      "Raspberry Vibes"
+    ]
+  },
+  {
+    "id": "triple-handle-protein-powder-shaker-39147",
+    "name": "Triple Handle Protein Powder Shaker",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "The Triple-Layer Protein Shaker Bottle with Handle is a versatile and convenient solution for fitness enthusiasts.",
+    "tiers": [
+      [50, 4],
+      [500, 3.16],
+      [2000, 2.98],
+      [5000, 2.95]
+    ],
+    "image": "/images/merch/triple-handle-protein-powder-shaker-39147.webp",
+    "imageAlt": "Triple Handle Protein Powder Shaker",
+    "colors": ["Black", "Green", "Brown", "Blue"]
+  },
+  {
+    "id": "26-oz-double-wall-stainless-steel-vacuum-ice-shaker-70550",
+    "name": "26 oz. Double Wall Stainless Steel Vacuum Ice Shaker",
+    "category": "Drinkware",
+    "brand": "Essentials",
+    "description": "26-ounce stainless steel protein shaker bottle with double-wall insulation.",
+    "tiers": [
+      [25, 22.03],
+      [50, 21.6],
+      [100, 21.17],
+      [200, 20.76],
+      [400, 20.35]
+    ],
+    "image": "/images/merch/26-oz-double-wall-stainless-steel-vacuum-ice-shaker-70550.webp",
+    "imageAlt": "26 oz. Double Wall Stainless Steel Vacuum Ice Shaker",
+    "colors": ["White", "Red", "Black", "Gray", "Navy Blue"]
   }
 ]
