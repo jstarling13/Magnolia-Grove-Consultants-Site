@@ -319,10 +319,17 @@ export const PRODUCT_TYPES: Record<string, Taxonomy> = {
       "Luggage Tags",
       "Desk & Phone Accessories",
       "Ornaments",
+      "Photo Albums & Frames",
+      "Jewelry Boxes",
     ],
     rules: [
       r("Bottle Openers", /bottle opener|\bopener\b/),
       r("Luggage Tags", /luggage tag/),
+      r("Jewelry Boxes", /jewelry/),
+      r(
+        "Photo Albums & Frames",
+        /photo album|\balbum\b|scrapbook|photo frame|picture frame|digital .*frame/
+      ),
       r("Keychains & Key Tags", /key ?chain|key tag|key holder/),
       r(
         "Cutting Boards & Kitchen",

@@ -42674,5 +42674,712 @@
     "image": "/images/merch/26-oz-double-wall-stainless-steel-vacuum-ice-shaker-70550.webp",
     "imageAlt": "26 oz. Double Wall Stainless Steel Vacuum Ice Shaker",
     "colors": ["White", "Red", "Black", "Gray", "Navy Blue"]
+  },
+  {
+    "id": "hardcover-photo-album-41090",
+    "name": "Hardcover Photo Album",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "Photo Album Self Adhesive Scrapbook Album DIY Length 11x10.5 Inch 40 Pages Linen Hardcover with A Metallic Pen.",
+    "tiers": [
+      [50, 24.667],
+      [300, 24.167],
+      [800, 23.833],
+      [2000, 23.333],
+      [5000, 15.083]
+    ],
+    "image": "/images/merch/hardcover-photo-album-41090.webp",
+    "imageAlt": "Hardcover Photo Album",
+    "colors": [
+      "Turquoise",
+      "Grass Green",
+      "Pink",
+      "Purple",
+      "Orange",
+      "Navy Blue",
+      "White",
+      "Khaki"
+    ]
+  },
+  {
+    "id": "album-4x6-500-pockets-photo-51304",
+    "name": "Album 4X6 500 Pockets Photo",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "Large capacity photo album with room for 500 4\" x 6\" photos (50 sheets/100 pages)",
+    "tiers": [
+      [100, 22.833],
+      [500, 13.333],
+      [2000, 12.5],
+      [5000, 11.433],
+      [10000, 10.2]
+    ],
+    "image": "/images/merch/album-4x6-500-pockets-photo-51304.webp",
+    "imageAlt": "Album 4X6 500 Pockets Photo",
+    "colors": ["Black", "Blue", "Brown", "Green", "Orange", "Pink", "Purple", "Red", "White"]
+  },
+  {
+    "id": "peel-and-stick-photo-memory-scrapbook-23813",
+    "name": "Peel & Stick Photo Memory Scrapbook",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "Size: 10.2\" x 10.6\".",
+    "tiers": [
+      [20, 22.4],
+      [50, 22.225],
+      [80, 21],
+      [100, 19.915],
+      [500, 15.75]
+    ],
+    "image": "/images/merch/peel-and-stick-photo-memory-scrapbook-23813.webp",
+    "imageAlt": "Peel & Stick Photo Memory Scrapbook",
+    "colors": [
+      "Gray",
+      "Red",
+      "White",
+      "Black",
+      "Orange",
+      "Pink",
+      "Teal",
+      "Light Brown",
+      "Brown",
+      "Blue",
+      "Light Green",
+      "Maroon"
+    ]
+  },
+  {
+    "id": "10-digital-wooden-photo-frame-80195",
+    "name": "10\" Digital Wooden Photo Frame",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "Stylish digital photo frame with a wooden border. Perfect for displaying multiple photos with vibrant clarity.",
+    "tiers": [
+      [50, 95.5],
+      [200, 92.467],
+      [400, 88.567],
+      [600, 85.317],
+      [800, 82.117]
+    ],
+    "image": "/images/merch/10-digital-wooden-photo-frame-80195.webp",
+    "imageAlt": "10\" Digital Wooden Photo Frame",
+    "colors": ["Black", "Wood"]
+  },
+  {
+    "id": "16-inch-linen-scrapbook-photo-album-diy-42436",
+    "name": "16 Inch Linen Scrapbook Photo Album DIY",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "Linen hardcover photo album large capacity for family wedding anniversary baby vacation. available.",
+    "tiers": [
+      [40, 24.5],
+      [80, 23.9],
+      [150, 23.333],
+      [300, 22.767],
+      [600, 19.167]
+    ],
+    "image": "/images/merch/16-inch-linen-scrapbook-photo-album-diy-42436.webp",
+    "imageAlt": "16 Inch Linen Scrapbook Photo Album DIY",
+    "colors": [
+      "Gray",
+      "Black",
+      "Red",
+      "Blue",
+      "White",
+      "Pink",
+      "Green",
+      "Orange",
+      "Purple",
+      "Brown",
+      "Beige",
+      "Khaki"
+    ]
+  },
+  {
+    "id": "64-pockets-mini-photo-album-for-instant-camera-and-name-card-78433",
+    "name": "64 Pockets Mini Photo Album For Instant Camera & Name Card",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "64 Pockets Mini Photo Album for Instant Camera & Name Card Can Custom logo and color.",
+    "tiers": [
+      [500, 1.852],
+      [1500, 1.798],
+      [3000, 1.747],
+      [5000, 1.693],
+      [10000, 1.667]
+    ],
+    "image": "/images/merch/64-pockets-mini-photo-album-for-instant-camera-and-name-card-78433.webp",
+    "imageAlt": "64 Pockets Mini Photo Album For Instant Camera & Name Card",
+    "colors": ["Black", "Blue", "Gold", "Gray", "Green", "Light Blue", "Orange", "Purple", "Yellow"]
+  },
+  {
+    "id": "self-adhesive-scrapbook-album-37897",
+    "name": "Self Adhesive Scrapbook Album",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "Photo Album Self Adhesive Scrapbook Album,Photo Book for 4x6,5x7,8x10 Pictures,DIY Linen Cover Album for Baby Wedding Family.",
+    "tiers": [
+      [15, 32.833],
+      [30, 28.333],
+      [100, 26.333],
+      [300, 24],
+      [500, 12.9]
+    ],
+    "image": "/images/merch/self-adhesive-scrapbook-album-37897.webp",
+    "imageAlt": "Self Adhesive Scrapbook Album",
+    "colors": ["Black", "Gray", "Green", "Pink", "Purple", "Red", "Yellow", "Dark Blue"]
+  },
+  {
+    "id": "64-pockets-photo-album-40834",
+    "name": "64 Pockets Photo Album",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "64 Pockets Photo Album Cover Insert Pocket Large Capacity High Transparency for Business Cards.",
+    "tiers": [
+      [100, 4.2],
+      [300, 3.6],
+      [1000, 3.333],
+      [2000, 2.933],
+      [5000, 1.767]
+    ],
+    "image": "/images/merch/64-pockets-photo-album-40834.webp",
+    "imageAlt": "64 Pockets Photo Album",
+    "colors": ["Black", "Green", "Light Blue", "Pink", "Purple", "Red", "White", "Yellow"]
+  },
+  {
+    "id": "portable-pu-leather-travel-mini-photo-album-with-keychain-36304",
+    "name": "Portable Pu Leather Travel Mini Photo Album with Keychain",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "Our mini photo album with keychain holds up to 20 photos for on-the-go memories and easy sharing.",
+    "tiers": [
+      [100, 2.133],
+      [200, 2.1],
+      [500, 2.067],
+      [1000, 2.05],
+      [2000, 1.85]
+    ],
+    "image": "/images/merch/portable-pu-leather-travel-mini-photo-album-with-keychain-36304.webp",
+    "imageAlt": "Portable Pu Leather Travel Mini Photo Album with Keychain",
+    "colors": ["Light Brown", "Black"]
+  },
+  {
+    "id": "pu-leather-jewelry-storage-box-46841",
+    "name": "PU Leather Jewelry Storage Box",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "Portable PU leather jewelry storage box with mirror and multi compartments for organized and travel friendly use.",
+    "tiers": [
+      [100, 8.167],
+      [300, 7.167],
+      [800, 6.5],
+      [2000, 4.667],
+      [5000, 4.167]
+    ],
+    "image": "/images/merch/pu-leather-jewelry-storage-box-46841.webp",
+    "imageAlt": "PU Leather Jewelry Storage Box",
+    "colors": ["Navy Blue", "White", "Pink"]
+  },
+  {
+    "id": "multi-layer-jewelry-storage-bag-24887",
+    "name": "Multi-Layer Jewelry Storage Bag",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "Velvet Jewelry Travel Case Double Layer Zipper Jewelry Storage Pouch For Rings Earrings Necklaces.",
+    "tiers": [
+      [10, 11.427],
+      [50, 9.301],
+      [100, 8.839],
+      [300, 8.793],
+      [500, 8.701]
+    ],
+    "image": "/images/merch/multi-layer-jewelry-storage-bag-24887.webp",
+    "imageAlt": "Multi-Layer Jewelry Storage Bag",
+    "colors": ["Purple", "Blue", "Green", "Red"]
+  },
+  {
+    "id": "travel-jewelry-box-67743",
+    "name": "Travel Jewelry Box",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "Travel Jewelry Box, Portable Travel Jewelry Storage Box PU Leather Ring Earrings Necklace Bracelet Women Jewelry Girls.",
+    "tiers": [
+      [50, 11.9],
+      [200, 9.833],
+      [500, 9.333],
+      [2000, 7.667],
+      [5000, 5.833]
+    ],
+    "image": "/images/merch/travel-jewelry-box-67743.webp",
+    "imageAlt": "Travel Jewelry Box",
+    "colors": ["Brown", "Light Blue", "Pink", "Purple", "White"]
+  },
+  {
+    "id": "square-jewelry-box-98420",
+    "name": "Square Jewelry Box",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "This square jewelry box neatly organizes rings, earrings and necklaces.",
+    "tiers": [
+      [50, 5.422],
+      [100, 4.963],
+      [250, 3.662],
+      [500, 3.155],
+      [750, 3.04]
+    ],
+    "image": "/images/merch/square-jewelry-box-98420.webp",
+    "imageAlt": "Square Jewelry Box",
+    "colors": ["Black", "White", "Pink", "Red"]
+  },
+  {
+    "id": "jewelry-box-67742",
+    "name": "Jewelry Box",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "Jewelry Box Multi-layer Portable Earrings, Earrings, Rings, Necklaces, Anti-oxidation Hand Jewelry Storage Box Travel box.",
+    "tiers": [
+      [50, 16.8],
+      [200, 14.617],
+      [500, 14],
+      [1500, 13.333],
+      [4000, 10.833]
+    ],
+    "image": "/images/merch/jewelry-box-67742.webp",
+    "imageAlt": "Jewelry Box",
+    "colors": ["Black", "Gray", "Green", "Pink", "White", "Beige"]
+  },
+  {
+    "id": "mini-jewelry-box-travel-40807",
+    "name": "Mini Jewelry Box Travel",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "The compact body is very suitable for daily use and traveling.",
+    "tiers": [
+      [100, 4.8],
+      [500, 4.65],
+      [1000, 4.55],
+      [3000, 4.45],
+      [5000, 1.95]
+    ],
+    "image": "/images/merch/mini-jewelry-box-travel-40807.webp",
+    "imageAlt": "Mini Jewelry Box Travel",
+    "colors": ["Light Pink", "Pink", "Green", "Black", "White"]
+  },
+  {
+    "id": "double-layered-jewelry-box-73861",
+    "name": "Double Layered Jewelry Box",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "Jewelry Box for Women Girl Wife - Large PU Leather Jewelry Organizer Storage Case with Two Layers Display for Earrings Bracelets.",
+    "tiers": [
+      [40, 35.45],
+      [100, 33.8],
+      [300, 31.85],
+      [800, 30.1],
+      [1500, 24.083]
+    ],
+    "image": "/images/merch/double-layered-jewelry-box-73861.webp",
+    "imageAlt": "Double Layered Jewelry Box",
+    "colors": ["Pink", "Black", "Green", "White"]
+  },
+  {
+    "id": "mini-jewelry-travel-case-07654",
+    "name": "Mini Jewelry Travel Case",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "PU Leather Travel Jewelry Organizer Box, Small Portable Portable Jewellery Storage Holder for Womens Rings Earrings Necklaces Brac.",
+    "tiers": [
+      [100, 5.5],
+      [500, 4.667],
+      [1000, 4],
+      [2500, 2.667],
+      [5000, 2.333]
+    ],
+    "image": "/images/merch/mini-jewelry-travel-case-07654.webp",
+    "imageAlt": "Mini Jewelry Travel Case",
+    "colors": ["Black", "Blue", "Pink", "Red", "Teal", "Brown", "White"]
+  },
+  {
+    "id": "travel-jewelry-case-convenient-storage-box-92147",
+    "name": "Travel Jewelry Case Convenient Storage Box",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "Durable multifunctional cable management box keeps tech accessories organized and tangle-free.",
+    "tiers": [
+      [100, 3.7],
+      [200, 3.3],
+      [500, 2.7],
+      [1000, 2.5]
+    ],
+    "image": "/images/merch/travel-jewelry-case-convenient-storage-box-92147.webp",
+    "imageAlt": "Travel Jewelry Case Convenient Storage Box",
+    "colors": ["White", "Grey", "Pink", "Orange", "Green"]
+  },
+  {
+    "id": "multifunctional-jewelry-box-04889",
+    "name": "Multifunctional Jewelry Box",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "Jewelry box for rings, earrings, jewelry sets & small hair accessories. Various colors available. Customization supported.",
+    "tiers": [
+      [500, 0.823],
+      [1000, 0.68]
+    ],
+    "image": "/images/merch/multifunctional-jewelry-box-04889.webp",
+    "imageAlt": "Multifunctional Jewelry Box",
+    "colors": ["Black", "Pink", "White", "Royal Blue", "Blue", "Red", "Violet", "Mauve"]
+  },
+  {
+    "id": "3-9-3-9-2-portable-earrings-and-studs-jewelry-storage-box-85959",
+    "name": "3.9\"*3.9\"*2\" Portable Earrings & Studs Jewelry Storage Box",
+    "category": "Gifts & Entertaining",
+    "brand": "Essentials",
+    "description": "Korean portable zipper jewelry box, compact, for rings & earrings storage.",
+    "tiers": [
+      [50, 5.277],
+      [100, 4.222],
+      [300, 1.985],
+      [800, 1.73],
+      [1000, 1.713]
+    ],
+    "image": "/images/merch/3-9-3-9-2-portable-earrings-and-studs-jewelry-storage-box-85959.webp",
+    "imageAlt": "3.9\"*3.9\"*2\" Portable Earrings & Studs Jewelry Storage Box",
+    "colors": ["Pink", "Green", "Blue", "Rose Red", "Cherry Blossom Pink", "Black", "White"]
+  },
+  {
+    "id": "mini-shatter-proof-christmas-ornament-set-13223",
+    "name": "Mini Shatter Proof Christmas Ornament Set",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "Size: 1\" x 1\".",
+    "tiers": [
+      [150, 5.5],
+      [250, 5.39],
+      [500, 5.34],
+      [1000, 5.23]
+    ],
+    "image": "/images/merch/mini-shatter-proof-christmas-ornament-set-13223.webp",
+    "imageAlt": "Mini Shatter Proof Christmas Ornament Set",
+    "colors": ["Blue/Green/Red", "Red/Silver/Gold", "Red/Silver/Green"]
+  },
+  {
+    "id": "festive-durable-decorated-steel-ornament-with-uv-printing-26920",
+    "name": "Festive Durable Decorated Steel Ornament With UV Printing",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "Durable steel Christmas ornaments in three designs with UV printing option, perfect for holiday decor and seasonal branding.",
+    "tiers": [
+      [120, 3.73],
+      [240, 3.23],
+      [600, 2.61],
+      [1000, 2.57],
+      [3000, 2.15]
+    ],
+    "image": "/images/merch/festive-durable-decorated-steel-ornament-with-uv-printing-26920.webp",
+    "imageAlt": "Festive Durable Decorated Steel Ornament With UV Printing",
+    "colors": ["Red", "White"]
+  },
+  {
+    "id": "pumpkin-drawstring-bag-48195",
+    "name": "Pumpkin Drawstring Bag",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "Polyester drawstring backpack with jack-o-lanterns tock art printed in reflective ink.",
+    "tiers": [
+      [100, 5.29],
+      [300, 5.09],
+      [600, 4.89],
+      [1200, 4.69],
+      [2600, 4.49]
+    ],
+    "image": "/images/merch/pumpkin-drawstring-bag-48195.webp",
+    "imageAlt": "Pumpkin Drawstring Bag",
+    "colors": ["Orange"]
+  },
+  {
+    "id": "small-sugar-pumpkin-seed-growable-planter-in-kraft-gift-box-49474",
+    "name": "Small Sugar Pumpkin Seed Growable Planter in Kraft Gift Box",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "Sugar Pumpkin Growables planter with soil pod, seed packet, wooden stake and instructions, packaged in a kraft gift box. Made in USA.",
+    "tiers": [
+      [150, 2.51],
+      [250, 2.3],
+      [500, 2.23],
+      [1000, 2.15],
+      [2500, 2.09]
+    ],
+    "image": "/images/merch/small-sugar-pumpkin-seed-growable-planter-in-kraft-gift-box-49474.webp",
+    "imageAlt": "Small Sugar Pumpkin Seed Growable Planter in Kraft Gift Box",
+    "colors": ["Natural"]
+  },
+  {
+    "id": "classic-happy-holidays-vintage-greeting-card-11422",
+    "name": "Classic Happy Holidays Vintage Greeting Card",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "5\" x 7\" Classic Holiday Greeting Cards in over 100 stock designs, 20 stock sentiments plus your logo/message and envelopes. Made in USA.",
+    "tiers": [
+      [50, 3.13],
+      [75, 2.82],
+      [100, 2.58],
+      [500, 2.49],
+      [1000, 2.38]
+    ],
+    "image": "/images/merch/classic-happy-holidays-vintage-greeting-card-11422.webp",
+    "imageAlt": "Classic Happy Holidays Vintage Greeting Card",
+    "colors": ["Uncoated White"]
+  },
+  {
+    "id": "3d-christmas-tree-greeting-cards-87837",
+    "name": "3D Christmas Tree Greeting Cards",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "3D holiday greeting cards pop up Merry Christmas cards laser cut three dimensional high quality paper best wishes greeting card.",
+    "tiers": [
+      [100, 4.45],
+      [500, 3.52],
+      [1000, 3.17],
+      [3000, 2.85],
+      [5000, 2.58]
+    ],
+    "image": "/images/merch/3d-christmas-tree-greeting-cards-87837.webp",
+    "imageAlt": "3D Christmas Tree Greeting Cards",
+    "colors": ["Red"]
+  },
+  {
+    "id": "classic-snow-hills-5-x-7-holiday-greeting-card-11427",
+    "name": "Classic Snow Hills 5\" x 7\" Holiday Greeting Card",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "5\" x 7\" Classic Holiday Greeting Cards in over 100 stock designs, 20 stock sentiments plus your logo/message and envelopes. Made in USA.",
+    "tiers": [
+      [50, 3.13],
+      [75, 2.82],
+      [100, 2.58],
+      [500, 2.49],
+      [1000, 2.38]
+    ],
+    "image": "/images/merch/classic-snow-hills-5-x-7-holiday-greeting-card-11427.webp",
+    "imageAlt": "Classic Snow Hills 5\" x 7\" Holiday Greeting Card",
+    "colors": ["White-Green"]
+  },
+  {
+    "id": "3d-thanksgiving-turkey-cards-87825",
+    "name": "3D Thanksgiving Turkey Cards",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "3D thanksgiving turkey greeting cards pop up cards high quality paper best wishes greeting card.",
+    "tiers": [
+      [200, 5.84],
+      [500, 5.38],
+      [1000, 4.99],
+      [3000, 4.61],
+      [5000, 4.25]
+    ],
+    "image": "/images/merch/3d-thanksgiving-turkey-cards-87825.webp",
+    "imageAlt": "3D Thanksgiving Turkey Cards",
+    "colors": ["Yellow"]
+  },
+  {
+    "id": "premium-designer-tree-5-x-7-holiday-greeting-card-07047",
+    "name": "Premium Designer Tree 5\" x 7\" Holiday Greeting Card",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "5\" x 7\" Classic Holiday Greeting Cards in over 100 stock designs, 20 stock sentiments plus your logo/message and envelopes. Made in USA.",
+    "tiers": [
+      [50, 3.54],
+      [75, 3.19],
+      [100, 3.01],
+      [500, 2.88],
+      [1000, 2.77]
+    ],
+    "image": "/images/merch/premium-designer-tree-5-x-7-holiday-greeting-card-07047.webp",
+    "imageAlt": "Premium Designer Tree 5\" x 7\" Holiday Greeting Card",
+    "colors": ["White Pearlescent"]
+  },
+  {
+    "id": "copper-leaves-holiday-card-48944",
+    "name": "Copper Leaves Holiday Card",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "Greeting card with embossed tree and copper foil embossing, \"A Season Of Thanks, With Appreciation At Thanksgiving\" on front. Made in USA.",
+    "tiers": [
+      [100, 4.94],
+      [200, 4.46],
+      [500, 3.16],
+      [1000, 2.64]
+    ],
+    "image": "/images/merch/copper-leaves-holiday-card-48944.webp",
+    "imageAlt": "Copper Leaves Holiday Card",
+    "colors": ["Multi color"]
+  },
+  {
+    "id": "christmas-cards-with-envelopes-17590",
+    "name": "Christmas Cards with Envelopes",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "Each cute gift card comes with an envelope.",
+    "tiers": [
+      [500, 1.863],
+      [1000, 0.999],
+      [3000, 0.9],
+      [5000, 0.828],
+      [10000, 0.783]
+    ],
+    "image": "/images/merch/christmas-cards-with-envelopes-17590.webp",
+    "imageAlt": "Christmas Cards with Envelopes"
+  },
+  {
+    "id": "felt-holiday-christmas-stocking-48411",
+    "name": "Felt Holiday Christmas Stocking",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "Felt Holiday Christmas Stocking.",
+    "tiers": [
+      [200, 3.66],
+      [400, 3.18],
+      [600, 2.76],
+      [800, 2.44],
+      [1000, 2.12]
+    ],
+    "image": "/images/merch/felt-holiday-christmas-stocking-48411.webp",
+    "imageAlt": "Felt Holiday Christmas Stocking",
+    "colors": ["Red"]
+  },
+  {
+    "id": "elf-stocking-91924",
+    "name": "Elf Stocking",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "Elf themed Christmas stocking with loop.",
+    "tiers": [
+      [500, 11.77],
+      [1000, 11],
+      [2500, 10.28],
+      [5000, 9.61]
+    ],
+    "image": "/images/merch/elf-stocking-91924.webp",
+    "imageAlt": "Elf Stocking",
+    "colors": ["Multi Color"]
+  },
+  {
+    "id": "personalized-christmas-stockings-19063",
+    "name": "Personalized Christmas Stockings",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "Personalized Christmas Stockings Custom LOGO Family Christmas Stockings 18\" Large Knit Knitted Xmas Stocking for Kids.",
+    "tiers": [
+      [100, 7.2],
+      [500, 6.3],
+      [1000, 6],
+      [5000, 5.5],
+      [10000, 4.35]
+    ],
+    "image": "/images/merch/personalized-christmas-stockings-19063.webp",
+    "imageAlt": "Personalized Christmas Stockings",
+    "colors": ["Green", "Red", "White"]
+  },
+  {
+    "id": "customized-countdown-calendar-puzzle-gift-box-59504",
+    "name": "Customized Countdown Calendar Puzzle Gift Box",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "11.02\" x 10.24\" x 1.97\" paper advent style calendar with 24 compartments, each with a puzzle piece inside.",
+    "tiers": [
+      [200, 26.617],
+      [400, 22.417],
+      [600, 17.967],
+      [1200, 15.4],
+      [3000, 13.483]
+    ],
+    "image": "/images/merch/customized-countdown-calendar-puzzle-gift-box-59504.webp",
+    "imageAlt": "Customized Countdown Calendar Puzzle Gift Box",
+    "colors": ["Black", "Blue", "Clear", "Green", "Pink", "Red", "White", "Yellow"]
+  },
+  {
+    "id": "countdown-to-christmas-a-charming-advent-calendar-21911",
+    "name": "Countdown to Christmas: A Charming Advent Calendar",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "Advent calendar with magnetic tree, 24 ornaments and poem.",
+    "tiers": [
+      [100, 25.69],
+      [200, 24.973],
+      [300, 23.328],
+      [500, 22.277],
+      [1000, 21.323]
+    ],
+    "image": "/images/merch/countdown-to-christmas-a-charming-advent-calendar-21911.webp",
+    "imageAlt": "Countdown to Christmas: A Charming Advent Calendar",
+    "colors": ["Green"]
+  },
+  {
+    "id": "wooden-christmas-advent-calendar-59839",
+    "name": "Wooden Christmas Advent Calendar",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "Christmas Wooden Advent Calendar Book with Drawers for Adults Kids Christmas Countdown Decoration.",
+    "tiers": [
+      [150, 43.917],
+      [300, 42.05],
+      [800, 39.453],
+      [1500, 31.733],
+      [3000, 22.422]
+    ],
+    "image": "/images/merch/wooden-christmas-advent-calendar-59839.webp",
+    "imageAlt": "Wooden Christmas Advent Calendar",
+    "colors": ["Red", "Light Brown"]
+  },
+  {
+    "id": "christmas-car-countdown-calendar-30126",
+    "name": "Christmas Car Countdown Calendar",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "The Racing Advent calendar is made of smooth paper, rich in color, easy to use, and each one is a surprise bonus.",
+    "tiers": [
+      [20, 51.4],
+      [50, 44.967],
+      [150, 38.85],
+      [300, 26.883],
+      [1000, 24.15]
+    ],
+    "image": "/images/merch/christmas-car-countdown-calendar-30126.webp",
+    "imageAlt": "Christmas Car Countdown Calendar",
+    "colors": ["Black", "Blue", "Clear", "Green", "Pink", "Red", "White", "Yellow"]
+  },
+  {
+    "id": "24-pcs-christmas-advent-calendar-bag-85198",
+    "name": "24 Pcs Christmas Advent Calendar Bag",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "3.9\" x 5.5\" gift bags with a drawstring ribbon.",
+    "tiers": [
+      [100, 20.7],
+      [300, 19.75],
+      [500, 19.667],
+      [800, 19.533],
+      [1000, 19.417]
+    ],
+    "image": "/images/merch/24-pcs-christmas-advent-calendar-bag-85198.webp",
+    "imageAlt": "24 Pcs Christmas Advent Calendar Bag",
+    "colors": ["Black", "Blue", "Brown", "Gray", "Orange", "Purple", "Red", "White"]
+  },
+  {
+    "id": "wood-led-advent-calendar-24-drawer-christmas-countdown-decor-13271",
+    "name": "Wood LED Advent Calendar 24 Drawer Christmas Countdown Decor",
+    "category": "Seasonal & Holiday",
+    "brand": "Essentials",
+    "description": "Wooden LED Advent Calendar with 24 refillable drawers, reusable Christmas decor for corporate gifts, holiday events, and displays.",
+    "tiers": [
+      [1, 104.211],
+      [100, 20.926],
+      [500, 19.505],
+      [1000, 18.084],
+      [3000, 16.726]
+    ],
+    "image": "/images/merch/wood-led-advent-calendar-24-drawer-christmas-countdown-decor-13271.webp",
+    "imageAlt": "Wood LED Advent Calendar 24 Drawer Christmas Countdown Decor",
+    "colors": ["White House", "White Reindeer"]
   }
 ]
