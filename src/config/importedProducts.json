@@ -43381,5 +43381,986 @@
     "image": "/images/merch/wood-led-advent-calendar-24-drawer-christmas-countdown-decor-13271.webp",
     "imageAlt": "Wood LED Advent Calendar 24 Drawer Christmas Countdown Decor",
     "colors": ["White House", "White Reindeer"]
+  },
+  {
+    "id": "ily-emoji-disc-stress-reliever-67531",
+    "name": "ILY Emoji Disc Stress Reliever",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "I Love You emoji stress reliever.",
+    "tiers": [
+      [150, 2.56],
+      [250, 2.43],
+      [500, 2.25],
+      [1000, 2.11],
+      [2500, 1.98]
+    ],
+    "image": "/images/merch/ily-emoji-disc-stress-reliever-67531.webp",
+    "imageAlt": "ILY Emoji Disc Stress Reliever",
+    "colors": ["Yellow"]
+  },
+  {
+    "id": "round-pu-stress-reliever-keychain-93366",
+    "name": "Round PU Stress Reliever Keychain",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Round stress reliever with keychain.",
+    "tiers": [
+      [250, 2.54],
+      [500, 2.21],
+      [1000, 1.92],
+      [2500, 1.67],
+      [5000, 1.45]
+    ],
+    "image": "/images/merch/round-pu-stress-reliever-keychain-93366.webp",
+    "imageAlt": "Round PU Stress Reliever Keychain",
+    "colors": ["Black", "Lime", "Red", "Royal Blue", "White", "Yellow"]
+  },
+  {
+    "id": "rubber-grip-and-squeeze-spinning-stress-relieving-and-exerci-10898",
+    "name": "Rubber Grip & Squeeze Spinning Stress Relieving & Exerciser",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Spin Squeeze 3\" x 0.5\" TPE automobile steering wheel-shaped stress reliever. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [350, 2.29],
+      [500, 2.25],
+      [1000, 2.19],
+      [2500, 2.15]
+    ],
+    "image": "/images/merch/rubber-grip-and-squeeze-spinning-stress-relieving-and-exerci-10898.webp",
+    "imageAlt": "Rubber Grip & Squeeze Spinning Stress Relieving & Exerciser",
+    "colors": ["Blue", "Red", "White", "Black"]
+  },
+  {
+    "id": "transparent-slow-rebound-squeeze-block-18786",
+    "name": "Transparent Slow Rebound Squeeze Block",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Transparent slow rebound squeeze block for sensory and fidget use. Soft gel cube relieves stress and improves focus.",
+    "tiers": [
+      [50, 6.91],
+      [100, 4.056],
+      [500, 2.482],
+      [1000, 2.235],
+      [5000, 2.168]
+    ],
+    "image": "/images/merch/transparent-slow-rebound-squeeze-block-18786.webp",
+    "imageAlt": "Transparent Slow Rebound Squeeze Block",
+    "colors": ["Blue", "Light Blue", "Purple", "Green", "Orange", "Red", "Yellow", "Rose Red"]
+  },
+  {
+    "id": "quantum-ii-push-pop-spin-stress-reliever-and-executive-toy-91011",
+    "name": "Quantum Ii Push, Pop, Spin Stress Reliever & Executive Toy",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Stress reliever with silicone bubbles and high-quality bearings. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [150, 2.85],
+      [250, 2.69],
+      [500, 2.59],
+      [1000, 2.49],
+      [2500, 2.39]
+    ],
+    "image": "/images/merch/quantum-ii-push-pop-spin-stress-reliever-and-executive-toy-91011.webp",
+    "imageAlt": "Quantum Ii Push, Pop, Spin Stress Reliever & Executive Toy",
+    "colors": ["Blue", "Black", "Blue-White Swirls", "Rainbow"]
+  },
+  {
+    "id": "quantum-pop-n-spin-stress-reliever-90335",
+    "name": "Quantum Pop N Spin Stress Reliever",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Push-pop fidget spinner made with soft silicone bubbles.",
+    "tiers": [
+      [150, 2.7],
+      [300, 2.4],
+      [500, 2.35],
+      [1000, 2.29]
+    ],
+    "image": "/images/merch/quantum-pop-n-spin-stress-reliever-90335.webp",
+    "imageAlt": "Quantum Pop N Spin Stress Reliever",
+    "colors": ["Blue", "Black", "White", "Blue-White Swirls"]
+  },
+  {
+    "id": "spiral-jotter-with-sticky-notes-flags-and-pen-65111",
+    "name": "Spiral Jotter With Sticky Notes, Flags & Pen",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Spiral jotter with sticky notes, flags & pen.",
+    "tiers": [
+      [100, 3.47],
+      [250, 3.02],
+      [500, 2.63],
+      [1000, 2.29],
+      [2500, 1.99]
+    ],
+    "image": "/images/merch/spiral-jotter-with-sticky-notes-flags-and-pen-65111.webp",
+    "imageAlt": "Spiral Jotter With Sticky Notes, Flags & Pen",
+    "colors": ["Frost Blk", "Frost Blue", "Frost White"]
+  },
+  {
+    "id": "journeyman-pad-portfolio-with-ruler-and-pencil-18647",
+    "name": "Journeyman Pad Portfolio with Ruler & Pencil",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Pad Portfolio with Ruler & Pencil.",
+    "tiers": [
+      [50, 6.62],
+      [200, 6.18],
+      [500, 5.93],
+      [1000, 5.72],
+      [2000, 5.5]
+    ],
+    "image": "/images/merch/journeyman-pad-portfolio-with-ruler-and-pencil-18647.webp",
+    "imageAlt": "Journeyman Pad Portfolio with Ruler & Pencil",
+    "colors": ["Medium Natural"]
+  },
+  {
+    "id": "econote-milk-carton-journal-book-with-sticky-note-and-pen-56405",
+    "name": "EcoNote Milk Carton Journal Book with Sticky Note and Pen",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Recycled milk carton journal with lined pages, sticky notes and pen. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [150, 3.93],
+      [250, 3.81],
+      [500, 3.7],
+      [1000, 3.59],
+      [2500, 3.49]
+    ],
+    "image": "/images/merch/econote-milk-carton-journal-book-with-sticky-note-and-pen-56405.webp",
+    "imageAlt": "EcoNote Milk Carton Journal Book with Sticky Note and Pen",
+    "colors": ["White"]
+  },
+  {
+    "id": "level-notepad-tape-measure-48084",
+    "name": "Level Notepad Tape Measure",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "78 inch tape measure with level, self-adhesive note pad, belt clip and mini pen.",
+    "tiers": [
+      [150, 2.89],
+      [300, 2.79],
+      [600, 2.69],
+      [1200, 2.59],
+      [2600, 2.49]
+    ],
+    "image": "/images/merch/level-notepad-tape-measure-48084.webp",
+    "imageAlt": "Level Notepad Tape Measure",
+    "colors": ["Black"]
+  },
+  {
+    "id": "travel-light-up-mirror-86679",
+    "name": "Travel Light Up Mirror",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "4 3/5\" x 4 3/5\" x 4 7/50\" Glow-n-Go glass and ABS plastic round light up travel compact mirror.",
+    "tiers": [
+      [50, 6.5],
+      [100, 5.91],
+      [250, 5.6],
+      [500, 5.4],
+      [1000, 5.18]
+    ],
+    "image": "/images/merch/travel-light-up-mirror-86679.webp",
+    "imageAlt": "Travel Light Up Mirror",
+    "colors": ["White"]
+  },
+  {
+    "id": "twin-view-compact-mirror-06991",
+    "name": "Twin View Compact Mirror",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Compact Mirror. Size: 3\" x 3\" x 0.25\".",
+    "tiers": [
+      [150, 2.27],
+      [500, 2.15],
+      [1000, 2.03],
+      [2500, 1.97],
+      [5000, 1.9]
+    ],
+    "image": "/images/merch/twin-view-compact-mirror-06991.webp",
+    "imageAlt": "Twin View Compact Mirror",
+    "colors": ["Medium Black"]
+  },
+  {
+    "id": "leatherette-compact-mirror-98989",
+    "name": "Leatherette Compact Mirror",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Leatherette Compact Mirror. Size: 8.5\" x 2.5\".",
+    "tiers": [
+      [200, 1.56],
+      [400, 1.51],
+      [800, 1.47],
+      [1200, 1.43],
+      [1600, 1.39]
+    ],
+    "image": "/images/merch/leatherette-compact-mirror-98989.webp",
+    "imageAlt": "Leatherette Compact Mirror",
+    "colors": ["Black", "Blue", "Gray", "Pink", "White"]
+  },
+  {
+    "id": "jeweled-compact-mirror-09397",
+    "name": "Jeweled Compact Mirror",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Jeweled compact mirror for those moments when your makeup needs to be touched up.",
+    "tiers": [
+      [100, 3.94],
+      [250, 3.43],
+      [500, 2.98],
+      [1000, 2.59],
+      [2500, 2.25]
+    ],
+    "image": "/images/merch/jeweled-compact-mirror-09397.webp",
+    "imageAlt": "Jeweled Compact Mirror",
+    "colors": ["Blue", "Clear"]
+  },
+  {
+    "id": "halo-recycled-pocket-mirror-52231",
+    "name": "Halo Recycled Pocket Mirror",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Pocket-sized travel mirror made with recycled materials.",
+    "tiers": [
+      [250, 1.49],
+      [500, 1.41],
+      [1000, 1.35],
+      [1500, 1.31],
+      [2500, 1.29]
+    ],
+    "image": "/images/merch/halo-recycled-pocket-mirror-52231.webp",
+    "imageAlt": "Halo Recycled Pocket Mirror",
+    "colors": ["Black", "Pink", "Blue", "White"]
+  },
+  {
+    "id": "bamboo-magnetic-clip-68737",
+    "name": "Bamboo Magnetic Clip",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Magnetic clip made from bamboo.",
+    "tiers": [
+      [250, 3.82],
+      [500, 3.32],
+      [1000, 2.89],
+      [2500, 2.52],
+      [5000, 2.11]
+    ],
+    "image": "/images/merch/bamboo-magnetic-clip-68737.webp",
+    "imageAlt": "Bamboo Magnetic Clip",
+    "colors": [
+      "Black",
+      "Translucent Blue",
+      "Green",
+      "Translucent Red",
+      "White",
+      "Blue",
+      "Translucent Black",
+      "Red",
+      "Gray",
+      "Clear"
+    ]
+  },
+  {
+    "id": "recycled-bag-clip-04619",
+    "name": "Recycled Bag Clip",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "4\" recycled plastic memo clip.",
+    "tiers": [
+      [150, 2.05],
+      [250, 1.99],
+      [500, 1.72],
+      [1000, 1.5],
+      [2500, 1.3]
+    ],
+    "image": "/images/merch/recycled-bag-clip-04619.webp",
+    "imageAlt": "Recycled Bag Clip",
+    "colors": ["Blue", "Gray", "White", "Green", "Red"]
+  },
+  {
+    "id": "magnetic-food-bag-for-refrigerator-clips-31394",
+    "name": "Magnetic Food Bag for Refrigerator Clips",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Multifunctional Refrigerator Magnet Clip, Magnetic Food Clip,Bag Clips Practical.",
+    "tiers": [
+      [100, 0.767],
+      [250, 0.717],
+      [500, 0.683],
+      [1000, 0.65],
+      [2500, 0.633]
+    ],
+    "image": "/images/merch/magnetic-food-bag-for-refrigerator-clips-31394.webp",
+    "imageAlt": "Magnetic Food Bag for Refrigerator Clips",
+    "colors": ["Navy Blue", "Purple", "Green", "Red", "Yellow", "Blue"]
+  },
+  {
+    "id": "plastic-sealing-magnetic-fridge-clip-33070",
+    "name": "Plastic Sealing Magnetic Fridge Clip",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Size: 2.95\" x 1.38\" x 1.50\".",
+    "tiers": [
+      [500, 0.983],
+      [1000, 0.883],
+      [2000, 0.85],
+      [3000, 0.833],
+      [4000, 0.817]
+    ],
+    "image": "/images/merch/plastic-sealing-magnetic-fridge-clip-33070.webp",
+    "imageAlt": "Plastic Sealing Magnetic Fridge Clip",
+    "colors": ["Medium Yellow", "Light Red", "Iridescent Orange", "Chrome Metal", "Metallic Purple"]
+  },
+  {
+    "id": "fries-magnetic-clips-93459",
+    "name": "Fries Magnetic Clips",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Each pack boasts 12 clips, expertly crafted to seal bags of chips, snacks, and more.",
+    "tiers": [
+      [100, 3.13],
+      [300, 2.54],
+      [600, 2.39],
+      [1000, 2.3],
+      [1500, 2.17]
+    ],
+    "image": "/images/merch/fries-magnetic-clips-93459.webp",
+    "imageAlt": "Fries Magnetic Clips",
+    "colors": ["Yellow"]
+  },
+  {
+    "id": "usb-mini-bag-sealer-76121",
+    "name": "USB Mini Bag Sealer",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Size: 1.34\" x 4.33\" x 1.02\".",
+    "tiers": [
+      [200, 7.37],
+      [500, 7.13],
+      [1000, 6.91],
+      [1500, 6.5],
+      [2000, 6.31]
+    ],
+    "image": "/images/merch/usb-mini-bag-sealer-76121.webp",
+    "imageAlt": "USB Mini Bag Sealer",
+    "colors": ["Bright White", "Medium Black", "Bright Pink", "Bright Gray"]
+  },
+  {
+    "id": "4-bag-clip-58868",
+    "name": "4\" Bag Clip",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "4\" chip clip.",
+    "tiers": [
+      [250, 1.66],
+      [500, 1.44],
+      [1000, 1.25],
+      [2500, 1.09],
+      [5000, 0.95]
+    ],
+    "image": "/images/merch/4-bag-clip-58868.webp",
+    "imageAlt": "4\" Bag Clip",
+    "colors": ["Translucent Blue", "Translucent Red", "White"]
+  },
+  {
+    "id": "snack-in-chip-bag-clip-60303",
+    "name": "Snack-In Chip Bag Clip",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Snack-In Chip Bag Clip measures 2 3/4\" x 1\" x 1 1/8\" and is available with a magnetic backing for refrigerator use. Made in USA.",
+    "tiers": [
+      [250, 1.02],
+      [500, 0.97],
+      [1000, 0.94],
+      [2500, 0.91],
+      [5000, 0.89]
+    ],
+    "image": "/images/merch/snack-in-chip-bag-clip-60303.webp",
+    "imageAlt": "Snack-In Chip Bag Clip",
+    "colors": [
+      "White",
+      "Translucent Blue",
+      "Translucent Red",
+      "Translucent Lime",
+      "Translucent Purple"
+    ]
+  },
+  {
+    "id": "round-keep-it-utility-clip-76376",
+    "name": "Round Keep-It Utility Clip",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "3\" diameter clip tightly seals food bags or neatly organizes coupons and papers as a refrigerator clip. Made in USA.",
+    "tiers": [
+      [250, 1.55],
+      [500, 1.45],
+      [1000, 1.4],
+      [2500, 1.37],
+      [5000, 1.35]
+    ],
+    "image": "/images/merch/round-keep-it-utility-clip-76376.webp",
+    "imageAlt": "Round Keep-It Utility Clip",
+    "colors": [
+      "Blue",
+      "Orange",
+      "Yellow",
+      "White",
+      "Translucent Blue",
+      "Translucent Red",
+      "Translucent Green",
+      "Translucent Purple"
+    ]
+  },
+  {
+    "id": "pet-food-scoop-n-bag-seal-clip-57425",
+    "name": "Pet Food Scoop N Bag Seal Clip",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "Pet Food Scoop and Bag Seal Clip makes the perfect promo item for any pet related business. Made in USA.",
+    "tiers": [
+      [150, 2.89],
+      [250, 2.79],
+      [500, 2.69],
+      [1000, 2.59],
+      [2500, 2.49]
+    ],
+    "image": "/images/merch/pet-food-scoop-n-bag-seal-clip-57425.webp",
+    "imageAlt": "Pet Food Scoop N Bag Seal Clip",
+    "colors": [
+      "Translucent Red",
+      "Translucent Lime",
+      "Translucent Blue",
+      "Translucent Frost",
+      "Red",
+      "Green",
+      "Blue",
+      "White",
+      "Black"
+    ]
+  },
+  {
+    "id": "square-power-clip-72223",
+    "name": "Square Power Clip",
+    "category": "Promo Giveaways",
+    "brand": "Essentials",
+    "description": "4\" x 3/4\" square clip with magnetic backing.",
+    "tiers": [
+      [150, 1.55],
+      [250, 1.44],
+      [500, 1.37],
+      [1000, 1.32],
+      [1500, 1.26]
+    ],
+    "image": "/images/merch/square-power-clip-72223.webp",
+    "imageAlt": "Square Power Clip",
+    "colors": ["Blue", "Red", "Black"]
+  },
+  {
+    "id": "rainbow-reel-retractable-id-badge-holder-85965",
+    "name": "Rainbow Reel Retractable ID Badge Holder",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Rainbow Badge Reel Retractable ID Badge Holder.",
+    "tiers": [
+      [500, 1.55],
+      [1000, 1.433],
+      [2000, 1.317],
+      [5000, 0.893],
+      [10000, 0.68]
+    ],
+    "image": "/images/merch/rainbow-reel-retractable-id-badge-holder-85965.webp",
+    "imageAlt": "Rainbow Reel Retractable ID Badge Holder",
+    "colors": ["Rainbow"]
+  },
+  {
+    "id": "3-8-flat-polyester-lanyard-with-badge-reel-81876",
+    "name": "3/8\" Flat Polyester Lanyard with Badge Reel",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Customize your flat polyester lanyard with a PMS color-matched retractable badge reel, material, and imprint.",
+    "tiers": [
+      [100, 4.52],
+      [250, 3.09],
+      [500, 2.55],
+      [1000, 2.02],
+      [3000, 1.67]
+    ],
+    "image": "/images/merch/3-8-flat-polyester-lanyard-with-badge-reel-81876.webp",
+    "imageAlt": "3/8\" Flat Polyester Lanyard with Badge Reel",
+    "colors": [
+      "Black",
+      "White",
+      "Warm Grey 1",
+      "Cool Grey 6",
+      "Metallic Silver",
+      "Cool Grey 8",
+      "Dark Grey",
+      "Bright Red",
+      "Scarlet Red",
+      "Pink-Red",
+      "Mystic Red",
+      "Jungle Green",
+      "Maroon",
+      "Passion Pink",
+      "Beetroot Purple",
+      "Dark Purple",
+      "Beige Yellow",
+      "Golden Yellow",
+      "Neon Sulphur",
+      "Yellow",
+      "Sunflower Yellow",
+      "Electric Lime",
+      "Kelly Green",
+      "Ufo Green",
+      "Spring Green",
+      "Forest Green",
+      "Emerald Green",
+      "Process Blue",
+      "Red",
+      "Reflex Blue"
+    ]
+  },
+  {
+    "id": "polyester-lanyard-badge-reel-combo-w-safety-break-and-buckle-35862",
+    "name": "Polyester Lanyard Badge Reel Combo w/ Safety Break & Buckle",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Size: 36\" x 1/2\", 36\" x 5/8\", 36\" x 3/4\", 36\" x 1\".",
+    "tiers": [
+      [100, 3.49],
+      [300, 3.1],
+      [500, 2.73],
+      [1000, 2.55],
+      [3000, 2.29]
+    ],
+    "image": "/images/merch/polyester-lanyard-badge-reel-combo-w-safety-break-and-buckle-35862.webp",
+    "imageAlt": "Polyester Lanyard Badge Reel Combo w/ Safety Break & Buckle",
+    "colors": [
+      "Black",
+      "Royal Blue",
+      "Navy Blue",
+      "Gray Silver",
+      "White",
+      "Red",
+      "Maroon",
+      "Hot Pink",
+      "Pink",
+      "Green",
+      "Dark Forest Green",
+      "Purple",
+      "Yellow",
+      "Orange",
+      "Gold",
+      "Dark Gray",
+      "Lime Green",
+      "Violet",
+      "Vegas Gold",
+      "Cardinal Red",
+      "Tan",
+      "Burgundy",
+      "Process Blue",
+      "Teal",
+      "Kelly Green",
+      "Blue",
+      "Brown"
+    ],
+    "priceNote": "Priced for the standard size; other sizes quoted on request."
+  },
+  {
+    "id": "3-4-dye-sublimation-lanyards-w-retractable-badge-reel-combo-49941",
+    "name": "3/4 Dye-Sublimation Lanyards w/ Retractable Badge Reel Combo",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "36\" lanyard with retractable badge reel with vinyl strip at the end available in various colors; Ideal for Convention, Schools.",
+    "tiers": [
+      [100, 3.42],
+      [300, 3.12],
+      [500, 2.7],
+      [1000, 2.35],
+      [3000, 2.08]
+    ],
+    "image": "/images/merch/3-4-dye-sublimation-lanyards-w-retractable-badge-reel-combo-49941.webp",
+    "imageAlt": "3/4 Dye-Sublimation Lanyards w/ Retractable Badge Reel Combo",
+    "colors": [
+      "Black",
+      "Royal Blue",
+      "Navy Blue",
+      "Blue",
+      "Gray Silver",
+      "White",
+      "Red",
+      "Maroon",
+      "Hot Pink",
+      "Pink",
+      "Green",
+      "Dark Forest Green",
+      "Purple",
+      "Yellow",
+      "Orange",
+      "Gold",
+      "Lime Green",
+      "Kelly Green",
+      "Teal",
+      "Dark Gray",
+      "Process Blue",
+      "Burgundy",
+      "Tan",
+      "Cardinal Red",
+      "Vegas Gold",
+      "Brown",
+      "Violet"
+    ]
+  },
+  {
+    "id": "id-badge-reel-a-50192",
+    "name": "ID Badge Reel-A",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "HIGH QUALITY BLANK & CUSTOM HEAVY DUTY ID REELS,COMES WITH BOTH SCREEN AND STICKER PRINTING OPTIONS.",
+    "tiers": [
+      [100, 1.35],
+      [300, 1.34],
+      [500, 1.33],
+      [1000, 1.32],
+      [3000, 1.31]
+    ],
+    "image": "/images/merch/id-badge-reel-a-50192.webp",
+    "imageAlt": "ID Badge Reel-A",
+    "colors": ["Blue", "White", "Black", "Red", "Orange", "Green"]
+  },
+  {
+    "id": "30-cord-chrome-finish-metal-retractable-badge-reel-and-badg-06827",
+    "name": "30\" Cord Chrome Finish Metal Retractable Badge Reel",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "30\" retractable badge reel with shiny chrome finish, metal slip clip on back and carabiner style clip on top. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [50, 4.51],
+      [100, 4.18],
+      [250, 4.13],
+      [500, 4.07],
+      [1000, 4.02]
+    ],
+    "image": "/images/merch/30-cord-chrome-finish-metal-retractable-badge-reel-and-badg-06827.webp",
+    "imageAlt": "30\" Cord Chrome Finish Metal Retractable Badge Reel",
+    "colors": ["Chrome"]
+  },
+  {
+    "id": "metal-heavy-duty-retractable-badge-reel-w-belt-clip-key-ring-14363",
+    "name": "Metal Heavy Duty Retractable Badge Reel W/Belt Clip Key Ring",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Zinc alloy badge reels with durable polyethylene rope and clips, extend to 25\". Holds 150g, over 100,000 pulls.",
+    "tiers": [
+      [50, 4.3],
+      [150, 3.083],
+      [300, 2.817],
+      [1000, 1.933],
+      [10000, 1.093]
+    ],
+    "image": "/images/merch/metal-heavy-duty-retractable-badge-reel-w-belt-clip-key-ring-14363.webp",
+    "imageAlt": "Metal Heavy Duty Retractable Badge Reel W/Belt Clip Key Ring",
+    "colors": ["Black", "Silver"]
+  },
+  {
+    "id": "retractable-badge-reel-with-rotating-bulldog-clip-81164",
+    "name": "Retractable Badge Reel with Rotating Bulldog Clip",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Retractable badge reel with 30\" nylon cord and rotating bulldog clip. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [100, 2.45],
+      [250, 2.23],
+      [500, 2.09],
+      [1000, 1.91],
+      [2500, 1.86]
+    ],
+    "image": "/images/merch/retractable-badge-reel-with-rotating-bulldog-clip-81164.webp",
+    "imageAlt": "Retractable Badge Reel with Rotating Bulldog Clip",
+    "colors": ["Black", "Blue", "White"]
+  },
+  {
+    "id": "square-heavy-duty-metal-badge-reel-w-belt-clip-34673",
+    "name": "Square Heavy Duty Metal Badge Reel w/ Belt Clip",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Durable 24\" Stainless Steel Cord, 100k Pull Metal Belt Clip.",
+    "tiers": [
+      [50, 4.61],
+      [100, 4.1],
+      [250, 3.87],
+      [500, 3.82],
+      [1000, 3.35]
+    ],
+    "image": "/images/merch/square-heavy-duty-metal-badge-reel-w-belt-clip-34673.webp",
+    "imageAlt": "Square Heavy Duty Metal Badge Reel w/ Belt Clip",
+    "colors": ["Black"]
+  },
+  {
+    "id": "square-badge-reel-67132",
+    "name": "Square Badge Reel",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Badge reel. Size: 1.25\" x 1.25\". Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [150, 2.08],
+      [250, 1.94],
+      [500, 1.81],
+      [1000, 1.69],
+      [2500, 1.58]
+    ],
+    "image": "/images/merch/square-badge-reel-67132.webp",
+    "imageAlt": "Square Badge Reel",
+    "colors": ["White", "Red", "Blue", "Black"]
+  },
+  {
+    "id": "no-twist-round-retractable-badge-with-bulldog-clip-81174",
+    "name": "No-Twist Round Retractable Badge with Bulldog Clip",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Round badge reel with retractable 30\" nylon cord and bulldog clip. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [100, 3.45],
+      [250, 2.82],
+      [500, 2.36],
+      [1000, 2],
+      [2500, 1.96]
+    ],
+    "image": "/images/merch/no-twist-round-retractable-badge-with-bulldog-clip-81174.webp",
+    "imageAlt": "No-Twist Round Retractable Badge with Bulldog Clip",
+    "colors": ["Black", "Green", "Navy", "Red", "Royal", "White"]
+  },
+  {
+    "id": "magnetic-name-tag-kit-clear-acrylic-tag-display-badge-96949",
+    "name": "Magnetic Name Tag Kit Clear Acrylic Tag Display Badge",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Can be used as name badges in offices, schools, meetings, conferences, workplaces, etc. Also suitable for hanging posters and sign.",
+    "tiers": [
+      [500, 4.554],
+      [1000, 4.326],
+      [2500, 3.985],
+      [5000, 3.416],
+      [10000, 2.846]
+    ],
+    "image": "/images/merch/magnetic-name-tag-kit-clear-acrylic-tag-display-badge-96949.webp",
+    "imageAlt": "Magnetic Name Tag Kit Clear Acrylic Tag Display Badge",
+    "colors": ["White", "Black", "Gray", "Blue", "Purple", "Red", "Orange", "Brown"]
+  },
+  {
+    "id": "express-texture-tone-name-badges-83940",
+    "name": "Express Texture Tone® Name Badges",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Acrylic Texture Tone® name tags in 3, 5 and 7 square inches sizes with pin or magnetic back.",
+    "tiers": [
+      [25, 17.26],
+      [50, 15.08],
+      [100, 13.92]
+    ],
+    "image": "/images/merch/express-texture-tone-name-badges-83940.webp",
+    "imageAlt": "Express Texture Tone® Name Badges",
+    "colors": ["White"],
+    "priceNote": "Priced for the standard size; other sizes quoted on request."
+  },
+  {
+    "id": "full-color-name-badge-w-personalization-2-5-x3-rectangle-60529",
+    "name": "Full Color Name Badge w/ Personalization (2.5\" x 3\") Rectangle",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Name badge with a variety of color options. Made in USA.",
+    "tiers": [
+      [25, 9.3],
+      [50, 6],
+      [100, 4.35],
+      [250, 3.35],
+      [500, 3.05]
+    ],
+    "image": "/images/merch/full-color-name-badge-w-personalization-2-5-x3-rectangle-60529.webp",
+    "imageAlt": "Full Color Name Badge w/ Personalization (2.5\" x 3\") Rectangle",
+    "colors": ["White"]
+  },
+  {
+    "id": "laminated-personalized-name-badge-1-25-x3-rectangle-68983",
+    "name": "Laminated Personalized Name Badge (1.25\" x 3\") Rectangle",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Durable laminated ID badge w/ full-color personalization, tamper resistance, water protection, and 30 Mil strength for daily use. Made in USA.",
+    "tiers": [
+      [25, 7.5],
+      [50, 4.9],
+      [100, 3.6],
+      [250, 2.9],
+      [500, 2.55]
+    ],
+    "image": "/images/merch/laminated-personalized-name-badge-1-25-x3-rectangle-68983.webp",
+    "imageAlt": "Laminated Personalized Name Badge (1.25\" x 3\") Rectangle",
+    "colors": ["White"]
+  },
+  {
+    "id": "laminated-personalized-name-badge-tag-2-5-x3-75-rectangle-69227",
+    "name": "Laminated Personalized Name Badge/Tag (2.5\" x 3.75\") Rectangle",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Laminated rectangular name badge with a pin fastener. Made in USA.",
+    "tiers": [
+      [25, 7.75],
+      [50, 5.2],
+      [100, 3.9],
+      [250, 3.15],
+      [500, 2.95]
+    ],
+    "image": "/images/merch/laminated-personalized-name-badge-tag-2-5-x3-75-rectangle-69227.webp",
+    "imageAlt": "Laminated Personalized Name Badge/Tag (2.5\" x 3.75\") Rectangle",
+    "colors": ["White"]
+  },
+  {
+    "id": "visitor-badge-lanyards-03152",
+    "name": "Visitor Badge Lanyards",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Size: 5.91\" x 3.74\" x 0.16\".",
+    "tiers": [
+      [130, 2.18],
+      [200, 1.792],
+      [300, 1.627],
+      [550, 1.56],
+      [800, 1.378]
+    ],
+    "image": "/images/merch/visitor-badge-lanyards-03152.webp",
+    "imageAlt": "Visitor Badge Lanyards",
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray",
+      "Green",
+      "Orange",
+      "Pink",
+      "Purple",
+      "Red",
+      "White",
+      "Yellow"
+    ]
+  },
+  {
+    "id": "pvc-id-card-for-employee-work-badge-and-event-entry-44480",
+    "name": "Pvc Id Card For Employee Work Badge And Event Entry",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Durable waterproof PVC badges with vivid print, lamination options, and custom lanyards.",
+    "tiers": [
+      [20, 7.125],
+      [50, 3.11],
+      [100, 2.358],
+      [300, 1.753],
+      [500, 1.575]
+    ],
+    "image": "/images/merch/pvc-id-card-for-employee-work-badge-and-event-entry-44480.webp",
+    "imageAlt": "Pvc Id Card For Employee Work Badge And Event Entry"
+  },
+  {
+    "id": "3-4-polyester-detach-lanyards-badge-holder-w-swivel-hook-75913",
+    "name": "3/4\" Polyester Detach Lanyards Badge Holder W/ Swivel Hook",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "Custom detachable polyester lanyard with quick-release buckle & 2 metal hooks; full-color print for IDs & events.",
+    "tiers": [
+      [300, 1.75],
+      [500, 1.15],
+      [1000, 0.833],
+      [1500, 0.783],
+      [3000, 0.7]
+    ],
+    "image": "/images/merch/3-4-polyester-detach-lanyards-badge-holder-w-swivel-hook-75913.webp",
+    "imageAlt": "3/4\" Polyester Detach Lanyards Badge Holder W/ Swivel Hook",
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray",
+      "Green",
+      "Purple",
+      "Pink",
+      "Orange",
+      "White",
+      "Yellow",
+      "Red"
+    ]
+  },
+  {
+    "id": "3-4-full-color-sublimated-detachable-lanyards-badge-holder-60778",
+    "name": "3/4\" Full Color Sublimated Detachable Lanyards Badge Holder",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "36\" x 3/4\" flat polyester lanyards for id badges w/ quick release buckle, various attachments, heat transfer custom logo and color.",
+    "tiers": [
+      [100, 1.15],
+      [250, 0.783],
+      [500, 0.583],
+      [1000, 0.517],
+      [3000, 0.483]
+    ],
+    "image": "/images/merch/3-4-full-color-sublimated-detachable-lanyards-badge-holder-60778.webp",
+    "imageAlt": "3/4\" Full Color Sublimated Detachable Lanyards Badge Holder",
+    "colors": [
+      "Light Blue",
+      "Clear Pink",
+      "Light Pink",
+      "Bright Gray",
+      "Iridescent White",
+      "Medium Orange"
+    ]
+  },
+  {
+    "id": "3-4-custom-polyester-wrist-keychain-lanyard-w-split-ring-60022",
+    "name": "3/4\" Custom Polyester Wrist Keychain Lanyard W/ Split Ring",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "7.2\" x 0.75\" polyester wrist lanyard key chain w/ black metal split ring, full color heat transfer customize logo.",
+    "tiers": [
+      [100, 1.017],
+      [250, 0.55],
+      [500, 0.4],
+      [1000, 0.317],
+      [3000, 0.267]
+    ],
+    "image": "/images/merch/3-4-custom-polyester-wrist-keychain-lanyard-w-split-ring-60022.webp",
+    "imageAlt": "3/4\" Custom Polyester Wrist Keychain Lanyard W/ Split Ring",
+    "colors": [
+      "Medium Pink",
+      "Clear Green",
+      "Bright Blue",
+      "Clear White",
+      "Light White",
+      "Camouflage Yellow",
+      "Iridescent Purple",
+      "Metallic Pink"
+    ]
+  },
+  {
+    "id": "3-4-full-color-polyester-wrist-lanyard-keychain-60015",
+    "name": "3/4\" Full Color Polyester Wrist Lanyard Keychain",
+    "category": "Lanyards & Badges",
+    "brand": "Essentials",
+    "description": "7.2\" x 0.75\" full color sublimation polyester hand wrist strap w/ various attachment, polyester hand strap, for key, badges.",
+    "tiers": [
+      [100, 1],
+      [250, 0.583],
+      [500, 0.467],
+      [1000, 0.383],
+      [3000, 0.317]
+    ],
+    "image": "/images/merch/3-4-full-color-polyester-wrist-lanyard-keychain-60015.webp",
+    "imageAlt": "3/4\" Full Color Polyester Wrist Lanyard Keychain",
+    "colors": [
+      "Platinum Metal",
+      "Medium White",
+      "Iridescent Green",
+      "Bright Orange",
+      "Bright Red",
+      "Clear Black"
+    ]
   }
 ]
