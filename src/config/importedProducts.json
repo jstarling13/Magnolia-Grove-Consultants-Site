@@ -45846,5 +45846,750 @@
     "image": "/images/merch/outdoor-canvas-hammock-14249.webp",
     "imageAlt": "Outdoor Canvas Hammock",
     "colors": ["Black", "White", "Brown", "Pink", "Yellow", "Blue", "Red"]
+  },
+  {
+    "id": "dual-shine-led-light-carabiner-38762",
+    "name": "Dual Shine LED Light Carabiner",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "LED Light Carabiner. Size: 2.375\" x 1.25\" x 0.5\".",
+    "tiers": [
+      [150, 2.27],
+      [500, 2.15],
+      [1000, 2.03],
+      [2500, 1.97],
+      [5000, 1.9]
+    ],
+    "image": "/images/merch/dual-shine-led-light-carabiner-38762.webp",
+    "imageAlt": "Dual Shine LED Light Carabiner",
+    "colors": ["Dark Black", "Medium Blue", "Bright Green", "Medium Red"]
+  },
+  {
+    "id": "renew-rechargeable-light-and-6-in-1-multi-tool-18900",
+    "name": "Renew Rechargeable Light & 6-In-1 Multi Tool",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "Rechargeable light and multi-tool with 6 screwdrivers and 2 LED lights.",
+    "tiers": [
+      [50, 10.99],
+      [100, 10.74],
+      [250, 10.49],
+      [500, 9.99]
+    ],
+    "image": "/images/merch/renew-rechargeable-light-and-6-in-1-multi-tool-18900.webp",
+    "imageAlt": "Renew Rechargeable Light & 6-In-1 Multi Tool",
+    "colors": ["Black-Grey"]
+  },
+  {
+    "id": "renew-lite-rechargeable-flashlight-93244",
+    "name": "Renew Lite Rechargeable Flashlight",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "Rechargeable flashlight with 3 light modes and built-in clip.",
+    "tiers": [
+      [100, 4.68],
+      [250, 4.57],
+      [500, 4.46],
+      [1000, 4.25]
+    ],
+    "image": "/images/merch/renew-lite-rechargeable-flashlight-93244.webp",
+    "imageAlt": "Renew Lite Rechargeable Flashlight",
+    "colors": ["Black", "Royal Blue", "White"]
+  },
+  {
+    "id": "beamer-4-led-keyholder-keylite-with-carabiner-clip-12746",
+    "name": "Beamer 4 LED Keyholder Keylite with Carabiner Clip",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "4 LED flashlight / keyholder with carabiner. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [100, 3.18],
+      [250, 3.07],
+      [500, 2.96],
+      [1000, 2.85],
+      [2500, 2.74]
+    ],
+    "image": "/images/merch/beamer-4-led-keyholder-keylite-with-carabiner-clip-12746.webp",
+    "imageAlt": "Beamer 4 LED Keyholder Keylite with Carabiner Clip",
+    "colors": ["Red", "Black", "White", "Royal Blue"]
+  },
+  {
+    "id": "magnifier-and-led-light-key-chain-12973",
+    "name": "Magnifier And LED Light Key Chain",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "Magnifier and LED light key chain.",
+    "tiers": [
+      [250, 2.25],
+      [500, 1.96],
+      [1000, 1.7],
+      [2500, 1.48],
+      [5000, 1.29]
+    ],
+    "image": "/images/merch/magnifier-and-led-light-key-chain-12973.webp",
+    "imageAlt": "Magnifier And LED Light Key Chain",
+    "colors": ["Black", "Blue", "Lime", "White"]
+  },
+  {
+    "id": "3400-lumen-ultra-hd-usb-rechargeable-flashlight-with-powerba-05555",
+    "name": "3400 Lumen Ultra HD USB Rechargeable Flashlight with Powerba",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "Aluminum LED flashlight with a 4,000mAh capacity.",
+    "tiers": [
+      [6, 58.02],
+      [100, 56.32],
+      [250, 54.71],
+      [500, 53.94]
+    ],
+    "image": "/images/merch/3400-lumen-ultra-hd-usb-rechargeable-flashlight-with-powerba-05555.webp",
+    "imageAlt": "3400 Lumen Ultra HD USB Rechargeable Flashlight with Powerba",
+    "colors": ["Black"]
+  },
+  {
+    "id": "renew-rechargeable-cob-magnetic-light-11967",
+    "name": "ReNew Rechargeable COB Magnetic Light",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "A COB magnetic light comes with four light modes to adapt to any situation & has multiple hands-free options.",
+    "tiers": [
+      [50, 8.89],
+      [100, 8.68],
+      [250, 8.49],
+      [500, 8.29]
+    ],
+    "image": "/images/merch/renew-rechargeable-cob-magnetic-light-11967.webp",
+    "imageAlt": "ReNew Rechargeable COB Magnetic Light",
+    "colors": ["Black"]
+  },
+  {
+    "id": "clip-on-pull-apart-plastic-flashlight-90158",
+    "name": "Clip On Pull-Apart Plastic Flashlight",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "Quick release, pull-apart flashlight that lights up brightly with three LED bulbs and comes with two non-replaceable batteries.",
+    "tiers": [
+      [100, 4.89],
+      [250, 4.19],
+      [500, 4.1],
+      [1000, 3.99]
+    ],
+    "image": "/images/merch/clip-on-pull-apart-plastic-flashlight-90158.webp",
+    "imageAlt": "Clip On Pull-Apart Plastic Flashlight",
+    "colors": ["Royal Blue", "White"]
+  },
+  {
+    "id": "antora-cob-flashlight-60674",
+    "name": "Antora COB Flashlight",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "3 1/2\" x 1\" aluminum LED Chip on Board flashlight with wrist strap. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [150, 3.93],
+      [250, 3.81],
+      [500, 3.7],
+      [1000, 3.59],
+      [2500, 3.49]
+    ],
+    "image": "/images/merch/antora-cob-flashlight-60674.webp",
+    "imageAlt": "Antora COB Flashlight",
+    "colors": ["Black", "Blue"]
+  },
+  {
+    "id": "telescopic-rechargeable-recycled-aluminum-flashlight-with-81775",
+    "name": "Telescopic Rechargeable Recycled Aluminum Flashlight",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "Size: 6.75\".",
+    "tiers": [
+      [50, 17.47],
+      [100, 15.19],
+      [250, 13.21],
+      [500, 11.49],
+      [1000, 9.99]
+    ],
+    "image": "/images/merch/telescopic-rechargeable-recycled-aluminum-flashlight-with-81775.webp",
+    "imageAlt": "Telescopic Rechargeable Recycled Aluminum Flashlight",
+    "colors": ["Black", "Blue", "Red", "Silver"]
+  },
+  {
+    "id": "rechargeable-aluminum-led-flashlight-2-0-61937",
+    "name": "Rechargeable Aluminum LED Flashlight 2.0",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "Aluminum flashlight with 9 extra-bright white LED lights, push button control, wrist strap and rechargeable battery.",
+    "tiers": [
+      [100, 5.35],
+      [200, 5.19],
+      [600, 5.04],
+      [800, 4.89],
+      [1000, 4.75]
+    ],
+    "image": "/images/merch/rechargeable-aluminum-led-flashlight-2-0-61937.webp",
+    "imageAlt": "Rechargeable Aluminum LED Flashlight 2.0",
+    "colors": ["Black", "Blue", "Green", "Red", "Silver"]
+  },
+  {
+    "id": "mini-led-keychain-flashlight-torch-with-carabiner-16887",
+    "name": "Mini LED Keychain Flashlight Torch with Carabiner",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "This Mini LED Keychain Flashlight Torch with Carabiner is a highly portable and convenient lighting solution.",
+    "tiers": [
+      [100, 1.24],
+      [500, 1.05],
+      [1000, 0.92],
+      [5000, 0.81],
+      [10000, 0.61]
+    ],
+    "image": "/images/merch/mini-led-keychain-flashlight-torch-with-carabiner-16887.webp",
+    "imageAlt": "Mini LED Keychain Flashlight Torch with Carabiner",
+    "colors": ["Silver", "Red", "Purple", "Green", "Blue", "Black", "Gold"]
+  },
+  {
+    "id": "super-bright-led-flashlight-swivel-keychain-47719",
+    "name": "Super Bright LED Flashlight Swivel Keychain",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "Key chain with bright LED light.",
+    "tiers": [
+      [100, 1.16],
+      [250, 1.12],
+      [500, 1.09],
+      [1000, 1.06],
+      [2500, 1]
+    ],
+    "image": "/images/merch/super-bright-led-flashlight-swivel-keychain-47719.webp",
+    "imageAlt": "Super Bright LED Flashlight Swivel Keychain",
+    "colors": [
+      "Camouflage",
+      "Gold",
+      "Burgundy",
+      "Yellow",
+      "White",
+      "Silver",
+      "Red",
+      "Purple",
+      "Pink",
+      "Orange",
+      "Blue",
+      "Black",
+      "Green"
+    ]
+  },
+  {
+    "id": "mini-maglite-aaa-flashlight-19026",
+    "name": "Mini Maglite® \"AAA\" Flashlight",
+    "category": "Knives & Tools",
+    "brand": "Maglite",
+    "description": "5\" x 1/2\" flashlight with spare lamp, two AAA batteries, pocket clip and an aluminum alloy case. Made in USA.",
+    "tiers": [
+      [36, 22.37],
+      [72, 21.63],
+      [108, 20.9],
+      [144, 20.54]
+    ],
+    "image": "/images/merch/mini-maglite-aaa-flashlight-19026.webp",
+    "imageAlt": "Mini Maglite® \"AAA\" Flashlight",
+    "colors": ["Blue", "Red", "Black", "Gray"]
+  },
+  {
+    "id": "cedar-creek-odyssey-rechargeable-flashlight-37797",
+    "name": "Cedar Creek® Odyssey Rechargeable Flashlight",
+    "category": "Knives & Tools",
+    "brand": "Cedar Creek",
+    "description": "6.4\" long tactical rechargeable LED flashlight. Five light modes with a max output of 1,800 lumens!",
+    "tiers": [
+      [24, 32.5],
+      [144, 31.5],
+      [288, 29.75]
+    ],
+    "image": "/images/merch/cedar-creek-odyssey-rechargeable-flashlight-37797.webp",
+    "imageAlt": "Cedar Creek® Odyssey Rechargeable Flashlight",
+    "colors": ["Black"]
+  },
+  {
+    "id": "9-led-metal-flashlight-48391",
+    "name": "9 LED Metal Flashlight",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "Aluminum flashlight with nine LED bright white lights that measures 3.75\" x 1\".",
+    "tiers": [
+      [75, 4.73],
+      [200, 4.61],
+      [400, 4.48],
+      [800, 4.37],
+      [1200, 4.24]
+    ],
+    "image": "/images/merch/9-led-metal-flashlight-48391.webp",
+    "imageAlt": "9 LED Metal Flashlight",
+    "colors": ["Gunmetal", "Blue", "Red", "Black"]
+  },
+  {
+    "id": "drybag-first-aid-kit-78896",
+    "name": "Drybag First Aid Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "5-liter dry bag first aid kit with a flashlight and batteries.",
+    "tiers": [
+      [25, 27.45],
+      [250, 26.35],
+      [500, 25.4],
+      [1000, 24.45]
+    ],
+    "image": "/images/merch/drybag-first-aid-kit-78896.webp",
+    "imageAlt": "Drybag First Aid Kit",
+    "colors": ["Blue", "Black", "Red", "Orange", "White"]
+  },
+  {
+    "id": "titania-3-led-ultra-thin-aluminum-keychain-keylight-99452",
+    "name": "Titania 3 LED Ultra Thin Aluminum Keychain Keylight",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "Aluminum keychain equipped with 3 bright LD lights. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [100, 3.35],
+      [250, 3.25],
+      [500, 3.19],
+      [1000, 2.99]
+    ],
+    "image": "/images/merch/titania-3-led-ultra-thin-aluminum-keychain-keylight-99452.webp",
+    "imageAlt": "Titania 3 LED Ultra Thin Aluminum Keychain Keylight",
+    "colors": ["Black", "Royal Blue"]
+  },
+  {
+    "id": "emergency-cob-flashlight-multi-tool-2-0-10555",
+    "name": "Emergency COB Flashlight Multi-Tool 2.0",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "Emergency COB flashlight and multi-tool.",
+    "tiers": [
+      [50, 26.22],
+      [100, 22.8],
+      [250, 19.83],
+      [500, 17.24],
+      [1000, 14.99]
+    ],
+    "image": "/images/merch/emergency-cob-flashlight-multi-tool-2-0-10555.webp",
+    "imageAlt": "Emergency COB Flashlight Multi-Tool 2.0",
+    "colors": ["Black", "Blue", "Red"]
+  },
+  {
+    "id": "polestar-cob-headlamp-53771",
+    "name": "Polestar COB Headlamp",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "COB Headlamp. Size: 2.25\" x 1\" x 1.25\".",
+    "tiers": [
+      [100, 3.63],
+      [250, 3.42],
+      [500, 3.27],
+      [1000, 3.1],
+      [2500, 3]
+    ],
+    "image": "/images/merch/polestar-cob-headlamp-53771.webp",
+    "imageAlt": "Polestar COB Headlamp",
+    "colors": ["Bright Orange"]
+  },
+  {
+    "id": "vega-softy-6-led-light-bar-flashlight-44447",
+    "name": "Vega Softy 6-LED Light Bar Flashlight",
+    "category": "Knives & Tools",
+    "brand": "Essentials",
+    "description": "Eco 7\" x 1.17\" x.67\" Vega six-bulb LED flashlight with pocket clip. Sustainable Production. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [100, 2.95],
+      [250, 2.81],
+      [500, 2.68],
+      [1000, 2.55],
+      [2500, 2.43]
+    ],
+    "image": "/images/merch/vega-softy-6-led-light-bar-flashlight-44447.webp",
+    "imageAlt": "Vega Softy 6-LED Light Bar Flashlight",
+    "colors": ["Red-Black", "Navy Blue-Black", "Black"]
+  },
+  {
+    "id": "36pc-first-aid-kit-with-eva-soft-zipper-case-03881",
+    "name": "36pc First Aid Kit with EVA Soft Zipper Case",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "36-piece first aid kit with a compact and portable EVA soft zipper case. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [50, 12.07],
+      [100, 11.71],
+      [250, 11.36],
+      [500, 11.02],
+      [1000, 10.69]
+    ],
+    "image": "/images/merch/36pc-first-aid-kit-with-eva-soft-zipper-case-03881.webp",
+    "imageAlt": "36pc First Aid Kit with EVA Soft Zipper Case",
+    "colors": ["Red", "Black", "Royal Blue"]
+  },
+  {
+    "id": "express-first-aid-kit-44237",
+    "name": "Express First Aid Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "First aid kit in 4 3/4\" x 3 1/4\" zipper tote.",
+    "tiers": [
+      [150, 2.63],
+      [250, 2.52],
+      [500, 2.28],
+      [1000, 2.25],
+      [2500, 2.17]
+    ],
+    "image": "/images/merch/express-first-aid-kit-44237.webp",
+    "imageAlt": "Express First Aid Kit",
+    "colors": ["Blue Frost", "Red Frost", "Green Frost", "Clear Frost"]
+  },
+  {
+    "id": "ripstop-mini-first-aid-kit-with-clip-64422",
+    "name": "Ripstop Mini First Aid Kit with Clip",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "Ripstop mini first aid kit contains latex free bandages, BZK towelettes, first aid burn cream, hand sanitizer and adhesive pad.",
+    "tiers": [
+      [150, 3.75],
+      [250, 3.65],
+      [500, 3.55],
+      [1000, 3.45],
+      [2500, 3.35]
+    ],
+    "image": "/images/merch/ripstop-mini-first-aid-kit-with-clip-64422.webp",
+    "imageAlt": "Ripstop Mini First Aid Kit with Clip",
+    "colors": ["Red", "Lime", "Black", "Orange", "Purple", "Royal Blue"]
+  },
+  {
+    "id": "first-aid-case-51074",
+    "name": "First Aid Case",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "First Aid Case With 6 Bandages, 2 Antiseptic Towelettes, 2 Triple Antibiotic Ointment and 1 First Aid Guide. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [150, 2.78],
+      [250, 2.6],
+      [500, 2.43],
+      [1000, 2.27],
+      [2500, 2.12]
+    ],
+    "image": "/images/merch/first-aid-case-51074.webp",
+    "imageAlt": "First Aid Case",
+    "colors": [
+      "Translucent Blue",
+      "Translucent Black",
+      "Translucent Red",
+      "White",
+      "Translucent Frost"
+    ]
+  },
+  {
+    "id": "travel-first-aid-kit-62258",
+    "name": "Travel First Aid Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "Travel first aid kit that has a sewing kit, bandages, ibuprofen, antiseptic towelettes and an antacid packet.",
+    "tiers": [
+      [150, 3.79],
+      [250, 3.69],
+      [500, 3.59],
+      [1000, 3.49],
+      [2500, 3.39]
+    ],
+    "image": "/images/merch/travel-first-aid-kit-62258.webp",
+    "imageAlt": "Travel First Aid Kit",
+    "colors": [
+      "Translucent Red",
+      "Translucent Lime",
+      "Translucent Aqua",
+      "Translucent Blue",
+      "Translucent Frost",
+      "Red",
+      "Blue",
+      "Dark Blue",
+      "White"
+    ]
+  },
+  {
+    "id": "ripstop-first-aid-kit-10861",
+    "name": "Ripstop First Aid Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "Ripstop first aid kit roll top bag with latex free bandages, BZK towelettes, lip balm, hand sanitizer, hand lotion, and antacids.",
+    "tiers": [
+      [100, 7.15],
+      [250, 7.05],
+      [500, 6.95],
+      [1000, 6.85],
+      [2500, 6.75]
+    ],
+    "image": "/images/merch/ripstop-first-aid-kit-10861.webp",
+    "imageAlt": "Ripstop First Aid Kit",
+    "colors": ["Red", "Orange", "Blue", "Black", "Lime"]
+  },
+  {
+    "id": "20-pc-first-aid-kit-92294",
+    "name": "20 Pc. First Aid Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "20 piece first aid kit; includes zippered pouch with belt loop.",
+    "tiers": [
+      [50, 13.28],
+      [100, 11.55],
+      [250, 10.04],
+      [500, 8.73],
+      [1000, 7.59]
+    ],
+    "image": "/images/merch/20-pc-first-aid-kit-92294.webp",
+    "imageAlt": "20 Pc. First Aid Kit",
+    "colors": ["Black", "Blue", "Red"]
+  },
+  {
+    "id": "basic-vinyl-first-aid-kit-60002",
+    "name": "Basic Vinyl First Aid Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "Basic first aid kit with bandages, first aid guide, antibiotic ointment and antiseptic towelettes in a vinyl pouch.",
+    "tiers": [
+      [150, 1.87],
+      [250, 1.76],
+      [500, 1.71],
+      [1000, 1.65],
+      [2500, 1.54]
+    ],
+    "image": "/images/merch/basic-vinyl-first-aid-kit-60002.webp",
+    "imageAlt": "Basic Vinyl First Aid Kit",
+    "colors": [
+      "Translucent Yellow",
+      "Translucent Orange",
+      "Translucent Purple",
+      "Translucent Green",
+      "Translucent Red",
+      "Translucent Clear",
+      "Translucent Blue",
+      "White"
+    ]
+  },
+  {
+    "id": "sun-is-fun-8-piece-first-aid-kit-50039",
+    "name": "Sun-is-Fun 8 Piece First Aid Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "4 1/2\" x 2 7/8\" eight-piece Sun-is-Fun kit in vinyl pouch.",
+    "tiers": [
+      [200, 2.7],
+      [300, 2.53],
+      [500, 2.42],
+      [1000, 2.37],
+      [2500, 2.3]
+    ],
+    "image": "/images/merch/sun-is-fun-8-piece-first-aid-kit-50039.webp",
+    "imageAlt": "Sun-is-Fun 8 Piece First Aid Kit",
+    "colors": [
+      "Trans Red",
+      "Trans Blue",
+      "White",
+      "Lime Green",
+      "Trans Purple",
+      "Trans Orange",
+      "Trans Black",
+      "Clear"
+    ]
+  },
+  {
+    "id": "pet-first-aid-kit-73205",
+    "name": "Pet First Aid Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "Pet first aid kit with a first aid guide, tick tool, and specimen bag. Made in USA.",
+    "tiers": [
+      [100, 4.3],
+      [500, 4.15],
+      [1000, 3.95],
+      [2500, 3.8]
+    ],
+    "image": "/images/merch/pet-first-aid-kit-73205.webp",
+    "imageAlt": "Pet First Aid Kit",
+    "colors": ["Black", "Red", "Orange", "Green", "Blue", "Teal"]
+  },
+  {
+    "id": "5pc-bandage-kit-in-pocket-size-hard-case-51719",
+    "name": "5pc Bandage Kit in Pocket-Size Hard Case",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "Pocket sized, 5 piece bandage kit. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [250, 1.63],
+      [500, 1.58],
+      [1000, 1.53],
+      [2500, 1.49]
+    ],
+    "image": "/images/merch/5pc-bandage-kit-in-pocket-size-hard-case-51719.webp",
+    "imageAlt": "5pc Bandage Kit in Pocket-Size Hard Case",
+    "colors": ["Blue", "Red"]
+  },
+  {
+    "id": "under-the-weather-health-and-wellness-kit-05741",
+    "name": "Under-the-Weather Health and Wellness Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "Health and wellness kit with a tissue pack, hand sanitizer, wipes, thermometer, and more.",
+    "tiers": [
+      [50, 13],
+      [250, 12.75],
+      [500, 12.5],
+      [750, 12.25],
+      [1000, 12]
+    ],
+    "image": "/images/merch/under-the-weather-health-and-wellness-kit-05741.webp",
+    "imageAlt": "Under-the-Weather Health and Wellness Kit",
+    "colors": ["Blue", "Black"]
+  },
+  {
+    "id": "first-aid-kit-essential-care-240-piece-first-aid-kit-35418",
+    "name": "First Aid Kit Essential Care 240 Piece First Aid Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "First aid kit with bandages and a blanket.",
+    "tiers": [
+      [25, 17.9],
+      [150, 17.15],
+      [250, 16.5],
+      [500, 14.95]
+    ],
+    "image": "/images/merch/first-aid-kit-essential-care-240-piece-first-aid-kit-35418.webp",
+    "imageAlt": "First Aid Kit Essential Care 240 Piece First Aid Kit",
+    "colors": ["Blue"]
+  },
+  {
+    "id": "first-aid-kit-in-box-57907",
+    "name": "First Aid Kit in Box",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "Size: 4\" x 2 3/4\". Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [250, 2.6],
+      [500, 2.43],
+      [1000, 2.27]
+    ],
+    "image": "/images/merch/first-aid-kit-in-box-57907.webp",
+    "imageAlt": "First Aid Kit in Box",
+    "colors": ["Blue", "Green", "Clear", "Orange", "Purple", "Red", "White"]
+  },
+  {
+    "id": "executive-first-aid-kit-69472",
+    "name": "Executive First Aid Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "Promo Code Special First Aid Kit holds latex-free bandages, adhesive pad, antiseptic towelettes, first aid cream packets and 200mg Ibuprofen packet.",
+    "tiers": [
+      [100, 7.05],
+      [250, 6.95],
+      [500, 6.85],
+      [1000, 6.75],
+      [2500, 6.65]
+    ],
+    "image": "/images/merch/executive-first-aid-kit-69472.webp",
+    "imageAlt": "Executive First Aid Kit",
+    "colors": ["Black", "Blue", "Red"]
+  },
+  {
+    "id": "bandage-dispenser-40385",
+    "name": "Bandage Dispenser",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "4 3/8\" x 1 5/8\" plastic bandage dispenser with 5 bandages.",
+    "tiers": [
+      [150, 1.08],
+      [250, 1.05],
+      [500, 1.02],
+      [1000, 0.99],
+      [1500, 0.96]
+    ],
+    "image": "/images/merch/bandage-dispenser-40385.webp",
+    "imageAlt": "Bandage Dispenser",
+    "colors": ["Blue", "Black", "Frosted"]
+  },
+  {
+    "id": "grab-n-go-first-aid-kit-10720",
+    "name": "Grab-N-Go First Aid Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "First aid kit with a pouch, bandages, antibacterial wipes, ointment, and more.",
+    "tiers": [
+      [50, 10.9],
+      [250, 10.65],
+      [500, 10.25],
+      [1000, 9.9]
+    ],
+    "image": "/images/merch/grab-n-go-first-aid-kit-10720.webp",
+    "imageAlt": "Grab-N-Go First Aid Kit",
+    "colors": ["White", "Blue", "Red", "Black"]
+  },
+  {
+    "id": "primary-care-non-woven-first-aid-kit-77462",
+    "name": "Primary Care Non-Woven First Aid Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "First aid kit with attached carabiner made of non-woven polypropylene containing bandages, burn cream, antiseptic and Ibuprofen.",
+    "tiers": [
+      [150, 3.49],
+      [250, 3.39],
+      [500, 3.29],
+      [1000, 3.19],
+      [2500, 3.09]
+    ],
+    "image": "/images/merch/primary-care-non-woven-first-aid-kit-77462.webp",
+    "imageAlt": "Primary Care Non-Woven First Aid Kit",
+    "colors": ["Black", "Orange", "Lime", "Purple", "Red", "Tan", "Sky Blue", "Royal Blue"]
+  },
+  {
+    "id": "be-ready-first-aid-kit-84103",
+    "name": "Be Ready First Aid Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "First aid kit with a semi-transparent bag.",
+    "tiers": [
+      [50, 4.75],
+      [250, 4.55],
+      [500, 4.4],
+      [1000, 4.25]
+    ],
+    "image": "/images/merch/be-ready-first-aid-kit-84103.webp",
+    "imageAlt": "Be Ready First Aid Kit",
+    "colors": ["Black", "Red", "Blue"]
+  },
+  {
+    "id": "roll-it-first-aid-bag-kit-88402",
+    "name": "Roll-It First Aid Bag Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "First aid bag with latex-free bandages, snip bandages, antiseptic towelettes, cream packets, hand sanitizer and adhesive pad.",
+    "tiers": [
+      [100, 5.05],
+      [250, 4.95],
+      [500, 4.85],
+      [1000, 4.75],
+      [2500, 4.65]
+    ],
+    "image": "/images/merch/roll-it-first-aid-bag-kit-88402.webp",
+    "imageAlt": "Roll-It First Aid Bag Kit",
+    "colors": ["Red", "Lime", "Black", "Orange", "Royal Blue"]
+  },
+  {
+    "id": "cinch-up-mini-first-aid-kit-64485",
+    "name": "Cinch-Up Mini First Aid Kit",
+    "category": "Health & Wellness",
+    "brand": "Essentials",
+    "description": "First aid kit has latex-free bandages, antiseptic towelettes, first aid burn cream and an adhesive pad with drawstring closure.",
+    "tiers": [
+      [150, 3.29],
+      [250, 3.19],
+      [500, 3.09],
+      [1000, 2.99],
+      [2500, 2.89]
+    ],
+    "image": "/images/merch/cinch-up-mini-first-aid-kit-64485.webp",
+    "imageAlt": "Cinch-Up Mini First Aid Kit",
+    "colors": ["Blue", "Lime", "Blaze Orange", "Red", "White"]
   }
 ]
