@@ -44362,5 +44362,735 @@
       "Bright Red",
       "Clear Black"
     ]
+  },
+  {
+    "id": "6-custom-plastic-disposable-table-cover-full-color-50070",
+    "name": "6' Custom Plastic Disposable Table Cover - Full Color",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "6-foot, 10 mil disposable plastic table cover with customization options. Made in USA.",
+    "tiers": [
+      [10, 68.58],
+      [25, 57.15],
+      [50, 50],
+      [100, 42.86],
+      [250, 37.86]
+    ],
+    "image": "/images/merch/6-custom-plastic-disposable-table-cover-full-color-50070.webp",
+    "imageAlt": "6' Custom Plastic Disposable Table Cover - Full Color",
+    "colors": ["Black", "White", "Blue", "Orange", "Red", "Green", "Yellow"]
+  },
+  {
+    "id": "retractable-tabletop-banner-65408",
+    "name": "Retractable Tabletop Banner",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "Retractable mini roll-up banner for tabletops.",
+    "tiers": [
+      [1, 59.17],
+      [2, 52.63],
+      [5, 49.5],
+      [10, 48.03],
+      [25, 45.98]
+    ],
+    "image": "/images/merch/retractable-tabletop-banner-65408.webp",
+    "imageAlt": "Retractable Tabletop Banner",
+    "colors": ["White"]
+  },
+  {
+    "id": "24-liteway-economy-tabletop-retractor-kit-no-curl-hybrid-37076",
+    "name": "24\" LiteWay Economy Tabletop Retractor Kit No-Curl Hybrid",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "The Economy Retractor comes in a durable, PVC option. Perfect for budget-focused campaigns.",
+    "tiers": [
+      [1, 120],
+      [2, 112.8],
+      [6, 108],
+      [12, 100.8],
+      [25, 94.8]
+    ],
+    "image": "/images/merch/24-liteway-economy-tabletop-retractor-kit-no-curl-hybrid-37076.webp",
+    "imageAlt": "24\" LiteWay Economy Tabletop Retractor Kit No-Curl Hybrid"
+  },
+  {
+    "id": "rollabana-87504",
+    "name": "Rollabana",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "27\" x 9.5\" PET retractable banner made from recycled materials.",
+    "tiers": [
+      [250, 4.56],
+      [500, 3.6],
+      [1000, 2.94],
+      [2500, 2.47],
+      [5000, 1.79]
+    ],
+    "image": "/images/merch/rollabana-87504.webp",
+    "imageAlt": "Rollabana",
+    "colors": ["Any PMS Color"]
+  },
+  {
+    "id": "8-jumbo-wide-retractor-no-curl-fabric-kit-25620",
+    "name": "8' Jumbo Wide Retractor No-Curl Fabric Kit",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "8' ultra-wide retractor no-curl fabric kit.",
+    "tiers": [
+      [1, 1107],
+      [2, 1040],
+      [6, 996],
+      [12, 929.5],
+      [25, 874.5]
+    ],
+    "image": "/images/merch/8-jumbo-wide-retractor-no-curl-fabric-kit-25620.webp",
+    "imageAlt": "8' Jumbo Wide Retractor No-Curl Fabric Kit"
+  },
+  {
+    "id": "36-liteway-economy-retractor-kit-no-curl-hybrid-37070",
+    "name": "36\" LiteWay Economy Retractor Kit No-Curl Hybrid",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "The Economy Retractor comes in a durable, PVC option. Perfect for budget-focused campaigns.",
+    "tiers": [
+      [1, 225],
+      [2, 211.5],
+      [6, 202.5],
+      [12, 189],
+      [25, 177.8]
+    ],
+    "image": "/images/merch/36-liteway-economy-retractor-kit-no-curl-hybrid-37070.webp",
+    "imageAlt": "36\" LiteWay Economy Retractor Kit No-Curl Hybrid"
+  },
+  {
+    "id": "32-x-60-custom-retractable-banner-stand-31454",
+    "name": "32\" x 60\" Custom Retractable Banner Stand",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "Custom Retractable Banner Stand - 32\" x 60\".",
+    "tiers": [
+      [1, 310],
+      [3, 207.5],
+      [6, 186.75],
+      [12, 168.1]
+    ],
+    "image": "/images/merch/32-x-60-custom-retractable-banner-stand-31454.webp",
+    "imageAlt": "32\" x 60\" Custom Retractable Banner Stand"
+  },
+  {
+    "id": "32-x-36-custom-retractable-banner-stand-31440",
+    "name": "32\" x 36\" Custom Retractable Banner Stand",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "Custom Retractable Banner Stand - 32\" x 36\".",
+    "tiers": [
+      [1, 307],
+      [3, 204.5],
+      [6, 183.9],
+      [12, 165.5]
+    ],
+    "image": "/images/merch/32-x-36-custom-retractable-banner-stand-31440.webp",
+    "imageAlt": "32\" x 36\" Custom Retractable Banner Stand"
+  },
+  {
+    "id": "retractable-banner-29834",
+    "name": "Retractable Banner, 78.75\" x 31.5\"",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "78.75\" x 31.5\" silver-coated satin retractable banner with hardware and carrying bag.",
+    "tiers": [
+      [1, 250],
+      [2, 210],
+      [3, 195],
+      [4, 185]
+    ],
+    "image": "/images/merch/retractable-banner-29834.webp",
+    "imageAlt": "Retractable Banner, 78.75\" x 31.5\"",
+    "colors": ["White"]
+  },
+  {
+    "id": "31-5-liteway-economy-retractor-kit-no-curl-hybrid-37073",
+    "name": "31.5\" LiteWay Economy Retractor Kit No-Curl Hybrid",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "The Economy Retractor comes in a durable, PVC option. Perfect for budget-focused campaigns.",
+    "tiers": [
+      [1, 182],
+      [2, 171.1],
+      [6, 163.8],
+      [12, 152.9],
+      [25, 143.8]
+    ],
+    "image": "/images/merch/31-5-liteway-economy-retractor-kit-no-curl-hybrid-37073.webp",
+    "imageAlt": "31.5\" LiteWay Economy Retractor Kit No-Curl Hybrid"
+  },
+  {
+    "id": "31-5-dual-retractor-kit-no-curl-hybrid-media-31111",
+    "name": "31.5\" Dual Retractor Kit (No-Curl Hybrid Media)",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "Two 31.5\" single sided banners with aluminum base, hardware, two swivel feet and shock cord pole.",
+    "tiers": [
+      [1, 389.5],
+      [2, 381.25],
+      [6, 349],
+      [12, 340.75],
+      [25, 315]
+    ],
+    "image": "/images/merch/31-5-dual-retractor-kit-no-curl-hybrid-media-31111.webp",
+    "imageAlt": "31.5\" Dual Retractor Kit (No-Curl Hybrid Media)"
+  },
+  {
+    "id": "single-sided-custom-scroll-banners-9-5-x-27-5-32065",
+    "name": "Single Sided Custom Scroll Banners - 9.5\" x 27.5\"",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "Single Sided Custom Scroll Banners - 9.5\" x 27.5\" - Polyethylene.",
+    "tiers": [
+      [250, 8.7],
+      [500, 5.75],
+      [1000, 3.45],
+      [2500, 2.2]
+    ],
+    "image": "/images/merch/single-sided-custom-scroll-banners-9-5-x-27-5-32065.webp",
+    "imageAlt": "Single Sided Custom Scroll Banners - 9.5\" x 27.5\""
+  },
+  {
+    "id": "32-x-48-custom-retractable-banner-stand-31446",
+    "name": "32\" x 48\" Custom Retractable Banner Stand",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "Custom Retractable Banner Stand - 32\" x 48\".",
+    "tiers": [
+      [1, 308],
+      [3, 205.5],
+      [6, 184.95],
+      [12, 166.65]
+    ],
+    "image": "/images/merch/32-x-48-custom-retractable-banner-stand-31446.webp",
+    "imageAlt": "32\" x 48\" Custom Retractable Banner Stand"
+  },
+  {
+    "id": "silverstep-24-retractable-banner-stand-package-24-x-85-31478",
+    "name": "Silverstep 24\" Retractable Banner Stand Package (24\" x 85\")",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "Portable display with an anodized aluminum frame and high-quality full-color graphics, ideal for showcasing branding at events. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [1, 183.333],
+      [10, 177.833],
+      [100, 174.166]
+    ],
+    "image": "/images/merch/silverstep-24-retractable-banner-stand-package-24-x-85-31478.webp",
+    "imageAlt": "Silverstep 24\" Retractable Banner Stand Package (24\" x 85\")"
+  },
+  {
+    "id": "3-5-frameworx-display-1-sided-13-oz-smooth-vinyl-22691",
+    "name": "3.5' FrameWorx Display (1-Sided, 13 oz. Smooth Vinyl)",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "3.5' FrameWorx display with one-sided 13 oz. smooth scrim vinyl banner.",
+    "tiers": [
+      [1, 228.5],
+      [2, 219.4],
+      [6, 210.2],
+      [12, 201.1],
+      [25, 192]
+    ],
+    "image": "/images/merch/3-5-frameworx-display-1-sided-13-oz-smooth-vinyl-22691.webp",
+    "imageAlt": "3.5' FrameWorx Display (1-Sided, 13 oz. Smooth Vinyl)",
+    "colors": ["Black"]
+  },
+  {
+    "id": "economy-dry-erase-a-frame-1-blank-panel-53360",
+    "name": "Economy Dry-Erase A-Frame - 1 Blank Panel",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "Portable dry-erase A-frame with one blank panel and one UV-printed panel-ideal for flexible sidewalk promotions. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [1, 208.95],
+      [10, 202.7]
+    ],
+    "image": "/images/merch/economy-dry-erase-a-frame-1-blank-panel-53360.webp",
+    "imageAlt": "Economy Dry-Erase A-Frame - 1 Blank Panel",
+    "colors": ["White", "Black"]
+  },
+  {
+    "id": "a-frame-sandwich-board-kit-98163",
+    "name": "A-Frame Sandwich Board Kit",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "A-frame sandwich board kit includes aluminum frame and knit polyester banner.",
+    "tiers": [
+      [1, 198.1],
+      [3, 168.4],
+      [6, 127.15],
+      [12, 111.05],
+      [25, 99.05]
+    ],
+    "image": "/images/merch/a-frame-sandwich-board-kit-98163.webp",
+    "imageAlt": "A-Frame Sandwich Board Kit"
+  },
+  {
+    "id": "a-frame-sandwich-board-replacement-banner-98175",
+    "name": "A-Frame Sandwich Board Replacement Banner",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "Single sided knit polyester replacement banner for the A-frame sandwich board kit. Made in USA.",
+    "tiers": [
+      [1, 50.5],
+      [3, 47.4],
+      [6, 39.5],
+      [12, 33.45],
+      [25, 28.1]
+    ],
+    "image": "/images/merch/a-frame-sandwich-board-replacement-banner-98175.webp",
+    "imageAlt": "A-Frame Sandwich Board Replacement Banner"
+  },
+  {
+    "id": "sidewalk-signs-a-frame-35833",
+    "name": "Sidewalk Signs - A -Frame",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "Custom sandwich board signs are an old-school, effective means of advertising that' s still popular to this day.",
+    "tiers": [
+      [1, 340.333],
+      [10, 286.333],
+      [30, 264.233],
+      [50, 174.5],
+      [100, 149.667]
+    ],
+    "image": "/images/merch/sidewalk-signs-a-frame-35833.webp",
+    "imageAlt": "Sidewalk Signs - A -Frame",
+    "colors": ["Black", "Blue", "Gray", "Green", "Pink", "Red", "White", "Yellow"]
+  },
+  {
+    "id": "deluxe-signicade-33999",
+    "name": "Deluxe Signicade",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "2 Single-Sided 4 mm White Coroplast Inserts.",
+    "tiers": [[1, 250]],
+    "image": "/images/merch/deluxe-signicade-33999.webp",
+    "imageAlt": "Deluxe Signicade"
+  },
+  {
+    "id": "36-x-24-inch-custom-sandwich-boards-90082",
+    "name": "36 x 24 Inch Custom Sandwich Boards",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "36\" x 24\" sandwich board with imprint options.",
+    "tiers": [
+      [2, 26.96],
+      [15, 21.68],
+      [25, 12.28],
+      [76, 11.98]
+    ],
+    "image": "/images/merch/36-x-24-inch-custom-sandwich-boards-90082.webp",
+    "imageAlt": "36 x 24 Inch Custom Sandwich Boards",
+    "colors": ["White"]
+  },
+  {
+    "id": "28-x-22-inch-custom-sandwich-boards-90083",
+    "name": "28 x 22 Inch Custom Sandwich Boards",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "28\" x 22\" sandwich board with imprint options.",
+    "tiers": [
+      [1, 133.14],
+      [4, 131.98],
+      [15, 129.98],
+      [30, 125.98],
+      [91, 121.4]
+    ],
+    "image": "/images/merch/28-x-22-inch-custom-sandwich-boards-90083.webp",
+    "imageAlt": "28 x 22 Inch Custom Sandwich Boards",
+    "colors": ["White"]
+  },
+  {
+    "id": "24-x-36-full-color-deluxe-sandwich-board-display-15843",
+    "name": "24\" x 36\" Full Color Deluxe Sandwich Board Display",
+    "category": "Event & Signage",
+    "brand": "Essentials",
+    "description": "24\" x 36\" iron sandwich board sign with cutout carrying handle.",
+    "tiers": [
+      [1, 163.333],
+      [5, 125],
+      [10, 123.333],
+      [15, 116.667],
+      [20, 113.333]
+    ],
+    "image": "/images/merch/24-x-36-full-color-deluxe-sandwich-board-display-15843.webp",
+    "imageAlt": "24\" x 36\" Full Color Deluxe Sandwich Board Display"
+  },
+  {
+    "id": "full-color-reversible-bucket-hat-sublimation-on-both-sides-83716",
+    "name": "Full Color Reversible Bucket Hat Sublimation on Both Sides",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "Outdoor Camping or Fisherman Reversible Bucket Hat; Full Color Sublimation print on Both Side; 100% Polyester; youth & adult size. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [50, 12.15],
+      [100, 9.32],
+      [300, 7.3],
+      [500, 6.75],
+      [1000, 6.49]
+    ],
+    "image": "/images/merch/full-color-reversible-bucket-hat-sublimation-on-both-sides-83716.webp",
+    "imageAlt": "Full Color Reversible Bucket Hat Sublimation on Both Sides",
+    "colors": ["Multi Color"]
+  },
+  {
+    "id": "children-bucket-hats-21337",
+    "name": "Children Bucket Hats",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "Kids Unisex Summer Cotton Bucket Hats.",
+    "tiers": [
+      [50, 10.5],
+      [100, 9.833],
+      [500, 9],
+      [1000, 8.533],
+      [5000, 6.617]
+    ],
+    "image": "/images/merch/children-bucket-hats-21337.webp",
+    "imageAlt": "Children Bucket Hats",
+    "colors": ["Black", "White", "Gray", "Blue", "Yellow", "Pink", "Purple", "Green", "Khaki"]
+  },
+  {
+    "id": "packable-bucket-hat-17861",
+    "name": "Packable Bucket Hat",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "Bucket hat made of foldable and waterproof nylon.",
+    "tiers": [
+      [100, 15.71],
+      [250, 14.68],
+      [500, 13.72],
+      [1000, 12.82],
+      [2500, 11.98]
+    ],
+    "image": "/images/merch/packable-bucket-hat-17861.webp",
+    "imageAlt": "Packable Bucket Hat",
+    "colors": ["Black", "Brown", "Gray", "Green", "Khaki", "Pink", "Navy", "Rose"]
+  },
+  {
+    "id": "lightweight-cotton-bucket-hat-55156",
+    "name": "Lightweight Cotton Bucket Hat",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "Bucket hat made of lightweight cotton. Pricing shown is for the base size or option; other sizes or options may cost more.",
+    "tiers": [
+      [72, 11.32],
+      [144, 9.36],
+      [288, 8.87],
+      [576, 8.5],
+      [1008, 7.73]
+    ],
+    "image": "/images/merch/lightweight-cotton-bucket-hat-55156.webp",
+    "imageAlt": "Lightweight Cotton Bucket Hat",
+    "colors": ["Black", "Khaki", "Light Pink", "Lime Green", "Navy Blue", "White"]
+  },
+  {
+    "id": "custom-cotton-unisex-beach-bucket-hats-34685",
+    "name": "Custom Cotton Unisex Beach Bucket Hats",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "Custom Cotton Unisex Beach Bucket Hats. Support full color printing.",
+    "tiers": [
+      [50, 3.15],
+      [250, 3.1],
+      [500, 3.05],
+      [1000, 2.983],
+      [2000, 2.917]
+    ],
+    "image": "/images/merch/custom-cotton-unisex-beach-bucket-hats-34685.webp",
+    "imageAlt": "Custom Cotton Unisex Beach Bucket Hats",
+    "colors": [
+      "Black",
+      "Blue",
+      "Brown",
+      "Green",
+      "Gray",
+      "Orange",
+      "Pink",
+      "Purple",
+      "Yellow",
+      "White",
+      "Red",
+      "Burgundy",
+      "Gold",
+      "Royal Blue",
+      "Navy Blue",
+      "Silver",
+      "Light Blue",
+      "Maroon",
+      "Teal"
+    ]
+  },
+  {
+    "id": "wide-brim-bucket-hat-with-strap-85492",
+    "name": "Wide Brim Bucket Hat With Strap",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "Bucket hat with breathable polyester and mesh panels, 3.2\" wide brim and adjustable circumference (21.5\"-23.63\").",
+    "tiers": [
+      [25, 11.993],
+      [50, 9.85],
+      [100, 8.667],
+      [250, 8.467],
+      [500, 8.383]
+    ],
+    "image": "/images/merch/wide-brim-bucket-hat-with-strap-85492.webp",
+    "imageAlt": "Wide Brim Bucket Hat With Strap",
+    "colors": ["Navy Blue", "Purple", "Pink", "Red", "Orange"]
+  },
+  {
+    "id": "unisex-lightweight-bucket-hat-87945",
+    "name": "Unisex Lightweight Bucket Hat",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "The hat is light, durable and great for traveling, hiking, fishing and all outdoor activities during summer.",
+    "tiers": [
+      [50, 6.91],
+      [200, 5.03],
+      [500, 4.22],
+      [800, 3.55],
+      [3000, 2.3]
+    ],
+    "image": "/images/merch/unisex-lightweight-bucket-hat-87945.webp",
+    "imageAlt": "Unisex Lightweight Bucket Hat",
+    "colors": [
+      "Black",
+      "White",
+      "Red",
+      "Pink",
+      "Brown",
+      "Yellow",
+      "Navy Blue",
+      "Green",
+      "Orange",
+      "Light Blue",
+      "Purple",
+      "Blue"
+    ]
+  },
+  {
+    "id": "wide-brim-fisherman-hat-15430",
+    "name": "Wide Brim Fisherman Hat",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "Water repellent polyester wide brim fisherman's hat with adjustable drawstring and UP50+ protection.",
+    "tiers": [
+      [200, 11.25],
+      [500, 10.917],
+      [3000, 9.583],
+      [5000, 8.583],
+      [20000, 6.917]
+    ],
+    "image": "/images/merch/wide-brim-fisherman-hat-15430.webp",
+    "imageAlt": "Wide Brim Fisherman Hat",
+    "colors": ["Black", "Brown", "Gray", "Navy Blue"]
+  },
+  {
+    "id": "lightweight-polyester-bucket-hat-w-custom-imprint-17047",
+    "name": "Lightweight Polyester Bucket Hat w/ Custom Imprint",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "100% cotton material, provides you sun uv protection and keep you cool. suitable for all kinds of clothing!",
+    "tiers": [
+      [100, 4.77],
+      [500, 3.67],
+      [1000, 3.51],
+      [3000, 2.71],
+      [5000, 2.68]
+    ],
+    "image": "/images/merch/lightweight-polyester-bucket-hat-w-custom-imprint-17047.webp",
+    "imageAlt": "Lightweight Polyester Bucket Hat w/ Custom Imprint",
+    "colors": [
+      "Pink",
+      "Red",
+      "Yellow",
+      "White",
+      "Navy Blue",
+      "Purple",
+      "Black",
+      "Brown",
+      "Gray",
+      "Green",
+      "Orange"
+    ]
+  },
+  {
+    "id": "wide-brim-sun-hat-travel-bucket-w-adjustable-strap-37169",
+    "name": "Wide Brim Sun Hat Travel Bucket W/ Adjustable Strap",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "This sun hat is made of polyester with mesh lining& side button for folding brim, 23\" hat circumference,heat transfer custom logo.",
+    "tiers": [
+      [50, 6.017],
+      [100, 5.133],
+      [250, 4.683],
+      [500, 4.367],
+      [2000, 4.35]
+    ],
+    "image": "/images/merch/wide-brim-sun-hat-travel-bucket-w-adjustable-strap-37169.webp",
+    "imageAlt": "Wide Brim Sun Hat Travel Bucket W/ Adjustable Strap",
+    "colors": ["Camouflage Gray", "Bright Black", "Light Pink", "Bright Pink", "Medium Brown"]
+  },
+  {
+    "id": "richardson-134-cuffed-beanies-with-pom-09854",
+    "name": "Richardson 134 Cuffed Beanies with Pom",
+    "category": "Headwear",
+    "brand": "Richardson",
+    "description": "Promo Code Special Richardson cuffed beanies with Pom.",
+    "tiers": [
+      [24, 26.18],
+      [72, 25.61],
+      [144, 25.23],
+      [288, 24.31]
+    ],
+    "image": "/images/merch/richardson-134-cuffed-beanies-with-pom-09854.webp",
+    "imageAlt": "Richardson 134 Cuffed Beanies with Pom",
+    "colors": [
+      "Black/Gold/White",
+      "Black/Grey/White",
+      "Black/Red/White",
+      "Cardinal/Black/White",
+      "Dark Green/Black/White",
+      "Maroon/Black/White",
+      "Navy/Columbia Blue/White",
+      "Navy/Grey/White",
+      "Navy/Red/White",
+      "Purple/Black/White",
+      "Red/Black/White",
+      "Royal/Black/White"
+    ]
+  },
+  {
+    "id": "premium-knit-beanie-with-cuff-8-x-7-5-unfolded-11-73043",
+    "name": "Premium Knit Beanie with Cuff 8\" x 7.5\" Unfolded 11\"",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "Acrylic-lycra blend knit cuff-style beanie with pom-pom.",
+    "tiers": [
+      [25, 15.46],
+      [50, 13.14],
+      [100, 11.28],
+      [250, 11.08],
+      [500, 10.97]
+    ],
+    "image": "/images/merch/premium-knit-beanie-with-cuff-8-x-7-5-unfolded-11-73043.webp",
+    "imageAlt": "Premium Knit Beanie with Cuff 8\" x 7.5\" Unfolded 11\"",
+    "colors": [
+      "Black",
+      "Bleach",
+      "Natural",
+      "Stone",
+      "Gold",
+      "Burgundy",
+      "Berry",
+      "Red",
+      "Hot Orange",
+      "Purple",
+      "Brown",
+      "Hunter Green",
+      "Forest Green",
+      "Olive",
+      "Kelly",
+      "Sandstone",
+      "Light Pink",
+      "Chocolate Brown",
+      "Chive",
+      "Summer Plum",
+      "Tile",
+      "Rust",
+      "Mulberry Purple",
+      "Safety Yellow",
+      "Heather Gray",
+      "Teal Heather",
+      "Alabaster Heather",
+      "Denim Heather",
+      "Olive Heather",
+      "Oatmeal Heather"
+    ]
+  },
+  {
+    "id": "knit-stripe-comfy-combo-03596",
+    "name": "Knit Stripe Comfy Combo",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "A striped 100% acrylic knit cuff beanie and fringed scarf in 11\" x 14\" frosted EVA zip locking storage pouch.",
+    "tiers": [[30, 18.33]],
+    "image": "/images/merch/knit-stripe-comfy-combo-03596.webp",
+    "imageAlt": "Knit Stripe Comfy Combo",
+    "colors": ["Reflex Blue", "Black", "Red", "Navy Blue"]
+  },
+  {
+    "id": "knit-beanie-with-pompom-48489",
+    "name": "Knit Beanie With PomPom",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "100% acrylic knit beanie with colorful pom-pom on top.",
+    "tiers": [
+      [48, 10.31],
+      [96, 9.71],
+      [192, 8.94],
+      [432, 8.37],
+      [720, 7.77]
+    ],
+    "image": "/images/merch/knit-beanie-with-pompom-48489.webp",
+    "imageAlt": "Knit Beanie With PomPom",
+    "colors": ["Black-White", "Gray-Red", "Red-White", "Blue-Navy-White", "Blue-Reflex-White"]
+  },
+  {
+    "id": "made-in-the-usa-custom-knit-beanie-with-roll-cuff-and-pom-82895",
+    "name": "Made in the USA Custom Knit Beanie with Roll Cuff and Pom",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "Made in the USA Custom Knit Beanie with Roll Cuff and Pom.",
+    "tiers": [
+      [25, 23.25],
+      [50, 18.93],
+      [100, 18.58],
+      [250, 15.45],
+      [500, 14.92]
+    ],
+    "image": "/images/merch/made-in-the-usa-custom-knit-beanie-with-roll-cuff-and-pom-82895.webp",
+    "imageAlt": "Made in the USA Custom Knit Beanie with Roll Cuff and Pom"
+  },
+  {
+    "id": "grace-pom-beanie-with-cuff-05132",
+    "name": "Grace Pom Beanie With Cuff",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "Keep away the chill of winter weather with fashion and style in this handsome Jacquard knit cap.",
+    "tiers": [
+      [50, 5.43],
+      [100, 4.69],
+      [300, 3.96],
+      [500, 3.72],
+      [1000, 3.4]
+    ],
+    "image": "/images/merch/grace-pom-beanie-with-cuff-05132.webp",
+    "imageAlt": "Grace Pom Beanie With Cuff",
+    "colors": ["Pms"]
+  },
+  {
+    "id": "pom-knit-beanie-68668",
+    "name": "Pom Knit Beanie",
+    "category": "Headwear",
+    "brand": "Essentials",
+    "description": "Soft striped pom pom beanie with cuff - perfect for winter branding, team gifts, and holiday promotions.",
+    "tiers": [
+      [500, 4.167],
+      [1000, 4],
+      [2500, 3.833],
+      [5000, 3.667],
+      [10000, 3.5]
+    ],
+    "image": "/images/merch/pom-knit-beanie-68668.webp",
+    "imageAlt": "Pom Knit Beanie",
+    "colors": ["Green", "Red", "Black", "Navy Blue", "Blue"]
   }
 ]
