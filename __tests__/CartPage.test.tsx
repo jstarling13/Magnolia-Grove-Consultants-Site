@@ -93,16 +93,20 @@ describe("cart page", () => {
     // 6 + 6 = 12 units -> the 12+ price of $90.00 on both lines.
     for (const label of [/Quantity for Test Vest, Navy/, /Quantity for Test Vest, Black/]) {
       const line = lineFor(label);
-      expect(within(line).getByText("$90.00 per unit")).toBeInTheDocument();
+      expect(within(line).getByText("$90.00 per unit, all-in")).toBeInTheDocument();
       expect(within(line).getByText("$540.00")).toBeInTheDocument();
     }
-    expect(screen.getByText("Volume pricing applies across colors.")).toBeInTheDocument();
+    expect(
+      screen.getByText("Setup, shipping and volume pricing are shared across colors.")
+    ).toBeInTheDocument();
     expect(screen.getByText("$1,080.00")).toBeInTheDocument();
   });
 
   it("omits the cross-color note for a product with a single line", () => {
     renderCart([{ productId: "vest", color: "Navy", quantity: 6 }]);
-    expect(screen.queryByText("Volume pricing applies across colors.")).not.toBeInTheDocument();
+    expect(
+      screen.queryByText("Setup, shipping and volume pricing are shared across colors.")
+    ).not.toBeInTheDocument();
   });
 
   it("re-prices both lines when one quantity changes, and removes one line at a time", () => {
@@ -115,7 +119,7 @@ describe("cart page", () => {
     });
     // 2 + 6 = 8 units: back to the 6+ price.
     expect(
-      within(lineFor(/Quantity for Test Vest, Black/)).getByText("$100.00 per unit")
+      within(lineFor(/Quantity for Test Vest, Black/)).getByText("$100.00 per unit, all-in")
     ).toBeInTheDocument();
 
     fireEvent.click(screen.getByRole("button", { name: "Remove Test Vest, Navy" }));

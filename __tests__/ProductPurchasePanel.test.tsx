@@ -144,7 +144,7 @@ describe("product page purchase panel", () => {
       fireEvent.click(swatch("Black"));
       fireEvent.change(screen.getByLabelText("Quantity"), { target: { value: "12" } });
       expect(screen.getByTestId("selected-color")).toHaveTextContent("Black x 12");
-      expect(screen.getByText("$90.00 / unit at 12+")).toBeInTheDocument();
+      expect(screen.getByText("$90.00 each, all-in at 12+")).toBeInTheDocument();
       expect(screen.getByText("$1,080.00")).toBeInTheDocument();
     });
 
@@ -156,7 +156,7 @@ describe("product page purchase panel", () => {
       renderPage(product({ colors }));
       fireEvent.click(swatch("Navy"));
       // 6 in the cart + 6 here = 12 units, so the 12+ price applies.
-      expect(screen.getByText("$90.00 / unit at 12+")).toBeInTheDocument();
+      expect(screen.getByText("$90.00 each, all-in at 12+")).toBeInTheDocument();
       expect(screen.getByText(/Includes the 6 already in your cart/)).toBeInTheDocument();
     });
   });

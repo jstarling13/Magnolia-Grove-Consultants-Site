@@ -125,24 +125,42 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
               )}
               <h1 className="mt-1 text-3xl text-onyx sm:text-4xl">{product.name}</h1>
 
-              <p className="mt-4 flex flex-wrap items-baseline gap-x-2 text-sm text-onyx/60">
+              {product.requestQuote && (
+                <div className="mt-4" data-testid="request-quote">
+                  <p className="font-heading text-2xl font-bold text-onyx">Request a quote</p>
+                  <p className="mt-1 text-sm text-onyx/70">
+                    This item is priced on request, so we do not show a price. Tell us the quantity
+                    and logo and we will send back one all-in price.
+                  </p>
+                  <Link
+                    href="/merchandise#request"
+                    className="mt-4 inline-flex rounded-md bg-gold px-6 py-3 text-sm font-semibold text-onyx hover:bg-gold-bright"
+                  >
+                    Request a quote
+                  </Link>
+                </div>
+              )}
+
+              <p
+                className={`mt-4 flex-wrap items-baseline gap-x-2 text-sm text-onyx/60 ${product.requestQuote ? "hidden" : "flex"}`}
+              >
                 {product.tiers.length > 1 && <span>From</span>}
                 <span className="font-heading text-3xl font-bold text-onyx">
                   {formatPrice(first.price)}
                 </span>
                 <span>
                   {product.tiers.length > 1
-                    ? `per unit at ${formatQuantity(first.quantity)}+ units`
-                    : `per unit, minimum ${formatQuantity(first.quantity)}`}
+                    ? `per unit, all-in, at ${formatQuantity(first.quantity)}+ units`
+                    : `per unit, all-in, minimum ${formatQuantity(first.quantity)}`}
                 </span>
               </p>
-              {best.price < first.price && (
+              {!product.requestQuote && best.price < first.price && (
                 <p className="mt-1 text-sm text-onyx/60">
-                  As low as {formatPrice(best.price)} per unit at {formatQuantity(best.quantity)}+
-                  units
+                  As low as {formatPrice(best.price)} per unit, all-in, at{" "}
+                  {formatQuantity(best.quantity)}+ units
                 </p>
               )}
-              {hasLargeMinimum(product) && (
+              {!product.requestQuote && hasLargeMinimum(product) && (
                 <p
                   className="mt-2 text-sm font-semibold text-onyx"
                   data-testid="minimum-order-value"
@@ -163,7 +181,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
 
               <p className="mt-5 text-base leading-relaxed text-onyx/70">{product.description}</p>
 
-              <div className="mt-8">
+              <div className="mt-8" hidden={product.requestQuote}>
                 {/* A single price has nothing to compare, so skip the one-row table. */}
                 {product.tiers.length > 1 && (
                   <>
@@ -171,14 +189,16 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                       Pricing by Quantity
                     </h2>
                     <table className="mt-3 w-full max-w-sm overflow-hidden rounded-md border border-gold/25 text-sm">
-                      <caption className="sr-only">Price per unit by order quantity</caption>
+                      <caption className="sr-only">
+                        All-in price per unit by order quantity, including setup and shipping
+                      </caption>
                       <thead className="bg-cream-100">
                         <tr className="text-left text-xs uppercase tracking-wide text-onyx/60">
                           <th scope="col" className="px-4 py-2.5 font-semibold">
                             Quantity
                           </th>
                           <th scope="col" className="px-4 py-2.5 text-right font-semibold">
-                            Price / Unit
+                            All-in Price / Unit
                           </th>
                         </tr>
                       </thead>
@@ -208,7 +228,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                 </p>
               </div>
 
-              <ProductDetailActions product={product} />
+              {!product.requestQuote && <ProductDetailActions product={product} />}
             </div>
           </div>
         </ProductSelectionProvider>

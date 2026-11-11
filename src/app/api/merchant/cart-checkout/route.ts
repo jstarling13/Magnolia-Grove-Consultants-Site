@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import {
   cartCheckoutSchema,
   formatOrderReference,
+  type LineBreakdown,
   type PricedCartLineItem,
 } from "@/lib/merchOrders";
 import { getProductById } from "@/config/merchandiseConfig";
@@ -15,6 +16,7 @@ import { verifyTurnstileToken } from "@/lib/turnstile";
 import { sendCartOrderNotification, sendMerchRequestConfirmation } from "@/lib/email";
 import { recordSubmission } from "@/lib/submissions";
 import { getEspLink } from "@/lib/espLinks";
+import { costForProduct } from "@/lib/productCosts";
 import { createLogoUploadToken } from "@/lib/orderLogoToken";
 
 export const runtime = "nodejs";
@@ -74,7 +76,14 @@ export async function POST(request: NextRequest) {
   const lookup = (productId: string): CartPricingProduct | undefined => {
     const product = getProductById(productId);
     return product
-      ? { id: product.id, name: product.name, colors: product.colors, tiers: product.priceTiers }
+      ? {
+          id: product.id,
+          name: product.name,
+          colors: product.colors,
+          tiers: product.priceTiers,
+          pricing: product.pricing,
+          requestQuote: product.requestQuote,
+        }
       : undefined;
   };
   const lines = payload.items.map((item) => ({
@@ -96,9 +105,34 @@ export async function POST(request: NextRequest) {
   );
   if (!targetLimit.success) return tooManyRequests(undefined, targetLimit.retryAfterSeconds);
 
+  const breakdownDone = new Set<string>();
+  const summaries = new Map(validation.pricing.products.map((p) => [p.productId, p]));
   const pricedItems: PricedCartLineItem[] = validation.pricing.lines.map(
     ({ line, unitPrice, lineTotal }) => {
       const product = getProductById(line.productId)!;
+      // One breakdown per product (its quote covers every color line), on its first line.
+      let breakdown: LineBreakdown | undefined;
+      const summary = summaries.get(line.productId);
+      if (summary && !breakdownDone.has(line.productId)) {
+        breakdownDone.add(line.productId);
+        const q = summary.quote;
+        const cost = costForProduct(product.id, q.quantity);
+        const ourCost = cost
+          ? Math.round((cost.netUnit * q.quantity + cost.setupCost) * 100) / 100
+          : undefined;
+        breakdown = {
+          productQuantity: q.quantity,
+          catalogUnit: q.catalogUnit,
+          setup: q.setup,
+          run: q.run,
+          shipping: q.shipping,
+          allInTotal: q.total,
+          estimated: q.estimated,
+          ...(ourCost !== undefined
+            ? { ourCost, profit: Math.round((q.merchandise - ourCost) * 100) / 100 }
+            : {}),
+        };
+      }
       // Backend-only supplier lookup for whoever places the ESP order. Looked up
       // by our own product id, never taken from the client, and never returned
       // in the API response.
@@ -112,6 +146,7 @@ export async function POST(request: NextRequest) {
         ...(line.imprintNotes ? { imprintNotes: line.imprintNotes } : {}),
         unitPrice,
         lineTotal,
+        ...(breakdown ? { breakdown } : {}),
         espUrl: esp.url,
         espKind: esp.kind,
         ...(esp.supplier ? { supplier: esp.supplier } : {}),

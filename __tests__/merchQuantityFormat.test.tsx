@@ -85,8 +85,8 @@ describe("product page quantities", () => {
         ],
       })
     );
-    expect(html).toContain("per unit at 1,008+ units");
-    expect(html).toContain("per unit at 10,000+ units");
+    expect(html).toContain("per unit, all-in, at 1,008+ units");
+    expect(html).toContain("per unit, all-in, at 10,000+ units");
     expect(html).toContain("1,008+ units");
     expect(html).toContain("5,000+ units");
     expect(html).toContain("10,000+ units");
@@ -95,6 +95,6 @@ describe("product page quantities", () => {
 
   it("uses commas for a single-tier minimum", async () => {
     const html = await page(product({ tiers: [{ quantity: 2500, price: 0.4 }] }));
-    expect(html).toContain("per unit, minimum 2,500");
+    expect(html).toContain("per unit, all-in, minimum 2,500");
   });
 });

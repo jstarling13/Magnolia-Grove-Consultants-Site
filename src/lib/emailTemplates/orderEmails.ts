@@ -21,7 +21,8 @@ import { describeLineColor } from "../merchBackendSheet";
 import { LOGO_REPLY_IN_EMAIL, requestReceivedSentence } from "../cartShopperMessages";
 import { formatFileSize } from "../orderLogo";
 import { getSiteUrl } from "../siteUrl";
-import type { PricedCartLineItem } from "../merchOrders";
+import type { LineBreakdown, PricedCartLineItem } from "../merchOrders";
+import { PRICE_INCLUDES_NOTE } from "../allInPricing";
 import {
   COLORS,
   LIMITS,
@@ -125,7 +126,7 @@ export interface MerchRequestConfirmationPayload {
   /** Customer-facing reference such as MG-00042; omitted only if the order couldn't be saved. */
   orderRef?: string;
   items: CustomerOrderLine[];
-  /** Estimated subtotal at the shared quantity tier, before decoration, shipping, and tax. */
+  /** All-in total: catalog price, setup, decoration and estimated ground shipping. Sales tax is the only thing left out. */
   total: number;
   notes?: string;
   /**
@@ -136,13 +137,12 @@ export interface MerchRequestConfirmationPayload {
 }
 
 const CONFIRMATION_STEPS = [
-  "We place your logo on your items and finalize your quote with shipping, setup, and any other costs.",
-  "We email you the final quote with a secure link to pay. Nothing is charged until you approve it and pay.",
+  "We place your logo on your items and confirm your order. The price you saw already includes setup and shipping.",
+  "We email you the quote with a secure link to pay. Nothing is charged until you approve it and pay.",
   "We place your order after your payment clears, and email you tracking details when it ships.",
 ];
 
-const ESTIMATE_NOTE =
-  "Unit prices reflect the quantity tier for each product across all of its colors. This estimate does not yet include shipping, setup, or other costs.";
+const ESTIMATE_NOTE = `Prices reflect the quantity tier for each product across all of its colors. ${PRICE_INCLUDES_NOTE}`;
 
 export function buildMerchRequestConfirmationEmail(
   payload: MerchRequestConfirmationPayload
@@ -170,7 +170,7 @@ export function buildMerchRequestConfirmationEmail(
       ),
       payload.orderRef ? referenceHtml(payload.orderRef) : "",
       itemsTableHtml(items),
-      totalRowHtml("Estimated Subtotal", payload.total),
+      totalRowHtml("Total", payload.total),
       smallPrintHtml(ESTIMATE_NOTE),
       notes ? fieldHtml("Your Notes", multiline(notes)) : "",
       paragraphHtml(escapeHtml(received)),
@@ -186,7 +186,7 @@ export function buildMerchRequestConfirmationEmail(
     "Thank you for your request. Nothing has been charged. Here is a summary of what you asked for.",
     payload.orderRef ? `Order reference: ${payload.orderRef}` : "",
     itemsText(items),
-    `Estimated Subtotal: ${money(payload.total)}`,
+    `Total: ${money(payload.total)}`,
     ESTIMATE_NOTE,
     notes ? `Your notes:\n${notes}` : "",
     received,
@@ -447,7 +447,27 @@ function adminItemCellHtml(item: PricedCartLineItem): string {
   if (item.supplier) esp.push(`Supplier: ${escapeHtml(item.supplier)}`);
   if (item.productNo) esp.push(`Product no. ${escapeHtml(item.productNo)}`);
   if (esp.length) parts.push(sub(esp.join(" &middot; ")));
+  if (item.breakdown) parts.push(sub(escapeHtml(adminBreakdownText(item.breakdown))));
   return `${escapeHtml(truncate(item.name, LIMITS.line))}${parts.join("")}`;
+}
+
+/** One-line internal price breakdown for a product: what the customer pays and what it nets us. */
+function adminBreakdownText(b: LineBreakdown): string {
+  const parts = [
+    `${b.productQuantity} x ${money(b.catalogUnit)} catalog`,
+    `setup ${money(b.setup)}`,
+    ...(b.run > 0 ? [`decoration ${money(b.run)}`] : []),
+    `shipping est. ${money(b.shipping)}`,
+    `all-in ${money(b.allInTotal)}`,
+  ];
+  if (b.ourCost !== undefined && b.profit !== undefined) {
+    parts.push(
+      `our cost ${money(b.ourCost)}`,
+      `profit ${money(b.profit)} (our 60% ${money(Math.round(b.profit * 60) / 100)})`
+    );
+  } else parts.push("net cost not on file");
+  if (b.estimated) parts.push("ESTIMATED setup/shipping");
+  return parts.join(" | ");
 }
 
 function adminItemText(item: PricedCartLineItem, index: number): string {
@@ -460,6 +480,7 @@ function adminItemText(item: PricedCartLineItem, index: number): string {
   if (item.imprintNotes?.trim())
     lines.push(`   Imprint notes: ${truncate(item.imprintNotes.trim(), LIMITS.detail)}`);
   lines.push(`   Qty ${item.quantity} x ${money(item.unitPrice)} = ${money(item.lineTotal)}`);
+  if (item.breakdown) lines.push(`   Breakdown: ${adminBreakdownText(item.breakdown)}`);
   if (item.espUrl) {
     lines.push(`   ESP+ link: ${item.espUrl}${item.espKind === "search" ? " (search link)" : ""}`);
   }
@@ -493,14 +514,14 @@ export function buildCartOrderNotificationEmail(payload: CartOrderNotificationPa
   const html = renderShell({
     audience: "internal",
     title,
-    preheader: `${payload.orderRef ?? "New order"}: ${fullName}, ${payload.items.length} ${payload.items.length === 1 ? "item" : "items"}, ${money(payload.total)} estimated.`,
+    preheader: `${payload.orderRef ?? "New order"}: ${fullName}, ${payload.items.length} ${payload.items.length === 1 ? "item" : "items"}, ${money(payload.total)} all-in.`,
     bodyHtml: [
       payload.orderRef ? fieldHtml("Order Reference", escapeHtml(payload.orderRef)) : "",
       fieldHtml("Name", escapeHtml(fullName)),
       fieldHtml("Email", escapeHtml(email)),
       fieldHtml("Phone", escapeHtml(phone)),
       adminItemsTableHtml(payload.items),
-      totalRowHtml("Estimated Total", payload.total),
+      totalRowHtml("Total", payload.total),
       notes ? fieldHtml("Notes", multiline(notes)) : "",
       fieldHtml("Logo", escapeHtml(artwork)),
     ].join(""),
@@ -511,7 +532,7 @@ export function buildCartOrderNotificationEmail(payload: CartOrderNotificationPa
     payload.orderRef ? `Order reference: ${payload.orderRef}` : "",
     `Name: ${fullName}\nEmail: ${email}\nPhone: ${phone}`,
     payload.items.map(adminItemText).join("\n"),
-    `Estimated Total: ${money(payload.total)}`,
+    `Total: ${money(payload.total)}`,
     notes ? `Notes:\n${notes}` : "",
     `Logo: ${artwork}`,
     footerText("internal"),

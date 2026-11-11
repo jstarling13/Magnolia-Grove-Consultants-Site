@@ -9,11 +9,12 @@
  */
 
 import { cleanColorName } from "@/lib/colorSwatches";
+import { quoteAllIn, type AllInQuote, type ProductPricing } from "@/lib/allInPricing";
 import type { ImprintArea } from "@/types";
 
 export interface CatalogTier {
   quantity: number;
-  /** Customer-facing per-unit price at this quantity. */
+  /** Customer-facing ALL-IN per-unit price at this quantity (setup and shipping included). */
   price: number;
 }
 
@@ -43,8 +44,12 @@ export interface CatalogProduct {
    * isMadeInUsa for what is used when it does not).
    */
   usa?: boolean;
-  /** Sorted ascending by quantity; never empty. */
+  /** Sorted ascending by quantity; never empty. All-in per-unit prices. */
   tiers: CatalogTier[];
+  /** Catalog tiers and fees, to price any quantity exactly. Absent on product cards. */
+  pricing?: ProductPricing;
+  /** The supplier quotes a required price or charge on request: show "Request a quote", never a price. */
+  requestQuote?: boolean;
   imprintArea: ImprintArea;
 }
 
@@ -64,6 +69,8 @@ interface SourceProduct {
   allColorsInPhoto?: boolean;
   usa?: boolean;
   priceTiers: { quantity: number; price: number }[];
+  pricing?: ProductPricing;
+  requestQuote?: boolean;
 }
 
 const UNBRANDED = "Essentials";
@@ -132,6 +139,8 @@ export function toCatalogProduct(
     tiers: product.priceTiers
       .map((tier) => ({ quantity: tier.quantity, price: tier.price }))
       .sort((a, b) => a.quantity - b.quantity),
+    ...(product.pricing ? { pricing: product.pricing } : {}),
+    ...(product.requestQuote ? { requestQuote: true } : {}),
     imprintArea,
   };
 }
@@ -150,6 +159,8 @@ export interface CartProduct {
   colors?: string[];
   colorImages?: Record<string, string>;
   tiers: CatalogTier[];
+  pricing?: ProductPricing;
+  requestQuote?: boolean;
 }
 
 /**
@@ -175,6 +186,8 @@ export function toCartProduct(product: CatalogProduct): CartProduct {
     ...(colors ? { colors } : {}),
     ...(colorImages && Object.keys(colorImages).length > 0 ? { colorImages } : {}),
     tiers: product.tiers.map((tier) => ({ quantity: tier.quantity, price: tier.price })),
+    ...(product.pricing ? { pricing: product.pricing } : {}),
+    ...(product.requestQuote ? { requestQuote: true } : {}),
   };
 }
 
@@ -190,7 +203,8 @@ export function toCartProduct(product: CatalogProduct): CartProduct {
  * because the image falls back to the name anyway.
  */
 export function toCardProduct(product: CatalogProduct): CatalogProduct {
-  const { tiers, imageAlt, ...rest } = product;
+  // Cards print the all-in tier prices only; the full quote data ships with the product page.
+  const { tiers, imageAlt, pricing: _pricing, ...rest } = product;
   const card: CatalogProduct = {
     ...rest,
     tiers: tiers.length > 2 ? [tiers[0], tiers[tiers.length - 1]] : tiers,
@@ -227,6 +241,33 @@ export function nextTier(
   quantity: number
 ): CatalogTier | undefined {
   return product.tiers.find((tier) => tier.quantity > quantity);
+}
+
+/**
+ * The exact all-in quote for `quantity` units of a product: catalog price, setup, run charges
+ * and shipping. Falls back to the quantity-break price x quantity for a product shipped
+ * without pricing data (cards), which is also the all-in tier price.
+ */
+export function quoteFor(
+  product: Pick<CatalogProduct, "tiers" | "pricing">,
+  quantity: number
+): AllInQuote {
+  if (product.pricing) return quoteAllIn(product.pricing, quantity);
+  const tier = tierForQuantity(product, quantity);
+  const qty = Math.max(1, Math.floor(quantity));
+  const total = Math.round(tier.price * qty * 100) / 100;
+  return {
+    quantity: qty,
+    catalogUnit: tier.price,
+    merchandise: total,
+    setup: 0,
+    run: 0,
+    shipping: 0,
+    cartons: 0,
+    total,
+    perUnit: tier.price,
+    estimated: false,
+  };
 }
 
 export function formatPrice(value: number): string {

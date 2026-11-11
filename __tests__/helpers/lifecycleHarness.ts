@@ -14,6 +14,8 @@
 import { createHmac } from "node:crypto";
 import { vi } from "vitest";
 import { NextRequest } from "next/server";
+import { getProductById } from "@/config/merchandiseConfig";
+import { allocateCents, quoteAllIn } from "@/lib/allInPricing";
 import { FakeSubmissionsDb } from "./fakeSubmissionsDb";
 import { EmailOutbox } from "./emailOutbox";
 import {
@@ -67,11 +69,13 @@ export interface CartLine {
 
 /**
  * The same umbrella in two colors (24 + 48 = 72 units, which together reach the
- * 72-unit tier), a polo, and a vest. Totals below were worked out by hand from
- * the catalog tiers, independently of the pricing code under test:
- *   umbrella 72 x 14.79 -> 24 x 14.79 = 354.96, 48 x 14.79 = 709.92
- *   polo      3 x 58.82 = 176.46
- *   vest      6 x 156.57 = 939.42
+ * 72-unit tier), a polo, and a vest.
+ *
+ * Prices are ALL-IN (catalog price + setup + run charges + shipping), and setup and shipping are
+ * charged once per product across its colors. The expected figures come from quoteAllIn over each
+ * product's own pricing data (the arithmetic itself is pinned independently in
+ * __tests__/allInPricing.test.ts), so these tests keep passing as collected supplier fee data
+ * replaces the estimates.
  */
 export const DEFAULT_CART: CartLine[] = [
   { productId: UMBRELLA_ID, color: "Black", quantity: 24 },
@@ -79,7 +83,22 @@ export const DEFAULT_CART: CartLine[] = [
   { productId: POLO_ID, color: "Navy", quantity: 3 },
   { productId: VEST_ID, color: "Iron", quantity: 6 },
 ];
-export const DEFAULT_CART_TOTAL = 2180.76;
+
+/** All-in unit price and line totals for the lines of ONE product, split across lines in whole cents. */
+export function expectedLines(productId: string, quantities: number[]) {
+  const totalQuantity = quantities.reduce((sum, quantity) => sum + quantity, 0);
+  const quote = quoteAllIn(getProductById(productId)!.pricing!, totalQuantity);
+  const shares = allocateCents(quote.total, quantities);
+  return quantities.map((_, index) => ({ unitPrice: quote.perUnit, lineTotal: shares[index] }));
+}
+
+export const DEFAULT_CART_EXPECTED = [
+  ...expectedLines(UMBRELLA_ID, [24, 48]),
+  ...expectedLines(POLO_ID, [3]),
+  ...expectedLines(VEST_ID, [6]),
+];
+export const DEFAULT_CART_TOTAL =
+  Math.round(DEFAULT_CART_EXPECTED.reduce((sum, line) => sum + line.lineTotal, 0) * 100) / 100;
 export const DEFAULT_CART_UNITS = 81;
 
 export const CUSTOMER = {

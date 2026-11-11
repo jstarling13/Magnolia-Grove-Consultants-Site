@@ -90,7 +90,7 @@ describe("cart page fetches only what the cart holds", () => {
     expect(screen.getByLabelText("Quantity for Test Mug")).toHaveValue(10);
     expect(screen.queryByText("Loading your cart")).not.toBeInTheDocument();
     // Priced with the shared tiers: 6 + 6 = 12 vests at $90.
-    expect(screen.getAllByText("$90.00 per unit")).toHaveLength(2);
+    expect(screen.getAllByText("$90.00 per unit, all-in")).toHaveLength(2);
     expect(fetchedUrls(fetchMock)).toEqual([
       "/merchandise/mug/cart.json",
       "/merchandise/vest/cart.json",

@@ -2,6 +2,7 @@
 import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
+import feesJson from "../src/config/productFees.json";
 import { describe, expect, it } from "vitest";
 import sharp from "sharp";
 import berberRows from "./fixtures/catalogImport.berber.fixture.json";
@@ -57,7 +58,6 @@ import {
 } from "../scripts/importCatalog.mjs";
 import { validateCart } from "../src/lib/cartPricing";
 import {
-  MARKUP_RATE,
   isImportedProductRecord,
   merchandiseCategories,
   allProducts as products,
@@ -352,8 +352,8 @@ describe("buildCatalog on the synthetic fixture", () => {
   });
 });
 
-describe("markup is applied exactly once, through tiers()", () => {
-  it("toImportedProduct keeps the ESP price and adds one 5% markup", () => {
+describe("catalog prices carry no markup, and the shown price is built once from them", () => {
+  it("toImportedProduct keeps the ESP catalog price unchanged (no markup)", () => {
     const product = toImportedProduct({
       id: "x-00001",
       name: "X",
@@ -368,10 +368,9 @@ describe("markup is applied exactly once, through tiers()", () => {
       imageAlt: "X",
       colors: [],
     });
-    expect(MARKUP_RATE).toBe(0.05);
     expect(product.priceTiers).toEqual([
-      { quantity: 1, price: 10.5 },
-      { quantity: 50, price: 7.7 },
+      { quantity: 1, price: 10 },
+      { quantity: 50, price: 7.331 },
     ]);
   });
 
@@ -392,10 +391,20 @@ describe("markup is applied exactly once, through tiers()", () => {
       ids.add(r.id);
       const product = products.find((p) => p.id === r.id)!;
       expect(product).toBeDefined();
+      // Where ESP+ catalog prices were collected for the product they replace the stored tiers
+      // (and may add quantity breaks), so only the all-in rule is checked for those.
+      const collected = (feesJson as unknown as Record<string, { catalog?: unknown[] }>)[r.id]
+        ?.catalog;
       product.priceTiers.forEach((tier, i) => {
-        expect(tier.quantity).toBe(r.tiers[i][0]);
         expect(tier).not.toHaveProperty("espPrice");
-        expect(tier.price).toBe(Math.round(r.tiers[i][1] * 1.05 * 100) / 100);
+        expect(tier.price).toBeGreaterThanOrEqual(product.pricing!.catalog[i].price);
+        if (!collected || product.pricing!.catalog.length === r.tiers.length) {
+          if (!collected) {
+            expect(tier.quantity).toBe(r.tiers[i][0]);
+            // the catalog price is kept as-is behind the all-in price
+            expect(product.pricing!.catalog[i].price).toBe(r.tiers[i][1]);
+          }
+        }
       });
     }
   });

@@ -1,0 +1,2327 @@
+{
+  "12-w-x-32-h-cooling-towel-the-rainer-45800": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 1.884],
+      [250, 1.494],
+      [500, 1.494],
+      [1000, 1.41],
+      [2500, 1.41]
+    ]
+  },
+  "22-dye-sublimated-bandana-09661": {
+    "setupCost": 40,
+    "netCost": [
+      [100, 2.994],
+      [250, 2.874],
+      [500, 2.754],
+      [1000, 2.634],
+      [2500, 2.514],
+      [5000, 2.394]
+    ]
+  },
+  "3-in-1-multi-use-waterproof-rain-poncho-35571": {
+    "setupCost": 50,
+    "netCost": [
+      [200, 8.99],
+      [400, 8.12],
+      [600, 7.59],
+      [1000, 6.48],
+      [3000, 4.42],
+      [5000, 4.08]
+    ]
+  },
+  "3-in-1-reusable-waterproof-rain-poncho-with-4-ground-nails-29803": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 8.69],
+      [100, 8.33],
+      [300, 7.78],
+      [500, 7.54],
+      [1000, 5.93],
+      [10000, 5.32]
+    ]
+  },
+  "adidas-performance-polo-mens": {
+    "setupCost": null,
+    "netCost": [[1, 19.75]]
+  },
+  "adidas-mens-performance-polo-a230-48258": {
+    "setupCost": null,
+    "netCost": [
+      [96, 28.175],
+      [144, 27.675],
+      [576, 27.175],
+      [1008, 26.925]
+    ]
+  },
+  "adidas-ultimate365-quarter-zip-mens": {
+    "setupCost": null,
+    "netCost": [[1, 30]]
+  },
+  "adidas-performance-polo-womens": {
+    "setupCost": null,
+    "netCost": [[1, 19.75]]
+  },
+  "adidas-spacer-quarter-zip-womens": {
+    "setupCost": null,
+    "netCost": [[1, 35.99]]
+  },
+  "adult-full-zip-vantage-heather-hoodie-embroidery-19421": {
+    "setupCost": null,
+    "netCost": [
+      [48, 16.164],
+      [72, 14.262],
+      [144, 13.704]
+    ]
+  },
+  "adult-hooded-slicker-poncho-81599": {
+    "setupCost": 50.4,
+    "netCost": [
+      [100, 14.73],
+      [300, 6.78],
+      [500, 6.528],
+      [1000, 6.114],
+      [2000, 5.796]
+    ]
+  },
+  "allpro-mens-pro-lock-performance-polo-41800-54875": {
+    "setupCost": null,
+    "netCost": [
+      [96, 12.9],
+      [144, 12.8],
+      [576, 12.8],
+      [1008, 12.8]
+    ]
+  },
+  "alternative-3-4-sleeve-raglan-henley-dark-colors-30026": {
+    "setupCost": 0,
+    "netCost": [
+      [12, 29.01],
+      [24, 26.975],
+      [48, 26.22],
+      [72, 25.345],
+      [144, 24.035]
+    ]
+  },
+  "alternative-eco-jersey-3-4-sleeve-raglan-henley-30031": {
+    "setupCost": 0,
+    "netCost": [
+      [12, 27.07],
+      [36, 21.64],
+      [72, 20.17],
+      [144, 19.42],
+      [288, 18.695],
+      [576, 18.04]
+    ]
+  },
+  "america250-usa-made-youth-crew-t-shirt-79361": {
+    "setupCost": 40,
+    "netCost": [
+      [48, 11.388],
+      [96, 10.458],
+      [144, 9.528]
+    ]
+  },
+  "augusta-sportswear-adult-attain-wicking-short-sleeve-t-shirt-90318": {
+    "setupCost": null,
+    "netCost": [
+      [96, 6.725],
+      [144, 6.225],
+      [576, 5.725],
+      [1008, 5.475]
+    ]
+  },
+  "bella-canvas-unisex-heather-cvc-t-shirt-90320": {
+    "setupCost": null,
+    "netCost": [
+      [96, 7.947],
+      [144, 7.447],
+      [576, 6.947],
+      [1008, 6.697]
+    ]
+  },
+  "bella-canvas-unisex-jersey-short-sleeve-t-shirt-72467": {
+    "setupCost": 15,
+    "netCost": [
+      [96, 8.568],
+      [144, 7.452],
+      [288, 6.48],
+      [504, 5.634]
+    ]
+  },
+  "bella-canvas-unisex-sueded-t-shirt-90334": {
+    "setupCost": null,
+    "netCost": [
+      [96, 10.807],
+      [144, 10.307],
+      [576, 9.807],
+      [1008, 9.557]
+    ]
+  },
+  "bella-canvas-unisex-triblend-long-sleeve-t-shirt-90338": {
+    "setupCost": null,
+    "netCost": [
+      [96, 14.707],
+      [144, 14.207],
+      [576, 13.707],
+      [1008, 13.457]
+    ]
+  },
+  "bella-canvas-youth-triblend-short-sleeve-t-shirt-90336": {
+    "setupCost": null,
+    "netCost": [
+      [96, 8.207],
+      [144, 7.707],
+      [576, 7.207],
+      [1008, 6.957]
+    ]
+  },
+  "bella-canvas-mens-triblend-short-sleeve-t-shirt-3-4-oz-06852": {
+    "setupCost": 40,
+    "netCost": [
+      [50, 15.114],
+      [100, 10.362],
+      [200, 10.116],
+      [300, 10.038],
+      [500, 9.954],
+      [1000, 9.714]
+    ]
+  },
+  "bella-canvas-unisex-half-sleeve-t-shirt-98208": {
+    "setupCost": 32,
+    "netCost": [
+      [36, 11.262],
+      [72, 9.9],
+      [144, 9.138],
+      [288, 8.454],
+      [576, 7.992],
+      [1008, 7.71]
+    ]
+  },
+  "bella-womens-1x1-baby-rib-cap-sleeve-t-shirt-dark-all-80354": {
+    "setupCost": 0,
+    "netCost": [
+      [12, 12.795],
+      [24, 12.44],
+      [48, 11.14],
+      [72, 10.05],
+      [144, 9.66],
+      [288, 9.28]
+    ]
+  },
+  "bella-canvas-unisex-sponge-fleece-full-zip-hoodie-73139": {
+    "setupCost": 20,
+    "netCost": [
+      [96, 35.591],
+      [144, 30.949],
+      [288, 26.912],
+      [504, 23.402]
+    ]
+  },
+  "black-touchscreen-mechanics-gloves-14074": {
+    "setupCost": 55.2,
+    "netCost": [
+      [72, 11.149],
+      [144, 11],
+      [288, 10.852],
+      [576, 10.698],
+      [1000, 10.549],
+      [2000, 10.401]
+    ]
+  },
+  "brooks-brothers-mesh-polo-mens": {
+    "setupCost": null,
+    "netCost": [
+      [1, 30.83],
+      [12, 30.83],
+      [36, 26.83]
+    ]
+  },
+  "brooks-brothers-mesh-polo-womens": {
+    "setupCost": null,
+    "netCost": [
+      [1, 30.83],
+      [12, 30.83],
+      [36, 26.83]
+    ]
+  },
+  "buffalo-leather-gloves-79119": {
+    "setupCost": 55.2,
+    "netCost": [
+      [72, 8.998],
+      [144, 8.85],
+      [288, 8.701],
+      [576, 8.552],
+      [1000, 8.398],
+      [2000, 8.25]
+    ]
+  },
+  "buffalo-plaid-knit-cap-scarf-and-text-gloves-combo-89764": {
+    "setupCost": 0,
+    "netCost": [
+      [25, 18.35],
+      [50, 17.8],
+      [100, 17.49],
+      [250, 17.05],
+      [500, 16.8],
+      [1000, 16.6]
+    ]
+  },
+  "callaway-birdseye-polo-50497": {
+    "setupCost": null,
+    "netCost": [[1, 21]]
+  },
+  "callaway-core-performance-polo-big-and-tall-42257": {
+    "setupCost": null,
+    "netCost": [[1, 28.5]]
+  },
+  "callaway-lightweight-quarter-zip": {
+    "setupCost": null,
+    "netCost": [[1, 54]]
+  },
+  "carhartt-gilliam-jacket-73779": {
+    "setupCost": 40,
+    "netCost": [
+      [12, 108.318],
+      [25, 92.844],
+      [50, 90.378],
+      [100, 88.428],
+      [250, 86.538]
+    ]
+  },
+  "cayak-lightweight-stretch-hoodie-24974": {
+    "setupCost": null,
+    "netCost": [
+      [1, 18],
+      [200, 17],
+      [500, 16]
+    ]
+  },
+  "cold-weather-set-09588": {
+    "setupCost": 28,
+    "netCost": [
+      [48, 19.488],
+      [96, 16.944],
+      [144, 14.736],
+      [288, 12.816],
+      [576, 11.142],
+      [1008, 9.69]
+    ]
+  },
+  "color-blocked-pack-n-go-pullover-10769": {
+    "setupCost": null,
+    "netCost": [
+      [1, 24.5],
+      [200, 23.5],
+      [500, 22.5]
+    ]
+  },
+  "columbia-ascender-ii-softshell-jacket-21230": {
+    "setupCost": null,
+    "netCost": [[1, 59.568]]
+  },
+  "cooking-apron-26844": {
+    "setupCost": 35,
+    "netCost": [
+      [100, 3.93],
+      [250, 3.87],
+      [500, 3.81],
+      [1000, 3.75],
+      [2500, 3.69],
+      [5000, 3.57]
+    ]
+  },
+  "cornerstone-a107-class-3-heavy-duty-fleece-full-zip-hoodie-03279": {
+    "setupCost": null,
+    "netCost": [
+      [96, 44.69],
+      [144, 44.69],
+      [576, 44.69],
+      [1008, 44.69]
+    ]
+  },
+  "made-in-usa-cotton-crew-dress-socks-with-all-over-design-95759": {
+    "setupCost": 70,
+    "netCost": [
+      [30, 12.498],
+      [60, 8.502],
+      [120, 5.478],
+      [250, 4.938],
+      [500, 4.278],
+      [1000, 3.978],
+      [2500, 3.672],
+      [5000, 3.48]
+    ]
+  },
+  "made-in-the-usa-cotton-team-crew-socks-99192": {
+    "setupCost": 70,
+    "netCost": [
+      [30, 12.498],
+      [60, 8.502],
+      [120, 5.478],
+      [250, 4.938],
+      [500, 4.278],
+      [1000, 3.978],
+      [2500, 3.672],
+      [5000, 3.48]
+    ]
+  },
+  "custom-100-pure-wool-scarf-with-embroidered-logos-31528": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 9.5],
+      [300, 9],
+      [1000, 8.5],
+      [3000, 6.2],
+      [6000, 6],
+      [15000, 5.8]
+    ]
+  },
+  "custom-full-color-dye-sublimation-short-sleeve-t-shirt-96201": {
+    "setupCost": 30,
+    "netCost": [
+      [10, 5.994],
+      [50, 5.334],
+      [100, 4.314],
+      [250, 4.08],
+      [500, 3.78]
+    ]
+  },
+  "custom-full-color-sublimation-long-sleeve-t-shirt-55256": {
+    "setupCost": 50,
+    "netCost": [
+      [20, 7.622],
+      [50, 6.793],
+      [100, 5.438],
+      [300, 5.37],
+      [500, 3.586],
+      [1000, 3.581],
+      [5000, 3.337],
+      [8000, 3.253],
+      [10000, 3.085],
+      [20000, 2.883]
+    ]
+  },
+  "custom-sublimated-elite-rain-jackets-55548": {
+    "setupCost": null,
+    "netCost": [
+      [10, 39.95],
+      [51, 39.95],
+      [101, 39.95],
+      [251, 39.95],
+      [501, 39.95]
+    ]
+  },
+  "custom-sublimated-premium-polo-50731": {
+    "setupCost": null,
+    "netCost": [
+      [10, 25.95],
+      [26, 25.95],
+      [51, 25.95],
+      [101, 25.95],
+      [251, 25.95]
+    ]
+  },
+  "custom-sublimated-traditional-polo-shirt-61689": {
+    "setupCost": null,
+    "netCost": [
+      [10, 18.95],
+      [26, 18.95],
+      [51, 18.95],
+      [101, 18.95],
+      [251, 18.95]
+    ]
+  },
+  "cutter-and-buck-mens-shoreline-half-zip-pullover-48369": {
+    "setupCost": 0,
+    "netCost": [
+      [12, 82.5],
+      [24, 78.645],
+      [48, 76.195],
+      [72, 73.735],
+      [144, 70.93]
+    ]
+  },
+  "deluxe-knit-text-gloves-60517": {
+    "setupCost": 0,
+    "netCost": [
+      [50, 4.65],
+      [100, 4.44],
+      [200, 4.29],
+      [300, 4.15],
+      [500, 4.05],
+      [1000, 3.95],
+      [2000, 3.85]
+    ]
+  },
+  "devon-and-jones-mens-short-sleeve-polo-shirts-81136": {
+    "setupCost": 40,
+    "netCost": [
+      [50, 42.852],
+      [100, 38.724],
+      [200, 35.16],
+      [300, 31.602],
+      [500, 28.038],
+      [1000, 26.706]
+    ]
+  },
+  "devon-and-jones-unisex-new-classics-prescott-rain-jacket-90723": {
+    "setupCost": null,
+    "netCost": [
+      [96, 25.575],
+      [144, 25.075],
+      [576, 24.575],
+      [1008, 24.325]
+    ]
+  },
+  "dye-sublimated-v-neck-tee-73702": {
+    "setupCost": 50,
+    "netCost": [
+      [20, 6.15],
+      [100, 4.76],
+      [300, 4.55],
+      [500, 4.28],
+      [1000, 2.94],
+      [2000, 2.89],
+      [3000, 2.83],
+      [5000, 2.79],
+      [8000, 2.69],
+      [10000, 2.54]
+    ]
+  },
+  "fleece-hoodie-wearable-blanket-79489": {
+    "setupCost": 80,
+    "netCost": [
+      [50, 19.08],
+      [500, 11.52],
+      [1500, 11.28],
+      [3500, 11.16],
+      [5000, 10.98]
+    ]
+  },
+  "fleece-neck-warmer-gaiter-thick-thermal-windproof-for-unisex-90906": {
+    "setupCost": 80,
+    "netCost": [
+      [100, 2.256],
+      [250, 1.99],
+      [500, 1.78],
+      [1000, 1.77],
+      [2500, 1.695],
+      [5000, 1.062],
+      [10000, 0.965]
+    ]
+  },
+  "free-fly-youth-bamboo-shade-long-sleeve-31480": {
+    "setupCost": null,
+    "netCost": [[18, 28.49]]
+  },
+  "full-color-printed-cotton-bandana-99119": {
+    "setupCost": 35,
+    "netCost": [
+      [72, 5.568],
+      [120, 4.128],
+      [250, 2.772],
+      [500, 2.238],
+      [1000, 2.088],
+      [2500, 1.812],
+      [5000, 1.752]
+    ]
+  },
+  "made-in-the-usa-full-cushion-crew-socks-with-knit-in-logo-22373": {
+    "setupCost": 50,
+    "netCost": [
+      [30, 12.498],
+      [60, 8.502],
+      [120, 5.478],
+      [250, 4.938],
+      [500, 4.278],
+      [1000, 3.978],
+      [2500, 3.672],
+      [5000, 3.48]
+    ]
+  },
+  "full-zip-hooded-sweatshirt-59886": {
+    "setupCost": null,
+    "netCost": [
+      [10, 11.868],
+      [50, 9.162],
+      [100, 8.832],
+      [300, 8.64],
+      [500, 7.518],
+      [1000, 5.034],
+      [5000, 4.8]
+    ]
+  },
+  "gildan-dryblend-5-6-oz-50-50-cotton-polyester-t-shirts-68375": {
+    "setupCost": 40,
+    "netCost": [
+      [36, 5.58],
+      [72, 5.538],
+      [144, 5.136],
+      [288, 4.782],
+      [576, 4.26],
+      [1008, 4.05]
+    ]
+  },
+  "gildan-softstyle-4-5-oz-t-shirt-89504": {
+    "setupCost": null,
+    "netCost": [
+      [96, 6.062],
+      [144, 5.562],
+      [576, 5.062],
+      [1008, 4.812]
+    ]
+  },
+  "gildan-ultra-cotton-tshirt": {
+    "setupCost": 47.2,
+    "netCost": [
+      [72, 5.43],
+      [144, 4.89],
+      [288, 4.554],
+      [576, 4.134],
+      [1008, 3.894],
+      [2016, 3.534]
+    ]
+  },
+  "gildan-unisex-heavy-cotton-t-shirt-34247": {
+    "setupCost": 47.2,
+    "netCost": [
+      [72, 5.976],
+      [144, 4.794],
+      [288, 4.542],
+      [576, 4.374],
+      [1008, 4.236],
+      [2016, 4.14]
+    ]
+  },
+  "gildan-womens-ultra-cotton-tee-light-heather-34754": {
+    "setupCost": 0,
+    "netCost": [
+      [12, 9.45],
+      [36, 7.3],
+      [72, 6.345],
+      [144, 6.07],
+      [288, 5.805],
+      [576, 5.565]
+    ]
+  },
+  "gildan-ultra-cotton-100-cotton-long-sleeve-t-shirt-wit-32581": {
+    "setupCost": 15,
+    "netCost": [
+      [96, 14.734],
+      [144, 12.812],
+      [288, 11.141],
+      [504, 9.688]
+    ]
+  },
+  "hi-vis-reflective-safety-vest-w-pockets-37195": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 2.17],
+      [500, 1.96],
+      [2000, 1.93],
+      [3000, 1.92],
+      [5000, 1.89],
+      [10000, 1.88]
+    ]
+  },
+  "hi-vis-reflective-two-tone-mesh-safety-work-shirt-w-pocket-26077": {
+    "setupCost": 36,
+    "netCost": [
+      [50, 9.822],
+      [100, 9.162],
+      [300, 9.072],
+      [500, 9],
+      [1000, 8.634],
+      [3000, 8.496]
+    ]
+  },
+  "hi-vis-reflective-road-work-safety-hoodie-sweatshirt-51604": {
+    "setupCost": null,
+    "netCost": [
+      [50, 24.8],
+      [100, 23.68],
+      [500, 15.2],
+      [1000, 14.56],
+      [3000, 14]
+    ]
+  },
+  "high-vis-safety-hoodie-anti-pilling-ansi-class-3-79599": {
+    "setupCost": null,
+    "netCost": [
+      [50, 28],
+      [100, 26.44],
+      [200, 17.8],
+      [1000, 15.3]
+    ]
+  },
+  "high-visibility-reflective-safety-vest-for-construction-work-23411": {
+    "setupCost": 60,
+    "netCost": [
+      [100, 6.1],
+      [300, 5.7],
+      [500, 5.3],
+      [800, 4.89],
+      [1000, 4.58],
+      [2000, 4.36],
+      [3000, 4.19],
+      [5000, 3.8],
+      [7000, 3.61],
+      [10000, 3.21]
+    ]
+  },
+  "high-viz-reflective-piping-x-back-safety-mesh-zipper-vest-22003": {
+    "setupCost": 36,
+    "netCost": [
+      [50, 11.604],
+      [100, 11.496],
+      [300, 10.89],
+      [500, 10.83],
+      [1000, 10.254],
+      [3000, 10.02]
+    ]
+  },
+  "hiking-travel-lightweight-waterproof-raincoat-hooded-jacket-68008": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 11.01],
+      [100, 10.81],
+      [200, 10.61],
+      [500, 10.51],
+      [1000, 9.51],
+      [2000, 9.31],
+      [5000, 9.21],
+      [10000, 9.01]
+    ]
+  },
+  "holderness-bourne-westland-pullover": {
+    "setupCost": null,
+    "netCost": [[1, 93]]
+  },
+  "hoodies-sweatshirts-52363": {
+    "setupCost": 35,
+    "netCost": [
+      [100, 11.548],
+      [300, 10.899],
+      [500, 10.624],
+      [1000, 6.774],
+      [3000, 5.491]
+    ]
+  },
+  "indigo-import-unisex-dye-sublimated-pullover-hoodie-60484": {
+    "setupCost": 72,
+    "netCost": [
+      [1, 38.508],
+      [10, 30.51],
+      [25, 29.202],
+      [50, 27.96],
+      [100, 26.742]
+    ]
+  },
+  "j-america-tailgate-fleece-pullover-hood-42587": {
+    "setupCost": 0,
+    "netCost": [
+      [12, 38.57],
+      [24, 37.315],
+      [48, 34.705],
+      [72, 33.325],
+      [144, 32.22]
+    ]
+  },
+  "johnnie-o-sully-quarter-zip": {
+    "setupCost": null,
+    "netCost": [[1, 82.8]]
+  },
+  "lightweight-jersey-hood-with-zipper-for-male-04088": {
+    "setupCost": 20,
+    "netCost": [
+      [96, 15.246],
+      [144, 13.26],
+      [288, 11.532],
+      [504, 10.026]
+    ]
+  },
+  "mens-color-blocked-wicking-polo-02809": {
+    "setupCost": null,
+    "netCost": [
+      [1, 13],
+      [200, 13],
+      [500, 13]
+    ]
+  },
+  "mens-heathered-eco-logic-stretch-quarter-zip-93289": {
+    "setupCost": null,
+    "netCost": [
+      [1, 27.5],
+      [200, 26.5],
+      [500, 25.5]
+    ]
+  },
+  "mens-new-englander-rain-jacket-03889": {
+    "setupCost": null,
+    "netCost": [
+      [1, 36],
+      [200, 35.25],
+      [500, 34.5]
+    ]
+  },
+  "mens-pacific-heathered-vest-34906": {
+    "setupCost": null,
+    "netCost": [
+      [1, 30.5],
+      [200, 29.5],
+      [500, 28.5]
+    ]
+  },
+  "peter-millar-pine-performance-hoodie": {
+    "setupCost": null,
+    "netCost": [[6, 90]]
+  },
+  "mens-skyline-pack-n-go-full-zip-reflective-jacket-25139": {
+    "setupCost": null,
+    "netCost": [
+      [1, 12],
+      [200, 12],
+      [500, 12]
+    ]
+  },
+  "mercer-mettle-womens-everyday-performance-polo-62816": {
+    "setupCost": null,
+    "netCost": [
+      [96, 16.787],
+      [144, 16.287],
+      [576, 15.787],
+      [1008, 15.537]
+    ]
+  },
+  "mesa-vest": {
+    "setupCost": 50,
+    "netCost": [
+      [1, 29.6],
+      [12, 27.8],
+      [96, 25.99]
+    ]
+  },
+  "night-sports-running-cycling-worker-safety-reflective-vest-00046": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 3.3],
+      [100, 3.24],
+      [200, 3.18],
+      [500, 3.15],
+      [1000, 2.85],
+      [2000, 2.79],
+      [5000, 2.76],
+      [10000, 2.7]
+    ]
+  },
+  "nike-club-fleece-pullover-hoodie-83670": {
+    "setupCost": 40,
+    "netCost": [
+      [36, 53.544],
+      [72, 50.94],
+      [144, 48.936],
+      [288, 47.01],
+      [576, 45.3],
+      [1008, 44.088]
+    ]
+  },
+  "nike-dri-fit-polo": {
+    "setupCost": null,
+    "netCost": [
+      [1, 28.01],
+      [12, 28.01],
+      [24, 24.01]
+    ]
+  },
+  "nike-golf-ladies-tech-basic-dri-fit-sport-shirt-37847": {
+    "setupCost": 0,
+    "netCost": [
+      [6, 66.86],
+      [12, 63.835],
+      [24, 60.625],
+      [48, 58.775],
+      [72, 56.875]
+    ]
+  },
+  "nike-ladies-dri-fit-micro-pique-2-0-polo-03100": {
+    "setupCost": null,
+    "netCost": [
+      [96, 40.97],
+      [144, 40.97],
+      [576, 40.97],
+      [1008, 40.97]
+    ]
+  },
+  "nike-tech-fleece-full-zip-hoodie-62735": {
+    "setupCost": null,
+    "netCost": [
+      [96, 130.41],
+      [144, 130.41],
+      [576, 130.41],
+      [1008, 130.41]
+    ]
+  },
+  "nike-therma-fit-quarter-zip-fleece": {
+    "setupCost": null,
+    "netCost": [
+      [1, 41.26],
+      [12, 37.26]
+    ]
+  },
+  "ogio-jewel-polo-71174": {
+    "setupCost": null,
+    "netCost": [
+      [96, 31.21],
+      [144, 31.21],
+      [576, 31.21],
+      [1008, 31.21]
+    ]
+  },
+  "pack-n-go-pullover-14864": {
+    "setupCost": null,
+    "netCost": [
+      [1, 21.75],
+      [200, 20.75],
+      [500, 19.75]
+    ]
+  },
+  "perry-ellis-big-and-tall-heathered-woven-mens-dress-shirt-89050": {
+    "setupCost": null,
+    "netCost": [
+      [12, 43.14],
+      [72, 42.9],
+      [144, 42.66],
+      [288, 42.3]
+    ]
+  },
+  "perry-ellis-mini-grid-woven-womens-dress-shirt-89068": {
+    "setupCost": null,
+    "netCost": [
+      [12, 31.14],
+      [72, 30.9],
+      [144, 30.66],
+      [288, 30.3]
+    ]
+  },
+  "peter-millar-galway-stretch-vest": {
+    "setupCost": 50,
+    "netCost": [
+      [6, 104.377],
+      [12, 101.465],
+      [24, 99.82],
+      [48, 97.062]
+    ]
+  },
+  "peter-millar-hales-polo": {
+    "setupCost": null,
+    "netCost": [[1, 69]]
+  },
+  "peter-millar-essex-vest": {
+    "setupCost": 50,
+    "netCost": [
+      [6, 190.624],
+      [12, 185.612],
+      [24, 182.952],
+      [48, 178.234]
+    ]
+  },
+  "peter-millar-jubilee-striped-polo": {
+    "setupCost": null,
+    "netCost": [[6, 69]]
+  },
+  "peter-millar-perth-quarter-zip-mens": {
+    "setupCost": null,
+    "netCost": [[6, 87]]
+  },
+  "peter-millar-polo-mens": {
+    "setupCost": null,
+    "netCost": [[6, 63]]
+  },
+  "peter-millar-perth-quarter-zip-womens": {
+    "setupCost": null,
+    "netCost": [[6, 87]]
+  },
+  "peter-millar-polo-womens": {
+    "setupCost": null,
+    "netCost": [[1, 69]]
+  },
+  "platform-ladies-posicharge-tough-tee-03945": {
+    "setupCost": 20,
+    "netCost": [
+      [96, 12.738],
+      [144, 11.076],
+      [288, 9.63],
+      [504, 8.376]
+    ]
+  },
+  "port-and-company-5-4-oz-100-cotton-long-sleeve-t-shirt-65911": {
+    "setupCost": 32,
+    "netCost": [
+      [12, 18.09],
+      [25, 15.504],
+      [50, 14.328],
+      [100, 13.662],
+      [250, 13.062]
+    ]
+  },
+  "port-and-company-youth-core-fleece-crewneck-sweatshirt-62288": {
+    "setupCost": null,
+    "netCost": [
+      [96, 12.62],
+      [144, 12.62],
+      [576, 12.62],
+      [1008, 12.62]
+    ]
+  },
+  "port-and-company-core-cotton-t-shirt-57309": {
+    "setupCost": 15,
+    "netCost": [
+      [96, 6.012],
+      [144, 4.692],
+      [288, 4.548],
+      [504, 3.954]
+    ]
+  },
+  "port-authority-denim-jacket-63206": {
+    "setupCost": null,
+    "netCost": [
+      [96, 45.58],
+      [144, 45.58],
+      [576, 45.58],
+      [1008, 45.58]
+    ]
+  },
+  "port-authority-extended-size-long-sleeve-easy-care-shirt-03405": {
+    "setupCost": null,
+    "netCost": [
+      [96, 35.936],
+      [144, 35.436],
+      [576, 34.936],
+      [1008, 34.75]
+    ]
+  },
+  "port-authority-heavyweight-cotton-pique-polo-63341": {
+    "setupCost": null,
+    "netCost": [
+      [96, 19.972],
+      [144, 19.472],
+      [576, 18.972],
+      [1008, 18.722]
+    ]
+  },
+  "port-authority-team-jacket-63233": {
+    "setupCost": null,
+    "netCost": [
+      [96, 44.69],
+      [144, 44.69],
+      [576, 44.69],
+      [1008, 44.69]
+    ]
+  },
+  "port-authority-womens-denim-jacket-63270": {
+    "setupCost": null,
+    "netCost": [
+      [96, 45.58],
+      [144, 45.58],
+      [576, 45.58],
+      [1008, 45.58]
+    ]
+  },
+  "port-authority-youth-value-fleece-vest-63121": {
+    "setupCost": null,
+    "netCost": [
+      [96, 20.78],
+      [144, 20.78],
+      [576, 20.78],
+      [1008, 20.78]
+    ]
+  },
+  "portsmouth-jacket-14852": {
+    "setupCost": 15,
+    "netCost": [
+      [1, 29],
+      [200, 28],
+      [500, 27]
+    ]
+  },
+  "pullover-hoodie-85787": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 11.04],
+      [200, 10.53],
+      [500, 8.04],
+      [1000, 7.85],
+      [2500, 7.73],
+      [5000, 7.69],
+      [10000, 7.36],
+      [30000, 7.18]
+    ]
+  },
+  "rain-poncho-in-vinyl-case-44071": {
+    "setupCost": 38.4,
+    "netCost": [
+      [150, 1.38],
+      [250, 1.35],
+      [500, 1.32],
+      [1000, 1.29],
+      [2500, 1.26]
+    ]
+  },
+  "rain-slicker-in-a-bag-59526": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 7.554],
+      [150, 7.374],
+      [300, 7.194],
+      [600, 7.014],
+      [1200, 6.834]
+    ]
+  },
+  "red-kap-shirts-mens-short-sleeve-industrial-work-88600": {
+    "setupCost": null,
+    "netCost": [[1, 19.494]]
+  },
+  "signal-hi-vis-full-zip-hoodie-72607": {
+    "setupCost": 15,
+    "netCost": [
+      [1, 29.5],
+      [200, 28.5],
+      [500, 27.5]
+    ]
+  },
+  "sport-tek-ladies-posicharge-racermesh-polo-dark-all-39012": {
+    "setupCost": 0,
+    "netCost": [
+      [12, 15.625],
+      [24, 15.18],
+      [48, 13.315],
+      [72, 12.625],
+      [144, 12.165]
+    ]
+  },
+  "sport-tek-posicharge-active-textured-colorblock-polo-62687": {
+    "setupCost": null,
+    "netCost": [
+      [96, 15.266],
+      [144, 14.766],
+      [576, 14.38],
+      [1008, 14.38]
+    ]
+  },
+  "sportswear-mens-hooded-jacket-62529": {
+    "setupCost": 60,
+    "netCost": [
+      [20, 16.5],
+      [50, 15.2],
+      [100, 14.7],
+      [200, 14.2],
+      [500, 13.6],
+      [1000, 12.4],
+      [2000, 11.6]
+    ]
+  },
+  "storm-creek-front-runner-vest-mens": {
+    "setupCost": null,
+    "netCost": [[1, 36]]
+  },
+  "storm-creek-mens-overachiever-sweaterfleece-vest-31689": {
+    "setupCost": null,
+    "netCost": [[1, 36]]
+  },
+  "storm-creek-mens-warm-up-colorblock-sherpa-fleece-vest-37772": {
+    "setupCost": null,
+    "netCost": [[1, 32]]
+  },
+  "storm-creek-front-runner-vest-womens": {
+    "setupCost": null,
+    "netCost": [[1, 36]]
+  },
+  "sublimated-elite-short-sleeve-t-shirt-38479": {
+    "setupCost": null,
+    "netCost": [
+      [10, 19.95],
+      [26, 19.95],
+      [51, 19.95],
+      [101, 19.95],
+      [251, 19.95]
+    ]
+  },
+  "sublimated-traditional-youth-polo-shirt-19960": {
+    "setupCost": null,
+    "netCost": [
+      [10, 18.95],
+      [26, 18.95],
+      [51, 18.95],
+      [101, 18.95],
+      [251, 18.95]
+    ]
+  },
+  "summit-sweater-fleece-vest-mens": {
+    "setupCost": 50,
+    "netCost": [
+      [1, 37.3],
+      [12, 35.15],
+      [96, 32.99]
+    ]
+  },
+  "team-365-mens-zone-performance-long-sleeve-polo-91175": {
+    "setupCost": null,
+    "netCost": [
+      [96, 15.2],
+      [144, 15.2],
+      [576, 15.2],
+      [1008, 15.2]
+    ]
+  },
+  "the-north-face-dryvent-rain-jacket-jacket-dark-all-48268": {
+    "setupCost": 0,
+    "netCost": [
+      [3, 144.265],
+      [6, 137.94],
+      [12, 135.96],
+      [24, 134.055],
+      [48, 130.41],
+      [72, 123.75],
+      [144, 122.21]
+    ]
+  },
+  "touch-screen-gloves-20760": {
+    "setupCost": 35,
+    "netCost": [
+      [100, 1.566],
+      [300, 1.158],
+      [500, 0.942],
+      [1000, 0.714],
+      [3000, 0.63],
+      [5000, 0.564],
+      [10000, 0.366]
+    ]
+  },
+  "tultex-unisex-fine-jersey-t-shirt-202-69924": {
+    "setupCost": null,
+    "netCost": [
+      [96, 5.997],
+      [144, 5.497],
+      [576, 4.997],
+      [1008, 4.747]
+    ]
+  },
+  "under-armour-drive-midlayer-pullover": {
+    "setupCost": null,
+    "netCost": [[1, 54]]
+  },
+  "unisex-and-kids-sublimation-160g-milk-silk-short-sleeve-t-sh-07556": {
+    "setupCost": 40,
+    "netCost": [
+      [12, 12.582],
+      [24, 10.368],
+      [50, 9.48],
+      [100, 9.108],
+      [300, 8.91],
+      [500, 8.718],
+      [1000, 8.538]
+    ]
+  },
+  "unisex-and-kids-sublimation-pique-polo-economy-series-99320": {
+    "setupCost": 40,
+    "netCost": [
+      [12, 14.7],
+      [24, 12.258],
+      [50, 10.602],
+      [100, 9.828],
+      [300, 9.138],
+      [500, 8.91],
+      [1000, 8.862]
+    ]
+  },
+  "unisex-140-gsm-sublimation-short-sleeve-polo-shirt-27780": {
+    "setupCost": 50,
+    "netCost": [
+      [10, 9.2],
+      [30, 7.378],
+      [50, 6.934],
+      [100, 5.867],
+      [300, 5.789],
+      [500, 4.189],
+      [1000, 4.002],
+      [3000, 3.811],
+      [5000, 3.562],
+      [10000, 3.452]
+    ]
+  },
+  "unisex-310-gsm-interlock-fleece-sublimation-hoodies-86399": {
+    "setupCost": 36,
+    "netCost": [
+      [12, 31.068],
+      [36, 28.548],
+      [72, 26.922],
+      [100, 25.74],
+      [250, 25.086],
+      [500, 23.49],
+      [1000, 22.644]
+    ]
+  },
+  "unisex-basic-pullover-hoodies-89134": {
+    "setupCost": null,
+    "netCost": [
+      [96, 14.46],
+      [144, 13.96],
+      [576, 13.46],
+      [1008, 13.21]
+    ]
+  },
+  "unisex-durable-gardening-kitchen-cooking-server-chef-apron-99574": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 5.98],
+      [100, 5.96],
+      [200, 5.94],
+      [500, 5.92],
+      [1000, 4.88],
+      [2000, 4.86],
+      [5000, 4.84],
+      [10000, 4.82]
+    ]
+  },
+  "unisex-thickness-hoodie-pullover-sweaters-75367": {
+    "setupCost": null,
+    "netCost": [
+      [50, 8.976],
+      [100, 7.836],
+      [500, 6.444],
+      [1000, 4.416],
+      [5000, 4.056],
+      [10000, 4.026],
+      [50000, 3.63]
+    ]
+  },
+  "warm-knitted-woven-scarf-w-tassel-15055": {
+    "setupCost": 36,
+    "netCost": [
+      [300, 9.042],
+      [500, 8.508],
+      [1000, 8.082],
+      [3000, 7.548],
+      [5000, 7.548]
+    ]
+  },
+  "womens-classic-soft-shell-jacket-14812": {
+    "setupCost": 15,
+    "netCost": [
+      [1, 39.5],
+      [200, 38.5],
+      [500, 37.5]
+    ]
+  },
+  "womens-elite-archery-jersey-94002": {
+    "setupCost": null,
+    "netCost": [
+      [10, 36.95],
+      [26, 36.95],
+      [51, 36.95],
+      [101, 36.95],
+      [251, 36.95]
+    ]
+  },
+  "womens-full-zip-sweater-fleece-jacket-56094": {
+    "setupCost": 40,
+    "netCost": [
+      [1, 17.658],
+      [6, 15.3],
+      [12, 15.09],
+      [24, 14.508],
+      [96, 12.78],
+      [144, 12.342]
+    ]
+  },
+  "womens-greenway-stretch-cotton-polo-24904": {
+    "setupCost": null,
+    "netCost": [
+      [1, 12.25],
+      [200, 12.25],
+      [500, 12.25]
+    ]
+  },
+  "womens-heathered-eco-logic-stretch-quarter-zip-93231": {
+    "setupCost": null,
+    "netCost": [
+      [1, 27.5],
+      [200, 26.5],
+      [500, 25.5]
+    ]
+  },
+  "womens-hooded-lightweight-eva-raincoat-66270": {
+    "setupCost": 50.4,
+    "netCost": [
+      [500, 8.802],
+      [1000, 7.434],
+      [2000, 6.6],
+      [3000, 6.018],
+      [5000, 5.772]
+    ]
+  },
+  "womens-new-englander-rain-jacket-36207": {
+    "setupCost": 15,
+    "netCost": [
+      [1, 36],
+      [200, 35.25],
+      [500, 34.5]
+    ]
+  },
+  "womens-skyline-pack-n-go-full-zip-reflective-jacket-25077": {
+    "setupCost": 15,
+    "netCost": [
+      [1, 9],
+      [200, 9],
+      [500, 9]
+    ]
+  },
+  "womens-softshell-long-jacket-with-hood-76506": {
+    "setupCost": 60,
+    "netCost": [
+      [20, 46.6],
+      [80, 40],
+      [160, 38.5],
+      [300, 38],
+      [600, 37.8],
+      [900, 37.3],
+      [1800, 34.6],
+      [3600, 32.3],
+      [7200, 26.7],
+      [14400, 22.5]
+    ]
+  },
+  "womens-space-dye-performance-polo-93149": {
+    "setupCost": 15,
+    "netCost": [
+      [1, 18.75],
+      [200, 18.25],
+      [500, 17.75]
+    ]
+  },
+  "womens-sublimation-250g-lightweight-kangaroo-hoodie-07572": {
+    "setupCost": 40,
+    "netCost": [
+      [12, 24.192],
+      [24, 21.348],
+      [50, 20.61],
+      [100, 19.722],
+      [300, 18.78],
+      [500, 18.558],
+      [1000, 18.09]
+    ]
+  },
+  "womens-sublimation-spandex-interlock-short-sleeve-polo-57487": {
+    "setupCost": 40,
+    "netCost": [
+      [12, 19.11],
+      [24, 16.578],
+      [50, 15.24],
+      [100, 14.832],
+      [300, 13.812],
+      [500, 13.572],
+      [1000, 13.2]
+    ]
+  },
+  "summit-sweater-fleece-vest-womens": {
+    "setupCost": 50,
+    "netCost": [
+      [1, 37.85],
+      [12, 35.65],
+      [96, 33.49]
+    ]
+  },
+  "womens-ultima-soft-shell-jacket-14936": {
+    "setupCost": 15,
+    "netCost": [
+      [1, 16],
+      [200, 16],
+      [500, 16]
+    ]
+  },
+  "womens-winter-long-sleeve-sherpa-jacket-coat-51244": {
+    "setupCost": 60,
+    "netCost": [
+      [20, 12.75],
+      [50, 11.86],
+      [100, 10.84],
+      [300, 9.43],
+      [500, 8.73],
+      [1000, 6.98],
+      [3000, 6.16]
+    ]
+  },
+  "youth-or-kid-crew-socks-pair-17495": {
+    "setupCost": null,
+    "netCost": [
+      [100, 5.694],
+      [300, 3.834],
+      [600, 3.288],
+      [1200, 2.748],
+      [2500, 2.538],
+      [5000, 2.394],
+      [10000, 2.232]
+    ]
+  },
+  "zen-quarter-zip-pullover": {
+    "setupCost": 50,
+    "netCost": [
+      [1, 32.9],
+      [12, 30.95],
+      [96, 28.99]
+    ]
+  },
+  "12-inch-cuff-beanie-21841": {
+    "setupCost": 50.4,
+    "netCost": [
+      [12, 2.95],
+      [48, 2.95],
+      [144, 2.9],
+      [576, 2.85],
+      [1008, 2.8]
+    ]
+  },
+  "12-knit-pompon-beanie-21842": {
+    "setupCost": 50.4,
+    "netCost": [
+      [12, 3.2],
+      [48, 3.2],
+      [144, 3.15],
+      [576, 3.1],
+      [1008, 3.05]
+    ]
+  },
+  "price-buster-cap-00716": {
+    "setupCost": 28,
+    "netCost": [[144, 3.894]]
+  },
+  "6-panel-poly-twill-baseball-cap-21849": {
+    "setupCost": 50.4,
+    "netCost": [
+      [12, 2.5],
+      [48, 2.45],
+      [144, 2.4],
+      [576, 2.35],
+      [1008, 2.3]
+    ]
+  },
+  "6-panel-premier-112-trucker-cap-19542": {
+    "setupCost": 50.4,
+    "netCost": [
+      [12, 4],
+      [48, 4],
+      [144, 3.95],
+      [576, 3.9],
+      [1008, 3.85]
+    ]
+  },
+  "6panel-premium-relaxed-golf-cap": {
+    "setupCost": 50.4,
+    "netCost": [
+      [12, 4.5],
+      [48, 4.5],
+      [144, 4.4],
+      [576, 4.35],
+      [1008, 4.3]
+    ]
+  },
+  "6-panel-vintage-washed-distressed-cotton-baseball-cap-98885": {
+    "setupCost": 40,
+    "netCost": [
+      [100, 3.39],
+      [300, 2.99],
+      [600, 2.86],
+      [1500, 2.59],
+      [3000, 2.46],
+      [20000, 1.79]
+    ]
+  },
+  "6-panels-performance-quick-dry-golf-perforated-trucker-cap-50148": {
+    "setupCost": 50.4,
+    "netCost": [
+      [12, 5],
+      [48, 4.95],
+      [144, 4.9],
+      [576, 4.85],
+      [1008, 4.8]
+    ]
+  },
+  "6panel-upf-stretch-cap": {
+    "setupCost": null,
+    "netCost": [
+      [1, 6.35],
+      [144, 6.3],
+      [288, 6.25],
+      [576, 6.2],
+      [1296, 6.15]
+    ]
+  },
+  "adult-athletic-baseball-fitted-cap-78538": {
+    "setupCost": null,
+    "netCost": [
+      [250, 5.9],
+      [500, 4.4],
+      [1000, 4.2],
+      [2500, 4],
+      [5000, 3.4]
+    ]
+  },
+  "ahead-stratus-performance-cap-30051": {
+    "setupCost": 88,
+    "netCost": [
+      [25, 15.04],
+      [50, 14.19],
+      [100, 13.514],
+      [300, 12.987]
+    ]
+  },
+  "baseball-cap-54576": {
+    "setupCost": null,
+    "netCost": [
+      [100, 3.46],
+      [300, 3.22],
+      [500, 3.15],
+      [1000, 3.12],
+      [3000, 3.08]
+    ]
+  },
+  "baseball-cap-adjustable-size-for-running-workouts-07721": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 3.7],
+      [200, 3.56],
+      [500, 3.27],
+      [1000, 3.17],
+      [2000, 2.87],
+      [5000, 1.93]
+    ]
+  },
+  "berkley-bucket-hat-32732": {
+    "setupCost": 28,
+    "netCost": [
+      [144, 6.78],
+      [288, 6.582],
+      [576, 6.39],
+      [1008, 6.204]
+    ]
+  },
+  "best-fit-cool-mesh-fitted-cap-20174": {
+    "setupCost": 0,
+    "netCost": [
+      [36, 10.13],
+      [72, 7.46],
+      [289, 7.335],
+      [576, 7.255],
+      [1152, 7.255]
+    ]
+  },
+  "branded-bills-545-bare-curved-rope-cap-07235": {
+    "setupCost": 28,
+    "netCost": [
+      [144, 25.266],
+      [288, 21.972],
+      [576, 19.104],
+      [1008, 16.614]
+    ]
+  },
+  "branded-bills-545-05r-curved-5-panel-rope-cap-545-05r-53579": {
+    "setupCost": 50,
+    "netCost": [
+      [24, 24.114],
+      [48, 21.276],
+      [96, 19.242],
+      [240, 18.264],
+      [480, 17.574]
+    ]
+  },
+  "branded-bills-bare-performance-dad-hat-33942": {
+    "setupCost": 50,
+    "netCost": [
+      [24, 23.124],
+      [48, 21.276],
+      [96, 19.242],
+      [240, 18.264],
+      [480, 17.574]
+    ]
+  },
+  "branded-bills-ep500-bare-curved-performance-cap-83439": {
+    "setupCost": 28,
+    "netCost": [
+      [48, 30.516],
+      [96, 26.538],
+      [144, 23.076],
+      [288, 20.064],
+      [576, 17.448],
+      [1008, 15.174]
+    ]
+  },
+  "branded-bills-flexfit-fitted-caps-38771": {
+    "setupCost": null,
+    "netCost": []
+  },
+  "breathable-bucket-hat-for-men-and-women-87067": {
+    "setupCost": 50,
+    "netCost": [
+      [300, 2.46],
+      [500, 2.3],
+      [1000, 2.13],
+      [3000, 1.99],
+      [5000, 1.33]
+    ]
+  },
+  "carhartt-ct104597-beanie-cap-sublimated-embroidered-patch-27350": {
+    "setupCost": 31.2,
+    "netCost": [
+      [24, 32.352],
+      [72, 28.038],
+      [144, 26.78],
+      [576, 25.522]
+    ]
+  },
+  "rush-cotton-6-panel-baseball-cap-w-metal-tuck-buckle-18777": {
+    "setupCost": 40,
+    "netCost": [
+      [12, 8.718],
+      [24, 6.828],
+      [36, 5.838],
+      [48, 5.52],
+      [100, 5.268]
+    ]
+  },
+  "moq100-cotton-breathable-mesh-baseball-caps-trucker-hat-60525": {
+    "setupCost": 35,
+    "netCost": [
+      [100, 2.029],
+      [200, 1.789],
+      [300, 1.724],
+      [500, 1.657],
+      [1000, 1.439],
+      [1500, 0.889],
+      [2000, 0.869],
+      [3000, 0.829],
+      [5000, 0.81],
+      [10000, 0.749]
+    ]
+  },
+  "cotton-sun-visor-w-custom-print-43185": {
+    "setupCost": null,
+    "netCost": [
+      [100, 3.084],
+      [500, 2.682],
+      [1000, 2.274],
+      [3000, 1.902],
+      [5000, 1.5],
+      [10000, 1.434],
+      [50000, 1.326]
+    ]
+  },
+  "cotton-twill-baseball-cap-35384": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 4.5],
+      [100, 3.79],
+      [300, 3.65],
+      [500, 3.49],
+      [1000, 3]
+    ]
+  },
+  "custom-cotton-unisex-beach-bucket-hats-34685": {
+    "setupCost": 30,
+    "netCost": [
+      [50, 1.89],
+      [250, 1.86],
+      [500, 1.83],
+      [1000, 1.79],
+      [2000, 1.75],
+      [4000, 1.67],
+      [8000, 1.04],
+      [16000, 0.92]
+    ]
+  },
+  "custom-embroidered-knit-beanie-hat-personalized-winter-cap-81578": {
+    "setupCost": 50,
+    "netCost": [
+      [500, 3.99],
+      [1000, 2.68],
+      [2000, 2.65],
+      [3000, 2.6],
+      [5000, 2.55],
+      [10000, 2.5],
+      [30000, 2.4],
+      [50000, 2.3]
+    ]
+  },
+  "eagle-performance-rope-cap-54650": {
+    "setupCost": null,
+    "netCost": [
+      [200, 9.804],
+      [400, 9.486],
+      [800, 9.156],
+      [1600, 8.502],
+      [3200, 8.178]
+    ]
+  },
+  "flexfit-cool-and-dry-sport-fitted-cap-47017": {
+    "setupCost": 50,
+    "netCost": [
+      [24, 17.784],
+      [72, 15.9],
+      [144, 15.318],
+      [288, 14.322],
+      [576, 13.764]
+    ]
+  },
+  "flexfit-wooly-combed-cap-08921": {
+    "setupCost": 40,
+    "netCost": [[24, 8.706]]
+  },
+  "flexfit-wooly-combed-youth-fitted-cap-54753": {
+    "setupCost": 50,
+    "netCost": [
+      [24, 16.998],
+      [72, 15.186],
+      [144, 14.628],
+      [288, 13.674],
+      [576, 13.14]
+    ]
+  },
+  "foam-mesh-back-trucker-cap-80111": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 2.31],
+      [100, 2.046],
+      [500, 1.716],
+      [1000, 1.434],
+      [5000, 0.852],
+      [10000, 0.816],
+      [50000, 0.642]
+    ]
+  },
+  "full-color-adjustable-boonie-hat-rush-service-34594": {
+    "setupCost": 30,
+    "netCost": [
+      [50, 3.32],
+      [100, 3.03],
+      [300, 2.58],
+      [500, 2.46],
+      [1000, 2.38],
+      [3000, 1.52],
+      [5000, 1.48],
+      [7000, 1.35],
+      [10000, 1.32],
+      [30000, 1.29]
+    ]
+  },
+  "moq-50pcs-full-color-adjustable-trucker-hat-mesh-back-13561": {
+    "setupCost": null,
+    "netCost": [
+      [50, 2],
+      [100, 1.85],
+      [200, 1.7],
+      [300, 1.62],
+      [500, 1.6],
+      [1000, 1.58],
+      [2000, 0.92],
+      [3000, 0.9],
+      [5000, 0.84],
+      [10000, 0.8]
+    ]
+  },
+  "full-color-imprint-cotton-bucket-hat-40204": {
+    "setupCost": 48,
+    "netCost": [
+      [25, 7.35],
+      [50, 7.05],
+      [100, 6.9],
+      [250, 6.75],
+      [500, 6.57]
+    ]
+  },
+  "golf-visor-54090": {
+    "setupCost": 50.4,
+    "netCost": [
+      [12, 2.99],
+      [48, 2.99],
+      [144, 2.94],
+      [576, 2.89],
+      [1008, 2.84]
+    ]
+  },
+  "grace-pom-beanie-with-cuff-05132": {
+    "setupCost": null,
+    "netCost": [
+      [50, 3.258],
+      [100, 2.814],
+      [300, 2.376],
+      [500, 2.232],
+      [1000, 2.04],
+      [5000, 1.35],
+      [10000, 1.344]
+    ]
+  },
+  "imperial-original-performance-cap": {
+    "setupCost": null,
+    "netCost": [
+      [36, 16.95],
+      [72, 15.102],
+      [144, 14.448],
+      [504, 14.298]
+    ]
+  },
+  "kids-stock-camo-polyester-6-panel-baseball-cap-32907": {
+    "setupCost": 40,
+    "netCost": [
+      [12, 7.362],
+      [24, 5.982],
+      [50, 4.908],
+      [100, 4.122],
+      [300, 3.978],
+      [500, 3.888]
+    ]
+  },
+  "knit-beanie-with-pompom-48489": {
+    "setupCost": 64,
+    "netCost": [
+      [48, 6.186],
+      [96, 5.826],
+      [192, 5.364],
+      [432, 5.022],
+      [720, 4.662]
+    ]
+  },
+  "knit-roll-cuff-beanie-cap-21800": {
+    "setupCost": 0,
+    "netCost": [
+      [50, 6.07],
+      [100, 5.38],
+      [250, 5.23],
+      [500, 5.13],
+      [1000, 5.03],
+      [2000, 4.93]
+    ]
+  },
+  "knit-stripe-comfy-combo-03596": {
+    "setupCost": null,
+    "netCost": [[30, 10.998]]
+  },
+  "knitted-beanie-short-style-knit-only-87385": {
+    "setupCost": 0,
+    "netCost": [
+      [100, 5.61],
+      [250, 4.368],
+      [500, 3.84],
+      [1000, 3.36],
+      [2500, 3.186],
+      [5000, 3.018],
+      [10000, 2.844]
+    ]
+  },
+  "leeman-knit-beanie-with-fur-pompom-53414": {
+    "setupCost": 68,
+    "netCost": [
+      [30, 8.814],
+      [100, 8.574],
+      [300, 8.334],
+      [600, 8.094]
+    ]
+  },
+  "leeman-trellis-knit-beanie-28047": {
+    "setupCost": 68,
+    "netCost": [
+      [25, 9.114],
+      [100, 8.574],
+      [300, 8.154],
+      [600, 7.734]
+    ]
+  },
+  "lightweight-cotton-bucket-hat-55156": {
+    "setupCost": 47.2,
+    "netCost": [
+      [72, 6.792],
+      [144, 5.616],
+      [288, 5.322],
+      [576, 5.1],
+      [1008, 4.638],
+      [2016, 4.398]
+    ]
+  },
+  "lightweight-polyester-bucket-hat-w-custom-imprint-17047": {
+    "setupCost": null,
+    "netCost": [
+      [100, 2.862],
+      [500, 2.202],
+      [1000, 2.106],
+      [3000, 1.626],
+      [5000, 1.608],
+      [10000, 1.578],
+      [50000, 1.53]
+    ]
+  },
+  "made-in-the-usa-custom-knit-beanie-with-roll-cuff-and-pom-82895": {
+    "setupCost": null,
+    "netCost": [
+      [25, 13.95],
+      [50, 11.358],
+      [100, 11.148],
+      [250, 9.27],
+      [500, 8.952],
+      [1000, 8.478]
+    ]
+  },
+  "merrimack-hat-co-austin-vintage-trucker-62077": {
+    "setupCost": 88,
+    "netCost": [[25, 7.098]]
+  },
+  "new-era-ribbed-tailgate-beanie-03133": {
+    "setupCost": null,
+    "netCost": [
+      [6, 20.706],
+      [12, 20.706],
+      [24, 17.646],
+      [72, 15.462],
+      [288, 13.854]
+    ]
+  },
+  "new-era-tonal-camo-stretch-tech-mesh-cap-03449": {
+    "setupCost": null,
+    "netCost": [
+      [6, 20.178],
+      [12, 20.178],
+      [24, 17.13],
+      [72, 14.982],
+      [288, 13.38]
+    ]
+  },
+  "no-top-visor-38219": {
+    "setupCost": null,
+    "netCost": [
+      [30, 2.5],
+      [100, 1.88],
+      [500, 1.38],
+      [2000, 1.24],
+      [10000, 1]
+    ]
+  },
+  "nylon-foldable-hat-with-pouch-44068": {
+    "setupCost": 50,
+    "netCost": [
+      [1000, 1.056],
+      [3000, 0.998],
+      [5000, 0.983],
+      [10000, 0.976],
+      [30000, 0.966],
+      [50000, 0.747],
+      [100000, 0.742]
+    ]
+  },
+  "outdoor-baseball-cap-35395": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 4.18],
+      [300, 3.69],
+      [500, 3.49],
+      [1000, 3.39],
+      [3000, 3.28]
+    ]
+  },
+  "outdoor-tactical-quick-drying-camouflage-baseball-cap-91231": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 2.93],
+      [200, 2.89],
+      [500, 2.86],
+      [1000, 2.84],
+      [2000, 2.67],
+      [5000, 2.63],
+      [10000, 2.61],
+      [20000, 2.58]
+    ]
+  },
+  "packable-bucket-hat-17861": {
+    "setupCost": 120,
+    "netCost": [
+      [100, 9.426],
+      [250, 8.808],
+      [500, 8.232],
+      [1000, 7.692],
+      [2500, 7.188],
+      [5000, 6.72]
+    ]
+  },
+  "patch-rpet-knit-beanie-with-cuff-16678": {
+    "setupCost": 40,
+    "netCost": [
+      [144, 3.594],
+      [288, 3.492],
+      [576, 3.39],
+      [1008, 3.294]
+    ]
+  },
+  "performance-airy-safari-hat-with-perforated-mesh-69897": {
+    "setupCost": 50.4,
+    "netCost": [
+      [12, 6],
+      [48, 6],
+      [144, 5.95],
+      [576, 5.9],
+      [1008, 5.85]
+    ]
+  },
+  "performance-golf-visor-72117": {
+    "setupCost": 50.4,
+    "netCost": [
+      [12, 3.5],
+      [48, 3.5],
+      [144, 3.45],
+      [576, 3.4],
+      [1008, 3.35]
+    ]
+  },
+  "performance-safari-hat-hidden-pocket-23877": {
+    "setupCost": 50.4,
+    "netCost": [
+      [12, 5.5],
+      [48, 5.5],
+      [144, 5.45],
+      [576, 5.4],
+      [1008, 5.35]
+    ]
+  },
+  "pom-beanie-with-direct-embroidery-42120": {
+    "setupCost": 50,
+    "netCost": [
+      [48, 8.832],
+      [72, 7.95],
+      [120, 7.35],
+      [250, 6.852],
+      [500, 6.552],
+      [1000, 6.348]
+    ]
+  },
+  "pom-knit-beanie-68668": {
+    "setupCost": 50,
+    "netCost": [
+      [500, 2.5],
+      [1000, 2.4],
+      [2500, 2.3],
+      [5000, 2.2],
+      [10000, 2.1],
+      [20000, 1.9]
+    ]
+  },
+  "port-authority-snapback-trucker-cap-63392": {
+    "setupCost": null,
+    "netCost": [
+      [72, 9.72],
+      [144, 9.22],
+      [288, 9.22],
+      [576, 8.72],
+      [1008, 8.47],
+      [2016, 8.47]
+    ]
+  },
+  "20-oz-travel-stainless-vacuum-insulated-coffee-mug-keep-hot-55606": {
+    "setupCost": 48,
+    "netCost": [
+      [48, 7.518],
+      [96, 7.356],
+      [216, 7.2],
+      [504, 7.008],
+      [2500, 6.282]
+    ]
+  },
+  "20-oz-water-bottles-with-push-cap-21414": {
+    "setupCost": 47.2,
+    "netCost": [
+      [100, 1.038],
+      [250, 0.81],
+      [500, 0.738],
+      [1000, 0.69],
+      [2500, 0.666]
+    ]
+  },
+  "22-oz-tumbler-with-cork-bottom-45381": {
+    "setupCost": 48,
+    "netCost": [
+      [25, 7.74],
+      [150, 7.56],
+      [250, 7.38],
+      [500, 7.26],
+      [1000, 7.14]
+    ]
+  },
+  "22oz-stadium-cups-89079": {
+    "setupCost": 20,
+    "netCost": [
+      [100, 0.97],
+      [150, 0.88],
+      [250, 0.8],
+      [500, 0.73],
+      [1000, 0.64],
+      [2500, 0.58],
+      [5000, 0.55],
+      [10000, 0.53]
+    ]
+  },
+  "owala-freesip-bottle-24oz": {
+    "setupCost": 52,
+    "netCost": [
+      [24, 25.994],
+      [72, 24.694],
+      [144, 23.394]
+    ]
+  },
+  "24-oz-plastic-sports-water-bottle-34845": {
+    "setupCost": 44,
+    "netCost": [
+      [150, 1.278],
+      [250, 1.218],
+      [500, 1.158],
+      [1000, 1.098],
+      [2500, 1.038]
+    ]
+  },
+  "24-oz-sports-bottle-89094": {
+    "setupCost": 45,
+    "netCost": [
+      [100, 3.63],
+      [150, 3.49],
+      [200, 1.77],
+      [250, 1.74],
+      [300, 1.73],
+      [400, 1.71],
+      [500, 1.68],
+      [750, 1.65],
+      [1000, 1.62],
+      [2500, 1.61]
+    ]
+  },
+  "24-oz-gemini-series-laser-etched-92088": {
+    "setupCost": null,
+    "netCost": [
+      [24, 9.72],
+      [72, 9.27],
+      [144, 8.55],
+      [288, 8.19],
+      [576, 7.74]
+    ]
+  },
+  "24-oz-red-cup-living-reuseable-beer-mug-20644": {
+    "setupCost": null,
+    "netCost": [
+      [500, 12.714],
+      [1000, 11.058],
+      [2500, 9.618],
+      [5000, 8.364]
+    ]
+  },
+  "100-cotton-canvas-apron-74411": {
+    "setupCost": null,
+    "netCost": [
+      [50, 3.69],
+      [100, 3.57],
+      [300, 3.51],
+      [1000, 3.45],
+      [5000, 3.39],
+      [20000, 2.91]
+    ]
+  },
+  "sublimated-traditional-mens-polo-shirt-19956": {
+    "setupCost": null,
+    "netCost": [
+      [10, 18.95],
+      [26, 18.95],
+      [51, 18.95],
+      [101, 18.95],
+      [251, 18.95]
+    ]
+  },
+  "yupoong-flexfit-cool-and-dry-pique-mesh-cap-dark-all-27029": {
+    "setupCost": 0,
+    "netCost": [
+      [24, 16.755],
+      [36, 16.34],
+      [72, 15.785],
+      [144, 14.775],
+      [288, 14.13]
+    ]
+  },
+  "180-degree-opening-14-inch-laptop-sleeve-bag-31254": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 9.26],
+      [200, 8.63],
+      [500, 8],
+      [800, 7.39],
+      [1000, 6.79],
+      [2500, 6.21]
+    ]
+  },
+  "15w-magsafe-magnetic-wireless-power-bank-63659": {
+    "setupCost": 0,
+    "netCost": [
+      [50, 14.93],
+      [100, 13.8],
+      [200, 12.45],
+      [300, 12.27],
+      [500, 12.03],
+      [1000, 11.66]
+    ]
+  },
+  "quice-2in1-charging-pad-10012": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 9.864],
+      [250, 9.546],
+      [500, 9.336],
+      [1000, 9.216],
+      [2500, 8.946]
+    ]
+  },
+  "leather-desk-organizer-40743": {
+    "setupCost": null,
+    "netCost": [
+      [300, 17.39],
+      [1000, 14.25],
+      [3000, 13],
+      [5000, 9.74],
+      [10000, 8.64]
+    ]
+  },
+  "custom-inflatable-slim-can-6-8-10-15-20-57603": {
+    "setupCost": null,
+    "netCost": [[1, 589.8]]
+  },
+  "rechargeable-rubberized-torch-light-2-0-18961": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 3.672],
+      [250, 3.192],
+      [500, 2.778],
+      [1000, 2.418],
+      [2500, 2.1]
+    ]
+  },
+  "6mm-yoga-mat-with-carry-case-08089": {
+    "setupCost": 48,
+    "netCost": [
+      [12, 25.878],
+      [50, 22.884],
+      [250, 21.39],
+      [500, 20.562],
+      [750, 19.794]
+    ]
+  },
+  "clear-desk-plaque-full-color-with-slotted-base-23973": {
+    "setupCost": 45,
+    "netCost": [
+      [25, 4.08],
+      [50, 3.19],
+      [100, 2.92],
+      [250, 2.68],
+      [500, 2.58]
+    ]
+  }
+}

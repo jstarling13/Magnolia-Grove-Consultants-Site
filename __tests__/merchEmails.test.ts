@@ -107,18 +107,19 @@ describe("buildMerchRequestConfirmationEmail", () => {
     expect(html).toContain(">100<");
   });
 
-  it("states the estimated subtotal and that nothing has been charged", () => {
+  it("states the all-in total, that it includes setup and shipping, and that nothing has been charged", () => {
     const { html } = build();
     expect(html).toContain("$800.00");
-    expect(html).toContain("Estimated Subtotal");
+    expect(html).toContain("Total");
+    expect(html).toContain("Price includes setup and shipping");
     expect(html).toContain("Nothing has been charged");
   });
 
   it("explains what happens next", () => {
     const { html } = build();
-    expect(html).toContain("place your logo on your items and finalize your quote");
-    expect(html).toContain("shipping, setup, and any other costs");
-    expect(html).toContain("final quote with a secure link to pay");
+    expect(html).toContain("place your logo on your items and confirm your order");
+    expect(html).toContain("already includes setup and shipping");
+    expect(html).toContain("quote with a secure link to pay");
     expect(html).toContain("Nothing is charged until you approve it and pay");
     expect(html).toContain("after your payment clears");
   });

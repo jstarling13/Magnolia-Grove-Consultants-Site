@@ -53,6 +53,7 @@ import {
   trackViewCart,
   type CartEventLine,
 } from "@/lib/merchAnalytics";
+import { breakdownLine } from "@/lib/allInPricing";
 import { formatPrice, isRealBrand, normalizeColors, type CartProduct } from "@/lib/merchCatalog";
 import Turnstile from "@/components/Turnstile";
 import { FOCUS_RING, FOCUS_RING_ON_DARK, fieldClasses } from "@/components/global/focusRing";
@@ -393,9 +394,9 @@ export default function CartPageContent({
             Order Request Received
           </h1>
           <p className="mt-3 max-w-md text-base leading-relaxed text-onyx/60">
-            Nothing has been charged. We will place your logo on your items and email you a final
-            quote with shipping, setup and any other costs, with a secure link to pay. We place the
-            order once your payment clears.
+            Nothing has been charged. We will place your logo on your items and email you the quote
+            with a secure link to pay. The price you saw already includes setup and shipping. We
+            place the order once your payment clears.
           </p>
           {orderRef && (
             <p className="mt-6 text-sm text-onyx/80">
@@ -509,7 +510,7 @@ export default function CartPageContent({
                 <div className="flex items-baseline justify-between gap-4">
                   <div>
                     <p className="text-sm font-semibold uppercase tracking-wide text-onyx/60">
-                      Estimated Subtotal
+                      Total
                     </p>
                     <p className="mt-0.5 text-xs text-onyx/60">
                       {lines.length} {lines.length === 1 ? "item" : "items"}, {unitCount}{" "}
@@ -539,7 +540,7 @@ export default function CartPageContent({
                 <h2 className="text-xl text-onyx">Submit Your Order Request</h2>
                 <p className="mt-2 text-sm text-onyx/60">{LOGO_CART_INTRO}</p>
                 <p className="mt-2 text-sm text-onyx/60">
-                  The final quote comes with a secure payment link, and we place the order once
+                  The quote comes with a secure payment link, and we place the order once
                   you&apos;ve paid.
                 </p>
 
@@ -783,16 +784,22 @@ function CartProductGroup({
         ))}
       </ul>
 
-      {(lines.length > 1 || summary.belowMinimum) && (
+      <div className="space-y-1 border-t border-gold/15 px-4 py-3 text-xs sm:px-6">
+        <p className="text-onyx/70" data-testid="cart-breakdown">
+          {breakdownLine(summary.quote)}
+          {summary.quote.estimated && " (shipping and setup estimated)"}
+        </p>
+        {lines.length > 1 && (
+          <p className="text-onyx/60">
+            Setup, shipping and volume pricing are shared across colors.
+          </p>
+        )}
+      </div>
+      {summary.belowMinimum && (
         <div className="space-y-1 border-t border-gold/15 px-4 py-3 text-xs sm:px-6">
-          {lines.length > 1 && (
-            <p className="text-onyx/60">Volume pricing applies across colors.</p>
-          )}
-          {summary.belowMinimum && (
-            <p role="alert" className="font-semibold text-red-700">
-              Minimum order is {summary.minimum} units. You have {summary.totalQuantity}.
-            </p>
-          )}
+          <p role="alert" className="font-semibold text-red-700">
+            Minimum order is {summary.minimum} units. You have {summary.totalQuantity}.
+          </p>
         </div>
       )}
     </div>
@@ -893,7 +900,7 @@ function CartLine({
           </div>
         ) : null}
 
-        <p className="mt-1 text-xs text-onyx/60">{formatPrice(line.unitPrice)} per unit</p>
+        <p className="mt-1 text-xs text-onyx/60">{formatPrice(line.unitPrice)} per unit, all-in</p>
         <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
           <label className="flex items-center gap-2 text-sm font-medium text-onyx/60">
             Qty

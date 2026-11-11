@@ -1,11 +1,11 @@
 import priceNoteOverrides from "@/config/priceNoteOverrides.json";
+import feesJson from "@/config/productFees.json";
+import { quoteAllIn } from "@/lib/allInPricing";
 import { existsSync, readFileSync } from "fs";
 import path from "path";
 import { describe, expect, it } from "vitest";
 import importedProductsJson from "@/config/importedProducts.json";
 import {
-  MARKUP_RATE,
-  clientPrice,
   allProducts,
   merchandiseCategories,
   products,
@@ -127,11 +127,7 @@ describe("catalog integrity", () => {
     );
   });
 
-  it("prices every product at the ESP catalog price plus the markup, rounded to cents", () => {
-    expect(MARKUP_RATE).toBe(0.05);
-    expect(clientPrice(10)).toBe(10.5);
-    expect(clientPrice(7.331)).toBe(7.7);
-
+  it("keeps the ESP catalog price with no markup and builds the shown prices from it, all-in", () => {
     const raw = new Map<string, [number, number][]>(curatedRawTiers());
     for (const record of importedRecords) raw.set(record.id, record.tiers);
 
@@ -142,33 +138,53 @@ describe("catalog integrity", () => {
 
     expectNone(
       violations((p) => {
-        const pairs = raw.get(p.id)!;
-        if (pairs.length !== p.priceTiers.length) {
+        // Where ESP+ catalog prices were collected (productFees.json) they replace the stored
+        // tiers, so the check follows them; every other product still matches its stored pairs.
+        const collected = (feesJson as unknown as Record<string, { catalog?: [number, number][] }>)[
+          p.id
+        ]?.catalog;
+        const catalogNow = p.pricing?.catalog;
+        const useCollected =
+          collected !== undefined &&
+          catalogNow !== undefined &&
+          catalogNow.length === collected.length &&
+          catalogNow.every(
+            (tier, i) => tier.quantity === collected[i][0] && tier.price === collected[i][1]
+          );
+        const pairs = useCollected ? collected! : raw.get(p.id)!;
+        const catalog = p.pricing?.catalog;
+        if (!catalog) return "no pricing data";
+        if (pairs.length !== p.priceTiers.length || pairs.length !== catalog.length) {
           return `${p.priceTiers.length} tiers but ${pairs.length} ESP pairs`;
         }
         for (let i = 0; i < pairs.length; i++) {
-          const expected = Math.round(pairs[i][1] * 1.05 * 100) / 100;
           const tier = p.priceTiers[i];
+          if (catalog[i].quantity !== pairs[i][0] || catalog[i].price !== pairs[i][1]) {
+            return `catalog tier ${i} is ${catalog[i].quantity}/${catalog[i].price}, ESP says ${pairs[i][0]}/${pairs[i][1]} (no markup allowed)`;
+          }
+          const expected = quoteAllIn(p.pricing!, pairs[i][0]).perUnit;
           if (tier.quantity !== pairs[i][0])
             return `tier ${i} quantity ${tier.quantity} != ${pairs[i][0]}`;
           if (tier.price !== expected) {
-            return `tier ${i} price ${tier.price} != round(${pairs[i][1]} * 1.05, 2) = ${expected}`;
+            return `tier ${i} price ${tier.price} != all-in ${expected}`;
           }
+          if (tier.price < pairs[i][1])
+            return `tier ${i} all-in ${tier.price} is below the catalog price ${pairs[i][1]}`;
           if (Object.keys(tier).sort().join() !== "price,quantity") {
             return `tier ${i} has unexpected keys ${Object.keys(tier).join(",")}`;
           }
         }
         return null;
       }),
-      "Customer price must equal round(ESP catalog price * 1.05, 2)"
+      "Customer price must equal the all-in per-unit price built from the unmarked ESP catalog price"
     );
   });
 
-  it("converts imported records through the same pricing path", () => {
+  it("converts imported records through the same pricing path (catalog price, no markup)", () => {
     const sample = importedRecords[0];
     const converted = toImportedProduct(sample);
     expect(converted.priceTiers.map((t) => t.price)).toEqual(
-      sample.tiers.map(([, price]) => clientPrice(price))
+      sample.tiers.map(([, price]) => price)
     );
   });
 

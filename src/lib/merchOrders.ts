@@ -90,6 +90,25 @@ export const cartCheckoutSchema = z.object({
 
 export type CartCheckoutPayload = z.infer<typeof cartCheckoutSchema>;
 
+/** The all-in quote behind one product's lines, with our cost side for the internal email. */
+export interface LineBreakdown {
+  /** Units of this product across all of its color lines. */
+  productQuantity: number;
+  /** Catalog unit price at that quantity (no markup). */
+  catalogUnit: number;
+  setup: number;
+  run: number;
+  shipping: number;
+  /** Catalog total + setup + run + shipping: what the customer pays (tax aside). */
+  allInTotal: number;
+  /** True when setup or carton data is an estimate rather than supplier data. */
+  estimated: boolean;
+  /** Our cost: ESP+ net cost total + setup cost. Absent when the net cost is not on file. */
+  ourCost?: number;
+  /** Catalog total minus (net cost total + setup cost). */
+  profit?: number;
+}
+
 /** A cart line item with pricing recalculated server-side — never trust client-submitted prices. */
 export interface PricedCartLineItem {
   productId: string;
@@ -103,6 +122,12 @@ export interface PricedCartLineItem {
   imprintNotes?: string;
   unitPrice: number;
   lineTotal: number;
+  /**
+   * Internal, backend-only price breakdown for the product this line belongs to. Set on the
+   * FIRST line of each product only (the quote covers all of its color lines). Never render
+   * to customers.
+   */
+  breakdown?: LineBreakdown;
   /**
    * Internal, backend-only supplier lookup fields, stamped server-side from
    * src/lib/espLinks.ts. Optional so orders stored before this existed still

@@ -135,7 +135,7 @@ describe("order creation with a logo", () => {
     await placeOrderWithLogo();
     const withLogo = world.outbox.toCustomers.at(-1)!;
     expect(withLogo.html).toContain(
-      "We have your request MG-00001. We will place your logo on your items and email you a final quote with shipping and other costs."
+      "We have your request MG-00001. We will place your logo on your items and email you the quote. The price you saw already includes setup and shipping."
     );
     expect(withLogo.html).not.toContain("Reply to this email with your logo");
 

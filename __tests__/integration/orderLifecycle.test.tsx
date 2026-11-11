@@ -28,6 +28,7 @@ import {
   CUSTOMER,
   DAY_MS,
   DEFAULT_CART,
+  DEFAULT_CART_EXPECTED,
   DEFAULT_CART_TOTAL,
   DEFAULT_CART_UNITS,
   DEFAULT_QUOTE,
@@ -45,6 +46,7 @@ import {
   customerPays,
   deliverWebhook,
   endTest,
+  expectedLines,
   loadApp,
   placeOrder,
   quoteOrder,
@@ -88,10 +90,14 @@ afterEach(endTest);
 // ---------------------------------------------------------------------------
 
 const receiptsTo = (email: string) =>
-  world.outbox.delivered.filter((e) => e.to === email && /^MG-\d{5}: Payment received/.test(e.subject));
+  world.outbox.delivered.filter(
+    (e) => e.to === email && /^MG-\d{5}: Payment received/.test(e.subject)
+  );
 
 const shippedTo = (email: string) =>
-  world.outbox.delivered.filter((e) => e.to === email && /^MG-\d{5}: Your order has shipped/.test(e.subject));
+  world.outbox.delivered.filter(
+    (e) => e.to === email && /^MG-\d{5}: Your order has shipped/.test(e.subject)
+  );
 
 function customerSafe(email: CapturedEmail, backendValues: string[] = []): void {
   const label = `customer email "${email.subject}" to ${email.to}`;
@@ -118,8 +124,8 @@ function seedOrder(overrides: Record<string, unknown> = {}): number {
         name: UMBRELLA_NAME,
         color: "Black",
         quantity: 24,
-        unitPrice: 14.79,
-        lineTotal: 354.96,
+        unitPrice: DEFAULT_CART_EXPECTED[0].unitPrice,
+        lineTotal: DEFAULT_CART_EXPECTED[0].lineTotal,
         espUrl: "https://espplus.com/products/551848490",
         espKind: "product",
         supplier: "Prime Line",
@@ -168,37 +174,36 @@ describe("1. cart-checkout route", () => {
 
       const items = data.items as Record<string, unknown>[];
       expect(items).toHaveLength(4);
-      // 24 + 48 = 72 umbrellas reaches the 72-unit tier ($14.79) for BOTH color lines;
-      // 24 alone would have been $15.21.
+      // 24 + 48 = 72 umbrellas reaches the 72-unit tier for BOTH color lines, and the product's
+      // one all-in quote (setup and shipping once) is split across them in whole cents.
       expect(items[0]).toMatchObject({
         productId: UMBRELLA_ID,
         name: UMBRELLA_NAME,
         color: "Black",
         quantity: 24,
-        unitPrice: 14.79,
-        lineTotal: 354.96,
+        ...DEFAULT_CART_EXPECTED[0],
       });
       expect(items[1]).toMatchObject({
         productId: UMBRELLA_ID,
         color: "Blue-Reflex",
         quantity: 48,
-        unitPrice: 14.79,
-        lineTotal: 709.92,
+        ...DEFAULT_CART_EXPECTED[1],
       });
       expect(items[2]).toMatchObject({
         productId: POLO_ID,
         color: "Navy",
         quantity: 3,
-        unitPrice: 58.82,
-        lineTotal: 176.46,
+        ...DEFAULT_CART_EXPECTED[2],
       });
       expect(items[3]).toMatchObject({
         productId: VEST_ID,
         color: "Iron",
         quantity: 6,
-        unitPrice: 156.57,
-        lineTotal: 939.42,
+        ...DEFAULT_CART_EXPECTED[3],
       });
+      // The first line of each product carries the internal breakdown behind its all-in quote.
+      expect(items[0].breakdown).toMatchObject({ productQuantity: 72 });
+      expect(items[1].breakdown).toBeUndefined();
     });
 
     it("stamps the ESP fields server-side from our own catalog ids", async () => {
@@ -264,9 +269,7 @@ describe("1. cart-checkout route", () => {
       expect(world.outbox.toBusiness).toHaveLength(1);
       const [mail] = world.outbox.toBusiness;
 
-      expect(mail.subject).toBe(
-        `${order.orderRef}: New merchandise request from Pat Lee`
-      );
+      expect(mail.subject).toBe(`${order.orderRef}: New merchandise request from Pat Lee`);
       expect(mail.replyTo).toBe("pat@customer.test");
       expect(mail.from).toContain("orders@mg-test.invalid");
 
@@ -297,7 +300,7 @@ describe("1. cart-checkout route", () => {
       for (const color of ["Black", "Blue-Reflex", "Navy", "Iron"]) {
         expect(mail.html).toContain(color);
       }
-      expect(mail.html).toContain("$14.79");
+      expect(mail.html).toContain(`$${DEFAULT_CART_EXPECTED[0].unitPrice.toFixed(2)}`);
       expect(mail.html).toContain(`$${DEFAULT_CART_TOTAL.toFixed(2)}`);
       expect(mail.html).toContain("Nothing has been charged");
       customerSafe(mail, backendValuesOf(world.db.data(order.id)));
@@ -332,7 +335,7 @@ describe("1. cart-checkout route", () => {
       expect(customer.html).toContain("Sizes and quantities: 1 M, 2 XL");
       expect(customer.html).toContain("Imprint notes: Left chest, white ink");
       expect(customer.html).toContain(
-        "We have your request MG-00001. We will place your logo on your items and email you a final quote with shipping and other costs."
+        "We have your request MG-00001. We will place your logo on your items and email you the quote. The price you saw already includes setup and shipping."
       );
       expect(customer.html).toContain(
         "Reply to this email with your logo (vector PDF, AI, EPS or PNG)."
@@ -353,7 +356,8 @@ describe("1. cart-checkout route", () => {
       );
       expect(response.status).toBe(200);
       const items = world.db.data(1).items as Record<string, unknown>[];
-      expect(items.map((i) => i.unitPrice)).toEqual([15.21, 15.21]); // 24-unit tier
+      const [first, second] = expectedLines(UMBRELLA_ID, [12, 12]); // 24 units across two colors
+      expect(items.map((i) => i.unitPrice)).toEqual([first.unitPrice, second.unitPrice]);
     });
   });
 
@@ -519,9 +523,7 @@ describe("1. cart-checkout route", () => {
       expect(response.status).toBe(200);
       expect(await jsonOf(response)).toEqual({ success: true, confirmationEmailed: true });
       expect(world.db.rows.size).toBe(0);
-      expect(world.outbox.toBusiness[0].subject).toBe(
-        "New merchandise request from Pat Lee"
-      );
+      expect(world.outbox.toBusiness[0].subject).toBe("New merchandise request from Pat Lee");
       expect(world.outbox.toCustomers[0].subject).toBe("Your Magnolia Grove request is in");
     });
 
@@ -1467,7 +1469,9 @@ describe("4. ESP-order guards, manual payment and fulfillment", () => {
         expect(mail.html, `shipment contents should list ${needle}`).toContain(needle);
       }
       expect(mail.html).not.toContain("PO-77/B");
-      expect(mail.html, "unit prices are not shown on a shipping notice").not.toContain("14.79");
+      expect(mail.html, "unit prices are not shown on a shipping notice").not.toContain(
+        DEFAULT_CART_EXPECTED[0].unitPrice.toFixed(2)
+      );
       customerSafe(mail, backendValuesOf(world.db.data(order.id)));
     });
 
@@ -1613,7 +1617,10 @@ describe("5. global invariants across the whole lifecycle", () => {
     } else {
       customerPays(order.id);
       if (path === "failed receipt then retry") {
-        world.outbox.rejectNext({ when: (e) => /^MG-\d{5}: Payment received/.test(e.subject), times: 3 });
+        world.outbox.rejectNext({
+          when: (e) => /^MG-\d{5}: Payment received/.test(e.subject),
+          times: 3,
+        });
         await deliverWebhook(app); // paid; receipt rejected on all three in-delivery attempts
       }
       await deliverWebhook(app); // pays (or retries the receipt)

@@ -1,3 +1,4 @@
+import type { ProductPricing } from "@/lib/allInPricing";
 import type { LucideIcon } from "lucide-react";
 
 export interface NavLink {
@@ -136,7 +137,7 @@ export interface CaseStudy {
 export interface MerchPriceTier {
   /** Minimum order quantity this price applies to. */
   quantity: number;
-  /** Per-unit price shown to the client at this quantity (markup already applied). */
+  /** Per-unit ALL-IN price shown to the client at this quantity (catalog + setup + run charges + shipping). */
   price: number;
 }
 
@@ -147,6 +148,13 @@ export interface MerchProduct {
   description: string;
   /** Quantity-break pricing, sorted ascending by quantity. At least one tier. */
   priceTiers: MerchPriceTier[];
+  /**
+   * Catalog price tiers and the fees behind the all-in `priceTiers`, so any quantity can be
+   * priced exactly (see src/lib/allInPricing.ts). Set once at config load.
+   */
+  pricing?: ProductPricing;
+  /** True when the supplier quotes a required price or charge on request: no price is shown or charged. */
+  requestQuote?: boolean;
   image?: string;
   imageAlt?: string;
   /** Full list of color options as named on the supplier's product page. */

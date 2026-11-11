@@ -11,7 +11,18 @@ import { toCartProduct, type CatalogProduct } from "@/lib/merchCatalog";
 import { getAvailableProductIds, getCartProduct } from "@/lib/merchStorefront";
 import { DISALLOWED_PATHS } from "@/app/robots";
 
-const ALLOWED_KEYS = ["brand", "category", "colorImages", "colors", "id", "image", "name", "tiers"];
+const ALLOWED_KEYS = [
+  "brand",
+  "category",
+  "colorImages",
+  "colors",
+  "id",
+  "image",
+  "name",
+  "pricing",
+  "requestQuote",
+  "tiers",
+];
 const ESP_WORDS =
   /espPrice|espUrl|espId|espKind|supplier|\basi\b|productNo|espplus|imprintArea|description/i;
 

@@ -3,15 +3,12 @@
  * MERCHANDISE — CATALOG + REQUEST FORM CONFIG
  * ============================================================================
  * Products are added here one at a time as real items are provided — never
- * fabricate a product, price, or image. Each price tier's `price` is always
- * the ESP catalog price * (1 + MARKUP_RATE), rounded to the cent.
- *
- * Pricing model (verified): the 5% surcharge applies to the ESP selling
- * price, NOT raw supplier cost — the ESP price already has ASI's own markup
- * baked in. Example: supplier cost $0.60, ESP price $1.00 -> client pays
- * $1.05. There is no revenue split beyond that; see src/lib/asi/pricing.ts
- * for the full order-time quote logic (quantity, setup, decoration,
- * shipping) once real SmartLink data is wired in.
+ * fabricate a product, price, or image. Each product keeps the supplier's ESP catalog
+ * price at every quantity break with NO markup; withAllInPricing (below) turns those into the
+ * ALL-IN per-unit price shown to customers (catalog + setup + run charges + estimated ground
+ * shipping, see src/lib/allInPricing.ts). Only sales tax is left out, so a customer never sees
+ * one price on the site and a higher one on the quote. Profit is the catalog total minus the
+ * ESP+ net cost and setup cost; the internal order email shows it per line.
  *
  * Quantity-break pricing: `tiers()` below takes [quantity, espPrice] pairs
  * straight from each product's ESP+ pricing table. Some products were
@@ -103,22 +100,23 @@ import photoReviewedJson from "./photoReviewed.json";
 import colorsShownInPhotoJson from "./colorsShownInPhoto.json";
 import priceNoteOverridesJson from "./priceNoteOverrides.json";
 import imageOverridesJson from "./imageOverrides.json";
-
-export const MARKUP_RATE = 0.05;
-
-export function clientPrice(espPrice: number): number {
-  return Math.round(espPrice * (1 + MARKUP_RATE) * 100) / 100;
-}
+import productFeesJson from "./productFees.json";
+import feeOverridesJson from "./feeOverrides.json";
+import {
+  PRICE_INCLUDES_NOTE,
+  allInTiers,
+  estimatedFees,
+  type ProductPricing,
+  type PublicFees,
+} from "@/lib/allInPricing";
 
 /**
- * Turns [quantity, ESP catalog price] pairs into client-visible tiers. Only the
- * marked-up `price` is kept; the raw ESP number never lands on a product object.
+ * Turns [quantity, ESP catalog price] pairs into catalog tiers. The catalog price is the
+ * published quantity-break price with NO markup; withAllInPricing (below) turns these into
+ * the all-in per-unit prices customers see.
  */
 function tiers(pairs: [quantity: number, espPrice: number][]): MerchPriceTier[] {
-  return pairs.map(([quantity, espPrice]) => ({
-    quantity,
-    price: clientPrice(espPrice),
-  }));
+  return pairs.map(([quantity, espPrice]) => ({ quantity, price: espPrice }));
 }
 
 export const merchandisePage = {
@@ -132,8 +130,7 @@ export const merchandisePage = {
     "Describe what you need — product type, quantity, budget, and deadline — and we'll source it and send back a quote.",
   deliveryEstimate:
     "Typical production is 2–3 weeks from art approval to delivery, depending on the item and quantity — we'll confirm your exact timeline before placing the order.",
-  pricingDisclaimer:
-    "Prices shown are per unit at the listed quantity. Setup, decoration, shipping, and tax are confirmed when we review your order — not included in the estimate above.",
+  pricingDisclaimer: PRICE_INCLUDES_NOTE,
 };
 
 export const merchandiseCategories = [
@@ -1699,10 +1696,76 @@ function withColorImages(product: MerchProduct): MerchProduct {
     : withColors;
 }
 
+const productFees = productFeesJson as unknown as Record<
+  string,
+  Partial<PublicFees> & { qur?: boolean; catalog?: [quantity: number, price: number][] }
+>;
+const feeOverrides = feeOverridesJson as Record<string, Partial<PublicFees>>;
+
+/**
+ * Turns a product's catalog tiers into the all-in prices a customer sees, once, at load.
+ * Fees come from the collected supplier data (productFees.json, built by
+ * scripts/buildProductFees.mjs); anything missing is filled from the high-side estimates in
+ * allInPricing.ts and flagged `estimated`. A product whose required price or charge is
+ * quote-on-request gets `requestQuote` and no price is shown or charged for it.
+ */
+/**
+ * True when ESP+'s catalog prices for the listed variant agree with the site's own tiers closely
+ * enough to be the same product and variant (a mix-up would show as a large gap), so they can
+ * replace the site's stored tiers.
+ */
+function espCatalogPlausible(
+  site: MerchPriceTier[],
+  esp: [quantity: number, price: number][]
+): boolean {
+  if (esp.length === 0) return false;
+  const siteByQty = new Map(site.map((tier) => [tier.quantity, tier.price]));
+  let compared = 0;
+  for (const [quantity, price] of esp) {
+    const mine = siteByQty.get(quantity);
+    if (mine === undefined) continue;
+    compared += 1;
+    const ratio = price / mine;
+    if (ratio < 0.6 || ratio > 1.6) return false;
+  }
+  if (compared > 0) return true;
+  const minSite = Math.min(...site.map((tier) => tier.price));
+  const minEsp = Math.min(...esp.map(([, price]) => price));
+  const ratio = minEsp / minSite;
+  return ratio >= 0.6 && ratio <= 1.6;
+}
+
+function withAllInPricing(product: MerchProduct): MerchProduct {
+  const known = productFees[product.id];
+  // Use ESP+'s own catalog prices when collected (they are the prices quotes are built from).
+  const catalogTiers: MerchPriceTier[] =
+    known?.catalog && espCatalogPlausible(product.priceTiers, known.catalog)
+      ? known.catalog.map(([quantity, price]) => ({ quantity, price }))
+      : product.priceTiers;
+  const base = estimatedFees(product.category);
+  const fees: PublicFees = {
+    ...base,
+    ...(known?.setup !== undefined ? { setup: known.setup } : {}),
+    ...(known?.run !== undefined ? { run: known.run } : {}),
+    ...(known?.perCarton && known?.billableLb
+      ? { perCarton: known.perCarton, billableLb: known.billableLb, unitLb: undefined }
+      : {}),
+    estimated: known ? known.estimated !== false : true,
+    ...feeOverrides[product.id],
+  };
+  if (fees.perCarton && fees.billableLb) delete fees.unitLb;
+  const pricing: ProductPricing = { catalog: catalogTiers, fees };
+  return {
+    ...product,
+    pricing,
+    priceTiers: allInTiers(pricing),
+    ...(known?.qur ? { requestQuote: true } : {}),
+  };
+}
+
 /**
  * Bulk-imported catalog (scripts/importCatalog.mjs). importedProducts.json
- * holds raw ESP "Catalog Price" tiers only; the 5% markup is applied here,
- * once, through tiers() — the same path every curated product uses. The file
+ * holds raw ESP "Catalog Price" tiers only, with no markup, through tiers() — the same path every curated product uses. The file
  * never carries ESP ids, suppliers or product numbers (it ships to browsers).
  */
 export interface ImportedProductRecord {
@@ -1784,7 +1847,8 @@ const hiddenProductIds = new Set(Object.keys(hiddenProductsJson as Record<string
 /** Every product in the data files, hidden ones included. For data-integrity checks, not the storefront. */
 export const allProducts: MerchProduct[] = [...curatedProducts, ...importedProducts]
   .map(withoutPricedAtTail)
-  .map(withColorImages);
+  .map(withColorImages)
+  .map(withAllInPricing);
 
 // Imported products go live only after their main photo has been checked for other
 // companies' logos, sample imprints and faces. New imports stay off the storefront until

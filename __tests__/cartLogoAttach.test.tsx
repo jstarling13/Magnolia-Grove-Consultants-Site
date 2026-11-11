@@ -273,7 +273,7 @@ describe("cart request form with a logo", () => {
     const form = screen.getByRole("button", { name: "Submit Order Request" }).closest("form")!;
     expect(
       within(form).getByText(
-        "Attach your logo (optional). We will place it on your items and send you a final quote with shipping, setup and any other costs. Nothing is charged until you approve the quote and pay."
+        "Attach your logo (optional). We will place it on your items and send you the quote. The price you saw already includes setup and shipping. Nothing is charged until you approve the quote and pay."
       )
     ).toBeInTheDocument();
     expect(within(form).getByLabelText(/Your logo \(optional\)/)).toBeInTheDocument();
@@ -477,7 +477,7 @@ describe("cart request form with a logo", () => {
     await screen.findByText("Order Request Received");
     expect(container.textContent).not.toMatch(/proof|mockup/i);
     expect(container.textContent).toContain(
-      "We will place your logo on your items and email you a final quote with shipping, setup and any other costs"
+      "We will place your logo on your items and email you the quote with a secure link to pay"
     );
   });
 });

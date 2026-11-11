@@ -206,7 +206,9 @@ describe("POST /api/merchant/cart-checkout", () => {
       lineTotal: number;
     }[];
     expect(items[0].unitPrice).toBe(items[1].unitPrice);
-    expect(items[0].lineTotal).toBeCloseTo(items[0].unitPrice * 6, 2);
+    // The line total is the product's all-in total split in whole cents, so it can differ from the
+    // rounded unit price x quantity by up to half a cent per unit.
+    expect(Math.abs(items[0].lineTotal - items[0].unitPrice * 6)).toBeLessThanOrEqual(0.04);
 
     vi.clearAllMocks();
     mocks.checkRateLimit.mockResolvedValue({ success: true });

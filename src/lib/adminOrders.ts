@@ -644,6 +644,12 @@ export interface QuoteSuggestion {
   unpricedLines: number;
 }
 
+function storedTotalAgrees(item: OrderItem): boolean {
+  if (item.lineTotal === undefined || item.unitPrice === undefined) return false;
+  const allowance = Math.max(0.02, item.quantity * 0.005 + 0.01);
+  return Math.abs(item.lineTotal - item.unitPrice * item.quantity) <= allowance;
+}
+
 /**
  * What the items add up to, using the same qty x tier unit price rule as the
  * cart (cartPricing.lineTotal). The unit price is the one stored on the line
@@ -661,7 +667,14 @@ export function buildQuoteSuggestion(items: OrderItem[]): QuoteSuggestion {
         label,
         quantity: item.quantity,
         unitPrice: item.unitPrice,
-        lineTotal: tierLineTotal(item.unitPrice, item.quantity),
+        // The stored line total is the exact amount the customer was shown (an all-in product
+        // quote split across its color lines in whole cents). It can differ from unit price x
+        // quantity by rounding only, so it is used when it agrees with that product within a
+        // rounding allowance; a stored total that disagrees by more is not trusted and the line
+        // is recomputed from quantity and unit price.
+        lineTotal: storedTotalAgrees(item)
+          ? roundCents(item.lineTotal as number)
+          : tierLineTotal(item.unitPrice, item.quantity),
       });
     } else if (item.lineTotal !== undefined) {
       lines.push({ label, quantity: item.quantity, lineTotal: roundCents(item.lineTotal) });

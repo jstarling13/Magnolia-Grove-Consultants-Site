@@ -6,12 +6,14 @@ import { useCart } from "@/components/merchandise/CartContext";
 import { useProductSelection } from "@/components/merchandise/ProductSelectionContext";
 import { useQuantityDraft } from "@/hooks/useQuantityDraft";
 import { cleanColorName } from "@/lib/colorSwatches";
-import { lineTotal as priceLine, minimumOrderQuantity } from "@/lib/cartPricing";
+import { minimumOrderQuantity } from "@/lib/cartPricing";
+import { breakdownLine } from "@/lib/allInPricing";
 import { trackAddToCart, trackViewItem } from "@/lib/merchAnalytics";
 import {
   formatPrice,
   formatQuantity,
   nextTier,
+  quoteFor,
   tierForQuantity,
   type CatalogProduct,
 } from "@/lib/merchCatalog";
@@ -40,7 +42,9 @@ export default function ProductDetailActions({ product }: { product: CatalogProd
   const combined = quantity + inCart;
   const activeTier = useMemo(() => tierForQuantity(product, combined), [product, combined]);
   const upcomingTier = useMemo(() => nextTier(product, combined), [product, combined]);
-  const lineTotal = priceLine(activeTier.price, quantity);
+  // Setup and shipping are charged once per product order, so the quote covers every unit of
+  // this product: what is already in the cart plus what is being added.
+  const quote = useMemo(() => quoteFor(product, combined), [product, combined]);
 
   useEffect(() => {
     trackViewItem(product);
@@ -102,7 +106,7 @@ export default function ProductDetailActions({ product }: { product: CatalogProd
     setQuantityError("");
     field.clearMessage();
     setQuantity(amount);
-    const unitPrice = tierForQuantity(product, amount + inCart).price;
+    const unitPrice = quoteFor(product, amount + inCart).perUnit;
     addItem(product.id, amount, selectedColor);
     trackAddToCart({ product, color: selectedColor, quantity: amount, unitPrice });
     setAdded({ color: selectedColor, quantity: amount });
@@ -151,15 +155,20 @@ export default function ProductDetailActions({ product }: { product: CatalogProd
             </p>
           )}
           <p className="text-xs text-onyx/60">
-            {singleTier
-              ? `${formatPrice(activeTier.price)} / unit`
-              : `${formatPrice(activeTier.price)} / unit at ${formatQuantity(activeTier.quantity)}+`}
+            {formatPrice(quote.perUnit)} each, all-in
+            {singleTier ? "" : ` at ${formatQuantity(activeTier.quantity)}+`}
           </p>
           <p className="font-heading text-2xl font-bold leading-tight text-onyx">
-            {formatPrice(lineTotal)}
+            {formatPrice(quote.total)}
           </p>
+          <p className="text-xs text-onyx/60">for {formatQuantity(combined)} units</p>
         </div>
       </div>
+
+      <p className="mt-3 text-xs leading-5 text-onyx/70" data-testid="price-breakdown">
+        {breakdownLine(quote)}
+        {quote.estimated && " (shipping and setup estimated)"}
+      </p>
 
       {inlineMessage && (
         <p
@@ -173,7 +182,7 @@ export default function ProductDetailActions({ product }: { product: CatalogProd
 
       <p className="mt-3 min-h-[1.25rem] text-xs leading-5 text-onyx/60">
         {upcomingTier
-          ? `Order ${formatQuantity(upcomingTier.quantity)}+ units to lower the price to ${formatPrice(upcomingTier.price)} per unit.`
+          ? `Order ${formatQuantity(upcomingTier.quantity)}+ units to lower the all-in price to ${formatPrice(upcomingTier.price)} per unit.`
           : singleTier
             ? ""
             : "You are at our best price for this item."}

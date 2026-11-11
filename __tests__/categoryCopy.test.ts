@@ -102,7 +102,7 @@ describe("copy never promises what the store does not define", () => {
     // The new flow is stated, in the owner's order.
     expect(all).toContain("Attach your logo to your request on the cart page");
     expect(all).toContain(
-      "We place your logo on your items and send you a final quote with shipping, setup and any other costs."
+      "We place your logo on your items and confirm your order. The price you saw already includes setup and shipping."
     );
     expect(all).toContain("nothing is charged until you approve the quote and pay");
     expect(all).toContain("we place the order after payment clears");

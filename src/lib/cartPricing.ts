@@ -6,16 +6,18 @@
  * Rules (decision: this is how promo catalogs generally quote, and the admin
  * confirms the final quote anyway):
  *  - Every distinct (product, color) is its own cart line.
- *  - The volume price break for a product is chosen by the TOTAL quantity of
- *    that product across all of its color lines; every line of the product
- *    is shown and charged at that one shared tier price.
+ *  - Prices are ALL-IN: catalog price + setup + run charges + estimated ground
+ *    shipping (see allInPricing.ts). Setup and shipping are per product order, so
+ *    a product is quoted ONCE on the TOTAL quantity across all of its color
+ *    lines, and that total is split across the lines in whole cents.
  *  - A product's minimum order is the smallest quantity in its price tiers,
  *    and it applies to the product's total across colors.
  *  - A product that has colors needs one of them on every line. A product
  *    without colors never carries one.
  */
 
-import { normalizeColors, tierForQuantity, type CatalogTier } from "@/lib/merchCatalog";
+import { allocateCents, type AllInQuote, type ProductPricing } from "@/lib/allInPricing";
+import { normalizeColors, quoteFor, tierForQuantity, type CatalogTier } from "@/lib/merchCatalog";
 
 /** The slice of a product that pricing needs. Extra fields are ignored. */
 export interface CartPricingProduct {
@@ -23,8 +25,12 @@ export interface CartPricingProduct {
   name: string;
   /** Raw or already-clean color names; always compared via normalizeColors. */
   colors?: readonly string[];
-  /** Customer-facing tiers, ascending by quantity. */
+  /** Customer-facing all-in tiers, ascending by quantity. */
   tiers: CatalogTier[];
+  /** Catalog tiers and fees: with these the cart prices the exact quantity, not just a tier. */
+  pricing?: ProductPricing;
+  /** Quote-on-request product: it can never be priced or ordered through the cart. */
+  requestQuote?: boolean;
 }
 
 export interface CartLineInput {
@@ -90,6 +96,10 @@ export interface ProductPricingSummary {
   belowMinimum: boolean;
   /** The shared tier all of this product's lines are priced at. */
   tier: CatalogTier;
+  /** The exact all-in quote for the product's total quantity. */
+  quote: AllInQuote;
+  /** The product cannot be priced (quote-on-request). */
+  requestQuote: boolean;
   lineCount: number;
 }
 
@@ -135,18 +145,33 @@ export function priceCart<L extends CartLineInput>(
       minimum: minimumOrderQuantity(product),
       belowMinimum: false,
       tier: product.tiers[0],
+      quote: quoteFor(product, line.quantity),
+      requestQuote: Boolean(product.requestQuote),
       lineCount: 1,
     });
   }
   for (const summary of summaries.values()) {
     const product = getProduct(summary.productId)!;
     summary.tier = tierForQuantity(product, summary.totalQuantity);
+    summary.quote = quoteFor(product, summary.totalQuantity);
     summary.belowMinimum = summary.totalQuantity < summary.minimum;
   }
 
+  // Each product's all-in total is split across its lines in whole cents, so the
+  // lines always add up to the quoted total exactly.
+  const lineAmounts = new Map<L, number>();
+  for (const summary of summaries.values()) {
+    const productLines = known.filter((line) => line.productId === summary.productId);
+    const shares = allocateCents(
+      summary.quote.total,
+      productLines.map((line) => line.quantity)
+    );
+    productLines.forEach((line, index) => lineAmounts.set(line, shares[index]));
+  }
+
   const priced = known.map((line) => {
-    const { tier } = summaries.get(line.productId)!;
-    return { line, unitPrice: tier.price, lineTotal: lineTotal(tier.price, line.quantity) };
+    const { quote } = summaries.get(line.productId)!;
+    return { line, unitPrice: quote.perUnit, lineTotal: lineAmounts.get(line) ?? 0 };
   });
 
   return {
@@ -174,6 +199,12 @@ export function validateCart<L extends CartLineInput>(
     const product = getProduct(line.productId);
     if (!product) {
       return { ok: false, error: "Your cart contains a product that's no longer available." };
+    }
+    if (product.requestQuote) {
+      return {
+        ok: false,
+        error: `"${product.name}" is quoted on request, so it can't be added to the cart. Please request a quote.`,
+      };
     }
     const state = resolveLineColor(product, line.color);
     if (state.kind === "missing") {

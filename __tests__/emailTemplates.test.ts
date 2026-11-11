@@ -210,7 +210,7 @@ describe("what each email says", () => {
       expect(part).toContain("Imprint notes: One color, white ink");
       expect(part).toContain("$3291.00");
       expect(part).toContain("Nothing has been charged");
-      expect(part).toContain("final quote with a secure link to pay");
+      expect(part).toContain("quote with a secure link to pay");
       expect(part).toContain("after your payment clears");
     }
     expect(html).toContain("Need these before the rally.<br/>Call before delivery.");

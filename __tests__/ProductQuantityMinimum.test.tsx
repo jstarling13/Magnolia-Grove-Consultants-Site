@@ -155,7 +155,7 @@ describe("single-tier product", () => {
 
   it("says '/ unit' without a fake 'N+' break and no best-price line", () => {
     renderActions(product({ tiers: [{ quantity: 1, price: 58.82 }] }));
-    expect(screen.getByText("$58.82 / unit")).toBeInTheDocument();
+    expect(screen.getByText("$58.82 each, all-in")).toBeInTheDocument();
     expect(screen.queryByText(/\/ unit at/)).not.toBeInTheDocument();
     expect(screen.queryByText(/best price/)).not.toBeInTheDocument();
     // A minimum of 1 needs no callout.
@@ -164,7 +164,7 @@ describe("single-tier product", () => {
 
   it("keeps the 'N+' wording when there really are several tiers", () => {
     renderActions(product());
-    expect(screen.getByText("$10.00 / unit at 72+")).toBeInTheDocument();
+    expect(screen.getByText("$10.00 each, all-in at 72+")).toBeInTheDocument();
   });
 });
 
@@ -183,21 +183,21 @@ describe("product page quantity commits on blur, not per keystroke", () => {
         ],
       })
     );
-    expect(screen.getByText("$12.00 / unit at 1+")).toBeInTheDocument();
+    expect(screen.getByText("$12.00 each, all-in at 1+")).toBeInTheDocument();
 
     typeQuantity("1");
     typeQuantity("14");
     expect(quantity().value).toBe("14");
     // Still the committed 1-unit price: no flash through tiers while typing.
-    expect(screen.getByText("$12.00 / unit at 1+")).toBeInTheDocument();
+    expect(screen.getByText("$12.00 each, all-in at 1+")).toBeInTheDocument();
     expect(screen.getByText("$12.00")).toBeInTheDocument();
 
     typeQuantity("144");
     expect(quantity().value).toBe("144");
-    expect(screen.getByText("$12.00 / unit at 1+")).toBeInTheDocument();
+    expect(screen.getByText("$12.00 each, all-in at 1+")).toBeInTheDocument();
 
     fireEvent.blur(quantity());
-    expect(screen.getByText("$9.00 / unit at 144+")).toBeInTheDocument();
+    expect(screen.getByText("$9.00 each, all-in at 144+")).toBeInTheDocument();
     expect(screen.getByText("$1,296.00")).toBeInTheDocument();
   });
 
@@ -212,7 +212,7 @@ describe("product page quantity commits on blur, not per keystroke", () => {
     );
     typeQuantity("144");
     fireEvent.keyDown(quantity(), { key: "Enter" });
-    expect(screen.getByText("$9.00 / unit at 144+")).toBeInTheDocument();
+    expect(screen.getByText("$9.00 each, all-in at 144+")).toBeInTheDocument();
   });
 
   it("commits a stepper step immediately (the arrows send no inputType)", () => {
@@ -225,7 +225,7 @@ describe("product page quantity commits on blur, not per keystroke", () => {
       })
     );
     fireEvent.change(quantity(), { target: { value: "144" } });
-    expect(screen.getByText("$9.00 / unit at 144+")).toBeInTheDocument();
+    expect(screen.getByText("$9.00 each, all-in at 144+")).toBeInTheDocument();
   });
 
   it("restores the last good quantity when the box is left empty or unusable", () => {
@@ -266,7 +266,7 @@ describe("product page quantity commits on blur, not per keystroke", () => {
     typeQuantity("9999999");
     expect(quantity().value).toBe("100000");
     expect(screen.getByRole("alert")).toHaveTextContent(CART_FORM_MESSAGES.quantityMax);
-    expect(screen.getByText("$5.00 / unit")).toBeInTheDocument();
+    expect(screen.getByText("$5.00 each, all-in")).toBeInTheDocument();
     fireEvent.blur(quantity());
     expect(screen.getByText("$500,000.00")).toBeInTheDocument();
   });
@@ -289,8 +289,8 @@ describe("product page quantities use thousands separators", () => {
   it("formats the minimum, the tier break and the upcoming-tier prompt", () => {
     renderActions(big());
     expect(screen.getByText("Minimum order: 1,008 units")).toBeInTheDocument();
-    expect(screen.getByText(/\$1\.20 \/ unit at 1,008\+/)).toBeInTheDocument();
-    expect(screen.getByText(/Order 10,000\+ units to lower the price/)).toBeInTheDocument();
+    expect(screen.getByText(/\$1\.20 each, all-in at 1,008\+/)).toBeInTheDocument();
+    expect(screen.getByText(/Order 10,000\+ units to lower the all-in price/)).toBeInTheDocument();
   });
 
   it("formats the quantities in the below-minimum message", () => {

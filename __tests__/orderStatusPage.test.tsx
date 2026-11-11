@@ -212,7 +212,7 @@ describe("order status page", () => {
       expect(html).toContain("Navy");
       expect(html).toContain("250");
       expect(html).toContain("$375.00");
-      expect(html).toContain("Estimated subtotal");
+      expect(html).toContain("Total");
       expect(html).not.toContain("Quoted total");
     });
 
@@ -221,7 +221,7 @@ describe("order status page", () => {
       const html = await renderPage("MG-00042", createOrderToken(42));
       expect(html).toContain("Quoted total");
       expect(html).toContain("$412.50");
-      expect(html).not.toContain("Estimated subtotal");
+      expect(html).not.toContain("Sales tax, if any, is added at checkout");
     });
 
     it("shows the carrier, number, and a tracking link for a known carrier", async () => {

@@ -50,7 +50,7 @@ export function shopperErrorMessage(status: unknown, serverMessage: unknown): st
 
 /** Intro to the logo field on the cart page. */
 export const LOGO_CART_INTRO =
-  "Attach your logo (optional). We will place it on your items and send you a final quote with shipping, setup and any other costs. Nothing is charged until you approve the quote and pay.";
+  "Attach your logo (optional). We will place it on your items and send you the quote. The price you saw already includes setup and shipping. Nothing is charged until you approve the quote and pay.";
 
 /** Shown when the request went through but the logo could not be stored. */
 export const LOGO_ATTACH_FAILED =
@@ -77,5 +77,5 @@ export const LOGO_REPLY_IN_EMAIL =
 
 /** Inside the confirmation email: what happens to the request. */
 export function requestReceivedSentence(orderRef: string | undefined): string {
-  return `We have your request${orderRef ? ` ${orderRef}` : ""}. We will place your logo on your items and email you a final quote with shipping and other costs.`;
+  return `We have your request${orderRef ? ` ${orderRef}` : ""}. We will place your logo on your items and email you the quote. The price you saw already includes setup and shipping.`;
 }

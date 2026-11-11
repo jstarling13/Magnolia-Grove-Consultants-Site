@@ -280,7 +280,7 @@ describe("cart page: sizes, imprint notes, artwork", () => {
     const form = screen.getByRole("button", { name: "Submit Order Request" }).closest("form")!;
     expect(
       within(form).getByText(
-        "Attach your logo (optional). We will place it on your items and send you a final quote with shipping, setup and any other costs. Nothing is charged until you approve the quote and pay."
+        "Attach your logo (optional). We will place it on your items and send you the quote. The price you saw already includes setup and shipping. Nothing is charged until you approve the quote and pay."
       )
     ).toBeInTheDocument();
     // The old "email your logo files afterwards" wording and the artwork-confirmation promise are gone.
@@ -429,7 +429,7 @@ describe("customer confirmation email", () => {
   it("says what happens to the request, and asks for a reply with the logo only when none was attached", () => {
     const items = [{ name: "Test Mug", quantity: 10, unitPrice: 5, lineTotal: 50 }];
     const request =
-      "We have your request MG-00007. We will place your logo on your items and email you a final quote with shipping and other costs.";
+      "We have your request MG-00007. We will place your logo on your items and email you the quote. The price you saw already includes setup and shipping.";
     const reply = "Reply to this email with your logo (vector PDF, AI, EPS or PNG).";
 
     const without = build(items);
