@@ -13203,6 +13203,2709 @@
     ],
     "estimated": false
   },
+  "gerber-dime-mini-multi-tool-black-74613": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 12,
+    "billableLb": 3.02,
+    "catalog": [
+      [12, 43.99],
+      [24, 42.99],
+      [48, 41.99]
+    ],
+    "estimated": false
+  },
+  "heritage-pocket-knife-57726": {
+    "setup": 80,
+    "run": 0,
+    "perCarton": 144,
+    "billableLb": 36,
+    "catalog": [
+      [100, 8.06],
+      [250, 7.28],
+      [500, 6.83],
+      [1000, 6.59]
+    ],
+    "estimated": false
+  },
+  "hex-wrench-hammer-pliers-w-multi-tools-05337": {
+    "setup": 35,
+    "run": 0,
+    "perCarton": 40,
+    "billableLb": 36.91,
+    "catalog": [
+      [100, 19.85],
+      [300, 19.517],
+      [500, 18.9],
+      [1000, 11.967],
+      [3000, 11.667],
+      [5000, 11.317]
+    ],
+    "estimated": false
+  },
+  "high-sierra-66-led-3-in-1-camping-lantern-44365": {
+    "setup": 65,
+    "run": 0,
+    "catalog": [
+      [12, 116.74],
+      [24, 88.42],
+      [100, 85.68],
+      [150, 82.22],
+      [250, 79.64],
+      [400, 78.4]
+    ],
+    "estimated": true
+  },
+  "kershaw-eris-07583": {
+    "setup": 70,
+    "run": 0,
+    "perCarton": 72,
+    "billableLb": 18,
+    "catalog": [
+      [12, 72],
+      [48, 70.5],
+      [144, 68.5]
+    ],
+    "estimated": false
+  },
+  "kershaw-scallion-fully-customizable-51686": {
+    "run": 0,
+    "perCarton": 24,
+    "billableLb": 5.4,
+    "catalog": [[300, 110]],
+    "estimated": true
+  },
+  "kershaw-shuffle-22547": {
+    "setup": 70,
+    "run": 0,
+    "perCarton": 24,
+    "billableLb": 7,
+    "catalog": [
+      [24, 40],
+      [48, 38.5],
+      [144, 36.5]
+    ],
+    "estimated": false
+  },
+  "keyring-tape-measure-spirit-level-tool-57200": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 1000,
+    "billableLb": 39.6,
+    "catalog": [
+      [200, 0.763],
+      [800, 0.62],
+      [1500, 0.513],
+      [5000, 0.495],
+      [10000, 0.292],
+      [50000, 0.273]
+    ],
+    "estimated": false
+  },
+  "large-round-4-in-one-magnetic-driver-set-fc-49569": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 250,
+    "billableLb": 25,
+    "catalog": [
+      [150, 6.5],
+      [250, 6.35],
+      [500, 6.2],
+      [1000, 6.08]
+    ],
+    "estimated": false
+  },
+  "leatherman-bond-85961": {
+    "setup": 70,
+    "run": 0,
+    "perCarton": 24,
+    "billableLb": 15.5,
+    "catalog": [
+      [12, 75],
+      [24, 72.5],
+      [144, 70]
+    ],
+    "estimated": false
+  },
+  "leatherman-rev-multi-tool": {
+    "setup": 70,
+    "run": 0,
+    "perCarton": 24,
+    "billableLb": 18,
+    "catalog": [
+      [24, 66.5],
+      [48, 65.5],
+      [144, 62.95]
+    ],
+    "estimated": false
+  },
+  "led-rechargeable-zoomable-flashlight-with-carabiner-54245": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 200,
+    "billableLb": 52.91,
+    "catalog": [
+      [200, 6.317],
+      [800, 5.9],
+      [2000, 5.483],
+      [5000, 5.083],
+      [10000, 4.25]
+    ],
+    "estimated": false
+  },
+  "magbeam-mini-led-flashlight-03836": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 200,
+    "billableLb": 17,
+    "catalog": [
+      [100, 7.3],
+      [250, 7.09],
+      [500, 6.89],
+      [1000, 6.68],
+      [2500, 6.49]
+    ],
+    "estimated": false
+  },
+  "magnifier-and-led-light-key-chain-12973": {
+    "setup": 40,
+    "run": 0.25,
+    "perCarton": 250,
+    "billableLb": 10,
+    "catalog": [
+      [250, 2.25],
+      [500, 1.96],
+      [1000, 1.7],
+      [2500, 1.48],
+      [5000, 1.29]
+    ],
+    "estimated": false
+  },
+  "mini-4-bit-screwdriver-tool-kit-81936": {
+    "setup": 45,
+    "run": 0,
+    "perCarton": 1000,
+    "billableLb": 42.25,
+    "catalog": [
+      [200, 2.5],
+      [500, 2.333],
+      [1000, 2.167],
+      [5000, 2],
+      [10000, 1.833],
+      [15000, 1.667]
+    ],
+    "estimated": false
+  },
+  "mini-led-keychain-flashlight-torch-with-carabiner-16887": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 1200,
+    "billableLb": 42.99,
+    "catalog": [
+      [100, 1.24],
+      [500, 1.05],
+      [1000, 0.92],
+      [5000, 0.81],
+      [10000, 0.61]
+    ],
+    "estimated": false
+  },
+  "mini-maglite-aaa-flashlight-19026": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 120,
+    "billableLb": 35,
+    "catalog": [
+      [36, 22.37],
+      [72, 21.63],
+      [108, 20.9],
+      [144, 20.54]
+    ],
+    "estimated": false
+  },
+  "mini-tape-measure-keychain-21308": {
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 35,
+    "catalog": [
+      [500, 0.567],
+      [1000, 0.533],
+      [2000, 0.5],
+      [3000, 0.483],
+      [4000, 0.467],
+      [5000, 0.45]
+    ],
+    "estimated": true
+  },
+  "mini-tool-keychain-kit-93766": {
+    "setup": 40,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 8,
+    "catalog": [
+      [100, 1.93],
+      [250, 1.68],
+      [500, 1.46],
+      [1000, 1.27],
+      [2500, 1.1]
+    ],
+    "estimated": false
+  },
+  "multi-pocket-tool-camping-47336": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 40,
+    "billableLb": 33.15,
+    "catalog": [
+      [100, 14.602],
+      [300, 14.022],
+      [500, 13.452],
+      [800, 10.788],
+      [1500, 8.45],
+      [8000, 4.993]
+    ],
+    "estimated": false
+  },
+  "multi-tool-with-flashlight-11337": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 50,
+    "billableLb": 22.05,
+    "catalog": [
+      [50, 13.69],
+      [150, 13.39],
+      [300, 13.09],
+      [500, 12.79],
+      [1200, 12.49]
+    ],
+    "estimated": false
+  },
+  "multi-functional-tool-w-key-ring-97437": {
+    "setup": 50,
+    "run": 0.25,
+    "catalog": [
+      [100, 2.39],
+      [250, 2.32],
+      [500, 2.27],
+      [1000, 2.2],
+      [2500, 2.13],
+      [5000, 2.04]
+    ],
+    "estimated": true
+  },
+  "multi-purpose-tool-bag-44710": {
+    "setup": 50,
+    "run": 0,
+    "catalog": [
+      [10, 34.983],
+      [100, 29.983],
+      [500, 24.983],
+      [1000, 19.983],
+      [2000, 17.483],
+      [5000, 16.65]
+    ],
+    "estimated": true
+  },
+  "multi-purpose-waterproof-lightweight-bright-led-headlamp-01238": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 480,
+    "billableLb": 68.34,
+    "catalog": [
+      [300, 2.817],
+      [500, 2.767],
+      [1000, 2.717],
+      [2000, 2.683],
+      [5000, 2.433],
+      [10000, 2.383],
+      [20000, 2.35],
+      [50000, 2.3]
+    ],
+    "estimated": false
+  },
+  "multifunctional-outdoor-long-range-laser-distance-measure-99935": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 37.48,
+    "catalog": [
+      [50, 32.917],
+      [100, 30.75],
+      [200, 28.567],
+      [500, 28.317],
+      [1000, 25.783],
+      [2000, 24.933],
+      [5000, 24.183],
+      [10000, 22.833]
+    ],
+    "estimated": false
+  },
+  "opinel-no-09-diy-folding-utility-knife-89457": {
+    "setup": 70,
+    "run": 0,
+    "perCarton": 150,
+    "billableLb": 36,
+    "catalog": [
+      [24, 46],
+      [96, 44.5],
+      [288, 43]
+    ],
+    "estimated": false
+  },
+  "pocket-foldable-multitool-with-wood-handle-05196": {
+    "run": 0,
+    "perCarton": 240,
+    "billableLb": 56.22,
+    "catalog": [
+      [100, 5.783],
+      [500, 4.167],
+      [1500, 3.417],
+      [5000, 3.067],
+      [15000, 2.317]
+    ],
+    "estimated": true
+  },
+  "polestar-cob-headlamp-53771": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 200,
+    "billableLb": 27,
+    "catalog": [
+      [100, 3.63],
+      [250, 3.42],
+      [500, 3.27],
+      [1000, 3.1],
+      [2500, 3]
+    ],
+    "estimated": false
+  },
+  "raceway-tool-set-14419": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 30,
+    "billableLb": 32.37,
+    "catalog": [
+      [100, 13.75],
+      [500, 13.167],
+      [1000, 12],
+      [5000, 11],
+      [10000, 7.333]
+    ],
+    "estimated": false
+  },
+  "rechargeable-3-in-1-laser-measure-tape-93325": {
+    "run": 0,
+    "perCarton": 50,
+    "billableLb": 10.42,
+    "catalog": [
+      [50, 39.78],
+      [100, 39.75],
+      [250, 39.7],
+      [500, 39.5],
+      [1000, 39]
+    ],
+    "estimated": true
+  },
+  "rechargeable-aluminum-led-flashlight-2-0-61937": {
+    "setup": 45,
+    "run": 0,
+    "catalog": [
+      [100, 5.35],
+      [200, 5.19],
+      [600, 5.04],
+      [800, 4.89],
+      [1000, 4.75]
+    ],
+    "estimated": true
+  },
+  "rechargeable-multifunction-tactical-flashlight-01847": {
+    "setup": 70,
+    "run": 0,
+    "perCarton": 50,
+    "billableLb": 24,
+    "catalog": [
+      [48, 21.5],
+      [144, 20.75],
+      [288, 20]
+    ],
+    "estimated": false
+  },
+  "renew-lite-rechargeable-flashlight-93244": {
+    "setup": 60,
+    "run": 0,
+    "catalog": [
+      [100, 4.68],
+      [250, 4.57],
+      [500, 4.46],
+      [1000, 4.25]
+    ],
+    "estimated": true
+  },
+  "renew-rechargeable-cob-pocket-flashlight-81146": {
+    "setup": 60,
+    "run": 0,
+    "catalog": [
+      [100, 8.57],
+      [250, 8.37],
+      [500, 8.18],
+      [1000, 7.79]
+    ],
+    "estimated": true
+  },
+  "renew-rechargeable-light-and-6-in-1-multi-tool-18900": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 25,
+    "billableLb": 7,
+    "catalog": [
+      [50, 10.99],
+      [100, 10.74],
+      [250, 10.49],
+      [500, 9.99]
+    ],
+    "estimated": false
+  },
+  "rubberized-torch-light-with-strap-94458": {
+    "setup": 40,
+    "run": 0.25,
+    "perCarton": 100,
+    "billableLb": 16,
+    "catalog": [
+      [100, 3.14],
+      [250, 3.05],
+      [500, 2.96],
+      [1000, 2.87],
+      [2500, 2.79]
+    ],
+    "estimated": false
+  },
+  "scout-4-in-1-multi-tool-key-chain-82295": {
+    "setup": 40,
+    "run": 0.25,
+    "catalog": [
+      [250, 2.63],
+      [500, 2.29],
+      [1000, 1.99],
+      [2500, 1.73],
+      [5000, 1.5]
+    ],
+    "estimated": true
+  },
+  "sk5-retractable-folding-utility-knife-62091": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 30.8,
+    "catalog": [
+      [150, 10.6],
+      [500, 9.65],
+      [1500, 9.2],
+      [3000, 8.083],
+      [6000, 6.633]
+    ],
+    "estimated": false
+  },
+  "slim-led-light-key-chain-89457": {
+    "setup": 40,
+    "run": 0.25,
+    "perCarton": 500,
+    "billableLb": 15,
+    "catalog": [
+      [250, 1.84],
+      [500, 1.6],
+      [1000, 1.39],
+      [2500, 1.21],
+      [5000, 1.05]
+    ],
+    "estimated": false
+  },
+  "snowflake-multi-tool-51183": {
+    "setup": 70,
+    "run": 0,
+    "perCarton": 200,
+    "billableLb": 41,
+    "catalog": [
+      [72, 12.5],
+      [288, 11.75],
+      [576, 10.95]
+    ],
+    "estimated": false
+  },
+  "steelmate-money-clip-tool-59590": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 96,
+    "billableLb": 15,
+    "catalog": [
+      [100, 6.74],
+      [250, 6.55],
+      [500, 6.35],
+      [1000, 6.17],
+      [2500, 5.99]
+    ],
+    "estimated": false
+  },
+  "super-bright-led-flashlight-swivel-keychain-47719": {
+    "setup": 50,
+    "run": 0,
+    "catalog": [
+      [100, 1.16],
+      [250, 1.12],
+      [500, 1.09],
+      [1000, 1.06],
+      [2500, 1],
+      [5000, 0.93]
+    ],
+    "estimated": true
+  },
+  "survival-multi-tool-00596": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 500,
+    "billableLb": 35,
+    "catalog": [
+      [100, 2.6],
+      [300, 2.4],
+      [500, 2.3]
+    ],
+    "estimated": false
+  },
+  "swiss-army-victorinox-hunter-xt-pocket-knife-48788": {
+    "run": 0,
+    "perCarton": 25,
+    "billableLb": 33.07,
+    "catalog": [
+      [12, 79],
+      [72, 78],
+      [144, 71.55],
+      [288, 71.15]
+    ],
+    "estimated": true
+  },
+  "tactical-ultra-bright-cree-led-flashlight-57294": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 25,
+    "catalog": [
+      [100, 6.45],
+      [250, 6.3],
+      [500, 6.15],
+      [1000, 6],
+      [2500, 5.9]
+    ],
+    "estimated": false
+  },
+  "telescopic-rechargeable-recycled-aluminum-flashlight-with-81775": {
+    "setup": 45,
+    "run": 0.1,
+    "catalog": [
+      [50, 17.47],
+      [100, 15.19],
+      [250, 13.21],
+      [500, 11.49],
+      [1000, 9.99]
+    ],
+    "estimated": true
+  },
+  "the-illuminator-cob-work-light-73210": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 50,
+    "billableLb": 40,
+    "catalog": [
+      [50, 16.94],
+      [100, 15.93],
+      [250, 14.99],
+      [500, 14.18]
+    ],
+    "estimated": false
+  },
+  "titania-3-led-ultra-thin-aluminum-keychain-keylight-99452": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 1000,
+    "billableLb": 40,
+    "catalog": [
+      [100, 3.35],
+      [250, 3.25],
+      [500, 3.19],
+      [1000, 2.99],
+      [2500, 2.99]
+    ],
+    "estimated": false
+  },
+  "utility-multi-tool-piler-outdoor-pocket-knife-blades-kits-61118": {
+    "setup": 30,
+    "run": 0,
+    "perCarton": 240,
+    "billableLb": 53.33,
+    "catalog": [
+      [50, 3.95],
+      [250, 3.867],
+      [500, 3.717],
+      [1000, 3.567],
+      [2500, 3.25],
+      [5000, 3.133],
+      [10000, 3],
+      [20000, 2.883]
+    ],
+    "estimated": false
+  },
+  "vega-softy-6-led-light-bar-flashlight-44447": {
+    "setup": 40,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 11,
+    "catalog": [
+      [100, 2.95],
+      [250, 2.81],
+      [500, 2.68],
+      [1000, 2.55],
+      [2500, 2.43]
+    ],
+    "estimated": false
+  },
+  "victorinox-classic-10178": {
+    "setup": 70,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 7,
+    "catalog": [
+      [25, 31.6],
+      [50, 29.6],
+      [250, 28.6]
+    ],
+    "estimated": false
+  },
+  "voyager-slim-keyholder-keylight-with-bright-led-light-72808": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 1000,
+    "billableLb": 25,
+    "catalog": [
+      [250, 1.25],
+      [500, 1.15],
+      [1000, 1.09],
+      [2500, 0.99]
+    ],
+    "estimated": false
+  },
+  "waterproof-floating-flashlight-68695": {
+    "run": 0,
+    "perCarton": 30,
+    "billableLb": 20.72,
+    "catalog": [
+      [25, 14.99],
+      [50, 14.65],
+      [100, 14.4],
+      [250, 13.99]
+    ],
+    "estimated": true
+  },
+  "zip-exec-tool-kit-48327": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 60,
+    "billableLb": 32.41,
+    "catalog": [
+      [25, 13.89],
+      [75, 13.59],
+      [150, 13.29],
+      [300, 12.99]
+    ],
+    "estimated": false
+  },
+  "1-8-ultra-vivid-color-ornament-00146": {
+    "setup": 75,
+    "run": 0,
+    "catalog": [
+      [100, 2.783],
+      [250, 2.55],
+      [500, 2.333],
+      [1000, 2.25]
+    ],
+    "estimated": true
+  },
+  "10-digital-wooden-photo-frame-80195": {
+    "setup": 35,
+    "run": 0,
+    "perCarton": 16,
+    "billableLb": 53.18,
+    "catalog": [
+      [50, 95.5],
+      [200, 92.467],
+      [400, 88.567],
+      [600, 85.317],
+      [800, 82.117],
+      [1000, 76.467],
+      [1500, 71.85],
+      [2000, 67.633]
+    ],
+    "estimated": false
+  },
+  "2oz-scented-candle-in-screw-top-metal-tin-21686": {
+    "setup": 45,
+    "run": 0,
+    "catalog": [
+      [50, 4.92],
+      [100, 4.57],
+      [250, 4.47],
+      [500, 4.37],
+      [1000, 4.18]
+    ],
+    "estimated": true
+  },
+  "3-piece-desk-organization-set-12186": {
+    "setup": 50,
+    "run": 0,
+    "catalog": [
+      [24, 7.97],
+      [48, 7.7],
+      [96, 7.51],
+      [144, 7.33]
+    ],
+    "estimated": true
+  },
+  "3-9-3-9-2-portable-earrings-and-studs-jewelry-storage-box-85959": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 31.87,
+    "catalog": [
+      [50, 5.277],
+      [100, 4.222],
+      [300, 1.985],
+      [800, 1.73],
+      [1000, 1.713],
+      [3000, 1.695],
+      [5000, 1.62],
+      [10000, 1.535],
+      [30000, 1.52],
+      [50000, 1.47]
+    ],
+    "estimated": false
+  },
+  "4-piece-bamboo-wine-tool-set-27087": {
+    "setup": 55,
+    "run": 0,
+    "perCarton": 20,
+    "billableLb": 20.2,
+    "catalog": [
+      [50, 21.49],
+      [100, 20.89],
+      [250, 20.59],
+      [500, 20.29],
+      [1000, 19.99]
+    ],
+    "estimated": false
+  },
+  "6-in-1-desk-accessories-kit-63897": {
+    "run": 0,
+    "perCarton": 40,
+    "billableLb": 24,
+    "catalog": [
+      [50, 10.08],
+      [100, 8.57],
+      [250, 7.96],
+      [500, 7.24],
+      [1000, 6.5]
+    ],
+    "estimated": true
+  },
+  "6-light-up-mini-speech-bubble-message-board-66442": {
+    "setup": 59,
+    "run": 0,
+    "perCarton": 48,
+    "billableLb": 24,
+    "catalog": [
+      [50, 7.22],
+      [100, 6.32],
+      [250, 5.98],
+      [500, 5.58]
+    ],
+    "estimated": false
+  },
+  "64-pockets-mini-photo-album-for-instant-camera-and-name-card-78433": {
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 37.5,
+    "catalog": [
+      [500, 1.852],
+      [1500, 1.798],
+      [3000, 1.747],
+      [5000, 1.693],
+      [10000, 1.667]
+    ],
+    "estimated": true
+  },
+  "64-pockets-photo-album-40834": {
+    "setup": 50,
+    "run": 0,
+    "catalog": [
+      [100, 4.2],
+      [300, 3.6],
+      [1000, 3.333],
+      [2000, 2.933],
+      [5000, 1.767]
+    ],
+    "estimated": true
+  },
+  "8pc-bbq-grill-tool-set": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 12,
+    "billableLb": 22.05,
+    "catalog": [
+      [25, 21.59],
+      [75, 20.59],
+      [150, 19.59],
+      [300, 18.59]
+    ],
+    "estimated": false
+  },
+  "8-piece-travel-storage-bag-set-in-various-sizes-in-stock-74098": {
+    "setup": 35,
+    "run": 0,
+    "perCarton": 50,
+    "billableLb": 65.07,
+    "catalog": [
+      [30, 24.75],
+      [50, 23.867],
+      [100, 22.917],
+      [200, 22.2],
+      [500, 21.283],
+      [1000, 20.317]
+    ],
+    "estimated": false
+  },
+  "acacia-wood-serving-and-cutting-board-butcher-block-27176": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 10,
+    "billableLb": 20,
+    "catalog": [
+      [25, 22.5],
+      [50, 21.5],
+      [100, 20.5],
+      [250, 20],
+      [500, 19.5]
+    ],
+    "estimated": false
+  },
+  "album-4x6-500-pockets-photo-51304": {
+    "run": 0,
+    "perCarton": 10,
+    "billableLb": 30.9,
+    "catalog": [
+      [100, 22.833],
+      [500, 13.333],
+      [2000, 12.5],
+      [5000, 11.433],
+      [10000, 10.2],
+      [20000, 9.667]
+    ],
+    "estimated": true
+  },
+  "alliance-portable-phone-stand-and-screen-cleaner-74192": {
+    "setup": 60,
+    "run": 0.3,
+    "perCarton": 600,
+    "billableLb": 26.59,
+    "catalog": [
+      [200, 1.63],
+      [500, 1.52],
+      [1000, 1.45],
+      [3000, 1.4],
+      [5000, 1.35]
+    ],
+    "estimated": false
+  },
+  "aluminum-bottle-opener-59444": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 1000,
+    "billableLb": 24,
+    "catalog": [
+      [100, 0.33],
+      [500, 0.27],
+      [1000, 0.25],
+      [5000, 0.21],
+      [10000, 0.13],
+      [50000, 0.125],
+      [200000, 0.108]
+    ],
+    "estimated": false
+  },
+  "aluminum-luggage-tags-card-holders-with-stainless-steel-loop-54897": {
+    "setup": 30,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 20,
+    "catalog": [
+      [100, 2.61],
+      [250, 1.81],
+      [500, 1.65],
+      [1000, 1.41],
+      [2500, 1.18],
+      [5000, 0.94],
+      [10000, 0.93]
+    ],
+    "estimated": false
+  },
+  "astor-bamboo-cheese-board-knife-set": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 10,
+    "billableLb": 30,
+    "catalog": [
+      [25, 22.5],
+      [50, 21.5],
+      [100, 20.5],
+      [250, 20],
+      [500, 19.5]
+    ],
+    "estimated": false
+  },
+  "bamboo-and-cork-journal-set-12426": {
+    "setup": 34,
+    "run": 0,
+    "perCarton": 50,
+    "billableLb": 41,
+    "catalog": [[100, 7.09]],
+    "estimated": false
+  },
+  "bamboo-bottle-opener-key-tag-full-color-graphic-43175": {
+    "setup": 75,
+    "run": 0,
+    "catalog": [
+      [100, 5.283],
+      [250, 4.85],
+      [500, 4.45],
+      [1000, 4.267]
+    ],
+    "estimated": true
+  },
+  "bamboo-cheese-board-charcuterie-set-05344": {
+    "setup": 55,
+    "run": 1.15,
+    "perCarton": 12,
+    "billableLb": 17,
+    "catalog": [
+      [50, 13.65],
+      [100, 13.25],
+      [250, 13.05],
+      [500, 12.85],
+      [1000, 12.65]
+    ],
+    "estimated": false
+  },
+  "bamboo-cutting-board-for-kitchen-christmas-engraving-gift-93254": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 57.32,
+    "catalog": [
+      [50, 5.667],
+      [100, 5.6],
+      [200, 5.517],
+      [500, 5.483],
+      [1000, 5.117],
+      [2000, 5.05],
+      [5000, 5.017],
+      [10000, 4.933]
+    ],
+    "estimated": false
+  },
+  "bamboo-cutting-board-with-knife-and-sharpener-gift-set-71363": {
+    "setup": 75,
+    "run": 0,
+    "perCarton": 12,
+    "billableLb": 37,
+    "catalog": [
+      [50, 21.59],
+      [100, 21.09],
+      [250, 20.59],
+      [500, 20.09],
+      [1000, 19.59]
+    ],
+    "estimated": false
+  },
+  "bamboo-square-coaster-73267": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 252,
+    "billableLb": 30,
+    "catalog": [
+      [100, 2.68],
+      [250, 2.52],
+      [500, 2.35],
+      [1000, 2.18]
+    ],
+    "estimated": false
+  },
+  "campus-essentials-pack-gift-set-48576": {
+    "setup": 36,
+    "run": 1,
+    "perCarton": 5,
+    "billableLb": 36,
+    "catalog": [[25, 25.39]],
+    "estimated": false
+  },
+  "christmas-scented-candle-gift-set-10584": {
+    "run": 0,
+    "perCarton": 32,
+    "billableLb": 39.37,
+    "catalog": [
+      [300, 13.7],
+      [500, 13.45],
+      [1000, 13.183],
+      [3000, 12.933],
+      [5000, 6.85]
+    ],
+    "estimated": true
+  },
+  "custom-photo-keychains-59693": {
+    "run": 0,
+    "catalog": [
+      [50, 13.26],
+      [100, 12.86],
+      [250, 12.48],
+      [500, 12.12],
+      [750, 11.74],
+      [1000, 11.4],
+      [1500, 11.04],
+      [2000, 10.72],
+      [2500, 10.4]
+    ],
+    "estimated": true
+  },
+  "custom-round-paper-coaster-93888": {
+    "run": 0,
+    "catalog": [
+      [50, 0.42],
+      [100, 0.34],
+      [200, 0.26],
+      [300, 0.2],
+      [500, 0.14],
+      [1000, 0.13],
+      [2000, 0.11],
+      [3000, 0.09],
+      [5000, 0.07]
+    ],
+    "estimated": true
+  },
+  "custom-soft-pvc-key-tag-52311": {
+    "setup": 100,
+    "run": 0,
+    "perCarton": 1000,
+    "billableLb": 19,
+    "catalog": [
+      [250, 2.2],
+      [500, 1.7],
+      [1000, 1.3]
+    ],
+    "estimated": false
+  },
+  "custom-square-pulpboard-coaster-50123": {
+    "run": 0,
+    "catalog": [
+      [50, 1.08],
+      [100, 0.92],
+      [200, 0.76],
+      [300, 0.62],
+      [500, 0.49],
+      [1000, 0.47],
+      [2000, 0.41],
+      [3000, 0.37],
+      [5000, 0.33]
+    ],
+    "estimated": true
+  },
+  "deluxe-adult-activity-journal-book-and-colored-pencils-02704": {
+    "run": 0,
+    "perCarton": 50,
+    "billableLb": 15,
+    "catalog": [
+      [50, 5.29],
+      [100, 5.03],
+      [250, 4.75],
+      [500, 4.5],
+      [1000, 4.29]
+    ],
+    "estimated": true
+  },
+  "deluxe-silicone-and-bamboo-kitchen-set-17456": {
+    "setup": 95,
+    "run": 0,
+    "perCarton": 10,
+    "billableLb": 35.22,
+    "catalog": [
+      [25, 40.04],
+      [50, 38.99],
+      [100, 37.93],
+      [250, 36.88],
+      [500, 35.82]
+    ],
+    "estimated": false
+  },
+  "desktop-decoration-acrylic-creative-photo-frame-39997": {
+    "setup": 50,
+    "run": 0,
+    "catalog": [
+      [50, 14.667],
+      [200, 12.767],
+      [500, 11.467],
+      [2000, 9.8],
+      [5000, 7.167],
+      [10000, 6.5]
+    ],
+    "estimated": true
+  },
+  "double-layered-jewelry-box-73861": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 16,
+    "billableLb": 60.66,
+    "catalog": [
+      [40, 35.45],
+      [100, 33.8],
+      [300, 31.85],
+      [800, 30.1],
+      [1500, 24.083]
+    ],
+    "estimated": false
+  },
+  "dream-weaver-rpet-blanket-and-robe-gift-set-83822": {
+    "setup": 200,
+    "run": 0,
+    "perCarton": 2,
+    "billableLb": 41.96,
+    "catalog": [
+      [10, 97.93],
+      [20, 85.16],
+      [50, 74.05],
+      [100, 64.39],
+      [250, 55.99]
+    ],
+    "estimated": false
+  },
+  "fleece-winter-set-48483": {
+    "setup": 80,
+    "run": 1.99,
+    "perCarton": 72,
+    "billableLb": 75.89,
+    "catalog": [
+      [24, 20.75],
+      [72, 19.54],
+      [96, 18.43],
+      [192, 17.21],
+      [432, 16.56]
+    ],
+    "estimated": false
+  },
+  "foldable-wood-phone-stand-09809": {
+    "setup": 60,
+    "run": 0,
+    "catalog": [
+      [100, 4.02],
+      [250, 3.92],
+      [500, 3.83],
+      [1000, 3.65]
+    ],
+    "estimated": true
+  },
+  "gerber-compleat-cutting-board-set-97181": {
+    "setup": 70,
+    "run": 0,
+    "perCarton": 3,
+    "billableLb": 12.8,
+    "catalog": [
+      [12, 145],
+      [24, 142.5],
+      [48, 140]
+    ],
+    "estimated": false
+  },
+  "glass-desk-whiteboard-with-storage-21829": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 10,
+    "billableLb": 42.19,
+    "catalog": [
+      [50, 39.833],
+      [250, 37.283],
+      [500, 35.033],
+      [1000, 33.05],
+      [2500, 25.5],
+      [5000, 23.967],
+      [10000, 22.6],
+      [25000, 13.867]
+    ],
+    "estimated": false
+  },
+  "golf-hat-clip-w-bottle-opener-and-full-color-ball-marker-64767": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 500,
+    "billableLb": 20,
+    "catalog": [
+      [50, 4.7],
+      [150, 3.8],
+      [300, 3.25]
+    ],
+    "estimated": false
+  },
+  "golf-n-brew-2-prong-divot-repair-tool-54632": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 300,
+    "billableLb": 30,
+    "catalog": [
+      [50, 5.3],
+      [150, 5.15],
+      [300, 4.95]
+    ],
+    "estimated": false
+  },
+  "happy-v-day-happys-gift-set-31984": {
+    "run": 0,
+    "estimated": true
+  },
+  "hardcover-notebook-gift-set-50472": {
+    "run": 0,
+    "perCarton": 50,
+    "billableLb": 89,
+    "catalog": [
+      [50, 16.867],
+      [200, 16.317],
+      [500, 15.217],
+      [1000, 13.95],
+      [2000, 9.983]
+    ],
+    "estimated": true
+  },
+  "jewelry-box-67742": {
+    "setup": 50,
+    "run": 0,
+    "catalog": [
+      [50, 16.8],
+      [200, 14.617],
+      [500, 14],
+      [1500, 13.333],
+      [4000, 10.833]
+    ],
+    "estimated": true
+  },
+  "key-chain-with-flashlight-06800": {
+    "setup": 50,
+    "run": 0,
+    "catalog": [
+      [100, 1.16],
+      [250, 1.12],
+      [500, 1.09],
+      [1000, 1.06],
+      [2500, 1],
+      [5000, 0.93]
+    ],
+    "estimated": true
+  },
+  "keychain-glasses-cleaning-cloth-10712": {
+    "setup": 40,
+    "run": 0,
+    "perCarton": 500,
+    "billableLb": 23,
+    "catalog": [
+      [500, 1.283],
+      [1000, 1.083],
+      [2000, 0.933],
+      [3000, 0.9],
+      [5000, 0.883]
+    ],
+    "estimated": false
+  },
+  "large-inspiration-journal-39613": {
+    "setup": 90,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 80,
+    "catalog": [
+      [100, 12.22],
+      [250, 12.06],
+      [500, 10.8],
+      [1000, 10.64],
+      [2500, 9.63]
+    ],
+    "estimated": false
+  },
+  "luxury-stationery-gift-set-with-custom-logo-91658": {
+    "setup": 35,
+    "run": 0,
+    "perCarton": 10,
+    "billableLb": 56.59,
+    "catalog": [
+      [10, 55.57],
+      [50, 49.46],
+      [100, 48.93],
+      [500, 22.69],
+      [1000, 22.2],
+      [5000, 21.71],
+      [50000, 20.76]
+    ],
+    "estimated": false
+  },
+  "magnetic-sand-timer-hourglass-68470": {
+    "setup": 59,
+    "run": 0,
+    "perCarton": 26,
+    "billableLb": 41.96,
+    "catalog": [
+      [50, 14.7],
+      [100, 13.52],
+      [250, 12.24],
+      [500, 11.55]
+    ],
+    "estimated": false
+  },
+  "marble-cutting-board-charcuterie-set-29720": {
+    "run": 0.04,
+    "perCarton": 10,
+    "billableLb": 50,
+    "catalog": [
+      [5, 75.27],
+      [10, 65.45],
+      [15, 56.91],
+      [20, 49.49]
+    ],
+    "estimated": true
+  },
+  "mini-candle-with-bamboo-lid-41091": {
+    "setup": 40,
+    "run": 0.25,
+    "perCarton": 100,
+    "billableLb": 37,
+    "catalog": [
+      [100, 8.73],
+      [200, 7.59],
+      [500, 6.6],
+      [1000, 5.74],
+      [2500, 4.99]
+    ],
+    "estimated": false
+  },
+  "mini-cylinder-led-flashlight-key-tag-95723": {
+    "setup": 40,
+    "run": 0,
+    "perCarton": 250,
+    "billableLb": 7.34,
+    "catalog": [
+      [250, 1.93],
+      [500, 1.68],
+      [1000, 1.46],
+      [2500, 1.27],
+      [5000, 1.1]
+    ],
+    "estimated": false
+  },
+  "mini-everyday-bamboo-cutting-board-62930": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 50,
+    "billableLb": 24,
+    "catalog": [
+      [50, 8.06],
+      [100, 7.8],
+      [250, 7.55],
+      [500, 7.27]
+    ],
+    "estimated": false
+  },
+  "mini-grip-3-25-tape-measure-keychain-48053": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 500,
+    "billableLb": 24.26,
+    "catalog": [
+      [200, 1.99],
+      [600, 1.89],
+      [1200, 1.79],
+      [2600, 1.69],
+      [5200, 1.59]
+    ],
+    "estimated": false
+  },
+  "mini-jewelry-box-travel-40807": {
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 30.78,
+    "catalog": [
+      [100, 4.8],
+      [500, 4.65],
+      [1000, 4.55],
+      [3000, 4.45],
+      [5000, 1.95],
+      [10000, 1.9]
+    ],
+    "estimated": true
+  },
+  "mini-jewelry-travel-case-07654": {
+    "setup": 40,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 28,
+    "catalog": [
+      [100, 5.5],
+      [500, 4.667],
+      [1000, 4],
+      [2500, 2.667],
+      [5000, 2.333],
+      [10000, 2]
+    ],
+    "estimated": false
+  },
+  "multi-layer-jewelry-storage-bag-24887": {
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 37.99,
+    "catalog": [
+      [10, 11.427],
+      [50, 9.301],
+      [100, 8.839],
+      [300, 8.793],
+      [500, 8.701],
+      [1000, 8.608],
+      [3000, 6.607]
+    ],
+    "estimated": true
+  },
+  "multifunctional-jewelry-box-04889": {
+    "run": 0,
+    "perCarton": 500,
+    "billableLb": 35.2,
+    "catalog": [
+      [500, 0.823],
+      [1000, 0.68]
+    ],
+    "estimated": true
+  },
+  "nice-n-cozy-fleece-gift-set-23672": {
+    "setup": 0,
+    "run": 0,
+    "catalog": [
+      [50, 46.36],
+      [100, 44.85],
+      [250, 44.13],
+      [500, 43.44],
+      [750, 42.43],
+      [1000, 41.17]
+    ],
+    "estimated": true
+  },
+  "office-buddy-cube-07198": {
+    "setup": 40,
+    "run": 0.25,
+    "perCarton": 36,
+    "billableLb": 28,
+    "catalog": [
+      [144, 11.64],
+      [288, 10.12],
+      [576, 8.8],
+      [1008, 7.65],
+      [2016, 6.65]
+    ],
+    "estimated": false
+  },
+  "office-kit-gift-set-61430": {
+    "setup": 118,
+    "run": 0,
+    "perCarton": 10,
+    "billableLb": 41.96,
+    "catalog": [
+      [25, 28.95],
+      [50, 27.75],
+      [100, 25.98],
+      [250, 24.85],
+      [500, 23.95]
+    ],
+    "estimated": false
+  },
+  "on-the-go-travel-kit-88013": {
+    "setup": 100,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 23.27,
+    "catalog": [
+      [150, 9.45],
+      [250, 8.83],
+      [500, 8.25],
+      [1000, 7.71]
+    ],
+    "estimated": false
+  },
+  "peel-and-stick-photo-memory-scrapbook-23813": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 20,
+    "billableLb": 39.68,
+    "catalog": [
+      [20, 22.4],
+      [50, 22.225],
+      [80, 21],
+      [100, 19.915],
+      [500, 15.75],
+      [800, 12.372],
+      [1000, 11.375],
+      [3000, 9.625]
+    ],
+    "estimated": false
+  },
+  "peggie-desktop-pegboard-organizer-11674": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 1,
+    "billableLb": 6.22,
+    "catalog": [
+      [50, 34.8],
+      [100, 31.9],
+      [150, 31.17],
+      [200, 30.46],
+      [500, 29]
+    ],
+    "estimated": false
+  },
+  "phone-stand-and-screen-cleaner-combo-key-chain-57780": {
+    "setup": 40,
+    "run": 0.25,
+    "perCarton": 250,
+    "billableLb": 8,
+    "catalog": [
+      [250, 1.84],
+      [500, 1.6],
+      [1000, 1.39],
+      [2500, 1.21],
+      [5000, 1.05]
+    ],
+    "estimated": false
+  },
+  "portable-pu-leather-travel-mini-photo-album-with-keychain-36304": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 1000,
+    "billableLb": 55.12,
+    "catalog": [
+      [100, 2.133],
+      [200, 2.1],
+      [500, 2.067],
+      [1000, 2.05],
+      [2000, 1.85],
+      [5000, 1.817],
+      [10000, 1.783],
+      [20000, 1.75]
+    ],
+    "estimated": false
+  },
+  "premium-power-and-lifestyle-kit-gift-set-12957": {
+    "setup": 36,
+    "run": 1,
+    "perCarton": 23,
+    "billableLb": 35.22,
+    "catalog": [[5, 79.95]],
+    "estimated": false
+  },
+  "pu-leather-jewelry-storage-box-46841": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 22.44,
+    "catalog": [
+      [100, 8.167],
+      [300, 7.167],
+      [800, 6.5],
+      [2000, 4.667],
+      [5000, 4.167],
+      [10000, 3.167]
+    ],
+    "estimated": false
+  },
+  "pvc-key-holder-24393": {
+    "setup": 50,
+    "run": 0,
+    "catalog": [
+      [100, 0.91],
+      [250, 0.87],
+      [500, 0.81],
+      [1000, 0.75],
+      [2500, 0.7],
+      [5000, 0.65]
+    ],
+    "estimated": true
+  },
+  "rain-gauge": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 48,
+    "billableLb": 4,
+    "catalog": [
+      [150, 4.39],
+      [250, 4.22],
+      [500, 4.12],
+      [1000, 4.03],
+      [1500, 3.85],
+      [2500, 3.77]
+    ],
+    "estimated": false
+  },
+  "rpet-roll-up-picnic-blanket": {
+    "setup": 45,
+    "run": 0.65,
+    "perCarton": 16,
+    "billableLb": 39.75,
+    "catalog": [
+      [25, 13.05],
+      [50, 12.67],
+      [100, 12.3],
+      [250, 11.94],
+      [500, 11.59]
+    ],
+    "estimated": false
+  },
+  "smores-dessert-charcuterie-board-68527": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 3,
+    "billableLb": 25.25,
+    "catalog": [
+      [25, 50.48],
+      [50, 48.08],
+      [100, 46.69],
+      [250, 45.32]
+    ],
+    "estimated": false
+  },
+  "sandstone-uv-coasters-99732": {
+    "setup": 75,
+    "run": 0,
+    "catalog": [
+      [100, 4.13],
+      [250, 3.79],
+      [500, 3.47],
+      [1000, 3.34]
+    ],
+    "estimated": true
+  },
+  "scented-sticks-diffuser-and-candle-gift-set-62584": {
+    "setup": 80,
+    "run": 0,
+    "perCarton": 24,
+    "billableLb": 28.1,
+    "catalog": [
+      [48, 20.333],
+      [96, 18.833],
+      [480, 11.333],
+      [960, 9.5],
+      [2880, 8.833],
+      [5760, 8],
+      [8640, 7.167]
+    ],
+    "estimated": false
+  },
+  "self-adhesive-scrapbook-album-37897": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 20,
+    "billableLb": 40.79,
+    "catalog": [
+      [15, 32.833],
+      [30, 28.333],
+      [100, 26.333],
+      [300, 24],
+      [500, 12.9],
+      [800, 11.5]
+    ],
+    "estimated": false
+  },
+  "smart-constant-temperature-usb-powered-portable-mug-warmer-49141": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 90,
+    "billableLb": 33.33,
+    "catalog": [
+      [50, 5.5],
+      [100, 5.4],
+      [200, 5.3],
+      [500, 5.25],
+      [1000, 4.75],
+      [2000, 4.65],
+      [5000, 4.6],
+      [10000, 4.5]
+    ],
+    "estimated": false
+  },
+  "snowed-in-gift-set-in-cardboard-box-97963": {
+    "setup": 125,
+    "run": 0,
+    "catalog": [
+      [10, 50.8],
+      [25, 47.62],
+      [50, 46.6],
+      [100, 45.58],
+      [250, 43.78]
+    ],
+    "estimated": true
+  },
+  "spa-gift-kit-lip-balm-bath-bomb-soy-wax-candle-and-matches-08647": {
+    "setup": 62.5,
+    "run": 0,
+    "catalog": [
+      [25, 34.51],
+      [50, 32.87],
+      [100, 31.38],
+      [250, 29.58],
+      [500, 28.26],
+      [1000, 26.55],
+      [2500, 23.15]
+    ],
+    "estimated": true
+  },
+  "square-jewelry-box-98420": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 28.58,
+    "catalog": [
+      [50, 5.422],
+      [100, 4.963],
+      [250, 3.662],
+      [500, 3.155],
+      [750, 3.04],
+      [1000, 1.74],
+      [3000, 1.67],
+      [5000, 1.6],
+      [7000, 1.488],
+      [10000, 1.335]
+    ],
+    "estimated": false
+  },
+  "summer-gift-set-58498": {
+    "run": 0,
+    "perCarton": 10,
+    "billableLb": 36,
+    "catalog": [
+      [50, 51.617],
+      [100, 51],
+      [300, 50.433],
+      [500, 49.867],
+      [1000, 27.833],
+      [3000, 27.233]
+    ],
+    "estimated": true
+  },
+  "tea-gift-set-classic-soy-candle-and-stash-tea-bags-59243": {
+    "setup": 62.5,
+    "run": 0,
+    "catalog": [
+      [5, 28.591],
+      [10, 25.409],
+      [25, 22.87],
+      [50, 21.574],
+      [100, 20.803],
+      [250, 19.057],
+      [500, 17.879],
+      [1000, 16.818]
+    ],
+    "estimated": true
+  },
+  "three-pack-scented-wax-candles-16490": {
+    "setup": 99,
+    "run": 0,
+    "catalog": [
+      [48, 42.14],
+      [96, 40.13],
+      [192, 38.97],
+      [576, 37.83]
+    ],
+    "estimated": true
+  },
+  "travel-jewelry-box-67743": {
+    "setup": 50,
+    "run": 0,
+    "catalog": [
+      [50, 11.9],
+      [200, 9.833],
+      [500, 9.333],
+      [2000, 7.667],
+      [5000, 5.833]
+    ],
+    "estimated": true
+  },
+  "travel-jewelry-case-convenient-storage-box-92147": {
+    "run": 0,
+    "perCarton": 120,
+    "billableLb": 21.12,
+    "catalog": [
+      [100, 3.7],
+      [200, 3.3],
+      [500, 2.7],
+      [1000, 2.5]
+    ],
+    "estimated": true
+  },
+  "tucson-banded-medio-lined-white-page-journal-gift-set-47764": {
+    "setup": 67,
+    "run": 0.6,
+    "perCarton": 17,
+    "billableLb": 19,
+    "catalog": [
+      [50, 31],
+      [250, 28.42],
+      [500, 25.83],
+      [1000, 23.25]
+    ],
+    "estimated": false
+  },
+  "tumbler-gift-set-22931": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 28,
+    "billableLb": 12,
+    "catalog": [
+      [12, 63.55],
+      [24, 61.36],
+      [48, 59.16],
+      [96, 56.97]
+    ],
+    "estimated": false
+  },
+  "u-go-travel-toiletry-kit": {
+    "setup": 40,
+    "run": 0,
+    "perCarton": 80,
+    "billableLb": 32,
+    "catalog": [
+      [50, 10.5],
+      [250, 10.1],
+      [500, 9.7],
+      [1000, 9.35]
+    ],
+    "estimated": false
+  },
+  "vanilla-scented-soy-wax-candle-in-glass-jar-small-65730": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 50,
+    "billableLb": 20,
+    "catalog": [
+      [200, 3.49],
+      [500, 3.38],
+      [1000, 3.29],
+      [2500, 3.19]
+    ],
+    "estimated": false
+  },
+  "vanilla-scented-soy-wax-candle-in-glass-jar-w-bamboo-lid-la-65847": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 32,
+    "billableLb": 29,
+    "catalog": [
+      [150, 6.74],
+      [250, 6.55],
+      [500, 6.35],
+      [1000, 6.17],
+      [2500, 5.99]
+    ],
+    "estimated": false
+  },
+  "vintage-leather-luggage-tag-23996": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 300,
+    "billableLb": 27,
+    "catalog": [
+      [100, 6.8],
+      [250, 6.48],
+      [500, 6.19],
+      [1000, 5.94]
+    ],
+    "estimated": false
+  },
+  "vinyl-wrapped-paddle-style-bottle-opener-66543": {
+    "setup": 60,
+    "run": 0.5,
+    "perCarton": 100,
+    "billableLb": 28,
+    "catalog": [
+      [100, 3.1],
+      [250, 3],
+      [500, 2.95],
+      [1000, 2.85],
+      [2500, 2.8]
+    ],
+    "estimated": false
+  },
+  "watson-square-pu-leather-coaster-54007": {
+    "setup": 60,
+    "run": 0,
+    "catalog": [
+      [50, 8.52],
+      [75, 7.78],
+      [150, 7.29],
+      [250, 6.85]
+    ],
+    "estimated": true
+  },
+  "welcome-to-the-team-gift-set-1-19494": {
+    "setup": 70,
+    "run": 0,
+    "perCarton": 2,
+    "billableLb": 26.65,
+    "catalog": [
+      [12, 69.43],
+      [25, 59.54],
+      [50, 51.98],
+      [100, 49.98]
+    ],
+    "estimated": false
+  },
+  "1-9-oz-spf-30-sunscreen-with-carabiner-34984": {
+    "setup": 45,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 19,
+    "catalog": [
+      [100, 3.62],
+      [250, 3.35],
+      [500, 3.3],
+      [1000, 3.23],
+      [2500, 3.12]
+    ],
+    "estimated": false
+  },
+  "12-w-x-12-h-heavy-duty-golf-towel-with-clip-the-wedge-74565": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 250,
+    "billableLb": 29.01,
+    "catalog": [
+      [200, 1.89],
+      [300, 1.75],
+      [500, 1.65],
+      [1000, 1.59],
+      [2500, 1.59]
+    ],
+    "estimated": false
+  },
+  "12-can-convertible-duffel-cooler-2-in-1-bag-16-colors-92912": {
+    "setup": 62.5,
+    "run": 0,
+    "perCarton": 10,
+    "billableLb": 29.61,
+    "catalog": [
+      [20, 26.99],
+      [50, 26.2],
+      [100, 25.19]
+    ],
+    "estimated": false
+  },
+  "18oz-travel-stainless-insulated-bottle-w-lid-straw-and-handl-55509": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 36,
+    "billableLb": 34.82,
+    "catalog": [
+      [72, 13.63],
+      [108, 13.42],
+      [216, 13.16],
+      [504, 12.89],
+      [1008, 12.58]
+    ],
+    "estimated": false
+  },
+  "20-oz-stainless-steel-sports-bottle-with-straw-lid-29580": {
+    "setup": 35,
+    "run": 0,
+    "perCarton": 48,
+    "billableLb": 35.96,
+    "catalog": [
+      [50, 6.05],
+      [250, 5.1],
+      [1000, 4.533],
+      [5000, 4.417]
+    ],
+    "estimated": false
+  },
+  "26-hole-indoor-pickleball-84311": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 24.28,
+    "catalog": [
+      [150, 1.72],
+      [250, 1.66],
+      [500, 1.59],
+      [1000, 1.54],
+      [1500, 1.48],
+      [2500, 1.42]
+    ],
+    "estimated": false
+  },
+  "4-person-rolling-picnic-cooler-set-06905": {
+    "setup": 70,
+    "run": 18.75,
+    "perCarton": 2,
+    "billableLb": 31.77,
+    "catalog": [
+      [12, 76.9],
+      [50, 72.47],
+      [100, 69.78],
+      [300, 66.11],
+      [500, 62.81],
+      [1000, 59.81],
+      [2500, 53.83],
+      [5000, 47.1],
+      [10000, 44.33]
+    ],
+    "estimated": false
+  },
+  "40-hole-outdoor-seamless-pickleball-98945": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 24.28,
+    "catalog": [
+      [150, 3.61],
+      [250, 3.51],
+      [500, 3.39],
+      [1000, 3.29],
+      [1500, 3.2],
+      [2500, 3.12]
+    ],
+    "estimated": false
+  },
+  "40-oz-stainless-steel-double-wall-water-bottle-27887": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 25,
+    "billableLb": 34.09,
+    "catalog": [
+      [25, 26.42],
+      [100, 25.65],
+      [300, 24.9],
+      [500, 24.17],
+      [1000, 23.47]
+    ],
+    "estimated": false
+  },
+  "44-arc-automatic-open-telescopic-folding-umbrella-85261": {
+    "setup": 50,
+    "run": 0.5,
+    "perCarton": 50,
+    "billableLb": 38,
+    "catalog": [
+      [40, 16.54],
+      [100, 14.38],
+      [240, 12.5],
+      [500, 10.87],
+      [1000, 9.45]
+    ],
+    "estimated": false
+  },
+  "6-pack-insulated-heathered-lunch-bag-00906": {
+    "setup": 59,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 36.4,
+    "catalog": [
+      [100, 5.15],
+      [250, 4.85],
+      [500, 4.65],
+      [1000, 4.55],
+      [2500, 4.38]
+    ],
+    "estimated": false
+  },
+  "60-arc-golf-umbrella-21607": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 25,
+    "billableLb": 30.39,
+    "catalog": [
+      [100, 17.3],
+      [300, 12.5],
+      [500, 11.1],
+      [1000, 8.5],
+      [2500, 7.1],
+      [5000, 6.2]
+    ],
+    "estimated": false
+  },
+  "60-arc-jumbo-golf-umbrella-48490": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 24,
+    "billableLb": 29.99,
+    "catalog": [
+      [24, 14.49],
+      [72, 14.09],
+      [144, 13.69],
+      [288, 13.29],
+      [576, 12.89]
+    ],
+    "estimated": false
+  },
+  "68-x24-non-slip-yoga-mat-fitness-exercise-49834": {
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 35,
+    "catalog": [
+      [100, 11.817],
+      [200, 11.667],
+      [500, 11.6],
+      [1000, 11.583],
+      [2000, 11.517],
+      [5000, 11.367]
+    ],
+    "estimated": true
+  },
+  "adjustable-white-cast-aluminum-bracket-for-1-flagpole-59470": {
+    "run": 0,
+    "perCarton": 1,
+    "billableLb": 2.01,
+    "catalog": [[1, 10.68]],
+    "estimated": true
+  },
+  "airmate-xl-tripod-fan-08438": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 40,
+    "billableLb": 41.44,
+    "catalog": [
+      [50, 14.51],
+      [100, 14.09],
+      [250, 13.68],
+      [500, 13.28],
+      [1000, 12.89]
+    ],
+    "estimated": false
+  },
+  "alpine-rpet-sherpa-blanket-17712": {
+    "setup": 35,
+    "run": 0.35,
+    "catalog": [
+      [25, 26.22],
+      [50, 22.8],
+      [100, 19.83],
+      [250, 17.24],
+      [500, 14.99]
+    ],
+    "estimated": true
+  },
+  "attor-captain-foldable-chair-62390": {
+    "setup": 65,
+    "run": 0,
+    "perCarton": 6,
+    "billableLb": 34,
+    "catalog": [
+      [1, 28.1],
+      [12, 27.41],
+      [24, 26.76],
+      [48, 26.14],
+      [100, 25.84],
+      [250, 25.26]
+    ],
+    "estimated": false
+  },
+  "aurin-translucent-flying-discs-16584": {
+    "setup": 45,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 25.97,
+    "catalog": [
+      [100, 1.71],
+      [250, 1.67],
+      [500, 1.63],
+      [1000, 1.57],
+      [2500, 1.54],
+      [5000, 1.49]
+    ],
+    "estimated": false
+  },
+  "aviana-mini-backpack-cooler-98779": {
+    "setup": 70,
+    "run": 0,
+    "perCarton": 20,
+    "billableLb": 26.65,
+    "catalog": [
+      [25, 34.71],
+      [50, 29.77],
+      [100, 25.99],
+      [300, 24.98]
+    ],
+    "estimated": false
+  },
+  "bbq-grill-and-cooler-2-in-1-set-for-camping-parties-and-picn-02679": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 6,
+    "billableLb": 40.4,
+    "catalog": [
+      [50, 29.44],
+      [100, 28.79],
+      [200, 27.99],
+      [500, 27.34]
+    ],
+    "estimated": false
+  },
+  "birdie-bamboo-golf-tee-set-81114": {
+    "setup": 60,
+    "run": 0,
+    "catalog": [
+      [100, 3.96],
+      [250, 3.63],
+      [500, 3.55],
+      [1000, 3.47],
+      [2500, 3.3]
+    ],
+    "estimated": true
+  },
+  "bottled-water-8-oz-29092": {
+    "setup": 157,
+    "run": 0,
+    "catalog": [
+      [24, 1.5],
+      [360, 1.43],
+      [720, 1.32],
+      [1200, 1.13],
+      [2400, 0.98],
+      [4800, 0.93],
+      [9600, 0.83]
+    ],
+    "estimated": true
+  },
+  "butt-seat-low-foam-eva-stadium-cushion-school-playground-70711": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 52.23,
+    "catalog": [
+      [50, 6.167],
+      [200, 5.967],
+      [500, 5.6],
+      [1000, 5.267],
+      [2500, 4.6],
+      [5000, 4.45],
+      [10000, 4.167],
+      [20000, 3.917]
+    ],
+    "estimated": false
+  },
+  "c-shape-handle-double-layer-inverted-self-standing-umbrella-41736": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 50,
+    "billableLb": 55.12,
+    "catalog": [
+      [200, 9.97],
+      [500, 9.32],
+      [1000, 7.95],
+      [3000, 6.08],
+      [5000, 5.37],
+      [20000, 4.64]
+    ],
+    "estimated": false
+  },
+  "camping-chair-48871": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 10,
+    "billableLb": 35,
+    "catalog": [
+      [100, 15.8],
+      [300, 15.5],
+      [800, 14.5],
+      [1000, 14],
+      [5000, 13.5],
+      [10000, 10.99]
+    ],
+    "estimated": false
+  },
+  "camping-outdoor-foldable-directors-chair-25894": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 4,
+    "billableLb": 69.64,
+    "catalog": [
+      [500, 79.983],
+      [1000, 76.65],
+      [3000, 73.317],
+      [5000, 69.983],
+      [10000, 66.65],
+      [20000, 56.65]
+    ],
+    "estimated": false
+  },
+  "carbon-fiber-pickleball-set": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 30,
+    "billableLb": 35.67,
+    "catalog": [
+      [50, 35.683],
+      [100, 35.517],
+      [300, 35.35],
+      [1000, 35.183],
+      [5000, 35.017],
+      [10000, 34.85]
+    ],
+    "estimated": false
+  },
+  "challenger-ii-umbrella-1-imprint-63215": {
+    "setup": 20,
+    "run": 0,
+    "catalog": [
+      [12, 27.51],
+      [25, 26.68],
+      [50, 25.86],
+      [75, 25.31],
+      [100, 24.21]
+    ],
+    "estimated": true
+  },
+  "classic-straw-lifeguard-hat-08057": {
+    "setup": 40,
+    "run": 0,
+    "perCarton": 50,
+    "billableLb": 69.66,
+    "catalog": [
+      [50, 25.4],
+      [100, 23.583],
+      [200, 22.3],
+      [500, 20.817],
+      [2000, 12.9],
+      [5000, 12.567],
+      [50000, 11.9]
+    ],
+    "estimated": false
+  },
+  "classic-sunglasses-89994": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 333,
+    "billableLb": 20,
+    "catalog": [
+      [150, 1.6],
+      [250, 1.5],
+      [500, 1.44],
+      [1000, 1.37],
+      [1500, 1.29],
+      [2500, 1.21]
+    ],
+    "estimated": false
+  },
+  "colorful-foldable-paper-fan-29765": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 500,
+    "billableLb": 27.56,
+    "catalog": [
+      [100, 2.726],
+      [500, 2.338],
+      [1000, 1.748],
+      [2000, 1.469],
+      [8000, 1.129],
+      [10000, 0.859],
+      [30000, 0.639]
+    ],
+    "estimated": false
+  },
+  "compact-portable-hammock-26172": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 15,
+    "billableLb": 29.77,
+    "catalog": [
+      [30, 37.42],
+      [60, 36.56],
+      [90, 35.34],
+      [120, 33.47],
+      [240, 31.8]
+    ],
+    "estimated": false
+  },
+  "compact-windproof-folding-umbrella-black-travel-rain-gift-06310": {
+    "setup": 35,
+    "run": 0,
+    "perCarton": 50,
+    "billableLb": 50.6,
+    "catalog": [
+      [50, 14.95],
+      [250, 13.65],
+      [1000, 12.95],
+      [3000, 12.467],
+      [6000, 12.15],
+      [10000, 12.133]
+    ],
+    "estimated": false
+  },
+  "cooler-backpack-chair-17773": {
+    "setup": 0,
+    "run": 0,
+    "catalog": [
+      [13, 100.12],
+      [25, 73.52],
+      [50, 71.1],
+      [100, 68.88],
+      [250, 67.78]
+    ],
+    "estimated": true
+  },
+  "cooler-or-toiletry-bag-65100": {
+    "run": 0,
+    "perCarton": 80,
+    "billableLb": 72.44,
+    "catalog": [
+      [50, 11.254],
+      [100, 10.492],
+      [300, 9.77],
+      [500, 7.683],
+      [1000, 7.644],
+      [2000, 4.085],
+      [3000, 3.739]
+    ],
+    "estimated": true
+  },
+  "custom-portable-sturdy-durable-folding-camping-chair-42570": {
+    "setup": 35,
+    "run": 0,
+    "perCarton": 1,
+    "billableLb": 21.85,
+    "catalog": [
+      [10, 47.783],
+      [20, 46.867],
+      [40, 46.033],
+      [80, 45.2],
+      [160, 43.55],
+      [320, 42.267]
+    ],
+    "estimated": false
+  },
+  "daydreams-pocket-hammock-71563": {
+    "setup": 45,
+    "run": 0.5,
+    "perCarton": 25,
+    "billableLb": 39.75,
+    "catalog": [
+      [25, 38.46],
+      [50, 33.44],
+      [100, 29.08],
+      [250, 25.29],
+      [500, 21.99]
+    ],
+    "estimated": false
+  },
+  "disposable-one-piece-raincoat-94751": {
+    "setup": 45,
+    "run": 0,
+    "perCarton": 300,
+    "billableLb": 73,
+    "catalog": [
+      [100, 5.1],
+      [200, 4.133],
+      [500, 3.8],
+      [1000, 3.3],
+      [3000, 1.85],
+      [10000, 1.767],
+      [15000, 1.7],
+      [30000, 1.55]
+    ],
+    "estimated": false
+  },
+  "dri-duck-compact-folding-field-camping-chair-42333": {
+    "setup": 30,
+    "run": 0.95,
+    "perCarton": 6,
+    "billableLb": 20.95,
+    "catalog": [
+      [6, 75.99],
+      [12, 72.99],
+      [24, 69.99],
+      [48, 66.99]
+    ],
+    "estimated": false
+  },
+  "econscious-packable-yoga-mat-and-carry-bag-28033": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 10,
+    "billableLb": 34.18,
+    "catalog": [
+      [10, 34.99],
+      [20, 34.99],
+      [60, 34.99],
+      [120, 34.99]
+    ],
+    "estimated": false
+  },
+  "electric-reusable-hand-warmer-power-bank-75946": {
+    "setup": 50,
+    "run": 0,
+    "catalog": [
+      [50, 16.917],
+      [250, 15.6],
+      [500, 13.367],
+      [2000, 12.783],
+      [6000, 11.933],
+      [8000, 10.167]
+    ],
+    "estimated": true
+  },
+  "eva-foam-square-stadium-seat-cushion-with-handle-52654": {
+    "setup": 63,
+    "run": 0,
+    "perCarton": 100,
+    "billableLb": 49.86,
+    "catalog": [
+      [100, 6.83],
+      [500, 5.57],
+      [1000, 2.43],
+      [3000, 2.22],
+      [5000, 1.98]
+    ],
+    "estimated": false
+  },
+  "fleece-roll-up-blanket-96764": {
+    "setup": 55,
+    "run": 0,
+    "perCarton": 25,
+    "billableLb": 35.22,
+    "catalog": [
+      [75, 10.49],
+      [150, 10.19],
+      [250, 9.99],
+      [500, 9.79],
+      [1000, 9.59]
+    ],
+    "estimated": false
+  },
+  "fold-up-flyer-with-case-95989": {
+    "setup": 59,
+    "run": 0,
+    "perCarton": 500,
+    "billableLb": 21.76,
+    "catalog": [
+      [125, 1.21],
+      [250, 1.16],
+      [500, 1.09],
+      [1000, 1.05],
+      [2500, 0.97]
+    ],
+    "estimated": false
+  },
+  "foldable-aluminum-kermit-chair-01433": {
+    "setup": 62.5,
+    "run": 0,
+    "perCarton": 4,
+    "billableLb": 59.57,
+    "catalog": [
+      [50, 91.233],
+      [100, 89.783],
+      [300, 88.5],
+      [500, 88.167],
+      [1000, 87.683],
+      [3000, 87.25]
+    ],
+    "estimated": false
+  },
+  "folding-captains-camping-chair-87368": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 6,
+    "billableLb": 26.5,
+    "catalog": [
+      [6, 31.99],
+      [24, 29.95],
+      [48, 28.85],
+      [72, 27.75],
+      [96, 26.65]
+    ],
+    "estimated": false
+  },
+  "folding-outdoor-camping-chair-with-carry-bag-and-cup-holder-47559": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 4,
+    "billableLb": 37.28,
+    "catalog": [
+      [50, 37.983],
+      [100, 36.4],
+      [300, 33.183],
+      [500, 30.033],
+      [1000, 24.767],
+      [6000, 18.1]
+    ],
+    "estimated": false
+  },
+  "full-bleed-custom-memory-foam-stadium-seat-w-handle-47669": {
+    "setup": 35,
+    "run": 0,
+    "perCarton": 50,
+    "billableLb": 37.44,
+    "catalog": [
+      [500, 10.65],
+      [750, 10.267],
+      [1000, 9.85],
+      [1500, 8.6],
+      [2000, 6.817],
+      [3000, 6.55],
+      [5000, 6.283],
+      [7500, 5.767]
+    ],
+    "estimated": false
+  },
+  "golf-tees-and-ball-marker-in-matchbook-card-57838": {
+    "setup": 50,
+    "run": 0,
+    "perCarton": 500,
+    "billableLb": 33.67,
+    "catalog": [
+      [500, 1.65],
+      [1000, 1.59],
+      [2500, 1.54]
+    ],
+    "estimated": false
+  },
+  "hampton-outdoor-picnic-blanket-42473": {
+    "setup": 60,
+    "run": 0,
+    "perCarton": 16,
+    "billableLb": 66.39,
+    "catalog": [
+      [16, 41.99],
+      [32, 39.99],
+      [96, 37.99],
+      [160, 35.99],
+      [240, 33.99]
+    ],
+    "estimated": false
+  },
+  "hampton-xl-folding-outdoor-camping-chair-42468": {
+    "setup": 30,
+    "run": 0.95,
+    "perCarton": 4,
+    "billableLb": 38.2,
+    "catalog": [
+      [12, 77.95],
+      [24, 76.16],
+      [96, 73.62],
+      [144, 69.75],
+      [240, 66.25]
+    ],
+    "estimated": false
+  },
+  "hammock-chair-hanging-rope-swing-81838": {
+    "run": 0,
+    "estimated": true
+  },
   "100-cotton-canvas-apron-74411": {
     "run": 0,
     "perCarton": 100,

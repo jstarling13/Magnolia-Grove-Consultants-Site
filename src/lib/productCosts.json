@@ -9989,6 +9989,2013 @@
       [48, 30.765]
     ]
   },
+  "gerber-dime-mini-multi-tool-black-74613": {
+    "setupCost": 48,
+    "netCost": [
+      [12, 30.793],
+      [24, 30.093],
+      [48, 29.393]
+    ]
+  },
+  "heritage-pocket-knife-57726": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 4.836],
+      [250, 4.368],
+      [500, 4.098],
+      [1000, 3.954]
+    ]
+  },
+  "hex-wrench-hammer-pliers-w-multi-tools-05337": {
+    "setupCost": 35,
+    "netCost": [
+      [100, 11.91],
+      [300, 11.71],
+      [500, 11.34],
+      [1000, 7.18],
+      [3000, 7],
+      [5000, 6.79]
+    ]
+  },
+  "high-sierra-66-led-3-in-1-camping-lantern-44365": {
+    "setupCost": 32.5,
+    "netCost": [
+      [12, 58.37],
+      [24, 44.21],
+      [100, 42.84],
+      [150, 41.11],
+      [250, 39.82],
+      [400, 39.2]
+    ]
+  },
+  "kershaw-eris-07583": {
+    "setupCost": 56,
+    "netCost": [
+      [12, 43.2],
+      [48, 42.3],
+      [144, 41.1]
+    ]
+  },
+  "kershaw-scallion-fully-customizable-51686": {
+    "setupCost": null,
+    "netCost": [[300, 66]]
+  },
+  "kershaw-shuffle-22547": {
+    "setupCost": 56,
+    "netCost": [
+      [24, 24],
+      [48, 23.1],
+      [144, 21.9]
+    ]
+  },
+  "keyring-tape-measure-spirit-level-tool-57200": {
+    "setupCost": 50,
+    "netCost": [
+      [200, 0.458],
+      [800, 0.372],
+      [1500, 0.308],
+      [5000, 0.297],
+      [10000, 0.175],
+      [50000, 0.164]
+    ]
+  },
+  "large-round-4-in-one-magnetic-driver-set-fc-49569": {
+    "setupCost": 48,
+    "netCost": [
+      [150, 3.9],
+      [250, 3.81],
+      [500, 3.72],
+      [1000, 3.648]
+    ]
+  },
+  "leatherman-bond-85961": {
+    "setupCost": 56,
+    "netCost": [
+      [12, 48.75],
+      [24, 47.125],
+      [144, 45.5]
+    ]
+  },
+  "leatherman-rev-multi-tool": {
+    "setupCost": 56,
+    "netCost": [
+      [24, 43.225],
+      [48, 42.575],
+      [144, 40.918]
+    ]
+  },
+  "led-rechargeable-zoomable-flashlight-with-carabiner-54245": {
+    "setupCost": 50,
+    "netCost": [
+      [200, 3.79],
+      [800, 3.54],
+      [2000, 3.29],
+      [5000, 3.05],
+      [10000, 2.55]
+    ]
+  },
+  "magbeam-mini-led-flashlight-03836": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 4.38],
+      [250, 4.254],
+      [500, 4.134],
+      [1000, 4.008],
+      [2500, 3.894]
+    ]
+  },
+  "magnifier-and-led-light-key-chain-12973": {
+    "setupCost": 32,
+    "netCost": [
+      [250, 1.35],
+      [500, 1.176],
+      [1000, 1.02],
+      [2500, 0.888],
+      [5000, 0.774]
+    ]
+  },
+  "mini-4-bit-screwdriver-tool-kit-81936": {
+    "setupCost": 45,
+    "netCost": [
+      [200, 1.5],
+      [500, 1.4],
+      [1000, 1.3],
+      [5000, 1.2],
+      [10000, 1.1],
+      [15000, 1]
+    ]
+  },
+  "mini-led-keychain-flashlight-torch-with-carabiner-16887": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 0.744],
+      [500, 0.63],
+      [1000, 0.552],
+      [5000, 0.486],
+      [10000, 0.366]
+    ]
+  },
+  "mini-maglite-aaa-flashlight-19026": {
+    "setupCost": 48,
+    "netCost": [
+      [36, 14.54],
+      [72, 14.06],
+      [108, 13.585],
+      [144, 13.351]
+    ]
+  },
+  "mini-tape-measure-keychain-21308": {
+    "setupCost": null,
+    "netCost": [
+      [500, 0.34],
+      [1000, 0.32],
+      [2000, 0.3],
+      [3000, 0.29],
+      [4000, 0.28],
+      [5000, 0.27]
+    ]
+  },
+  "mini-tool-keychain-kit-93766": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 1.158],
+      [250, 1.008],
+      [500, 0.876],
+      [1000, 0.762],
+      [2500, 0.66]
+    ]
+  },
+  "multi-pocket-tool-camping-47336": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 8.761],
+      [300, 8.413],
+      [500, 8.071],
+      [800, 6.473],
+      [1500, 5.07],
+      [8000, 2.996]
+    ]
+  },
+  "multi-tool-with-flashlight-11337": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 8.214],
+      [150, 8.034],
+      [300, 7.854],
+      [500, 7.674],
+      [1200, 7.494]
+    ]
+  },
+  "multi-functional-tool-w-key-ring-97437": {
+    "setupCost": 40,
+    "netCost": [
+      [100, 1.434],
+      [250, 1.392],
+      [500, 1.362],
+      [1000, 1.32],
+      [2500, 1.278],
+      [5000, 1.224]
+    ]
+  },
+  "multi-purpose-tool-bag-44710": {
+    "setupCost": 50,
+    "netCost": [
+      [10, 20.99],
+      [100, 17.99],
+      [500, 14.99],
+      [1000, 11.99],
+      [2000, 10.49],
+      [5000, 9.99]
+    ]
+  },
+  "multi-purpose-waterproof-lightweight-bright-led-headlamp-01238": {
+    "setupCost": 50,
+    "netCost": [
+      [300, 1.69],
+      [500, 1.66],
+      [1000, 1.63],
+      [2000, 1.61],
+      [5000, 1.46],
+      [10000, 1.43],
+      [20000, 1.41],
+      [50000, 1.38]
+    ]
+  },
+  "multifunctional-outdoor-long-range-laser-distance-measure-99935": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 19.75],
+      [100, 18.45],
+      [200, 17.14],
+      [500, 16.99],
+      [1000, 15.47],
+      [2000, 14.96],
+      [5000, 14.51],
+      [10000, 13.7]
+    ]
+  },
+  "opinel-no-09-diy-folding-utility-knife-89457": {
+    "setupCost": 56,
+    "netCost": [
+      [24, 27.6],
+      [96, 26.7],
+      [288, 25.8]
+    ]
+  },
+  "pocket-foldable-multitool-with-wood-handle-05196": {
+    "setupCost": null,
+    "netCost": [
+      [100, 3.47],
+      [500, 2.5],
+      [1500, 2.05],
+      [5000, 1.84],
+      [15000, 1.39]
+    ]
+  },
+  "polestar-cob-headlamp-53771": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 2.178],
+      [250, 2.052],
+      [500, 1.962],
+      [1000, 1.86],
+      [2500, 1.8]
+    ]
+  },
+  "raceway-tool-set-14419": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 8.25],
+      [500, 7.9],
+      [1000, 7.2],
+      [5000, 6.6],
+      [10000, 4.4]
+    ]
+  },
+  "rechargeable-3-in-1-laser-measure-tape-93325": {
+    "setupCost": null,
+    "netCost": [
+      [50, 23.868],
+      [100, 23.85],
+      [250, 23.82],
+      [500, 23.7],
+      [1000, 23.4]
+    ]
+  },
+  "rechargeable-aluminum-led-flashlight-2-0-61937": {
+    "setupCost": 36,
+    "netCost": [
+      [100, 3.21],
+      [200, 3.114],
+      [600, 3.024],
+      [800, 2.934],
+      [1000, 2.85]
+    ]
+  },
+  "rechargeable-multifunction-tactical-flashlight-01847": {
+    "setupCost": 56,
+    "netCost": [
+      [48, 12.9],
+      [144, 12.45],
+      [288, 12]
+    ]
+  },
+  "renew-lite-rechargeable-flashlight-93244": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 2.808],
+      [250, 2.742],
+      [500, 2.676],
+      [1000, 2.55]
+    ]
+  },
+  "renew-rechargeable-cob-pocket-flashlight-81146": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 5.142],
+      [250, 5.022],
+      [500, 4.908],
+      [1000, 4.674]
+    ]
+  },
+  "renew-rechargeable-light-and-6-in-1-multi-tool-18900": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 6.594],
+      [100, 6.444],
+      [250, 6.294],
+      [500, 5.994]
+    ]
+  },
+  "rubberized-torch-light-with-strap-94458": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 1.884],
+      [250, 1.83],
+      [500, 1.776],
+      [1000, 1.722],
+      [2500, 1.674]
+    ]
+  },
+  "scout-4-in-1-multi-tool-key-chain-82295": {
+    "setupCost": 32,
+    "netCost": [
+      [250, 1.578],
+      [500, 1.374],
+      [1000, 1.194],
+      [2500, 1.038],
+      [5000, 0.9]
+    ]
+  },
+  "sk5-retractable-folding-utility-knife-62091": {
+    "setupCost": 50,
+    "netCost": [
+      [150, 6.36],
+      [500, 5.79],
+      [1500, 5.52],
+      [3000, 4.85],
+      [6000, 3.98]
+    ]
+  },
+  "slim-led-light-key-chain-89457": {
+    "setupCost": 32,
+    "netCost": [
+      [250, 1.104],
+      [500, 0.96],
+      [1000, 0.834],
+      [2500, 0.726],
+      [5000, 0.63]
+    ]
+  },
+  "snowflake-multi-tool-51183": {
+    "setupCost": 56,
+    "netCost": [
+      [72, 7.5],
+      [288, 7.05],
+      [576, 6.57]
+    ]
+  },
+  "steelmate-money-clip-tool-59590": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 4.044],
+      [250, 3.93],
+      [500, 3.81],
+      [1000, 3.702],
+      [2500, 3.594]
+    ]
+  },
+  "super-bright-led-flashlight-swivel-keychain-47719": {
+    "setupCost": 40,
+    "netCost": [
+      [100, 0.696],
+      [250, 0.672],
+      [500, 0.654],
+      [1000, 0.636],
+      [2500, 0.6],
+      [5000, 0.558]
+    ]
+  },
+  "survival-multi-tool-00596": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 1.56],
+      [300, 1.44],
+      [500, 1.38]
+    ]
+  },
+  "swiss-army-victorinox-hunter-xt-pocket-knife-48788": {
+    "setupCost": null,
+    "netCost": [
+      [12, 47.4],
+      [72, 46.8],
+      [144, 46.508],
+      [288, 46.248]
+    ]
+  },
+  "tactical-ultra-bright-cree-led-flashlight-57294": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 3.87],
+      [250, 3.78],
+      [500, 3.69],
+      [1000, 3.6],
+      [2500, 3.54]
+    ]
+  },
+  "telescopic-rechargeable-recycled-aluminum-flashlight-with-81775": {
+    "setupCost": 36,
+    "netCost": [
+      [50, 10.482],
+      [100, 9.114],
+      [250, 7.926],
+      [500, 6.894],
+      [1000, 5.994]
+    ]
+  },
+  "the-illuminator-cob-work-light-73210": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 10.164],
+      [100, 9.558],
+      [250, 8.994],
+      [500, 8.508]
+    ]
+  },
+  "titania-3-led-ultra-thin-aluminum-keychain-keylight-99452": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 2.01],
+      [250, 1.95],
+      [500, 1.914],
+      [1000, 1.794],
+      [2500, 1.794]
+    ]
+  },
+  "utility-multi-tool-piler-outdoor-pocket-knife-blades-kits-61118": {
+    "setupCost": 30,
+    "netCost": [
+      [50, 2.37],
+      [250, 2.32],
+      [500, 2.23],
+      [1000, 2.14],
+      [2500, 1.95],
+      [5000, 1.88],
+      [10000, 1.8],
+      [20000, 1.73]
+    ]
+  },
+  "vega-softy-6-led-light-bar-flashlight-44447": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 1.77],
+      [250, 1.686],
+      [500, 1.608],
+      [1000, 1.53],
+      [2500, 1.458]
+    ]
+  },
+  "victorinox-classic-10178": {
+    "setupCost": 56,
+    "netCost": [
+      [25, 18.96],
+      [50, 17.76],
+      [250, 17.16]
+    ]
+  },
+  "voyager-slim-keyholder-keylight-with-bright-led-light-72808": {
+    "setupCost": 48,
+    "netCost": [
+      [250, 0.75],
+      [500, 0.69],
+      [1000, 0.654],
+      [2500, 0.594]
+    ]
+  },
+  "waterproof-floating-flashlight-68695": {
+    "setupCost": null,
+    "netCost": [
+      [25, 8.994],
+      [50, 8.79],
+      [100, 8.64],
+      [250, 8.394]
+    ]
+  },
+  "zip-exec-tool-kit-48327": {
+    "setupCost": 48,
+    "netCost": [
+      [25, 8.334],
+      [75, 8.154],
+      [150, 7.974],
+      [300, 7.794]
+    ]
+  },
+  "1-8-ultra-vivid-color-ornament-00146": {
+    "setupCost": 45,
+    "netCost": [
+      [100, 1.67],
+      [250, 1.53],
+      [500, 1.4],
+      [1000, 1.35]
+    ]
+  },
+  "10-digital-wooden-photo-frame-80195": {
+    "setupCost": 35,
+    "netCost": [
+      [50, 57.3],
+      [200, 55.48],
+      [400, 53.14],
+      [600, 51.19],
+      [800, 49.27],
+      [1000, 45.88],
+      [1500, 43.11],
+      [2000, 40.58]
+    ]
+  },
+  "2oz-scented-candle-in-screw-top-metal-tin-21686": {
+    "setupCost": 36,
+    "netCost": [
+      [50, 2.952],
+      [100, 2.742],
+      [250, 2.682],
+      [500, 2.622],
+      [1000, 2.508]
+    ]
+  },
+  "3-piece-desk-organization-set-12186": {
+    "setupCost": 40,
+    "netCost": [
+      [24, 4.782],
+      [48, 4.62],
+      [96, 4.506],
+      [144, 4.398]
+    ]
+  },
+  "3-9-3-9-2-portable-earrings-and-studs-jewelry-storage-box-85959": {
+    "setupCost": 30,
+    "netCost": [
+      [50, 3.166],
+      [100, 2.533],
+      [300, 1.191],
+      [800, 1.038],
+      [1000, 1.028],
+      [3000, 1.017],
+      [5000, 0.972],
+      [10000, 0.921],
+      [30000, 0.912],
+      [50000, 0.882]
+    ]
+  },
+  "4-piece-bamboo-wine-tool-set-27087": {
+    "setupCost": 44,
+    "netCost": [
+      [50, 12.894],
+      [100, 12.534],
+      [250, 12.354],
+      [500, 12.174],
+      [1000, 11.994]
+    ]
+  },
+  "6-in-1-desk-accessories-kit-63897": {
+    "setupCost": null,
+    "netCost": [
+      [50, 6.048],
+      [100, 5.142],
+      [250, 4.776],
+      [500, 4.344],
+      [1000, 3.9]
+    ]
+  },
+  "6-light-up-mini-speech-bubble-message-board-66442": {
+    "setupCost": 47.2,
+    "netCost": [
+      [50, 4.332],
+      [100, 3.792],
+      [250, 3.588],
+      [500, 3.348]
+    ]
+  },
+  "64-pockets-mini-photo-album-for-instant-camera-and-name-card-78433": {
+    "setupCost": null,
+    "netCost": [
+      [500, 1.111],
+      [1500, 1.079],
+      [3000, 1.048],
+      [5000, 1.016],
+      [10000, 1]
+    ]
+  },
+  "64-pockets-photo-album-40834": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 2.52],
+      [300, 2.16],
+      [1000, 2],
+      [2000, 1.76],
+      [5000, 1.06]
+    ]
+  },
+  "8pc-bbq-grill-tool-set": {
+    "setupCost": 48,
+    "netCost": [
+      [25, 12.954],
+      [75, 12.354],
+      [150, 11.754],
+      [300, 11.154]
+    ]
+  },
+  "8-piece-travel-storage-bag-set-in-various-sizes-in-stock-74098": {
+    "setupCost": 35,
+    "netCost": [
+      [30, 14.85],
+      [50, 14.32],
+      [100, 13.75],
+      [200, 13.32],
+      [500, 12.77],
+      [1000, 12.19]
+    ]
+  },
+  "acacia-wood-serving-and-cutting-board-butcher-block-27176": {
+    "setupCost": 48,
+    "netCost": [
+      [25, 13.5],
+      [50, 12.9],
+      [100, 12.3],
+      [250, 12],
+      [500, 11.7]
+    ]
+  },
+  "album-4x6-500-pockets-photo-51304": {
+    "setupCost": null,
+    "netCost": [
+      [100, 13.7],
+      [500, 8],
+      [2000, 7.5],
+      [5000, 6.86],
+      [10000, 6.12],
+      [20000, 5.8]
+    ]
+  },
+  "alliance-portable-phone-stand-and-screen-cleaner-74192": {
+    "setupCost": 48,
+    "netCost": [
+      [200, 0.978],
+      [500, 0.912],
+      [1000, 0.87],
+      [3000, 0.84],
+      [5000, 0.81]
+    ]
+  },
+  "aluminum-bottle-opener-59444": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 0.198],
+      [500, 0.162],
+      [1000, 0.15],
+      [5000, 0.126],
+      [10000, 0.078],
+      [50000, 0.075],
+      [200000, 0.065]
+    ]
+  },
+  "aluminum-luggage-tags-card-holders-with-stainless-steel-loop-54897": {
+    "setupCost": 24,
+    "netCost": [
+      [100, 1.566],
+      [250, 1.086],
+      [500, 0.99],
+      [1000, 0.846],
+      [2500, 0.708],
+      [5000, 0.564],
+      [10000, 0.558]
+    ]
+  },
+  "astor-bamboo-cheese-board-knife-set": {
+    "setupCost": 48,
+    "netCost": [
+      [25, 13.5],
+      [50, 12.9],
+      [100, 12.3],
+      [250, 12],
+      [500, 11.7]
+    ]
+  },
+  "bamboo-and-cork-journal-set-12426": {
+    "setupCost": 27.2,
+    "netCost": [[100, 4.254]]
+  },
+  "bamboo-bottle-opener-key-tag-full-color-graphic-43175": {
+    "setupCost": 45,
+    "netCost": [
+      [100, 3.17],
+      [250, 2.91],
+      [500, 2.67],
+      [1000, 2.56]
+    ]
+  },
+  "bamboo-cheese-board-charcuterie-set-05344": {
+    "setupCost": 44,
+    "netCost": [
+      [50, 8.19],
+      [100, 7.95],
+      [250, 7.83],
+      [500, 7.71],
+      [1000, 7.59]
+    ]
+  },
+  "bamboo-cutting-board-for-kitchen-christmas-engraving-gift-93254": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 3.4],
+      [100, 3.36],
+      [200, 3.31],
+      [500, 3.29],
+      [1000, 3.07],
+      [2000, 3.03],
+      [5000, 3.01],
+      [10000, 2.96]
+    ]
+  },
+  "bamboo-cutting-board-with-knife-and-sharpener-gift-set-71363": {
+    "setupCost": 60,
+    "netCost": [
+      [50, 12.954],
+      [100, 12.654],
+      [250, 12.354],
+      [500, 12.054],
+      [1000, 11.754]
+    ]
+  },
+  "bamboo-square-coaster-73267": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 1.608],
+      [250, 1.512],
+      [500, 1.41],
+      [1000, 1.308]
+    ]
+  },
+  "campus-essentials-pack-gift-set-48576": {
+    "setupCost": 28.8,
+    "netCost": [[25, 15.234]]
+  },
+  "christmas-scented-candle-gift-set-10584": {
+    "setupCost": null,
+    "netCost": [
+      [300, 8.22],
+      [500, 8.07],
+      [1000, 7.91],
+      [3000, 7.76],
+      [5000, 4.11]
+    ]
+  },
+  "custom-photo-keychains-59693": {
+    "setupCost": null,
+    "netCost": [
+      [50, 6.63],
+      [100, 6.43],
+      [250, 6.24],
+      [500, 6.06],
+      [750, 5.87],
+      [1000, 5.7],
+      [1500, 5.52],
+      [2000, 5.36],
+      [2500, 5.2]
+    ]
+  },
+  "custom-round-paper-coaster-93888": {
+    "setupCost": null,
+    "netCost": [
+      [50, 0.21],
+      [100, 0.17],
+      [200, 0.13],
+      [300, 0.1],
+      [500, 0.07],
+      [1000, 0.065],
+      [2000, 0.055],
+      [3000, 0.045],
+      [5000, 0.035]
+    ]
+  },
+  "custom-soft-pvc-key-tag-52311": {
+    "setupCost": 80,
+    "netCost": [
+      [250, 1.32],
+      [500, 1.02],
+      [1000, 0.78]
+    ]
+  },
+  "custom-square-pulpboard-coaster-50123": {
+    "setupCost": null,
+    "netCost": [
+      [50, 0.54],
+      [100, 0.46],
+      [200, 0.38],
+      [300, 0.31],
+      [500, 0.245],
+      [1000, 0.235],
+      [2000, 0.205],
+      [3000, 0.185],
+      [5000, 0.165]
+    ]
+  },
+  "deluxe-adult-activity-journal-book-and-colored-pencils-02704": {
+    "setupCost": null,
+    "netCost": [
+      [50, 3.174],
+      [100, 3.018],
+      [250, 2.85],
+      [500, 2.7],
+      [1000, 2.574]
+    ]
+  },
+  "deluxe-silicone-and-bamboo-kitchen-set-17456": {
+    "setupCost": 76,
+    "netCost": [
+      [25, 24.024],
+      [50, 23.394],
+      [100, 22.758],
+      [250, 22.128],
+      [500, 21.492]
+    ]
+  },
+  "desktop-decoration-acrylic-creative-photo-frame-39997": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 8.8],
+      [200, 7.66],
+      [500, 6.88],
+      [2000, 5.88],
+      [5000, 4.3],
+      [10000, 3.9]
+    ]
+  },
+  "double-layered-jewelry-box-73861": {
+    "setupCost": 50,
+    "netCost": [
+      [40, 21.27],
+      [100, 20.28],
+      [300, 19.11],
+      [800, 18.06],
+      [1500, 14.45]
+    ]
+  },
+  "dream-weaver-rpet-blanket-and-robe-gift-set-83822": {
+    "setupCost": 160,
+    "netCost": [
+      [10, 58.758],
+      [20, 51.096],
+      [50, 44.43],
+      [100, 38.634],
+      [250, 33.594]
+    ]
+  },
+  "fleece-winter-set-48483": {
+    "setupCost": 64,
+    "netCost": [
+      [24, 12.45],
+      [72, 11.724],
+      [96, 11.058],
+      [192, 10.326],
+      [432, 9.936]
+    ]
+  },
+  "foldable-wood-phone-stand-09809": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 2.412],
+      [250, 2.352],
+      [500, 2.298],
+      [1000, 2.19]
+    ]
+  },
+  "gerber-compleat-cutting-board-set-97181": {
+    "setupCost": 56,
+    "netCost": [
+      [12, 94.25],
+      [24, 92.625],
+      [48, 91]
+    ]
+  },
+  "glass-desk-whiteboard-with-storage-21829": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 23.9],
+      [250, 22.37],
+      [500, 21.02],
+      [1000, 19.83],
+      [2500, 15.3],
+      [5000, 14.38],
+      [10000, 13.56],
+      [25000, 8.32]
+    ]
+  },
+  "golf-hat-clip-w-bottle-opener-and-full-color-ball-marker-64767": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 2.82],
+      [150, 2.28],
+      [300, 1.95]
+    ]
+  },
+  "golf-n-brew-2-prong-divot-repair-tool-54632": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 3.18],
+      [150, 3.09],
+      [300, 2.97]
+    ]
+  },
+  "happy-v-day-happys-gift-set-31984": {
+    "setupCost": null,
+    "netCost": []
+  },
+  "hardcover-notebook-gift-set-50472": {
+    "setupCost": null,
+    "netCost": [
+      [50, 10.12],
+      [200, 9.79],
+      [500, 9.13],
+      [1000, 8.37],
+      [2000, 5.99]
+    ]
+  },
+  "jewelry-box-67742": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 10.08],
+      [200, 8.77],
+      [500, 8.4],
+      [1500, 8],
+      [4000, 6.5]
+    ]
+  },
+  "key-chain-with-flashlight-06800": {
+    "setupCost": 40,
+    "netCost": [
+      [100, 0.696],
+      [250, 0.672],
+      [500, 0.654],
+      [1000, 0.636],
+      [2500, 0.6],
+      [5000, 0.558]
+    ]
+  },
+  "keychain-glasses-cleaning-cloth-10712": {
+    "setupCost": 40,
+    "netCost": [
+      [500, 0.77],
+      [1000, 0.65],
+      [2000, 0.56],
+      [3000, 0.54],
+      [5000, 0.53]
+    ]
+  },
+  "large-inspiration-journal-39613": {
+    "setupCost": 72,
+    "netCost": [
+      [100, 6.11],
+      [250, 6.03],
+      [500, 5.94],
+      [1000, 5.852],
+      [2500, 5.778]
+    ]
+  },
+  "luxury-stationery-gift-set-with-custom-logo-91658": {
+    "setupCost": 35,
+    "netCost": [
+      [10, 33.342],
+      [50, 29.676],
+      [100, 29.358],
+      [500, 13.614],
+      [1000, 13.32],
+      [5000, 13.026],
+      [50000, 12.456]
+    ]
+  },
+  "magnetic-sand-timer-hourglass-68470": {
+    "setupCost": 47.2,
+    "netCost": [
+      [50, 8.82],
+      [100, 8.112],
+      [250, 7.344],
+      [500, 6.93]
+    ]
+  },
+  "marble-cutting-board-charcuterie-set-29720": {
+    "setupCost": null,
+    "netCost": [
+      [5, 45.162],
+      [10, 39.27],
+      [15, 34.146],
+      [20, 29.694]
+    ]
+  },
+  "mini-candle-with-bamboo-lid-41091": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 5.238],
+      [200, 4.554],
+      [500, 3.96],
+      [1000, 3.444],
+      [2500, 2.994]
+    ]
+  },
+  "mini-cylinder-led-flashlight-key-tag-95723": {
+    "setupCost": 32,
+    "netCost": [
+      [250, 1.158],
+      [500, 1.008],
+      [1000, 0.876],
+      [2500, 0.762],
+      [5000, 0.66]
+    ]
+  },
+  "mini-everyday-bamboo-cutting-board-62930": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 4.836],
+      [100, 4.68],
+      [250, 4.53],
+      [500, 4.362]
+    ]
+  },
+  "mini-grip-3-25-tape-measure-keychain-48053": {
+    "setupCost": 48,
+    "netCost": [
+      [200, 1.194],
+      [600, 1.134],
+      [1200, 1.074],
+      [2600, 1.014],
+      [5200, 0.954]
+    ]
+  },
+  "mini-jewelry-box-travel-40807": {
+    "setupCost": null,
+    "netCost": [
+      [100, 2.88],
+      [500, 2.79],
+      [1000, 2.73],
+      [3000, 2.67],
+      [5000, 1.17],
+      [10000, 1.14]
+    ]
+  },
+  "mini-jewelry-travel-case-07654": {
+    "setupCost": 40,
+    "netCost": [
+      [100, 3.3],
+      [500, 2.8],
+      [1000, 2.4],
+      [2500, 1.6],
+      [5000, 1.4],
+      [10000, 1.2]
+    ]
+  },
+  "multi-layer-jewelry-storage-bag-24887": {
+    "setupCost": null,
+    "netCost": [
+      [10, 6.856],
+      [50, 5.581],
+      [100, 5.303],
+      [300, 5.276],
+      [500, 5.221],
+      [1000, 5.165],
+      [3000, 3.964]
+    ]
+  },
+  "multifunctional-jewelry-box-04889": {
+    "setupCost": null,
+    "netCost": [
+      [500, 0.494],
+      [1000, 0.408]
+    ]
+  },
+  "nice-n-cozy-fleece-gift-set-23672": {
+    "setupCost": 0,
+    "netCost": [
+      [50, 23.18],
+      [100, 22.425],
+      [250, 22.065],
+      [500, 21.72],
+      [750, 21.215],
+      [1000, 20.585]
+    ]
+  },
+  "office-buddy-cube-07198": {
+    "setupCost": 32,
+    "netCost": [
+      [144, 6.984],
+      [288, 6.072],
+      [576, 5.28],
+      [1008, 4.59],
+      [2016, 3.99]
+    ]
+  },
+  "office-kit-gift-set-61430": {
+    "setupCost": 94.4,
+    "netCost": [
+      [25, 17.37],
+      [50, 16.65],
+      [100, 15.588],
+      [250, 14.91],
+      [500, 14.37]
+    ]
+  },
+  "on-the-go-travel-kit-88013": {
+    "setupCost": 80,
+    "netCost": [
+      [150, 5.67],
+      [250, 5.298],
+      [500, 4.95],
+      [1000, 4.626]
+    ]
+  },
+  "peel-and-stick-photo-memory-scrapbook-23813": {
+    "setupCost": 50,
+    "netCost": [
+      [20, 13.44],
+      [50, 13.335],
+      [80, 12.6],
+      [100, 11.949],
+      [500, 9.45],
+      [800, 7.423],
+      [1000, 6.825],
+      [3000, 5.775]
+    ]
+  },
+  "peggie-desktop-pegboard-organizer-11674": {
+    "setupCost": 40,
+    "netCost": [
+      [50, 20.88],
+      [100, 19.14],
+      [150, 18.702],
+      [200, 18.276],
+      [500, 17.4]
+    ]
+  },
+  "phone-stand-and-screen-cleaner-combo-key-chain-57780": {
+    "setupCost": 32,
+    "netCost": [
+      [250, 1.104],
+      [500, 0.96],
+      [1000, 0.834],
+      [2500, 0.726],
+      [5000, 0.63]
+    ]
+  },
+  "portable-pu-leather-travel-mini-photo-album-with-keychain-36304": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 1.28],
+      [200, 1.26],
+      [500, 1.24],
+      [1000, 1.23],
+      [2000, 1.11],
+      [5000, 1.09],
+      [10000, 1.07],
+      [20000, 1.05]
+    ]
+  },
+  "premium-power-and-lifestyle-kit-gift-set-12957": {
+    "setupCost": 28.8,
+    "netCost": [[5, 47.97]]
+  },
+  "pu-leather-jewelry-storage-box-46841": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 4.9],
+      [300, 4.3],
+      [800, 3.9],
+      [2000, 2.8],
+      [5000, 2.5],
+      [10000, 1.9]
+    ]
+  },
+  "pvc-key-holder-24393": {
+    "setupCost": 40,
+    "netCost": [
+      [100, 0.546],
+      [250, 0.522],
+      [500, 0.486],
+      [1000, 0.45],
+      [2500, 0.42],
+      [5000, 0.39]
+    ]
+  },
+  "rain-gauge": {
+    "setupCost": 48,
+    "netCost": [
+      [150, 2.634],
+      [250, 2.532],
+      [500, 2.472],
+      [1000, 2.418],
+      [1500, 2.31],
+      [2500, 2.262]
+    ]
+  },
+  "rpet-roll-up-picnic-blanket": {
+    "setupCost": 36,
+    "netCost": [
+      [25, 7.83],
+      [50, 7.602],
+      [100, 7.38],
+      [250, 7.164],
+      [500, 6.954]
+    ]
+  },
+  "smores-dessert-charcuterie-board-68527": {
+    "setupCost": 40,
+    "netCost": [
+      [25, 30.288],
+      [50, 28.848],
+      [100, 28.014],
+      [250, 27.192]
+    ]
+  },
+  "sandstone-uv-coasters-99732": {
+    "setupCost": 45,
+    "netCost": [
+      [100, 2.478],
+      [250, 2.274],
+      [500, 2.082],
+      [1000, 2.004]
+    ]
+  },
+  "scented-sticks-diffuser-and-candle-gift-set-62584": {
+    "setupCost": 80,
+    "netCost": [
+      [48, 12.2],
+      [96, 11.3],
+      [480, 6.8],
+      [960, 5.7],
+      [2880, 5.3],
+      [5760, 4.8],
+      [8640, 4.3]
+    ]
+  },
+  "self-adhesive-scrapbook-album-37897": {
+    "setupCost": 50,
+    "netCost": [
+      [15, 19.7],
+      [30, 17],
+      [100, 15.8],
+      [300, 14.4],
+      [500, 7.74],
+      [800, 6.9]
+    ]
+  },
+  "smart-constant-temperature-usb-powered-portable-mug-warmer-49141": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 3.3],
+      [100, 3.24],
+      [200, 3.18],
+      [500, 3.15],
+      [1000, 2.85],
+      [2000, 2.79],
+      [5000, 2.76],
+      [10000, 2.7]
+    ]
+  },
+  "snowed-in-gift-set-in-cardboard-box-97963": {
+    "setupCost": 100,
+    "netCost": [
+      [10, 30.48],
+      [25, 28.572],
+      [50, 27.96],
+      [100, 27.348],
+      [250, 26.268]
+    ]
+  },
+  "spa-gift-kit-lip-balm-bath-bomb-soy-wax-candle-and-matches-08647": {
+    "setupCost": 50,
+    "netCost": [
+      [25, 22.432],
+      [50, 21.366],
+      [100, 20.397],
+      [250, 19.227],
+      [500, 18.369],
+      [1000, 17.258],
+      [2500, 15.048]
+    ]
+  },
+  "square-jewelry-box-98420": {
+    "setupCost": 30,
+    "netCost": [
+      [50, 3.253],
+      [100, 2.978],
+      [250, 2.197],
+      [500, 1.893],
+      [750, 1.824],
+      [1000, 1.044],
+      [3000, 1.002],
+      [5000, 0.96],
+      [7000, 0.893],
+      [10000, 0.801]
+    ]
+  },
+  "summer-gift-set-58498": {
+    "setupCost": null,
+    "netCost": [
+      [50, 30.97],
+      [100, 30.6],
+      [300, 30.26],
+      [500, 29.92],
+      [1000, 16.7],
+      [3000, 16.34]
+    ]
+  },
+  "tea-gift-set-classic-soy-candle-and-stash-tea-bags-59243": {
+    "setupCost": 50,
+    "netCost": [
+      [5, 18.584],
+      [10, 16.516],
+      [25, 14.866],
+      [50, 14.023],
+      [100, 13.522],
+      [250, 12.387],
+      [500, 11.621],
+      [1000, 10.932]
+    ]
+  },
+  "three-pack-scented-wax-candles-16490": {
+    "setupCost": 79.2,
+    "netCost": [
+      [48, 25.284],
+      [96, 24.078],
+      [192, 23.382],
+      [576, 22.698]
+    ]
+  },
+  "travel-jewelry-box-67743": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 7.14],
+      [200, 5.9],
+      [500, 5.6],
+      [2000, 4.6],
+      [5000, 3.5]
+    ]
+  },
+  "travel-jewelry-case-convenient-storage-box-92147": {
+    "setupCost": null,
+    "netCost": [
+      [100, 2.22],
+      [200, 1.98],
+      [500, 1.62],
+      [1000, 1.5]
+    ]
+  },
+  "tucson-banded-medio-lined-white-page-journal-gift-set-47764": {
+    "setupCost": 53.6,
+    "netCost": [
+      [50, 18.6],
+      [250, 17.052],
+      [500, 15.498],
+      [1000, 13.95]
+    ]
+  },
+  "tumbler-gift-set-22931": {
+    "setupCost": 40,
+    "netCost": [
+      [12, 38.13],
+      [24, 36.816],
+      [48, 35.496],
+      [96, 34.182]
+    ]
+  },
+  "u-go-travel-toiletry-kit": {
+    "setupCost": 32,
+    "netCost": [
+      [50, 6.3],
+      [250, 6.06],
+      [500, 5.82],
+      [1000, 5.61]
+    ]
+  },
+  "vanilla-scented-soy-wax-candle-in-glass-jar-small-65730": {
+    "setupCost": 48,
+    "netCost": [
+      [200, 2.094],
+      [500, 2.028],
+      [1000, 1.974],
+      [2500, 1.914]
+    ]
+  },
+  "vanilla-scented-soy-wax-candle-in-glass-jar-w-bamboo-lid-la-65847": {
+    "setupCost": 48,
+    "netCost": [
+      [150, 4.044],
+      [250, 3.93],
+      [500, 3.81],
+      [1000, 3.702],
+      [2500, 3.594]
+    ]
+  },
+  "vintage-leather-luggage-tag-23996": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 4.08],
+      [250, 3.888],
+      [500, 3.714],
+      [1000, 3.564]
+    ]
+  },
+  "vinyl-wrapped-paddle-style-bottle-opener-66543": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 1.86],
+      [250, 1.8],
+      [500, 1.77],
+      [1000, 1.71],
+      [2500, 1.68]
+    ]
+  },
+  "watson-square-pu-leather-coaster-54007": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 5.112],
+      [75, 4.668],
+      [150, 4.374],
+      [250, 4.11]
+    ]
+  },
+  "welcome-to-the-team-gift-set-1-19494": {
+    "setupCost": 56,
+    "netCost": [
+      [12, 34.715],
+      [25, 32.747],
+      [50, 31.188],
+      [100, 29.988]
+    ]
+  },
+  "1-9-oz-spf-30-sunscreen-with-carabiner-34984": {
+    "setupCost": 36,
+    "netCost": [
+      [100, 2.172],
+      [250, 2.01],
+      [500, 1.98],
+      [1000, 1.938],
+      [2500, 1.872]
+    ]
+  },
+  "12-w-x-12-h-heavy-duty-golf-towel-with-clip-the-wedge-74565": {
+    "setupCost": 48,
+    "netCost": [
+      [200, 1.134],
+      [300, 1.05],
+      [500, 0.99],
+      [1000, 0.954],
+      [2500, 0.954]
+    ]
+  },
+  "12-can-convertible-duffel-cooler-2-in-1-bag-16-colors-92912": {
+    "setupCost": 50,
+    "netCost": [
+      [20, 16.194],
+      [50, 15.72],
+      [100, 15.114]
+    ]
+  },
+  "18oz-travel-stainless-insulated-bottle-w-lid-straw-and-handl-55509": {
+    "setupCost": 48,
+    "netCost": [
+      [72, 8.178],
+      [108, 8.052],
+      [216, 7.896],
+      [504, 7.734],
+      [1008, 7.548]
+    ]
+  },
+  "20-oz-stainless-steel-sports-bottle-with-straw-lid-29580": {
+    "setupCost": 35,
+    "netCost": [
+      [50, 3.63],
+      [250, 3.06],
+      [1000, 2.72],
+      [5000, 2.65]
+    ]
+  },
+  "26-hole-indoor-pickleball-84311": {
+    "setupCost": 48,
+    "netCost": [
+      [150, 1.032],
+      [250, 0.996],
+      [500, 0.954],
+      [1000, 0.924],
+      [1500, 0.888],
+      [2500, 0.852]
+    ]
+  },
+  "4-person-rolling-picnic-cooler-set-06905": {
+    "setupCost": 56,
+    "netCost": [
+      [12, 46.14],
+      [50, 43.482],
+      [100, 41.868],
+      [300, 39.666],
+      [500, 37.686],
+      [1000, 35.886],
+      [2500, 32.298],
+      [5000, 28.26],
+      [10000, 26.598]
+    ]
+  },
+  "40-hole-outdoor-seamless-pickleball-98945": {
+    "setupCost": 48,
+    "netCost": [
+      [150, 2.166],
+      [250, 2.106],
+      [500, 2.034],
+      [1000, 1.974],
+      [1500, 1.92],
+      [2500, 1.872]
+    ]
+  },
+  "40-oz-stainless-steel-double-wall-water-bottle-27887": {
+    "setupCost": 40,
+    "netCost": [
+      [25, 15.852],
+      [100, 15.39],
+      [300, 14.94],
+      [500, 14.502],
+      [1000, 14.082]
+    ]
+  },
+  "44-arc-automatic-open-telescopic-folding-umbrella-85261": {
+    "setupCost": 40,
+    "netCost": [
+      [40, 9.924],
+      [100, 8.628],
+      [240, 7.5],
+      [500, 6.522],
+      [1000, 5.67]
+    ]
+  },
+  "6-pack-insulated-heathered-lunch-bag-00906": {
+    "setupCost": 47.2,
+    "netCost": [
+      [100, 3.09],
+      [250, 2.91],
+      [500, 2.79],
+      [1000, 2.73],
+      [2500, 2.628]
+    ]
+  },
+  "60-arc-golf-umbrella-21607": {
+    "setupCost": 35,
+    "netCost": [
+      [100, 10.38],
+      [300, 7.5],
+      [500, 6.66],
+      [1000, 5.1],
+      [2500, 4.26],
+      [5000, 3.72]
+    ]
+  },
+  "60-arc-jumbo-golf-umbrella-48490": {
+    "setupCost": 48,
+    "netCost": [
+      [24, 8.694],
+      [72, 8.454],
+      [144, 8.214],
+      [288, 7.974],
+      [576, 7.734]
+    ]
+  },
+  "68-x24-non-slip-yoga-mat-fitness-exercise-49834": {
+    "setupCost": null,
+    "netCost": [
+      [100, 7.09],
+      [200, 7],
+      [500, 6.96],
+      [1000, 6.95],
+      [2000, 6.91],
+      [5000, 6.82]
+    ]
+  },
+  "adjustable-white-cast-aluminum-bracket-for-1-flagpole-59470": {
+    "setupCost": null,
+    "netCost": [[1, 8.01]]
+  },
+  "airmate-xl-tripod-fan-08438": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 8.706],
+      [100, 8.454],
+      [250, 8.208],
+      [500, 7.968],
+      [1000, 7.734]
+    ]
+  },
+  "alpine-rpet-sherpa-blanket-17712": {
+    "setupCost": 28,
+    "netCost": [
+      [25, 15.732],
+      [50, 13.68],
+      [100, 11.898],
+      [250, 10.344],
+      [500, 8.994]
+    ]
+  },
+  "attor-captain-foldable-chair-62390": {
+    "setupCost": 52,
+    "netCost": [
+      [1, 16.86],
+      [12, 16.446],
+      [24, 16.056],
+      [48, 15.684],
+      [100, 15.504],
+      [250, 15.156]
+    ]
+  },
+  "aurin-translucent-flying-discs-16584": {
+    "setupCost": 36,
+    "netCost": [
+      [100, 1.026],
+      [250, 1.002],
+      [500, 0.978],
+      [1000, 0.942],
+      [2500, 0.924],
+      [5000, 0.894]
+    ]
+  },
+  "aviana-mini-backpack-cooler-98779": {
+    "setupCost": 56,
+    "netCost": [
+      [25, 17.355],
+      [50, 16.374],
+      [100, 15.594],
+      [300, 14.988]
+    ]
+  },
+  "bbq-grill-and-cooler-2-in-1-set-for-camping-parties-and-picn-02679": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 17.664],
+      [100, 17.274],
+      [200, 16.794],
+      [500, 16.404]
+    ]
+  },
+  "birdie-bamboo-golf-tee-set-81114": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 2.376],
+      [250, 2.178],
+      [500, 2.13],
+      [1000, 2.082],
+      [2500, 1.98]
+    ]
+  },
+  "bottled-water-8-oz-29092": {
+    "setupCost": 125.6,
+    "netCost": [
+      [24, 0.9],
+      [360, 0.858],
+      [720, 0.792],
+      [1200, 0.678],
+      [2400, 0.588],
+      [4800, 0.558],
+      [9600, 0.498]
+    ]
+  },
+  "butt-seat-low-foam-eva-stadium-cushion-school-playground-70711": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 3.7],
+      [200, 3.58],
+      [500, 3.36],
+      [1000, 3.16],
+      [2500, 2.76],
+      [5000, 2.67],
+      [10000, 2.5],
+      [20000, 2.35]
+    ]
+  },
+  "c-shape-handle-double-layer-inverted-self-standing-umbrella-41736": {
+    "setupCost": 35,
+    "netCost": [
+      [200, 5.982],
+      [500, 5.592],
+      [1000, 4.77],
+      [3000, 3.648],
+      [5000, 3.222],
+      [20000, 2.784]
+    ]
+  },
+  "camping-chair-48871": {
+    "setupCost": 35,
+    "netCost": [
+      [100, 9.48],
+      [300, 9.3],
+      [800, 8.7],
+      [1000, 8.4],
+      [5000, 8.1],
+      [10000, 6.594]
+    ]
+  },
+  "camping-outdoor-foldable-directors-chair-25894": {
+    "setupCost": 50,
+    "netCost": [
+      [500, 47.99],
+      [1000, 45.99],
+      [3000, 43.99],
+      [5000, 41.99],
+      [10000, 39.99],
+      [20000, 33.99]
+    ]
+  },
+  "carbon-fiber-pickleball-set": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 21.41],
+      [100, 21.31],
+      [300, 21.21],
+      [1000, 21.11],
+      [5000, 21.01],
+      [10000, 20.91]
+    ]
+  },
+  "challenger-ii-umbrella-1-imprint-63215": {
+    "setupCost": 16,
+    "netCost": [
+      [12, 16.506],
+      [25, 16.008],
+      [50, 15.516],
+      [75, 15.186],
+      [100, 14.526]
+    ]
+  },
+  "classic-straw-lifeguard-hat-08057": {
+    "setupCost": 40,
+    "netCost": [
+      [50, 15.24],
+      [100, 14.15],
+      [200, 13.38],
+      [500, 12.49],
+      [2000, 7.74],
+      [5000, 7.54],
+      [50000, 7.14]
+    ]
+  },
+  "classic-sunglasses-89994": {
+    "setupCost": 48,
+    "netCost": [
+      [150, 0.96],
+      [250, 0.9],
+      [500, 0.864],
+      [1000, 0.822],
+      [1500, 0.774],
+      [2500, 0.726]
+    ]
+  },
+  "colorful-foldable-paper-fan-29765": {
+    "setupCost": 40,
+    "netCost": [
+      [100, 1.636],
+      [500, 1.403],
+      [1000, 1.049],
+      [2000, 0.881],
+      [8000, 0.677],
+      [10000, 0.515],
+      [30000, 0.383]
+    ]
+  },
+  "compact-portable-hammock-26172": {
+    "setupCost": 48,
+    "netCost": [
+      [30, 22.452],
+      [60, 21.936],
+      [90, 21.204],
+      [120, 20.082],
+      [240, 19.08]
+    ]
+  },
+  "compact-windproof-folding-umbrella-black-travel-rain-gift-06310": {
+    "setupCost": 35,
+    "netCost": [
+      [50, 8.97],
+      [250, 8.19],
+      [1000, 7.77],
+      [3000, 7.48],
+      [6000, 7.29],
+      [10000, 7.28]
+    ]
+  },
+  "cooler-backpack-chair-17773": {
+    "setupCost": 0,
+    "netCost": [
+      [13, 50.06],
+      [25, 36.76],
+      [50, 35.55],
+      [100, 34.44],
+      [250, 33.89]
+    ]
+  },
+  "cooler-or-toiletry-bag-65100": {
+    "setupCost": null,
+    "netCost": [
+      [50, 6.752],
+      [100, 6.295],
+      [300, 5.862],
+      [500, 4.61],
+      [1000, 4.586],
+      [2000, 2.451],
+      [3000, 2.243]
+    ]
+  },
+  "custom-portable-sturdy-durable-folding-camping-chair-42570": {
+    "setupCost": 35,
+    "netCost": [
+      [10, 28.67],
+      [20, 28.12],
+      [40, 27.62],
+      [80, 27.12],
+      [160, 26.13],
+      [320, 25.36]
+    ]
+  },
+  "daydreams-pocket-hammock-71563": {
+    "setupCost": 36,
+    "netCost": [
+      [25, 23.076],
+      [50, 20.064],
+      [100, 17.448],
+      [250, 15.174],
+      [500, 13.194]
+    ]
+  },
+  "disposable-one-piece-raincoat-94751": {
+    "setupCost": 45,
+    "netCost": [
+      [100, 3.06],
+      [200, 2.48],
+      [500, 2.28],
+      [1000, 1.98],
+      [3000, 1.11],
+      [10000, 1.06],
+      [15000, 1.02],
+      [30000, 0.93]
+    ]
+  },
+  "dri-duck-compact-folding-field-camping-chair-42333": {
+    "setupCost": 24,
+    "netCost": [
+      [6, 45.594],
+      [12, 43.794],
+      [24, 41.994],
+      [48, 40.194]
+    ]
+  },
+  "econscious-packable-yoga-mat-and-carry-bag-28033": {
+    "setupCost": 48,
+    "netCost": [
+      [10, 20.994],
+      [20, 20.994],
+      [60, 20.994],
+      [120, 20.994]
+    ]
+  },
+  "electric-reusable-hand-warmer-power-bank-75946": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 10.15],
+      [250, 9.36],
+      [500, 8.02],
+      [2000, 7.67],
+      [6000, 7.16],
+      [8000, 6.1]
+    ]
+  },
+  "eva-foam-square-stadium-seat-cushion-with-handle-52654": {
+    "setupCost": 50.4,
+    "netCost": [
+      [100, 4.098],
+      [500, 3.342],
+      [1000, 1.458],
+      [3000, 1.332],
+      [5000, 1.188]
+    ]
+  },
+  "fleece-roll-up-blanket-96764": {
+    "setupCost": 44,
+    "netCost": [
+      [75, 6.294],
+      [150, 6.114],
+      [250, 5.994],
+      [500, 5.874],
+      [1000, 5.754]
+    ]
+  },
+  "fold-up-flyer-with-case-95989": {
+    "setupCost": 47.2,
+    "netCost": [
+      [125, 0.726],
+      [250, 0.696],
+      [500, 0.654],
+      [1000, 0.63],
+      [2500, 0.582]
+    ]
+  },
+  "foldable-aluminum-kermit-chair-01433": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 54.74],
+      [100, 53.87],
+      [300, 53.1],
+      [500, 52.9],
+      [1000, 52.61],
+      [3000, 52.35]
+    ]
+  },
+  "folding-captains-camping-chair-87368": {
+    "setupCost": 48,
+    "netCost": [
+      [6, 19.194],
+      [24, 17.97],
+      [48, 17.31],
+      [72, 16.65],
+      [96, 15.99]
+    ]
+  },
+  "folding-outdoor-camping-chair-with-carry-bag-and-cup-holder-47559": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 22.79],
+      [100, 21.84],
+      [300, 19.91],
+      [500, 18.02],
+      [1000, 14.86],
+      [6000, 10.86]
+    ]
+  },
+  "full-bleed-custom-memory-foam-stadium-seat-w-handle-47669": {
+    "setupCost": 35,
+    "netCost": [
+      [500, 6.39],
+      [750, 6.16],
+      [1000, 5.91],
+      [1500, 5.16],
+      [2000, 4.09],
+      [3000, 3.93],
+      [5000, 3.77],
+      [7500, 3.46]
+    ]
+  },
+  "golf-tees-and-ball-marker-in-matchbook-card-57838": {
+    "setupCost": 40,
+    "netCost": [
+      [500, 0.99],
+      [1000, 0.954],
+      [2500, 0.924]
+    ]
+  },
+  "hampton-outdoor-picnic-blanket-42473": {
+    "setupCost": 48,
+    "netCost": [
+      [16, 25.194],
+      [32, 23.994],
+      [96, 22.794],
+      [160, 21.594],
+      [240, 20.394]
+    ]
+  },
+  "hampton-xl-folding-outdoor-camping-chair-42468": {
+    "setupCost": 24,
+    "netCost": [
+      [12, 46.77],
+      [24, 45.696],
+      [96, 44.172],
+      [144, 41.85],
+      [240, 39.75]
+    ]
+  },
+  "hammock-chair-hanging-rope-swing-81838": {
+    "setupCost": null,
+    "netCost": []
+  },
   "100-cotton-canvas-apron-74411": {
     "setupCost": null,
     "netCost": [

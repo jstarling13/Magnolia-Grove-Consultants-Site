@@ -183,18 +183,22 @@ export function allocateCents(total: number, quantities: readonly number[]): num
 /** One-time setup assumed when the supplier lists none (it may well be free; unknown is not free). */
 export const ESTIMATED_SETUP = 75;
 
-/** Pounds per unit, rounded up generously, by storefront category. */
+/**
+ * Pounds per unit, rounded up generously, by storefront category. The first ten categories are set
+ * near the 85th to 90th percentile of the per-unit carton weights collected from ESP+ (so most
+ * products come in under the estimate); the rest are first guesses until their data is collected.
+ */
 export const ESTIMATED_UNIT_LB: Record<string, number> = {
-  Apparel: 1.2,
-  Headwear: 0.6,
-  Drinkware: 1.8,
-  Bags: 2.5,
-  "Tech Accessories": 1,
-  "Office & Writing": 1,
-  "Event & Signage": 8,
+  Apparel: 2,
+  Headwear: 0.9,
+  Drinkware: 2,
+  Bags: 3,
+  "Tech Accessories": 1.3,
+  "Office & Writing": 1.5,
+  "Event & Signage": 20,
   "Knives & Tools": 1,
-  "Gifts & Entertaining": 2,
-  "Outdoor & Sports": 3,
+  "Gifts & Entertaining": 3.5,
+  "Outdoor & Sports": 8,
   "Health & Wellness": 0.6,
   "Home & Decor": 3,
   "Food & Treats": 1.5,

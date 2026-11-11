@@ -78,8 +78,8 @@ describe("shipping", () => {
     );
     expect(q.estimated).toBe(true);
     expect(q.setup).toBe(75);
-    // 25 units x 1.2 lb = 30 lb: one carton, $18 + 30 x $0.85
-    expect(q.shipping).toBe(43.5);
+    // 25 units x 2 lb = 50 lb: two cartons of at most 40 lb, 2 x $18 + 50 x $0.85
+    expect(q.shipping).toBe(78.5);
   });
 });
 
