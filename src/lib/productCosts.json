@@ -6008,6 +6008,2297 @@
       [1000000, 1.394]
     ]
   },
+  "led-magnetic-wireless-pad-48151": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 4.72],
+      [200, 3.79],
+      [1000, 3.24],
+      [5000, 2.66],
+      [10000, 2.43]
+    ]
+  },
+  "leeman-pebble-grain-airtag-luggage-tag-74763": {
+    "setupCost": 68,
+    "netCost": [
+      [50, 3.354],
+      [100, 3.114],
+      [250, 2.874],
+      [500, 2.634],
+      [1000, 2.394]
+    ]
+  },
+  "long-lasting-bluetooth-earbuds-with-charging-case-97104": {
+    "setupCost": 44.8,
+    "netCost": [
+      [100, 7.176],
+      [250, 7.056],
+      [500, 6.942],
+      [1000, 6.726],
+      [3000, 6.624]
+    ]
+  },
+  "mag-max-rabs-airplane-phone-holder-18964": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 6.288],
+      [200, 5.466],
+      [600, 4.752],
+      [800, 4.134],
+      [1000, 3.594]
+    ]
+  },
+  "magcharge-trio-powerbank-55067": {
+    "setupCost": 0,
+    "netCost": [
+      [25, 29.166],
+      [50, 25.836],
+      [100, 24.9],
+      [250, 24.09],
+      [500, 22.848],
+      [1000, 22.062]
+    ]
+  },
+  "magma-combo-hand-warmer-and-4000-mah-power-bank-38629": {
+    "setupCost": 48,
+    "netCost": [
+      [25, 9.87],
+      [100, 9.36],
+      [250, 9.03],
+      [500, 8.7],
+      [1000, 8.37]
+    ]
+  },
+  "magnetic-clip-bluetooth-speaker-fm-radio-clock-night-light-47231": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 8.73],
+      [100, 8.54],
+      [200, 8.42],
+      [500, 8.29],
+      [1000, 8.17],
+      [3000, 7.58],
+      [5000, 7.31]
+    ]
+  },
+  "magnetic-grip-phone-holder-11862": {
+    "setupCost": 32,
+    "netCost": [
+      [150, 3.468],
+      [250, 3.018],
+      [500, 2.622],
+      [1000, 2.28],
+      [2500, 1.98]
+    ]
+  },
+  "magnetic-wireless-charger-50021": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 8.07],
+      [200, 7.13],
+      [500, 7.02],
+      [1000, 6.49],
+      [5000, 5.75],
+      [10000, 5.33]
+    ]
+  },
+  "magsafe-compatible-4000-mah-magnetic-power-bank-50314": {
+    "setupCost": 72,
+    "netCost": [
+      [25, 12.84],
+      [50, 12.24],
+      [100, 11.94],
+      [250, 11.64],
+      [500, 11.34]
+    ]
+  },
+  "magsafe-leather-wallet-phone-card-holder-adjustable-stand-90578": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 8.57],
+      [100, 8],
+      [200, 7.5],
+      [500, 7.06],
+      [1000, 6.86],
+      [2000, 6.4],
+      [5000, 6],
+      [10000, 5.65]
+    ]
+  },
+  "magsafe-magnetic-wallet-card-holder-phone-stand-71337": {
+    "setupCost": 35,
+    "netCost": [
+      [100, 5.627],
+      [300, 4.89],
+      [500, 3.946],
+      [1000, 3.84],
+      [3000, 3.11],
+      [5000, 2.948]
+    ]
+  },
+  "magsafe-phone-wallet-stand-92344": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 4.95],
+      [200, 4.35],
+      [500, 3.9],
+      [1000, 3.6],
+      [2000, 3.3],
+      [5000, 3.12]
+    ]
+  },
+  "medium-custom-printed-mouse-pads-89153": {
+    "setupCost": null,
+    "netCost": [
+      [100, 2.39],
+      [250, 2.15],
+      [500, 2.05],
+      [1000, 1.66],
+      [2500, 1.2],
+      [5000, 1.2]
+    ]
+  },
+  "metal-phone-ring-holder-stand-for-smartphones-13066": {
+    "setupCost": 35,
+    "netCost": [
+      [1000, 0.56],
+      [1500, 0.53],
+      [2000, 0.49],
+      [2500, 0.47],
+      [3500, 0.46],
+      [5000, 0.44],
+      [6500, 0.41],
+      [8000, 0.38]
+    ]
+  },
+  "micro-mag-bluetooth-speaker": {
+    "setupCost": 44,
+    "netCost": [
+      [25, 9.59],
+      [120, 9.59],
+      [210, 9.59],
+      [310, 9.59],
+      [400, 9.59]
+    ]
+  },
+  "mindiss-clip-waterproof-bluetooth-speaker-14107": {
+    "setupCost": 0,
+    "netCost": [
+      [25, 28.848],
+      [50, 27.27],
+      [100, 26.526],
+      [250, 25.896],
+      [500, 25.392]
+    ]
+  },
+  "mini-bluetooth-5-3-speaker-lightweight-portable-lanyard-50310": {
+    "setupCost": null,
+    "netCost": [
+      [50, 3.84],
+      [100, 3.76],
+      [200, 3.7],
+      [500, 3.65],
+      [1000, 3.59],
+      [3000, 2.88],
+      [5000, 2.78]
+    ]
+  },
+  "mini-portable-waterproof-bluetooth-speaker-with-lanyard-55844": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 12.342],
+      [500, 11.622],
+      [1000, 11.136],
+      [3000, 10.698],
+      [5000, 8.55]
+    ]
+  },
+  "mini-usb-rechargeable-handheld-fan-55323": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 2.417],
+      [100, 2.153],
+      [200, 2.024],
+      [400, 1.97],
+      [800, 1.198],
+      [1600, 1.159]
+    ]
+  },
+  "mini-webcam-cover-29170": {
+    "setupCost": 40,
+    "netCost": [
+      [150, 0.564],
+      [250, 0.528],
+      [500, 0.492],
+      [1000, 0.462],
+      [2500, 0.432],
+      [5000, 0.402]
+    ]
+  },
+  "multi-charging-cable-universal-3-in-1-51532": {
+    "setupCost": null,
+    "netCost": [
+      [200, 1.56],
+      [500, 1.36],
+      [2000, 1.19],
+      [5000, 1.13],
+      [10000, 1.03],
+      [20000, 0.913],
+      [50000, 0.833]
+    ]
+  },
+  "multi-retractable-3-in-1-usb-charging-cable-15594": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 2.36],
+      [300, 2.09],
+      [500, 1.91],
+      [1000, 1.77],
+      [3000, 1.71],
+      [5000, 1.62]
+    ]
+  },
+  "multi-function-4-in-1-custom-charging-cable-57199": {
+    "setupCost": null,
+    "netCost": [
+      [100, 1.3],
+      [300, 1.04],
+      [500, 0.94],
+      [1000, 0.83],
+      [3000, 0.8],
+      [5000, 0.77],
+      [10000, 0.64]
+    ]
+  },
+  "multi-purpose-fashion-magnetic-wallet-phone-back-card-holder-00332": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 1.56],
+      [200, 1.53],
+      [500, 1.5],
+      [1000, 1.49],
+      [2000, 1.34],
+      [5000, 1.32],
+      [10000, 1.3],
+      [20000, 1.27]
+    ]
+  },
+  "native-union-snapstand-qi2-wireless-charger-91490": {
+    "setupCost": 56,
+    "netCost": [
+      [8, 36.45],
+      [25, 34.386],
+      [50, 32.753],
+      [100, 31.493]
+    ]
+  },
+  "northlake-quickship-swivel-usb-flash-drive-61409": {
+    "setupCost": 0,
+    "netCost": [
+      [25, 5.298],
+      [50, 3.702],
+      [100, 3.39],
+      [250, 2.958],
+      [500, 2.808],
+      [1000, 2.688]
+    ]
+  },
+  "northlake-swivel-usb-flash-drive-on-demand-41575": {
+    "setupCost": 0,
+    "netCost": [
+      [25, 5.748],
+      [50, 3.45],
+      [100, 2.22],
+      [250, 1.392],
+      [500, 1.278],
+      [1000, 1.188]
+    ]
+  },
+  "open-ear-air-conduction-wireless-earbuds-20991": {
+    "setupCost": 44.8,
+    "netCost": [
+      [100, 5.49],
+      [250, 4.932],
+      [500, 4.776],
+      [1000, 4.644],
+      [3000, 4.506]
+    ]
+  },
+  "2025-open-ear-wireless-earbuds-panoramic-sound-hd-calls-35496": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 8.88],
+      [200, 8.75],
+      [500, 8.63],
+      [1000, 8.5],
+      [3000, 8.31],
+      [5000, 8.04]
+    ]
+  },
+  "phone-ring-stand-with-loop-00783": {
+    "setupCost": 40,
+    "netCost": [
+      [150, 0.576],
+      [250, 0.534],
+      [1000, 0.504],
+      [2500, 0.468]
+    ]
+  },
+  "phone-stand-89952": {
+    "setupCost": 60,
+    "netCost": [
+      [50, 1.51],
+      [700, 1],
+      [4000, 0.91],
+      [12000, 0.88],
+      [20000, 0.74]
+    ]
+  },
+  "portable-4-port-usb-ethernet-hub-rectangle-promotional-17509": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 2.03],
+      [200, 1.94],
+      [500, 1.86],
+      [1000, 1.79],
+      [5000, 1.67]
+    ]
+  },
+  "portable-7-in-1-multi-port-laptop-usb-c-hub-docking-station-96465": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 14.91],
+      [100, 14.64],
+      [200, 14.36],
+      [500, 14.23],
+      [1000, 12.87],
+      [2000, 12.6],
+      [5000, 12.47],
+      [10000, 12.2]
+    ]
+  },
+  "portable-bi-fold-magsafe-travel-charging-station-99190": {
+    "setupCost": 40,
+    "netCost": [
+      [100, 7.16],
+      [300, 6.89],
+      [500, 6.49],
+      [1000, 4.88],
+      [3000, 4.39],
+      [20000, 4.38]
+    ]
+  },
+  "portable-desk-travel-pocket-mount-foldable-cell-phone-stand-01229": {
+    "setupCost": 50,
+    "netCost": [
+      [300, 0.4],
+      [500, 0.38],
+      [1000, 0.35],
+      [2000, 0.32],
+      [5000, 0.3],
+      [10000, 0.29],
+      [20000, 0.27],
+      [50000, 0.26]
+    ]
+  },
+  "portable-home-office-multi-plug-wall-outlet-extender-adapter-99518": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 7.25],
+      [100, 7.12],
+      [200, 6.98],
+      [500, 6.92],
+      [1000, 6.26],
+      [2000, 6.13],
+      [5000, 6.06],
+      [10000, 5.93]
+    ]
+  },
+  "portable-mobile-phone-charger-usb-multi-port-power-strip-99915": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 3.35],
+      [200, 3.3],
+      [500, 2.84],
+      [1000, 2.82],
+      [2000, 2.55],
+      [5000, 2.5],
+      [10000, 2.47],
+      [20000, 2.41]
+    ]
+  },
+  "portable-two-way-upgrade-type-c-handsfree-walkie-talkies-20272": {
+    "setupCost": null,
+    "netCost": []
+  },
+  "portable-universal-air-vent-magnetic-car-mount-phone-holder-01602": {
+    "setupCost": 30,
+    "netCost": [
+      [150, 1.45],
+      [300, 1.35],
+      [500, 1.27],
+      [1000, 1.19],
+      [2000, 1.13],
+      [5000, 1.05],
+      [10000, 0.99],
+      [20000, 0.93]
+    ]
+  },
+  "rechargeable-mini-fan-clip-10548": {
+    "setupCost": 50,
+    "netCost": [
+      [120, 10.3],
+      [240, 10.29],
+      [480, 9.74],
+      [1200, 9.35],
+      [2400, 9.12],
+      [4800, 8.83],
+      [9600, 6.4]
+    ]
+  },
+  "rechargeable-power-bank-with-fan-and-flashlight-16729": {
+    "setupCost": 32,
+    "netCost": [
+      [15, 21.774],
+      [30, 18.936],
+      [90, 16.464],
+      [150, 14.316],
+      [300, 12.45]
+    ]
+  },
+  "recycled-mouse-mat-28667": {
+    "setupCost": 40,
+    "netCost": [
+      [100, 1.998],
+      [250, 1.818],
+      [500, 1.65],
+      [1000, 1.5]
+    ]
+  },
+  "railith-phone-ring-stand-25458": {
+    "setupCost": null,
+    "netCost": []
+  },
+  "retractable-dual-type-c-data-cable-24207": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 3.1],
+      [250, 2.9],
+      [500, 2.71],
+      [1000, 2.55],
+      [2000, 2.41],
+      [3000, 2.25],
+      [4000, 2.11]
+    ]
+  },
+  "powerstick-powertag-travel-18544": {
+    "setupCost": 64,
+    "netCost": [
+      [10, 45.81],
+      [20, 39.834],
+      [50, 34.638],
+      [100, 30.12],
+      [250, 26.19]
+    ]
+  },
+  "powerstick-powertrip-classic-75794": {
+    "setupCost": 75,
+    "netCost": [
+      [5, 89.886],
+      [10, 78.162],
+      [25, 67.968],
+      [50, 59.1],
+      [125, 51.39]
+    ]
+  },
+  "powr2-magnetic-power-bank-and-wallet-stand-51039": {
+    "setupCost": null,
+    "netCost": [
+      [1, 29.7],
+      [10, 23.76],
+      [25, 23.22],
+      [50, 22.68],
+      [100, 21.6]
+    ]
+  },
+  "pu-leather-magnetic-phone-wallet": {
+    "setupCost": null,
+    "netCost": []
+  },
+  "protective-leather-case-for-apple-air-tag-49540": {
+    "setupCost": null,
+    "netCost": []
+  },
+  "saratoga-anc-active-noise-cancellation-earbuds-69937": {
+    "setupCost": 0,
+    "netCost": [
+      [10, 26.64],
+      [25, 22.338],
+      [50, 21.102],
+      [100, 19.812],
+      [250, 18.972],
+      [500, 18.132],
+      [1000, 17.31]
+    ]
+  },
+  "scosche-magicmount-chargepad-kick-wireless-charger-04722": {
+    "setupCost": 56,
+    "netCost": [
+      [24, 30.55],
+      [48, 29.9],
+      [96, 29.25]
+    ]
+  },
+  "security-webcam-cover-48304": {
+    "setupCost": 40,
+    "netCost": [
+      [250, 0.726],
+      [500, 0.63],
+      [1000, 0.546],
+      [2500, 0.474],
+      [5000, 0.414]
+    ]
+  },
+  "seek-lite-two-way-tracker-96071": {
+    "setupCost": 32,
+    "netCost": [
+      [25, 8.388],
+      [50, 7.296],
+      [100, 6.342],
+      [250, 5.514],
+      [500, 4.794]
+    ]
+  },
+  "slim-2500-mah-3-in-1-power-bank-78281": {
+    "setupCost": 32,
+    "netCost": [
+      [25, 12.066],
+      [50, 10.494],
+      [100, 9.126],
+      [250, 7.938],
+      [500, 6.9]
+    ]
+  },
+  "neoprene-laptop-sleeve": {
+    "setupCost": null,
+    "netCost": [
+      [100, 2.34],
+      [300, 2.13],
+      [500, 2.11],
+      [1000, 2.02],
+      [3000, 1.98],
+      [5000, 1.97]
+    ]
+  },
+  "solar-power-bank-with-led-lamp-96282": {
+    "setupCost": 35,
+    "netCost": [
+      [300, 7.344],
+      [600, 6.972],
+      [1000, 6.888],
+      [3000, 6.756],
+      [5000, 6.528],
+      [10000, 6.324]
+    ]
+  },
+  "sound-sharp-wireless-headphones-65675": {
+    "setupCost": null,
+    "netCost": [
+      [1, 33],
+      [10, 26.4],
+      [25, 25.8],
+      [50, 25.2],
+      [100, 24]
+    ]
+  },
+  "standcharge-4-in-1-power-bank-72484": {
+    "setupCost": 48,
+    "netCost": [[50, 9.174]]
+  },
+  "stock-qi-15w-fast-wireless-charger-desk-with-led-indicator-70392": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 3.59],
+      [200, 2.89],
+      [500, 2.79],
+      [1000, 2.69],
+      [3000, 2.49],
+      [5000, 2.26]
+    ]
+  },
+  "suction-cup-phone-holder-desk-stand-36271": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 7.69],
+      [300, 7.59],
+      [500, 7.39],
+      [1000, 7.09],
+      [3000, 6.59],
+      [5000, 4.99],
+      [50000, 3.69]
+    ]
+  },
+  "surf-stand-41573": {
+    "setupCost": 40,
+    "netCost": [
+      [100, 1.392],
+      [250, 1.338],
+      [500, 1.302],
+      [1000, 1.26]
+    ]
+  },
+  "techmate-3-in-1-charging-cable-and-usb-hub-2-0-51889": {
+    "setupCost": 32,
+    "netCost": [
+      [50, 6.492],
+      [100, 6.3],
+      [250, 6.114],
+      [500, 5.934],
+      [1000, 5.76]
+    ]
+  },
+  "terratone-powerbank-and-wireless-charger-47856": {
+    "setupCost": null,
+    "netCost": [
+      [1, 30.924],
+      [10, 24.738],
+      [25, 24.18],
+      [50, 23.61],
+      [100, 22.488]
+    ]
+  },
+  "the-slim-wireless-power-bank-58413": {
+    "setupCost": null,
+    "netCost": [
+      [1, 17.532],
+      [10, 14.028],
+      [25, 13.704],
+      [50, 13.392],
+      [100, 12.75]
+    ]
+  },
+  "the-twister-cell-phone-metal-ring-holder-and-stand-44610": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 1.5],
+      [250, 1.35],
+      [500, 1.194],
+      [1000, 1.194],
+      [2500, 1.194]
+    ]
+  },
+  "throne-cell-phone-and-tablet-stand-89173": {
+    "setupCost": 48,
+    "netCost": [
+      [200, 1.014],
+      [300, 0.954],
+      [500, 0.87],
+      [1000, 0.81],
+      [2500, 0.774]
+    ]
+  },
+  "toasteez-3in1-handwarmers-and-power-bank-35211": {
+    "setupCost": null,
+    "netCost": [
+      [1, 39.6],
+      [10, 31.68],
+      [25, 30.96],
+      [50, 30.24],
+      [100, 28.8]
+    ]
+  },
+  "tower-charging-station-with-surge-protection-96836": {
+    "setupCost": 35,
+    "netCost": [
+      [100, 23.735],
+      [300, 14.32],
+      [500, 12.098],
+      [1000, 10.906],
+      [3000, 10.48],
+      [5000, 10.068]
+    ]
+  },
+  "trackslim-smart-wallet-tag-31528": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 12.486],
+      [100, 12.12],
+      [250, 11.772],
+      [500, 11.424],
+      [1000, 11.094]
+    ]
+  },
+  "tracksmart-remote-tracker-with-keyring-00693": {
+    "setupCost": 40,
+    "netCost": [
+      [100, 5.778],
+      [250, 5.022],
+      [500, 4.368],
+      [1000, 3.798],
+      [2500, 3.3]
+    ]
+  },
+  "travel-portable-magnetic-phone-camera-grip-with-shutter-93248": {
+    "setupCost": 50,
+    "netCost": [
+      [200, 8.93],
+      [500, 8.75],
+      [1000, 8.57],
+      [2000, 8.38],
+      [5000, 7.58],
+      [10000, 7.4],
+      [20000, 7.31],
+      [50000, 7.13]
+    ]
+  },
+  "truckee-water-resistant-cell-phone-accessories-case-57364": {
+    "setupCost": 48,
+    "netCost": [
+      [150, 1.446],
+      [300, 1.356],
+      [500, 1.29],
+      [1000, 1.224],
+      [2500, 1.158]
+    ]
+  },
+  "ul-corded-powerlink-5000-49498": {
+    "setupCost": 0,
+    "netCost": [
+      [25, 12.312],
+      [50, 10.998],
+      [100, 10.188],
+      [250, 9.738],
+      [500, 9.54],
+      [1000, 8.91]
+    ]
+  },
+  "ultra-sound-speaker-and-wireless-charger-2-0-92283": {
+    "setupCost": 36,
+    "netCost": [
+      [20, 21.03],
+      [50, 20.418],
+      [100, 19.824],
+      [250, 19.248],
+      [500, 18.69]
+    ]
+  },
+  "special-usb-dual-port-car-portable-charger-27702": {
+    "setupCost": null,
+    "netCost": []
+  },
+  "usb-flash-drive-4gb-75333": {
+    "setupCost": 40,
+    "netCost": [
+      [200, 2.37],
+      [500, 2.07],
+      [2000, 1.81],
+      [5000, 1.67],
+      [10000, 1.58],
+      [20000, 1.54],
+      [50000, 1.39]
+    ]
+  },
+  "vintage-vibes-mini-bluetooth-speaker-89733": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 7.65],
+      [100, 6.68],
+      [300, 6.21],
+      [500, 5.83],
+      [1000, 4.28],
+      [10000, 3.79]
+    ]
+  },
+  "vynex-duratec-7-x-9-x-1-16-hard-surface-mouse-pad-23757": {
+    "setupCost": 30,
+    "netCost": [
+      [100, 2.376],
+      [250, 2.316],
+      [500, 2.304],
+      [1000, 2.172],
+      [2500, 1.989],
+      [5000, 1.592],
+      [7500, 1.482],
+      [10000, 1.378]
+    ]
+  },
+  "vynex-heavy-duty-7-5-x-8-x-1-16-hard-surface-mouse-pad-72508": {
+    "setupCost": 30,
+    "netCost": [
+      [100, 2.676],
+      [250, 2.61],
+      [500, 2.604],
+      [1000, 2.448],
+      [2500, 2.242],
+      [5000, 1.8],
+      [7500, 1.677],
+      [10000, 1.56]
+    ]
+  },
+  "vynex-heavy-duty-7-5-x-8-x-1-8-hard-surface-mouse-pad-72504": {
+    "setupCost": 30,
+    "netCost": [
+      [100, 2.772],
+      [250, 2.7],
+      [500, 2.688],
+      [1000, 2.532],
+      [2500, 2.314],
+      [5000, 1.866],
+      [7500, 1.736],
+      [10000, 1.612]
+    ]
+  },
+  "waterbox-waterproof-wireless-speaker-78468": {
+    "setupCost": null,
+    "netCost": [
+      [1, 27.738],
+      [10, 22.188],
+      [25, 19.638],
+      [50, 17.076],
+      [100, 14.946]
+    ]
+  },
+  "waterproof-compass-solar-power-bank-8000mah-18179": {
+    "setupCost": 44.8,
+    "netCost": [
+      [100, 17.154],
+      [250, 15.408],
+      [500, 14.79],
+      [1000, 14.076],
+      [3000, 13.026]
+    ]
+  },
+  "wildecho-outdoor-waterproof-bluetooth-speaker-16829": {
+    "setupCost": 0,
+    "netCost": [
+      [10, 33.366],
+      [25, 28.626],
+      [50, 26.508],
+      [100, 26.178],
+      [250, 25.608],
+      [500, 25.212]
+    ]
+  },
+  "wireless-bluetooth-5-0-earbuds-with-charging-case-54880": {
+    "setupCost": 0,
+    "netCost": [
+      [100, 7.63],
+      [200, 7.12],
+      [300, 6.35],
+      [500, 6.28],
+      [1000, 6.17],
+      [2000, 5.45]
+    ]
+  },
+  "wireless-bluetooth-speaker-58727": {
+    "setupCost": 48,
+    "netCost": [
+      [12, 25.2],
+      [50, 23.4],
+      [100, 22.2],
+      [250, 21]
+    ]
+  },
+  "wireless-charging-constant-temperature-coaster-set-27143": {
+    "setupCost": null,
+    "netCost": [
+      [10, 28.206],
+      [20, 23.688],
+      [50, 19.752],
+      [100, 19.14],
+      [200, 17.73],
+      [500, 13.44],
+      [1000, 12.684]
+    ]
+  },
+  "wireless-charging-mouse-pad-31271": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 11.7],
+      [300, 10.6],
+      [500, 10.2],
+      [1000, 9.78],
+      [3000, 9.25],
+      [5000, 8.64]
+    ]
+  },
+  "wireless-multi-charger-with-kickstand-61663": {
+    "setupCost": 32,
+    "netCost": [
+      [10, 19.932],
+      [20, 17.334],
+      [50, 15.072],
+      [100, 13.104],
+      [250, 11.394]
+    ]
+  },
+  "wireless-phone-charging-pad-2-0-17722": {
+    "setupCost": 40,
+    "netCost": [
+      [50, 10.902],
+      [100, 9.48],
+      [250, 8.244],
+      [500, 7.17],
+      [1000, 6.234]
+    ]
+  },
+  "wireless-smart-anti-lost-tracker-32063": {
+    "setupCost": 0,
+    "netCost": [
+      [100, 3.78],
+      [200, 3.53],
+      [300, 3.36],
+      [500, 3.11],
+      [1000, 2.95],
+      [2000, 2.76]
+    ]
+  },
+  "wireless-charging-pad": {
+    "setupCost": null,
+    "netCost": []
+  },
+  "15w-bamboo-wireless-fast-charging-w-marker-pen-67109": {
+    "setupCost": null,
+    "netCost": [
+      [50, 5.646],
+      [100, 5.556],
+      [250, 5.442],
+      [500, 3.078],
+      [1000, 2.976],
+      [2500, 2.958]
+    ]
+  },
+  "2-rubber-stamp-seal-corporate-self-inking-77836": {
+    "setupCost": 40,
+    "netCost": [
+      [25, 31.25],
+      [50, 30],
+      [100, 28.85],
+      [250, 27.8],
+      [500, 26.8],
+      [1000, 25.9]
+    ]
+  },
+  "3-x-3-sticky-note-47561": {
+    "setupCost": null,
+    "netCost": [
+      [300, 0.612],
+      [500, 0.45],
+      [1000, 0.378],
+      [3000, 0.366],
+      [5000, 0.342],
+      [10000, 0.282],
+      [20000, 0.15]
+    ]
+  },
+  "3-x-4-mini-spiral-notebook-49714": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 1.158],
+      [250, 1.008],
+      [500, 0.876],
+      [1000, 0.762],
+      [2500, 0.66]
+    ]
+  },
+  "3-in-1-mouse-pad-and-keyboard-wrist-rest-for-computer-office-44627": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 6.21],
+      [200, 6.11],
+      [500, 6.02],
+      [1000, 5.97],
+      [2000, 5.5],
+      [5000, 5.4],
+      [10000, 5.36],
+      [20000, 5.26]
+    ]
+  },
+  "50-sheet-compact-3x3-inch-adhesive-reminder-notes-55720": {
+    "setupCost": null,
+    "netCost": [
+      [100, 0.87],
+      [500, 0.584],
+      [1000, 0.33],
+      [5000, 0.317],
+      [10000, 0.269],
+      [20000, 0.151],
+      [30000, 0.148]
+    ]
+  },
+  "52-sheets-b5-spiral-weekly-planner-notebook-16410": {
+    "setupCost": 60,
+    "netCost": [
+      [100, 4.551],
+      [200, 4.23],
+      [400, 4.049],
+      [800, 3.111],
+      [1000, 3.019],
+      [2000, 2.889],
+      [4000, 1.829],
+      [8000, 1.782],
+      [10000, 1.719],
+      [50000, 1.659]
+    ]
+  },
+  "6-in-1-tool-pen-43291": {
+    "setupCost": null,
+    "netCost": [
+      [100, 0.51],
+      [300, 0.46],
+      [500, 0.41],
+      [1000, 0.4],
+      [3000, 0.395]
+    ]
+  },
+  "a4-clear-pvc-document-holder-67043": {
+    "setupCost": 60,
+    "netCost": [
+      [300, 0.89],
+      [600, 0.71],
+      [1000, 0.55],
+      [2000, 0.47],
+      [4000, 0.43],
+      [6000, 0.42],
+      [8000, 0.26],
+      [10000, 0.255],
+      [20000, 0.25],
+      [40000, 0.23]
+    ]
+  },
+  "a4-leather-folder-padfolio-24677": {
+    "setupCost": null,
+    "netCost": [
+      [30, 10.3],
+      [100, 9.4],
+      [500, 8],
+      [1000, 5],
+      [2000, 4.3]
+    ]
+  },
+  "a4-pu-leather-business-padfolio-with-calculator-and-pen-37073": {
+    "setupCost": null,
+    "netCost": [
+      [100, 7.35],
+      [500, 7.07],
+      [1000, 6.88],
+      [2000, 6.08],
+      [5000, 5.89],
+      [6000, 5.88]
+    ]
+  },
+  "a5-office-stationery-notebook-00194": {
+    "setupCost": null,
+    "netCost": [
+      [100, 4.12],
+      [300, 4.12],
+      [500, 3.99],
+      [1000, 3.91],
+      [3000, 2.03]
+    ]
+  },
+  "a7-pu-leather-notebook-with-pen-loop-and-elastic-closure-21512": {
+    "setupCost": 40,
+    "netCost": [
+      [50, 3.24],
+      [100, 2.82],
+      [300, 1.854],
+      [500, 1.8],
+      [1500, 1.794],
+      [5000, 1.656],
+      [10000, 0.828]
+    ]
+  },
+  "adjustable-wood-laptop-stand-20561": {
+    "setupCost": 40,
+    "netCost": [
+      [50, 32],
+      [150, 30.8],
+      [300, 29.6],
+      [600, 28.4],
+      [1000, 25.5],
+      [3000, 16],
+      [5000, 15.3]
+    ]
+  },
+  "alamo-metal-pen-97790": {
+    "setupCost": 0,
+    "netCost": [
+      [250, 0.635],
+      [500, 0.615],
+      [1000, 0.605],
+      [2500, 0.585],
+      [5000, 0.575]
+    ]
+  },
+  "alice-metal-stylus-pen-68122": {
+    "setupCost": 20,
+    "netCost": [
+      [150, 0.708],
+      [300, 0.684],
+      [500, 0.666],
+      [1000, 0.624],
+      [2500, 0.606]
+    ]
+  },
+  "aluminum-architectural-scale-triangle-drafting-ruler-79895": {
+    "setupCost": 35,
+    "netCost": [
+      [100, 5.214],
+      [500, 4.77],
+      [1000, 4.194],
+      [5000, 3.114],
+      [10000, 2.076],
+      [50000, 1.788]
+    ]
+  },
+  "aluminum-desk-set-engraved-plate-w-holder-60401": {
+    "setupCost": 32,
+    "netCost": [
+      [3, 23.7],
+      [10, 21.51],
+      [25, 20.16],
+      [50, 19.74],
+      [100, 19.5]
+    ]
+  },
+  "atherton-compact-sticky-notes-and-flags-notepad-notebook-93065": {
+    "setupCost": 48,
+    "netCost": [
+      [200, 1.074],
+      [300, 0.954],
+      [500, 0.894],
+      [1000, 0.87],
+      [2500, 0.834]
+    ]
+  },
+  "bamboo-desk-organizer-3-in-1-pen-holder-wireless-charger-34910": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 11.96],
+      [100, 11.74],
+      [200, 11.53],
+      [500, 11.42],
+      [1000, 10.33],
+      [2000, 10.11],
+      [5000, 10],
+      [10000, 9.79]
+    ]
+  },
+  "bamboo-desk-organizer-cup-tray-50310": {
+    "setupCost": 48,
+    "netCost": [
+      [25, 5.19],
+      [50, 5.07],
+      [100, 4.95],
+      [250, 4.83],
+      [500, 4.71]
+    ]
+  },
+  "bamboo-desk-organizer-phone-holder-w-sticky-notes-and-pen-ho-61971": {
+    "setupCost": null,
+    "netCost": [
+      [100, 2.1],
+      [500, 1.58],
+      [1000, 1.38],
+      [2000, 1.37],
+      [5000, 1.35],
+      [6000, 1.34]
+    ]
+  },
+  "bamboo-desk-organizer": {
+    "setupCost": 44,
+    "netCost": [
+      [75, 5.01],
+      [150, 4.95],
+      [250, 4.89],
+      [500, 4.83],
+      [1000, 4.77]
+    ]
+  },
+  "bamboo-pen-holder-wireless-charger-and-desk-organizer-68728": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 16],
+      [100, 15],
+      [200, 14],
+      [500, 13],
+      [1000, 12.2],
+      [2000, 11.3],
+      [5000, 10.5]
+    ]
+  },
+  "bamboo-wireless-charger-with-dry-erase-board-whiteboard-91580": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 10.82],
+      [200, 10.1],
+      [500, 9.46],
+      [1000, 8.91],
+      [2500, 8],
+      [5000, 7.47],
+      [7500, 7],
+      [10000, 6.59]
+    ]
+  },
+  "bic-clic-stic-pen": {
+    "setupCost": null,
+    "netCost": [[250, 0.325]]
+  },
+  "bowie-mechanical-pencil-88483": {
+    "setupCost": null,
+    "netCost": [
+      [100, 0.996],
+      [500, 0.966],
+      [1000, 0.936],
+      [2500, 0.906],
+      [5000, 0.882]
+    ]
+  },
+  "business-card-holder-38084": {
+    "setupCost": 35,
+    "netCost": [
+      [100, 3.288],
+      [500, 3.288],
+      [1000, 2.382],
+      [3000, 2.034],
+      [5000, 1.806],
+      [10000, 1.59]
+    ]
+  },
+  "business-card-sticky-pack-68205": {
+    "setupCost": 48,
+    "netCost": [
+      [300, 1.17],
+      [600, 1.05],
+      [1200, 0.93],
+      [2600, 0.81]
+    ]
+  },
+  "button-note-book-50622": {
+    "setupCost": null,
+    "netCost": [
+      [50, 3.45],
+      [200, 2.5],
+      [1000, 1.8],
+      [3000, 1.4],
+      [5000, 0.95],
+      [10000, 0.75]
+    ]
+  },
+  "cache-touch-stylus-pen-01318": {
+    "setupCost": 36,
+    "netCost": [
+      [100, 1.385],
+      [500, 1.275],
+      [1000, 1.155],
+      [5000, 1.04]
+    ]
+  },
+  "calculator-94735": {
+    "setupCost": 32,
+    "netCost": [
+      [50, 8.928],
+      [100, 7.764],
+      [250, 6.75],
+      [500, 5.868],
+      [1000, 5.1]
+    ]
+  },
+  "cambridge-wireless-charging-portfolio-03090": {
+    "setupCost": 40,
+    "netCost": [
+      [10, 50.832],
+      [25, 48.708],
+      [50, 47.544],
+      [100, 46.692],
+      [250, 44.994]
+    ]
+  },
+  "carbon-fiber-zippered-techfolio-26487": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 26.376],
+      [100, 25.308],
+      [250, 23.484],
+      [500, 22.122]
+    ]
+  },
+  "classic-hardcover-notebook": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 7.99],
+      [200, 6.89],
+      [500, 6.41],
+      [1000, 5.93],
+      [2000, 4.5]
+    ]
+  },
+  "click-action-pens-89791": {
+    "setupCost": 25,
+    "netCost": [
+      [100, 0.64],
+      [250, 0.48],
+      [500, 0.39],
+      [1000, 0.33],
+      [2500, 0.3],
+      [5000, 0.3],
+      [10000, 0.3],
+      [15000, 0.29],
+      [25000, 0.27],
+      [50000, 0.23]
+    ]
+  },
+  "conference-padholder-portfolio-padfolio-with-writing-pad-92902": {
+    "setupCost": 50,
+    "netCost": [
+      [20, 10.65],
+      [50, 10.344],
+      [100, 9.942]
+    ]
+  },
+  "cross-calais-lustrous-chrome-ball-point-pen-05092": {
+    "setupCost": null,
+    "netCost": []
+  },
+  "cross-classic-century-pen": {
+    "setupCost": 44,
+    "netCost": [[12, 20.994]]
+  },
+  "budget-custom-non-woven-document-sleeve-with-zipper-67404": {
+    "setupCost": null,
+    "netCost": [
+      [100, 2.68],
+      [250, 2.34],
+      [500, 2.03],
+      [1000, 1.77],
+      [2500, 1.54],
+      [5000, 1.54],
+      [10000, 1.54]
+    ]
+  },
+  "daisy-highlighter-63544": {
+    "setupCost": 48,
+    "netCost": [
+      [250, 1.302],
+      [500, 1.266],
+      [1000, 1.23],
+      [2500, 1.194]
+    ]
+  },
+  "delane-pen-and-pencil-gift-set-46576": {
+    "setupCost": 20,
+    "netCost": [
+      [25, 4.062],
+      [50, 3.858],
+      [100, 3.654],
+      [250, 3.42]
+    ]
+  },
+  "deluxe-business-card-case-21349": {
+    "setupCost": 48,
+    "netCost": [
+      [250, 0.546],
+      [500, 0.444],
+      [1000, 0.42],
+      [2500, 0.378]
+    ]
+  },
+  "deluxe-daily-planners-21383": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 2.934],
+      [250, 2.58],
+      [500, 2.37],
+      [1000, 2.286]
+    ]
+  },
+  "deluxe-double-pen-set-with-danish-ballpoint-and-rollerball-44474": {
+    "setupCost": 32,
+    "netCost": [
+      [50, 11.16],
+      [100, 10.44],
+      [250, 10.02],
+      [500, 9.57],
+      [1000, 9.21]
+    ]
+  },
+  "desk-caddy-digital-clock-07223": {
+    "setupCost": 44,
+    "netCost": [
+      [50, 7.422],
+      [100, 6.984],
+      [250, 6.744],
+      [500, 6.498],
+      [1000, 6.18]
+    ]
+  },
+  "desk-calculator-29357": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 4.368],
+      [250, 3.798],
+      [500, 3.306],
+      [1000, 2.874],
+      [2500, 2.808]
+    ]
+  },
+  "desk-holder-and-usb-port-03322": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 7.344],
+      [250, 6.384],
+      [500, 5.55],
+      [1000, 4.824],
+      [2500, 4.614]
+    ]
+  },
+  "desktop-glass-whiteboard-with-calculator-51689": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 31],
+      [500, 30.75],
+      [1000, 22.25],
+      [5000, 18.1],
+      [10000, 15.5]
+    ]
+  },
+  "desktop-organizer-with-pens-and-highlighters-61257": {
+    "setupCost": 48,
+    "netCost": [
+      [150, 2.622],
+      [250, 2.55],
+      [500, 2.472],
+      [1000, 2.4],
+      [1500, 2.334],
+      [2500, 2.262]
+    ]
+  },
+  "desktop-organizers-containers-storage-boxes-pen-holders-77503": {
+    "setupCost": 30,
+    "netCost": [
+      [120, 1.64],
+      [480, 1.53],
+      [960, 1.43],
+      [2400, 1.35],
+      [5000, 1.03],
+      [10000, 0.96],
+      [50000, 0.9],
+      [90000, 0.85]
+    ]
+  },
+  "dual-power-desk-calculator-66233": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 3.56],
+      [300, 3.17],
+      [500, 3.12],
+      [1000, 2.9],
+      [2000, 2.66],
+      [5000, 2.37],
+      [10000, 1.98],
+      [30000, 1.79]
+    ]
+  },
+  "dwight-letter-size-clipboard-with-imprintable-clip-83767": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 4.62],
+      [100, 4.56],
+      [250, 4.5],
+      [500, 3.93],
+      [1000, 3.9],
+      [2500, 3.87]
+    ]
+  },
+  "dynamic-ballpoint-pens-89787": {
+    "setupCost": 25,
+    "netCost": [
+      [100, 0.44],
+      [250, 0.35],
+      [500, 0.2],
+      [1000, 0.2],
+      [2500, 0.19],
+      [5000, 0.18],
+      [10000, 0.18],
+      [15000, 0.18],
+      [25000, 0.18],
+      [50000, 0.18]
+    ]
+  },
+  "eccolo-techno-journal-m-82805": {
+    "setupCost": 60,
+    "netCost": [
+      [50, 7.554],
+      [100, 7.404],
+      [250, 7.254],
+      [500, 7.104]
+    ]
+  },
+  "eco-bamboo-phone-stand-for-desk-and-tablet-support-54752": {
+    "setupCost": 35,
+    "netCost": [
+      [200, 1.37],
+      [500, 1.28],
+      [800, 1.2],
+      [1200, 1.13],
+      [2000, 0.91],
+      [3000, 0.85],
+      [4000, 0.8],
+      [5000, 0.75]
+    ]
+  },
+  "eco-friendly-notebook-with-pen-65485": {
+    "setupCost": 47.2,
+    "netCost": [
+      [100, 1.83],
+      [250, 1.77],
+      [500, 1.698],
+      [1000, 1.62],
+      [2500, 1.488]
+    ]
+  },
+  "eco-notebook-with-recycled-paper-and-strap-50290": {
+    "setupCost": 47.2,
+    "netCost": [
+      [100, 1.62],
+      [250, 1.53],
+      [500, 1.47],
+      [1000, 1.38],
+      [2500, 1.224]
+    ]
+  },
+  "eco-recycled-magnetic-journal-with-sticky-notes-and-flags-97229": {
+    "setupCost": null,
+    "netCost": [
+      [100, 2.064],
+      [250, 2.034],
+      [500, 2.004],
+      [1000, 1.974],
+      [2500, 1.956]
+    ]
+  },
+  "eden-recycled-rpet-wireless-charging-desk-organizer-04372": {
+    "setupCost": 56,
+    "netCost": [
+      [8, 45.13],
+      [25, 42.576],
+      [50, 40.548],
+      [100, 38.988]
+    ]
+  },
+  "ellipse-softy-white-barrel-pen-w-stylus-91765": {
+    "setupCost": null,
+    "netCost": [
+      [100, 0.348],
+      [500, 0.336],
+      [1000, 0.324],
+      [2500, 0.312],
+      [5000, 0.3]
+    ]
+  },
+  "ergonomic-office-keyboard-wrist-rest-pad-with-storage-case-01038": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 7.68],
+      [100, 7.54],
+      [200, 7.4],
+      [500, 7.33],
+      [1000, 6.63],
+      [2000, 6.49],
+      [5000, 6.42],
+      [10000, 6.28]
+    ]
+  },
+  "european-style-rubber-grip-metal-pen-w-gold-accents-42977": {
+    "setupCost": 16,
+    "netCost": [
+      [100, 1.566],
+      [200, 1.536],
+      [500, 1.506],
+      [1000, 1.452],
+      [2000, 1.38]
+    ]
+  },
+  "executive-full-grain-leather-rfid-laptop-padfolio-59548": {
+    "setupCost": 50,
+    "netCost": [
+      [20, 107.11],
+      [50, 101.87],
+      [100, 99.81],
+      [300, 97.89],
+      [500, 94.42]
+    ]
+  },
+  "executive-gift-set-leather-journal-pen-and-wireless-charger-36292": {
+    "setupCost": null,
+    "netCost": [
+      [12, 62.53],
+      [24, 62.53],
+      [48, 62.53],
+      [96, 62.53],
+      [192, 62.53]
+    ]
+  },
+  "executive-trio-tumbler-pen-and-journal-35199": {
+    "setupCost": 40,
+    "netCost": [
+      [10, 50.039],
+      [20, 43.295],
+      [30, 43.045],
+      [50, 42.92],
+      [100, 41.863],
+      [250, 41.612],
+      [500, 41.237]
+    ]
+  },
+  "full-grain-leather-a5-6-ring-refillable-padfolio-72999": {
+    "setupCost": 50,
+    "netCost": [
+      [25, 31.53],
+      [50, 30.35],
+      [100, 27.65],
+      [200, 26.17],
+      [500, 23.45]
+    ]
+  },
+  "gift-pen-25102": {
+    "setupCost": null,
+    "netCost": [
+      [500, 0.74],
+      [1000, 0.59],
+      [3000, 0.56],
+      [5000, 0.52],
+      [10000, 0.49],
+      [30000, 0.47]
+    ]
+  },
+  "grip-and-flip-calculator-50663": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 2.536],
+      [300, 2.408],
+      [500, 2.392],
+      [700, 2.237],
+      [1000, 2.108]
+    ]
+  },
+  "hamilton-zippered-3-ring-binder-padfolio-4-colors-17794": {
+    "setupCost": 50,
+    "netCost": [
+      [20, 16.044],
+      [50, 15.576],
+      [100, 14.976]
+    ]
+  },
+  "handy-flip-calculator-15794": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 3.144],
+      [250, 2.736],
+      [500, 2.376],
+      [1000, 2.064],
+      [2500, 2.016]
+    ]
+  },
+  "handy-tek-pocket-92295": {
+    "setupCost": 40,
+    "netCost": [
+      [100, 2.778],
+      [250, 2.598],
+      [500, 2.424],
+      [1000, 2.268],
+      [2500, 2.118]
+    ]
+  },
+  "high-capacity-clipboard-with-storage-23482": {
+    "setupCost": 50,
+    "netCost": [
+      [120, 11.8],
+      [360, 9.6],
+      [720, 7.85],
+      [1440, 4.58],
+      [2880, 4.41],
+      [5760, 3.89]
+    ]
+  },
+  "high-five-highlighters-70835": {
+    "setupCost": 48,
+    "netCost": [
+      [200, 2.022],
+      [800, 1.74],
+      [1200, 1.464],
+      [2600, 1.254]
+    ]
+  },
+  "hucary-storage-clipboard-71498": {
+    "setupCost": 45,
+    "netCost": [
+      [12, 10.578],
+      [24, 9.048],
+      [48, 8.646],
+      [144, 8.49],
+      [288, 8.334],
+      [576, 8.088]
+    ]
+  },
+  "innovative-6-in-1-quest-pen-86648": {
+    "setupCost": null,
+    "netCost": [
+      [100, 2.4],
+      [250, 2.1],
+      [500, 1.8],
+      [1000, 1.6],
+      [2500, 1.4]
+    ]
+  },
+  "journal-notebook-with-sticky-notes-and-flags-41946": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 4.14],
+      [250, 3.6],
+      [500, 3.132],
+      [1000, 2.724],
+      [2500, 2.37]
+    ]
+  },
+  "knight-100-aluminum-ballpoint-pen-10923": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 0.81],
+      [250, 0.72],
+      [500, 0.66],
+      [1000, 0.6],
+      [2500, 0.57]
+    ]
+  },
+  "kraft-papernotes-combination-72579": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 3.21],
+      [200, 2.53],
+      [1000, 2.42],
+      [10000, 1.26],
+      [50000, 1.22]
+    ]
+  },
+  "laminated-event-badge-large-76160": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 1.29],
+      [250, 0.81],
+      [500, 0.66],
+      [1000, 0.582],
+      [2500, 0.534]
+    ]
+  },
+  "laptop-stand-for-desk-94000": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 5.79],
+      [200, 5.4],
+      [1000, 5.35],
+      [5000, 4.07],
+      [10000, 3.97],
+      [50000, 3.87]
+    ]
+  },
+  "leather-business-portfolio-binder-w-zipper-closure-and-handl-22096": {
+    "setupCost": null,
+    "netCost": [
+      [100, 11.4],
+      [300, 11.29],
+      [500, 11.28],
+      [1000, 10.36],
+      [3000, 10.27],
+      [5000, 10.18]
+    ]
+  },
+  "leather-folder-padfolio-63838": {
+    "setupCost": null,
+    "netCost": [
+      [10, 12.96],
+      [30, 9.53],
+      [50, 9.39],
+      [100, 9.24],
+      [300, 8.43]
+    ]
+  },
+  "leeman-tuscany-duo-textured-padfolio-81616": {
+    "setupCost": 68,
+    "netCost": [
+      [25, 18.594],
+      [75, 17.994],
+      [150, 17.394],
+      [300, 16.794],
+      [600, 16.194]
+    ]
+  },
+  "legal-sized-portfolios-21311": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 3.006],
+      [100, 1.818],
+      [250, 1.674],
+      [500, 1.62]
+    ]
+  },
+  "letter-clipboard-65742": {
+    "setupCost": 40,
+    "netCost": [
+      [50, 3.774],
+      [150, 3.624],
+      [250, 3.468],
+      [500, 3.144]
+    ]
+  },
+  "manhattan-ridge-metal-pens-33593": {
+    "setupCost": 47.2,
+    "netCost": [
+      [100, 1.488],
+      [250, 0.924],
+      [500, 0.894],
+      [1000, 0.888],
+      [2500, 0.822],
+      [5000, 0.816]
+    ]
+  },
+  "maxmouse-10-x-12-premium-size-full-color-mouse-pad-19828": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 2.25],
+      [250, 2.1],
+      [500, 1.95],
+      [1000, 1.794],
+      [2500, 1.794]
+    ]
+  },
+  "mechanical-pencil-with-gripper-68587": {
+    "setupCost": 7.5,
+    "netCost": [
+      [300, 0.6],
+      [500, 0.57],
+      [1000, 0.54],
+      [2500, 0.51],
+      [5000, 0.45]
+    ]
+  },
+  "mini-solar-transparent-ruler-calculator-with-magnifier-89929": {
+    "setupCost": 50,
+    "netCost": [
+      [300, 1.6],
+      [500, 1.5],
+      [1000, 1.3],
+      [3000, 1.1],
+      [5000, 0.8]
+    ]
+  },
+  "moleskine-pocket-notebook-and-go-pen-gift-set-89613": {
+    "setupCost": 56,
+    "netCost": [
+      [25, 30.465],
+      [50, 28.743],
+      [100, 27.372],
+      [300, 26.319]
+    ]
+  },
+  "monroe-padholder-stylish-padfolio-58900": {
+    "setupCost": 50,
+    "netCost": [
+      [20, 12.45],
+      [50, 11.082],
+      [100, 10.656]
+    ]
+  },
+  "monthly-desk-planner-leatherette-21450": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 3.798],
+      [250, 3.276],
+      [500, 3.108],
+      [1000, 2.964]
+    ]
+  },
+  "monthly-pocket-planers-34247": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 1.53],
+      [250, 1.452],
+      [500, 1.386],
+      [1000, 1.296]
+    ]
+  },
+  "moon-retractable-mechanical-pencil-41615": {
+    "setupCost": 20,
+    "netCost": [
+      [300, 0.324],
+      [500, 0.306],
+      [1000, 0.3],
+      [2500, 0.294],
+      [5000, 0.288]
+    ]
+  },
+  "morgan-executive-zippered-padfolio-29472": {
+    "setupCost": 56,
+    "netCost": [
+      [25, 16.66],
+      [50, 15.719],
+      [100, 14.97],
+      [300, 14.388]
+    ]
+  },
+  "morgan-junior-magnetic-padfolio-29438": {
+    "setupCost": 56,
+    "netCost": [
+      [30, 12.495],
+      [50, 11.787],
+      [100, 11.226],
+      [300, 10.788]
+    ]
+  },
+  "multi-function-desk-caddy-clock-06868": {
+    "setupCost": 44,
+    "netCost": [
+      [50, 5.322],
+      [100, 4.956],
+      [250, 4.746],
+      [500, 4.5]
+    ]
+  },
+  "multipurpose-wedding-signature-guest-book-blank-notebook-49702": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 8.59],
+      [100, 8.46],
+      [200, 8.32],
+      [500, 8.25],
+      [1000, 7.56],
+      [2000, 7.42],
+      [5000, 7.35],
+      [10000, 7.21]
+    ]
+  },
+  "muse-recycled-journal-56757": {
+    "setupCost": null,
+    "netCost": [
+      [100, 4.98],
+      [250, 4.332],
+      [500, 3.768],
+      [1000, 3.276],
+      [2500, 2.85]
+    ]
+  },
+  "native-union-fold-laptop-stand-91509": {
+    "setupCost": 56,
+    "netCost": [
+      [8, 36.45],
+      [25, 34.386],
+      [50, 32.753],
+      [100, 31.493]
+    ]
+  },
+  "nook-memo-cube-86872": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 4.14],
+      [200, 3.888],
+      [500, 3.738],
+      [1000, 3.612],
+      [2000, 3.48]
+    ]
+  },
+  "nordic-plastic-spiral-bound-journal-12399": {
+    "setupCost": 20,
+    "netCost": [
+      [100, 2.178],
+      [300, 2.142],
+      [500, 2.106],
+      [1000, 2.07],
+      [2500, 2.004]
+    ]
+  },
+  "notebook-with-front-pocket-67647": {
+    "setupCost": 47.2,
+    "netCost": [
+      [150, 1.794],
+      [250, 1.674],
+      [500, 1.614],
+      [1000, 1.584],
+      [2500, 1.554]
+    ]
+  },
+  "moq-10-pcs-office-desk-calculator-81559": {
+    "setupCost": 30,
+    "netCost": [
+      [10, 6],
+      [30, 5.8],
+      [50, 5.6],
+      [100, 5.3],
+      [200, 4.3],
+      [300, 4.2],
+      [500, 4.1],
+      [1000, 2.2],
+      [2000, 2.15],
+      [3000, 2.1]
+    ]
+  },
+  "office-home-planner-budget-refillable-a6-notebook-binder-35610": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 5.21],
+      [200, 5.12],
+      [500, 5.02],
+      [1000, 4.98],
+      [2000, 4.5],
+      [5000, 4.41],
+      [10000, 4.36],
+      [20000, 4.27]
+    ]
+  },
+  "office-supplies-a5-lined-gratitude-journal-meeting-notebook-00998": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 4.76],
+      [100, 4.69],
+      [200, 4.62],
+      [500, 4.59],
+      [1000, 4.24],
+      [2000, 4.18],
+      [5000, 4.14],
+      [10000, 4.07]
+    ]
+  },
+  "originl-fabric-8-x-9-5-x-1-4-mouse-pad-87357": {
+    "setupCost": 30,
+    "netCost": [
+      [25, 4.794],
+      [50, 4.674],
+      [100, 3.51],
+      [250, 2.4],
+      [500, 2.394],
+      [1000, 2.274],
+      [2500, 2.138],
+      [5000, 1.859],
+      [7500, 1.599],
+      [10000, 1.482]
+    ]
+  },
+  "outdoor-multi-function-tool-pen-54400": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 1.133],
+      [300, 1.056],
+      [500, 0.979],
+      [700, 0.912],
+      [1000, 0.835]
+    ]
+  },
+  "perfect-journal-flexible-trekker-covers-63112": {
+    "setupCost": null,
+    "netCost": [
+      [100, 5.184],
+      [250, 4.512],
+      [500, 4.278],
+      [1000, 3.81]
+    ]
+  },
+  "plastic-clipboard-07070": {
+    "setupCost": 35,
+    "netCost": [
+      [240, 2.892],
+      [600, 2.588],
+      [1500, 2.353],
+      [3000, 2.024],
+      [10000, 1.624],
+      [5000000, 1.066]
+    ]
+  },
+  "plastic-stylus-pen-33889": {
+    "setupCost": 47.2,
+    "netCost": [
+      [100, 1.272],
+      [250, 0.648],
+      [500, 0.636],
+      [1000, 0.618],
+      [2500, 0.6],
+      [5000, 0.396]
+    ]
+  },
+  "pocket-calculator-08302": {
+    "setupCost": null,
+    "netCost": [
+      [50, 2.66],
+      [100, 1.92],
+      [200, 1.49],
+      [500, 1.22],
+      [1000, 1.05],
+      [5000, 0.66]
+    ]
+  },
+  "pp-foldable-clipboard-a4-size-file-10094": {
+    "setupCost": 60,
+    "netCost": [
+      [100, 6.25],
+      [200, 5.25],
+      [500, 4.9],
+      [800, 4.01],
+      [1000, 3.95],
+      [2000, 3.82],
+      [5000, 2.74],
+      [8000, 2.6],
+      [10000, 2.49],
+      [20000, 2.25]
+    ]
+  },
+  "pu-business-notebook-62729": {
+    "setupCost": null,
+    "netCost": [
+      [50, 6.18],
+      [100, 5.124],
+      [300, 4.674],
+      [500, 3.936],
+      [1000, 2.148],
+      [3000, 2.094],
+      [20000, 2.022]
+    ]
+  },
+  "recycled-flip-up-notepad-pen-75280": {
+    "setupCost": 48,
+    "netCost": [[100, 1.77]]
+  },
+  "rpet-5-x-7-journal-notebook-97212": {
+    "setupCost": null,
+    "netCost": [
+      [100, 1.704],
+      [250, 1.65],
+      [500, 1.62],
+      [1000, 1.56],
+      [2500, 1.488]
+    ]
+  },
+  "school-office-premium-durable-pu-leather-3-ring-binders-20220": {
+    "setupCost": 50,
+    "netCost": [
+      [300, 10.75],
+      [500, 10.59],
+      [1000, 10.43],
+      [2000, 10.35],
+      [5000, 9.56],
+      [10000, 9.4],
+      [20000, 9.32],
+      [50000, 9.16]
+    ]
+  },
+  "school-supplies-reusable-page-protectors-dry-erase-pockets-00161": {
+    "setupCost": 50,
+    "netCost": [
+      [200, 0.82],
+      [500, 0.8],
+      [1000, 0.79],
+      [2000, 0.78],
+      [5000, 0.7],
+      [10000, 0.69],
+      [20000, 0.68],
+      [50000, 0.67]
+    ]
+  },
+  "sensewrite-recycled-notebook-06565": {
+    "setupCost": 48,
+    "netCost": [
+      [150, 2.088],
+      [250, 2.028],
+      [500, 1.968],
+      [1000, 1.908],
+      [2500, 1.854]
+    ]
+  },
+  "sharpie-gel-highlighter-08946": {
+    "setupCost": 20,
+    "netCost": [
+      [200, 1.44],
+      [500, 1.29],
+      [1000, 1.282],
+      [2500, 1.15]
+    ]
+  },
+  "sharpie-s-gel-metal-gunmetal-barrel-70811": {
+    "setupCost": null,
+    "netCost": [
+      [100, 1.86],
+      [200, 1.843],
+      [500, 1.661],
+      [1000, 1.632]
+    ]
+  },
+  "soft-touch-rpet-ultrahyde-notebook-35568": {
+    "setupCost": 48,
+    "netCost": [
+      [150, 2.898],
+      [250, 2.814],
+      [500, 2.73],
+      [1000, 2.652],
+      [2500, 2.574]
+    ]
+  },
+  "softy-touch-screen-metal-ballpoint-pen-with-stylus-81397": {
+    "setupCost": null,
+    "netCost": [
+      [100, 0.81],
+      [300, 0.59],
+      [500, 0.53],
+      [1000, 0.46],
+      [3000, 0.38]
+    ]
+  },
+  "square-magnet-w-8-message-magnets-52532": {
+    "setupCost": null,
+    "netCost": [
+      [250, 0.855],
+      [500, 0.655],
+      [1000, 0.499],
+      [2500, 0.393],
+      [5000, 0.38],
+      [10000, 0.306]
+    ]
+  },
+  "sticky-flags-in-pocket-case-48866": {
+    "setupCost": 32,
+    "netCost": [
+      [250, 0.516],
+      [500, 0.45],
+      [1000, 0.39],
+      [2500, 0.336],
+      [5000, 0.294]
+    ]
+  },
+  "sticky-notebook-with-ruler-61593": {
+    "setupCost": null,
+    "netCost": [
+      [150, 1.962],
+      [250, 1.902],
+      [500, 1.782],
+      [1000, 1.572],
+      [2500, 1.314]
+    ]
+  },
+  "stowaway-sticky-jotter-with-pen-30850": {
+    "setupCost": 48,
+    "netCost": [
+      [250, 1.434],
+      [600, 1.374],
+      [1200, 1.29],
+      [2600, 1.194]
+    ]
+  },
+  "stratton-1-ring-binder-20502": {
+    "setupCost": 48,
+    "netCost": [
+      [25, 12.402],
+      [50, 11.814],
+      [100, 11.382],
+      [250, 10.86]
+    ]
+  },
   "100-cotton-canvas-apron-74411": {
     "setupCost": null,
     "netCost": [
