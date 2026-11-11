@@ -92,7 +92,23 @@ let qur = 0;
 for (const [slug, all] of bySlug) {
   // The listed (default) variant is the first one in the file; the site prices that one.
   const variant = all[0].variant;
-  const rows = all.filter((r) => r.variant === variant);
+  const sameVariant = all.filter((r) => r.variant === variant);
+  // One price grid reads as rising quantity with a falling (or flat) price. A quantity that
+  // goes back down or a price that rises again means the rows after that point belong to a
+  // different grid that happens to share the variant label, so the listed grid stops there.
+  const rows = [];
+  let prevQty = 0;
+  let prevPrice = Infinity;
+  for (const r of sameVariant) {
+    const q = num(r.qty_break);
+    const price = num(r.catalog_price);
+    if (q !== undefined && price !== undefined && rows.length > 0) {
+      if (q <= prevQty || price > prevPrice + 1e-9) break;
+    }
+    if (q !== undefined) prevQty = q;
+    if (price !== undefined) prevPrice = price;
+    rows.push(r);
+  }
   const first = rows[0];
   const entry = {};
   let estimated = false;
