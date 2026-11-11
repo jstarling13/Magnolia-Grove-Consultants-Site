@@ -41,7 +41,12 @@ export default function ProductDetailActions({ product }: { product: CatalogProd
   );
   const combined = quantity + inCart;
   const activeTier = useMemo(() => tierForQuantity(product, combined), [product, combined]);
-  const upcomingTier = useMemo(() => nextTier(product, combined), [product, combined]);
+  // Only prompt for a bigger order when it really lowers the all-in price: whole-carton shipping
+  // can make a higher break cost slightly more per unit.
+  const upcomingTier = useMemo(() => {
+    const next = nextTier(product, combined);
+    return next && next.price < quoteFor(product, combined).perUnit ? next : undefined;
+  }, [product, combined]);
   // Setup and shipping are charged once per product order, so the quote covers every unit of
   // this product: what is already in the cart plus what is being added.
   const quote = useMemo(() => quoteFor(product, combined), [product, combined]);

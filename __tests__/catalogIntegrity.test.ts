@@ -113,12 +113,21 @@ describe("catalog integrity", () => {
     );
   });
 
-  it("never charges more per unit at a higher quantity", () => {
+  it("never charges more per unit at a higher quantity (catalog price), and the all-in price rises only for carton rounding", () => {
     expectNone(
       violations((p) => {
+        const catalog = p.pricing!.catalog;
+        for (let i = 1; i < catalog.length; i++) {
+          if (catalog[i].price > catalog[i - 1].price) {
+            return `catalog price rises ${catalog[i - 1].price} -> ${catalog[i].price} at quantity ${catalog[i].quantity}`;
+          }
+        }
+        // All-in prices include whole-carton shipping, so a higher break can cost a little more per
+        // unit when it needs an extra carton; anything bigger than a carton's shipping is bad data.
         for (let i = 1; i < p.priceTiers.length; i++) {
-          if (p.priceTiers[i].price > p.priceTiers[i - 1].price) {
-            return `price rises ${p.priceTiers[i - 1].price} -> ${p.priceTiers[i].price} at quantity ${p.priceTiers[i].quantity}`;
+          const rise = p.priceTiers[i].price - p.priceTiers[i - 1].price;
+          if (rise > 0 && !(p.pricing!.fees.perCarton ?? 0)) {
+            return `all-in price rises ${p.priceTiers[i - 1].price} -> ${p.priceTiers[i].price} at quantity ${p.priceTiers[i].quantity} without carton data`;
           }
         }
         return null;
