@@ -8299,6 +8299,1696 @@
       [250, 10.86]
     ]
   },
+  "stratton-junior-writing-pad-52546": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 6.402],
+      [250, 6.306],
+      [500, 6.276],
+      [1000, 6.252]
+    ]
+  },
+  "stylus-430-crystal-stylus-pens-50715": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 2.76],
+      [250, 2.55],
+      [500, 2.34],
+      [1000, 2.22],
+      [2500, 2.07]
+    ]
+  },
+  "stylus-444-soft-touch-stylus-pen-72091": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 0.9],
+      [250, 0.78],
+      [500, 0.75],
+      [1000, 0.72],
+      [2500, 0.66]
+    ]
+  },
+  "tactile-eco-inspired-soft-cover-notepad-jotter-26844": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 1.818],
+      [250, 1.62],
+      [500, 1.554],
+      [1000, 1.488],
+      [2500, 1.488]
+    ]
+  },
+  "terratone-desk-organizer-52536": {
+    "setupCost": null,
+    "netCost": [
+      [1, 9.03],
+      [10, 7.23],
+      [25, 7.068],
+      [50, 6.9],
+      [100, 6.57]
+    ]
+  },
+  "textured-linen-notebook": {
+    "setupCost": null,
+    "netCost": [
+      [100, 4.193],
+      [300, 3.947],
+      [500, 3.311],
+      [1000, 1.488],
+      [3000, 1.422],
+      [5000, 1.392],
+      [50000, 1.242]
+    ]
+  },
+  "the-decision-maker-padfolio": {
+    "setupCost": 100,
+    "netCost": [
+      [12, 24.975],
+      [25, 24.5],
+      [50, 23.375],
+      [100, 22.825],
+      [250, 21.75]
+    ]
+  },
+  "titus-executive-companion-a5-notebook-with-pen-and-elastic-84893": {
+    "setupCost": 48,
+    "netCost": [
+      [12, 9.276],
+      [50, 9.048],
+      [100, 8.502],
+      [250, 8.364],
+      [500, 8.226],
+      [1000, 8.088]
+    ]
+  },
+  "titus-melange-pu-leather-a5-executive-notebook-with-elastic-84906": {
+    "setupCost": 48,
+    "netCost": [
+      [12, 10.308],
+      [50, 10.02],
+      [100, 9.402],
+      [250, 9.246],
+      [500, 9.09],
+      [1000, 8.934]
+    ]
+  },
+  "tower-of-clips-and-push-pins-60520": {
+    "setupCost": 40,
+    "netCost": [
+      [50, 5.67],
+      [100, 5.202],
+      [250, 5.016],
+      [500, 4.896],
+      [1000, 4.5]
+    ]
+  },
+  "two-tone-sleek-write-rubberized-pen-75268": {
+    "setupCost": 32,
+    "netCost": [
+      [250, 0.786],
+      [500, 0.684],
+      [1000, 0.594],
+      [2500, 0.516],
+      [5000, 0.45]
+    ]
+  },
+  "valoy-desk-calendar-04393": {
+    "setupCost": 0,
+    "netCost": [
+      [150, 2.18],
+      [250, 1.985],
+      [500, 1.86],
+      [1000, 1.71],
+      [1750, 1.645],
+      [2500, 1.596]
+    ]
+  },
+  "value-calculator-15183": {
+    "setupCost": 38.4,
+    "netCost": [
+      [100, 1.74],
+      [250, 1.71],
+      [500, 1.65],
+      [1000, 1.62],
+      [2500, 1.59]
+    ]
+  },
+  "vintage-leather-padfolio-with-6-ring-binder-notebook-89531": {
+    "setupCost": 50,
+    "netCost": [
+      [25, 37.92],
+      [50, 35.67],
+      [100, 34.77],
+      [300, 33.56],
+      [500, 31.94]
+    ]
+  },
+  "waterman-expert-ballpoint-pen-black-with-gold-trim-15608": {
+    "setupCost": 0,
+    "netCost": [
+      [15, 120.575],
+      [30, 111.96],
+      [45, 104.5],
+      [60, 97.965],
+      [75, 93.575]
+    ]
+  },
+  "weekly-desk-appointment-planner-leatherette-06779": {
+    "setupCost": 72,
+    "netCost": [
+      [100, 6.135],
+      [250, 6.07],
+      [500, 5.995],
+      [1000, 5.918],
+      [2500, 5.862]
+    ]
+  },
+  "white-barrel-european-design-ballpoint-pen-43047": {
+    "setupCost": 16,
+    "netCost": [
+      [200, 0.408],
+      [500, 0.378],
+      [1000, 0.366],
+      [2500, 0.324],
+      [5000, 0.294]
+    ]
+  },
+  "widder-ocean-plastic-recycled-journal-80963": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 2.994],
+      [100, 2.844],
+      [250, 2.694],
+      [500, 2.544]
+    ]
+  },
+  "wireless-charging-notebook-power-bank-24358": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 28.47],
+      [400, 27.33],
+      [800, 26.9],
+      [1500, 26.4],
+      [3000, 25.8],
+      [6000, 24.59]
+    ]
+  },
+  "wireo-chia-medio-white-lined-pg-journal-28673": {
+    "setupCost": 53.6,
+    "netCost": [
+      [50, 5.46],
+      [250, 5.304],
+      [500, 5.052],
+      [1000, 4.944]
+    ]
+  },
+  "wooden-clipboard-with-clip-82443": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 1.982],
+      [300, 1.932],
+      [500, 1.771],
+      [1000, 1.704],
+      [2000, 1.598]
+    ]
+  },
+  "write-on-wipe-off-boards-27-w-x-19-h-02661": {
+    "setupCost": null,
+    "netCost": [
+      [500, 17.334],
+      [1000, 16.2]
+    ]
+  },
+  "xl-mouse-pad-desk-mat-w-stitched-edges-and-sublimation-42171": {
+    "setupCost": 72,
+    "netCost": [
+      [25, 12.06],
+      [50, 11.88],
+      [100, 11.7],
+      [250, 11.49],
+      [500, 11.22]
+    ]
+  },
+  "zesh-storage-clipboard-71428": {
+    "setupCost": 45,
+    "netCost": [
+      [10, 22.566],
+      [30, 21.156],
+      [60, 20.64],
+      [120, 20.268],
+      [250, 19.914],
+      [500, 19.68]
+    ]
+  },
+  "10-custom-printed-pop-up-tent-kit-w-steel-frame-61116": {
+    "setupCost": 40,
+    "netCost": [
+      [1, 208.35],
+      [5, 203.76],
+      [10, 196.62],
+      [25, 188.748],
+      [50, 182.13]
+    ]
+  },
+  "10-giant-flagpole-kit-03359": {
+    "setupCost": 0,
+    "netCost": [
+      [1, 269.724],
+      [3, 235.41],
+      [6, 177.072],
+      [12, 166.254],
+      [25, 152.076]
+    ]
+  },
+  "10-heavy-duty-steel-pop-up-canopy-w-600-denier-polyester-48600": {
+    "setupCost": 40,
+    "netCost": [
+      [1, 208.35],
+      [5, 203.76],
+      [10, 196.62],
+      [25, 188.748],
+      [50, 182.13]
+    ]
+  },
+  "10-x-10-custom-event-tent-with-steel-frame-and-1-full-wall-21286": {
+    "setupCost": null,
+    "netCost": [
+      [1, 861.35],
+      [2, 802.585],
+      [3, 783.125],
+      [5, 757.505],
+      [10, 722.89]
+    ]
+  },
+  "10-x-10-heavy-duty-custom-printed-tent-canopy-23451": {
+    "setupCost": 50,
+    "netCost": [
+      [1, 121.8],
+      [2, 119.4],
+      [10, 111],
+      [25, 106.8],
+      [100, 99],
+      [300, 85.2]
+    ]
+  },
+  "10x10-starter-package-with-printed-top-51898": {
+    "setupCost": null,
+    "netCost": [[1, 539]]
+  },
+  "10x10-white-steel-canopy-with-2-feather-flags-and-table-thro-83331": {
+    "setupCost": 88,
+    "netCost": [
+      [1, 429.834],
+      [2, 410.082],
+      [10, 395.706],
+      [25, 386.52]
+    ]
+  },
+  "12-x-18-corrugated-yard-sign-full-color-18292": {
+    "setupCost": null,
+    "netCost": [
+      [5, 7.378],
+      [10, 7.228],
+      [25, 5.993],
+      [50, 5.772],
+      [100, 5.649]
+    ]
+  },
+  "12-double-sided-feather-flag-39501": {
+    "setupCost": 72,
+    "netCost": [
+      [1, 129.552],
+      [2, 127.008],
+      [5, 124.518],
+      [12, 122.082],
+      [20, 119.688]
+    ]
+  },
+  "12-single-sided-feather-flag-39492": {
+    "setupCost": 72,
+    "netCost": [
+      [1, 100.728],
+      [2, 98.748],
+      [5, 96.81],
+      [12, 94.908],
+      [20, 93.048]
+    ]
+  },
+  "13-oz-vinyl-banner-79321": {
+    "setupCost": 40,
+    "netCost": [
+      [1, 25.86],
+      [3, 24.168],
+      [8, 22.59],
+      [17, 21.108],
+      [50, 19.728],
+      [100, 18.438],
+      [250, 17.232]
+    ]
+  },
+  "15-pvc-triangular-pennant-string-51707": {
+    "setupCost": 0,
+    "netCost": [
+      [12, 105],
+      [25, 57.9],
+      [50, 33.72]
+    ]
+  },
+  "18-x-24-corrugated-yard-sign-full-color-18413": {
+    "setupCost": null,
+    "netCost": [
+      [5, 10.654],
+      [10, 8.736],
+      [25, 8.463],
+      [50, 8.151],
+      [100, 6.546]
+    ]
+  },
+  "24-liteway-economy-tabletop-retractor-kit-no-curl-hybrid-37076": {
+    "setupCost": 16,
+    "netCost": [
+      [1, 72],
+      [2, 67.68],
+      [6, 64.8],
+      [12, 60.48],
+      [25, 56.88],
+      [50, 55.44],
+      [100, 53.28],
+      [250, 51.84],
+      [500, 50.4],
+      [1000, 49.68]
+    ]
+  },
+  "24-liteway-stratus-retractor-kit-no-curl-hybrid-37086": {
+    "setupCost": 16,
+    "netCost": [
+      [1, 156.444],
+      [2, 147.006],
+      [6, 140.76],
+      [12, 131.328],
+      [25, 125.106],
+      [50, 120.414],
+      [100, 115.722],
+      [250, 112.608],
+      [500, 109.446],
+      [1000, 107.916]
+    ]
+  },
+  "24-x18-36-x48-real-estate-signs-post-kit-with-rider-14059": {
+    "setupCost": null,
+    "netCost": [
+      [1, 173.235],
+      [50, 171.248],
+      [100, 169.553],
+      [500, 166.748],
+      [1000, 162.248]
+    ]
+  },
+  "24-x-36-full-color-deluxe-sandwich-board-display-15843": {
+    "setupCost": null,
+    "netCost": []
+  },
+  "28-x-22-inch-custom-sandwich-boards-90083": {
+    "setupCost": null,
+    "netCost": [
+      [1, 66.57],
+      [4, 65.99],
+      [15, 64.99],
+      [30, 62.99],
+      [91, 60.7]
+    ]
+  },
+  "3-x-5-double-sided-digitally-printed-knit-polyester-flag-74416": {
+    "setupCost": 0,
+    "netCost": [
+      [1, 99.36],
+      [3, 83.94],
+      [6, 64.11],
+      [12, 48.09],
+      [25, 38.52]
+    ]
+  },
+  "3-x-5-u-s-outdoor-nylon-flag-with-heading-and-grommets-92385": {
+    "setupCost": null,
+    "netCost": [
+      [1, 24.48],
+      [12, 22.56],
+      [25, 20.91],
+      [50, 19.8]
+    ]
+  },
+  "3-5-frameworx-display-1-sided-13-oz-smooth-vinyl-22691": {
+    "setupCost": 16,
+    "netCost": [
+      [1, 137.1],
+      [2, 131.64],
+      [6, 126.12],
+      [12, 120.66],
+      [25, 115.2]
+    ]
+  },
+  "30-x-84-custom-table-banners-digital-02711": {
+    "setupCost": 0,
+    "netCost": [
+      [1, 30.184],
+      [3, 26.964],
+      [5, 24.955],
+      [10, 15.694],
+      [25, 14.084],
+      [50, 13.685]
+    ]
+  },
+  "31-5-dual-retractor-kit-no-curl-hybrid-media-31111": {
+    "setupCost": 16,
+    "netCost": [
+      [1, 233.7],
+      [2, 228.75],
+      [6, 209.4],
+      [12, 204.45],
+      [25, 189]
+    ]
+  },
+  "31-5-economy-retractor-kit-no-curl-opaque-fabric-41469": {
+    "setupCost": 16,
+    "netCost": [
+      [1, 174.15],
+      [2, 167.1],
+      [6, 158.4],
+      [12, 149.76],
+      [25, 146.28]
+    ]
+  },
+  "31-5-liteway-economy-retractor-kit-no-curl-hybrid-37073": {
+    "setupCost": 16,
+    "netCost": [
+      [1, 109.2],
+      [2, 102.66],
+      [6, 98.28],
+      [12, 91.74],
+      [25, 86.28],
+      [50, 84.06],
+      [100, 80.82],
+      [250, 78.6],
+      [500, 76.44],
+      [1000, 75.36]
+    ]
+  },
+  "32-x-36-custom-retractable-banner-stand-31440": {
+    "setupCost": 0,
+    "netCost": [
+      [1, 184.2],
+      [3, 122.7],
+      [6, 110.34],
+      [12, 99.3]
+    ]
+  },
+  "32-x-48-custom-retractable-banner-stand-31446": {
+    "setupCost": 0,
+    "netCost": [
+      [1, 184.8],
+      [3, 123.3],
+      [6, 110.97],
+      [12, 99.99]
+    ]
+  },
+  "32-x-60-custom-retractable-banner-stand-31454": {
+    "setupCost": 0,
+    "netCost": [
+      [1, 186],
+      [3, 124.5],
+      [6, 112.05],
+      [12, 100.86]
+    ]
+  },
+  "retractable-banner-stand": {
+    "setupCost": 0,
+    "netCost": [
+      [1, 212.94],
+      [3, 155.7],
+      [6, 132.33],
+      [12, 119.25]
+    ]
+  },
+  "36-x-24-inch-custom-sandwich-boards-90082": {
+    "setupCost": null,
+    "netCost": [
+      [2, 13.48],
+      [15, 10.84],
+      [25, 6.14],
+      [76, 5.99]
+    ]
+  },
+  "36-liteway-economy-retractor-kit-no-curl-hybrid-37070": {
+    "setupCost": 16,
+    "netCost": [
+      [1, 135],
+      [2, 126.9],
+      [6, 121.5],
+      [12, 113.4],
+      [25, 106.68],
+      [50, 103.98],
+      [100, 99.9],
+      [250, 97.2],
+      [500, 94.5],
+      [1000, 93.18]
+    ]
+  },
+  "4-x-6-hand-held-usa-flag-with-10-wooden-pole-94749": {
+    "setupCost": 36,
+    "netCost": [
+      [250, 0.45],
+      [500, 0.42],
+      [1000, 0.39],
+      [5000, 0.36]
+    ]
+  },
+  "420d-oxford-large-weight-sandbag-90527": {
+    "setupCost": 50,
+    "netCost": [
+      [150, 2.47],
+      [600, 2.26],
+      [1800, 2.06],
+      [4500, 1.85],
+      [9000, 1.54]
+    ]
+  },
+  "47-x-27-55-horizontal-pop-up-banner-19951": {
+    "setupCost": 0,
+    "netCost": [
+      [1, 184.8],
+      [3, 114.54],
+      [6, 102.3],
+      [12, 79.5],
+      [25, 70.8]
+    ]
+  },
+  "5-jumbo-wide-retractor-13-oz-smooth-scrim-vinyl-kit-90647": {
+    "setupCost": 16,
+    "netCost": [
+      [1, 470.1],
+      [2, 441.9],
+      [6, 423],
+      [12, 394.8],
+      [25, 371.4]
+    ]
+  },
+  "6-ft-full-color-throws-stretch-fitted-table-covers-72741": {
+    "setupCost": 36,
+    "netCost": [
+      [1, 104.604],
+      [3, 73.704],
+      [5, 65.862],
+      [10, 60.078],
+      [25, 56.556],
+      [50, 53.082],
+      [100, 51.9]
+    ]
+  },
+  "6-custom-plastic-disposable-table-cover-full-color-50070": {
+    "setupCost": null,
+    "netCost": [
+      [10, 48.006],
+      [25, 40.005],
+      [50, 35],
+      [100, 30.002],
+      [250, 26.502],
+      [500, 22.505],
+      [1000, 19.502]
+    ]
+  },
+  "6-customized-open-back-stretch-style-table-cover-12035": {
+    "setupCost": 0,
+    "netCost": [
+      [1, 153],
+      [3, 138],
+      [6, 120.3],
+      [12, 105],
+      [25, 84]
+    ]
+  },
+  "6-deluxe-tent-kit-full-bleed-dye-sublimation-92259": {
+    "setupCost": 16,
+    "netCost": [
+      [1, 587.7],
+      [2, 576],
+      [6, 564.3],
+      [12, 546.6],
+      [25, 534.9]
+    ]
+  },
+  "6-economy-table-throw-full-color-front-only-58728": {
+    "setupCost": 16,
+    "netCost": [
+      [1, 104.1],
+      [2, 99.9],
+      [6, 94.74],
+      [12, 89.52],
+      [25, 87.42]
+    ]
+  },
+  "6ft-stretch-table-throw-33034": {
+    "setupCost": 36,
+    "netCost": [
+      [1, 87.222],
+      [2, 74.532],
+      [5, 69.276],
+      [12, 66.504],
+      [20, 63.54]
+    ]
+  },
+  "8-double-sided-portable-half-drop-banner-w-hardware-set-93464": {
+    "setupCost": 0,
+    "netCost": [
+      [1, 144],
+      [3, 132],
+      [6, 120],
+      [12, 114],
+      [25, 105]
+    ]
+  },
+  "8-stain-resistant-pro-4-sided-throw-full-color-imprint-82603": {
+    "setupCost": 16,
+    "netCost": [
+      [1, 184.5],
+      [2, 160.5],
+      [6, 151.35],
+      [12, 138.36],
+      [25, 129.18]
+    ]
+  },
+  "8-27-x-11-69-table-retractable-banner-kit-78687": {
+    "setupCost": null,
+    "netCost": [
+      [1, 52.002],
+      [5, 34.602],
+      [10, 30.798],
+      [25, 26.718],
+      [50, 24.36],
+      [100, 21.18]
+    ]
+  },
+  "8x8-and-8x10-adjustable-fabric-backdrop-38896": {
+    "setupCost": null,
+    "netCost": [
+      [1, 288],
+      [25, 239.4]
+    ]
+  },
+  "9-x-24-custom-printed-felt-pennant-46895": {
+    "setupCost": 0,
+    "netCost": [
+      [25, 6.75],
+      [50, 5.34],
+      [100, 4.41],
+      [250, 3.57]
+    ]
+  },
+  "a-frame-sandwich-board-kit-98163": {
+    "setupCost": 0,
+    "netCost": [
+      [1, 118.86],
+      [3, 101.04],
+      [6, 76.29],
+      [12, 66.63],
+      [25, 59.43]
+    ]
+  },
+  "a-frame-sandwich-board-replacement-banner-98175": {
+    "setupCost": 0,
+    "netCost": [
+      [1, 30.3],
+      [3, 28.44],
+      [6, 23.7],
+      [12, 20.07],
+      [25, 16.86]
+    ]
+  },
+  "a-frame-sign-poster-paper-07014": {
+    "setupCost": null,
+    "netCost": [
+      [1, 10.853],
+      [5, 7.2],
+      [10, 6.225],
+      [25, 5.423],
+      [50, 5.04],
+      [100, 4.65]
+    ]
+  },
+  "acrylic-donation-box-37832": {
+    "setupCost": null,
+    "netCost": [
+      [50, 34.474],
+      [100, 33.449],
+      [300, 32.512],
+      [500, 32.175],
+      [1000, 31.412]
+    ]
+  },
+  "all-over-full-color-table-cover-fitted-poly-3-sided-6-71902": {
+    "setupCost": 48,
+    "netCost": [[1, 108.9]]
+  },
+  "ascent-sail-sign-flag-optional-base-graphic-44061": {
+    "setupCost": 16,
+    "netCost": [
+      [1, 66],
+      [2, 64.02],
+      [6, 62.04],
+      [12, 60.06],
+      [25, 58.08]
+    ]
+  },
+  "canopy-water-weight-bag-65042": {
+    "setupCost": 40,
+    "netCost": [
+      [60, 8.09],
+      [210, 4.66],
+      [450, 4.64],
+      [600, 4.63],
+      [900, 4.63],
+      [1200, 4.63]
+    ]
+  },
+  "crowd-control-stanchions-with-velvet-rope-1-04ft-x-3-28ft-71563": {
+    "setupCost": null,
+    "netCost": [
+      [1, 129],
+      [10, 125.16],
+      [100, 125.16]
+    ]
+  },
+  "custom-18-x-24-yard-signs-89249": {
+    "setupCost": null,
+    "netCost": [
+      [100, 2.45],
+      [200, 1.9],
+      [300, 1.48],
+      [400, 1.48],
+      [500, 1.45]
+    ]
+  },
+  "custom-die-cut-yard-signs-1-5ft-x-1ft-63237": {
+    "setupCost": null,
+    "netCost": [
+      [1, 5.388],
+      [10, 5.22],
+      [100, 5.22]
+    ]
+  },
+  "custom-inflatable-arch-angled-08239": {
+    "setupCost": null,
+    "netCost": [[1, 607.2]]
+  },
+  "custom-inflatable-bottle-6-8-10-15-20-58445": {
+    "setupCost": null,
+    "netCost": [[1, 619.8]]
+  },
+  "die-cut-stickers": {
+    "setupCost": 0,
+    "netCost": [
+      [50, 0.805],
+      [100, 0.48],
+      [200, 0.3],
+      [300, 0.234],
+      [400, 0.234],
+      [500, 0.234],
+      [1000, 0.175],
+      [3000, 0.124],
+      [5000, 0.124]
+    ]
+  },
+  "double-sided-printed-teardrop-flag-w-heavy-duty-pole-43724": {
+    "setupCost": null,
+    "netCost": [[1, 103.8]]
+  },
+  "economy-dry-erase-a-frame-89769": {
+    "setupCost": null,
+    "netCost": [
+      [1, 125.37],
+      [10, 121.62],
+      [100, 121.62]
+    ]
+  },
+  "economy-dry-erase-a-frame-1-blank-panel-53360": {
+    "setupCost": null,
+    "netCost": [
+      [1, 125.37],
+      [10, 121.62],
+      [100, 121.62]
+    ]
+  },
+  "economy-roll-up-stands-package-33-x-81-01420": {
+    "setupCost": null,
+    "netCost": [
+      [1, 59.6],
+      [10, 57.812],
+      [100, 57.812]
+    ]
+  },
+  "essential-trade-show-starter-kit-64236": {
+    "setupCost": null,
+    "netCost": [[1, 557.55]]
+  },
+  "feather-flags-for-advertising-graphic-only-1-5-x-5-5-65361": {
+    "setupCost": null,
+    "netCost": [
+      [1, 14.03],
+      [10, 13.609],
+      [100, 13.609]
+    ]
+  },
+  "fitted-table-cover-3-sided-for-8-table-71915": {
+    "setupCost": 48,
+    "netCost": [[1, 114.84]]
+  },
+  "high-quality-retractable-stand-30-x-78-55021": {
+    "setupCost": null,
+    "netCost": [
+      [1, 109.002],
+      [10, 105.72],
+      [100, 105.72]
+    ]
+  },
+  "medium-corrugated-yard-sign-full-color-2-sides-83577": {
+    "setupCost": 0,
+    "netCost": [
+      [6, 9],
+      [12, 7.35],
+      [25, 7.23],
+      [50, 7.05],
+      [100, 6.15]
+    ]
+  },
+  "multipurpose-portable-practical-30w-power-megaphone-speaker-95717": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 17.61],
+      [100, 17.34],
+      [200, 17.07],
+      [500, 16.94],
+      [1000, 15.61],
+      [2000, 15.35],
+      [5000, 15.22],
+      [10000, 14.95]
+    ]
+  },
+  "budget-polyester-table-cover-4-sided-8-foot-77071": {
+    "setupCost": null,
+    "netCost": [[1, 22.278]]
+  },
+  "premium-6-full-color-dye-sublimation-stretch-table-cover-73792": {
+    "setupCost": 50,
+    "netCost": [
+      [1, 56.4],
+      [2, 51.726],
+      [5, 46.8],
+      [10, 42.3],
+      [50, 35.724],
+      [100, 20.682],
+      [500, 15.948]
+    ]
+  },
+  "premium-full-color-table-covers-and-throws-4-sided-6ft-x-2-5-39294": {
+    "setupCost": null,
+    "netCost": [
+      [1, 123.582],
+      [10, 119.88],
+      [100, 119.88]
+    ]
+  },
+  "premium-white-table-covers-and-throws-4-sided-8ft-x-2-5ft-75526": {
+    "setupCost": null,
+    "netCost": [
+      [1, 118.788],
+      [10, 115.2],
+      [100, 115.2]
+    ]
+  },
+  "printed-sunblade-flag-w-heavy-duty-pole-43739": {
+    "setupCost": null,
+    "netCost": [[1, 88.8]]
+  },
+  "quick-set-up-event-package-91222": {
+    "setupCost": null,
+    "netCost": [
+      [1, 150],
+      [10, 145.5],
+      [100, 145.5]
+    ]
+  },
+  "rally-towel-89917": {
+    "setupCost": 47.2,
+    "netCost": [
+      [100, 1.59],
+      [250, 1.41],
+      [500, 1.32],
+      [1000, 1.23],
+      [2500, 1.074]
+    ]
+  },
+  "retractable-banner-29834": {
+    "setupCost": 28,
+    "netCost": [
+      [1, 150],
+      [2, 126],
+      [3, 117],
+      [4, 111]
+    ]
+  },
+  "retractable-belt-stanchion-99006": {
+    "setupCost": null,
+    "netCost": [
+      [20, 47.788],
+      [50, 41.692],
+      [100, 39.933],
+      [500, 39.169],
+      [5000, 23.964]
+    ]
+  },
+  "retractable-tabletop-banner-65408": {
+    "setupCost": null,
+    "netCost": [
+      [1, 35.502],
+      [2, 31.578],
+      [5, 29.7],
+      [10, 28.818],
+      [25, 27.588]
+    ]
+  },
+  "round-8-megaphone-32-oz-24141": {
+    "setupCost": 32,
+    "netCost": [
+      [250, 0.58],
+      [500, 0.4],
+      [1000, 0.32],
+      [2500, 0.29],
+      [5000, 0.26],
+      [10000, 0.25]
+    ]
+  },
+  "sidewalk-signs-a-frame-35833": {
+    "setupCost": 50,
+    "netCost": [
+      [1, 204.2],
+      [10, 171.8],
+      [30, 158.54],
+      [50, 104.7],
+      [100, 89.8],
+      [800, 69.8]
+    ]
+  },
+  "silverstep-24-retractable-banner-stand-package-24-x-85-31478": {
+    "setupCost": null,
+    "netCost": [
+      [1, 110],
+      [10, 106.7],
+      [100, 104.5]
+    ]
+  },
+  "silverstep-36-retractable-banner-stand-package-36-x-72-33325": {
+    "setupCost": null,
+    "netCost": [
+      [1, 133],
+      [10, 129.01],
+      [100, 126.35]
+    ]
+  },
+  "silverstep-tabletop-36-retractable-banner-stand-with-light-23329": {
+    "setupCost": null,
+    "netCost": [
+      [1, 175.632],
+      [10, 170.34],
+      [100, 170.34]
+    ]
+  },
+  "single-sided-custom-scroll-banners-9-5-x-27-5-32065": {
+    "setupCost": 0,
+    "netCost": [
+      [250, 5.22],
+      [500, 3.45],
+      [1000, 2.07],
+      [2500, 1.32]
+    ]
+  },
+  "single-sided-printed-banner-flag-w-heavy-duty-pole-80173": {
+    "setupCost": null,
+    "netCost": [
+      [1, 112.2],
+      [3, 106.8],
+      [6, 100.8],
+      [12, 95.4],
+      [25, 90]
+    ]
+  },
+  "single-sided-teardrop-flag-w-unique-heavy-duty-pole-47278": {
+    "setupCost": null,
+    "netCost": [
+      [1, 112.2],
+      [3, 106.8],
+      [6, 100.8],
+      [12, 95.4],
+      [25, 90]
+    ]
+  },
+  "spider-stake-for-yard-sign-89733": {
+    "setupCost": null,
+    "netCost": [[100, 2.38]]
+  },
+  "step-and-repeat-backdrop-single-sided-package-10ft-x-8ft-55179": {
+    "setupCost": null,
+    "netCost": [
+      [1, 199.8],
+      [10, 193.8],
+      [100, 193.8]
+    ]
+  },
+  "stretch-fabric-table-cover-w-rubber-feet-54908": {
+    "setupCost": null,
+    "netCost": [
+      [10, 64.416],
+      [20, 62.624],
+      [50, 56.792]
+    ]
+  },
+  "stretch-table-cover-3-sided-6-x-2-5-41294": {
+    "setupCost": null,
+    "netCost": [
+      [1, 82.218],
+      [10, 79.74],
+      [100, 79.74]
+    ]
+  },
+  "stretch-table-cover-4-sided-with-zipper-back-6-x-2-5-41559": {
+    "setupCost": null,
+    "netCost": [
+      [1, 126],
+      [10, 122.22],
+      [100, 122.22]
+    ]
+  },
+  "table-runner-front-top-all-over-dye-sub-69739": {
+    "setupCost": 48,
+    "netCost": [
+      [1, 124.356],
+      [2, 84.336],
+      [6, 55.746],
+      [12, 48.6]
+    ]
+  },
+  "table-runners-1ft-x-1ft-49900": {
+    "setupCost": null,
+    "netCost": [
+      [1, 1.608],
+      [10, 1.56],
+      [100, 1.56]
+    ]
+  },
+  "usa-american-flag-18007": {
+    "setupCost": 35,
+    "netCost": [
+      [250, 0.501],
+      [500, 0.468],
+      [1000, 0.433],
+      [2000, 0.392],
+      [5000, 0.364]
+    ]
+  },
+  "usa-embroidered-flag-8-x-12-to-40-x-76-23680": {
+    "setupCost": null,
+    "netCost": [
+      [1, 115.003],
+      [10, 94.997],
+      [50, 85.001],
+      [100, 80.003]
+    ]
+  },
+  "usa-printed-stick-flags-12-x-18-24502": {
+    "setupCost": null,
+    "netCost": [
+      [1, 6.006],
+      [5, 4.998],
+      [10, 3.997],
+      [25, 3.402],
+      [50, 2.898],
+      [100, 2.499],
+      [250, 2.198],
+      [500, 1.953]
+    ]
+  },
+  "vinyl-banner-4-x-6-58263": {
+    "setupCost": 0,
+    "netCost": [
+      [1, 48.28],
+      [5, 45.86],
+      [10, 43.45],
+      [25, 43.45],
+      [50, 41.03]
+    ]
+  },
+  "waterproof-disposable-plastic-tablecloth-roll-40-x-100-38040": {
+    "setupCost": null,
+    "netCost": [
+      [100, 18.648],
+      [500, 10.568],
+      [1000, 9.563],
+      [5000, 8.998],
+      [10000, 8.472]
+    ]
+  },
+  "yard-sign-1ft-x-1ft-sqft-57334": {
+    "setupCost": null,
+    "netCost": [
+      [1, 4.5],
+      [10, 4.38],
+      [100, 4.38]
+    ]
+  },
+  "1200lm-metal-flashlight-with-2000mah-rechargeable-battery-12642": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 11.472],
+      [100, 11.142],
+      [250, 10.812],
+      [500, 10.5],
+      [1000, 10.194]
+    ]
+  },
+  "2-3-8-carabiner-27039": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 0.948],
+      [100, 0.816],
+      [300, 0.672],
+      [500, 0.396],
+      [1000, 0.348],
+      [5000, 0.312],
+      [10000, 0.192]
+    ]
+  },
+  "2-aa-led-mini-maglite-10245": {
+    "setupCost": 56,
+    "netCost": [
+      [36, 25.025],
+      [96, 24.05],
+      [144, 23.4]
+    ]
+  },
+  "2-aa-led-mini-maglite-with-swiss-army-knife-10413": {
+    "setupCost": 56,
+    "netCost": [
+      [24, 63.115],
+      [48, 62.043],
+      [144, 59.703]
+    ]
+  },
+  "25-foot-heavy-duty-tape-measure-24321": {
+    "setupCost": 55.2,
+    "netCost": [
+      [48, 11.598],
+      [96, 11.4],
+      [240, 11.202],
+      [480, 10.998]
+    ]
+  },
+  "30-piece-tool-kit-with-light-74971": {
+    "setupCost": 32,
+    "netCost": [
+      [20, 24.132],
+      [50, 20.982],
+      [100, 18.246],
+      [250, 15.864],
+      [500, 13.794]
+    ]
+  },
+  "3400-lumen-ultra-hd-usb-rechargeable-flashlight-with-powerba-05555": {
+    "setupCost": null,
+    "netCost": [
+      [6, 34.812],
+      [100, 33.792],
+      [250, 32.826],
+      [500, 32.364]
+    ]
+  },
+  "3in1-usb-rechargeable-mini-led-torch-flashlight-penlight-78788": {
+    "setupCost": 60,
+    "netCost": [
+      [100, 3.871],
+      [300, 3.76],
+      [500, 3.535],
+      [1000, 3.28],
+      [3000, 3.024]
+    ]
+  },
+  "4-mini-level-keychain-40517": {
+    "setupCost": 48,
+    "netCost": [
+      [150, 1.47],
+      [250, 1.428],
+      [500, 1.386],
+      [1000, 1.344],
+      [1500, 1.308],
+      [2500, 1.272]
+    ]
+  },
+  "4-piece-mini-screwdriver-set-39463": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 2.364],
+      [250, 2.058],
+      [500, 1.788],
+      [1000, 1.554],
+      [2500, 1.35]
+    ]
+  },
+  "4in1-led-torchlight-screwdriver-multi-tool-set-pocket-size-74937": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 2.65],
+      [200, 2.601],
+      [500, 2.529],
+      [1000, 2.427],
+      [5000, 2.279],
+      [10000, 1.791],
+      [50000, 1.741],
+      [100000, 1.671]
+    ]
+  },
+  "58-in-1-screwdriver-kit-59366": {
+    "setupCost": 50,
+    "netCost": [
+      [50, 10.4],
+      [300, 9.45],
+      [1000, 8.35],
+      [3000, 7.32],
+      [8000, 6.51],
+      [20000, 3.53]
+    ]
+  },
+  "6-in-1-multi-function-tool-with-keychain-38463": {
+    "setupCost": 35,
+    "netCost": [
+      [100, 2.89],
+      [300, 2.37],
+      [500, 1.98],
+      [1000, 1.923],
+      [3000, 1.159],
+      [5000, 1.107]
+    ]
+  },
+  "6-in-1-multifunctional-outdoor-folding-knife-95636": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 7.34],
+      [500, 6.89],
+      [1800, 6.53],
+      [3600, 6.04],
+      [7000, 5.41]
+    ]
+  },
+  "6-in-1-multitool-tech-tool-key-ring-screwdriver-pen-46826": {
+    "setupCost": 50,
+    "netCost": [
+      [500, 1.602],
+      [1000, 1.488],
+      [2000, 1.38],
+      [4000, 1.29],
+      [8000, 1.02]
+    ]
+  },
+  "6-in-1-multi-tool-with-led-light-11403": {
+    "setupCost": 60,
+    "netCost": [
+      [50, 8.13],
+      [100, 7.074],
+      [250, 6.15],
+      [500, 5.346],
+      [1000, 5.022]
+    ]
+  },
+  "6-in-1-multi-function-bottle-opener-with-key-ring-84918": {
+    "setupCost": 50,
+    "netCost": [
+      [100, 1.266],
+      [300, 1.206],
+      [500, 1.188],
+      [1000, 1.104],
+      [2500, 1.032],
+      [5000, 0.936]
+    ]
+  },
+  "6-in-1-screwdriver-bottle-opener-39656": {
+    "setupCost": 32,
+    "netCost": [
+      [100, 0.828],
+      [250, 0.792],
+      [500, 0.684],
+      [1000, 0.63],
+      [2500, 0.594]
+    ]
+  },
+  "8-in-1-aluminum-multi-tool-kit-15547": {
+    "setupCost": 36,
+    "netCost": [
+      [100, 2.928],
+      [250, 2.544],
+      [500, 2.214],
+      [1000, 1.926],
+      [2500, 1.674]
+    ]
+  },
+  "9-in1-multitool-pen-83121": {
+    "setupCost": null,
+    "netCost": [
+      [100, 3.19],
+      [300, 3.15],
+      [500, 3.13],
+      [1000, 3],
+      [3000, 2.78]
+    ]
+  },
+  "9-led-metal-flashlight-48391": {
+    "setupCost": 48,
+    "netCost": [
+      [75, 2.838],
+      [200, 2.766],
+      [400, 2.688],
+      [800, 2.622],
+      [1200, 2.544]
+    ]
+  },
+  "aluminum-flashlight-with-strap-70889": {
+    "setupCost": 48,
+    "netCost": [
+      [150, 2.046],
+      [250, 1.986],
+      [500, 1.926],
+      [1000, 1.872],
+      [1500, 1.818],
+      [2500, 1.764]
+    ]
+  },
+  "antora-cob-flashlight-60674": {
+    "setupCost": 48,
+    "netCost": [
+      [150, 2.358],
+      [250, 2.286],
+      [500, 2.22],
+      [1000, 2.154],
+      [2500, 2.094]
+    ]
+  },
+  "beamer-4-led-keyholder-keylite-with-carabiner-clip-12746": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 1.908],
+      [250, 1.842],
+      [500, 1.776],
+      [1000, 1.71],
+      [2500, 1.644]
+    ]
+  },
+  "bike-n-brew-bicycle-multi-tool-37906": {
+    "setupCost": 48,
+    "netCost": [
+      [100, 1.92],
+      [300, 1.74],
+      [500, 1.59]
+    ]
+  },
+  "brightbeam-rechargeable-flashlight-90548": {
+    "setupCost": 48,
+    "netCost": [
+      [150, 2.76],
+      [250, 2.682],
+      [500, 2.604],
+      [1000, 2.526],
+      [2500, 2.454]
+    ]
+  },
+  "buck-bantam-284-bbw-lockback-knife-blue-96746": {
+    "setupCost": 56,
+    "netCost": [
+      [24, 22.5],
+      [96, 21.6],
+      [288, 20.7]
+    ]
+  },
+  "buck-bantam-285-blw-lockback-knife": {
+    "setupCost": 56,
+    "netCost": [
+      [24, 25.8],
+      [96, 24.9],
+      [288, 24]
+    ]
+  },
+  "carabiner-multitool-knife-44471": {
+    "setupCost": 48,
+    "netCost": [
+      [50, 4.17],
+      [100, 4.02],
+      [200, 3.84],
+      [300, 3.57]
+    ]
+  },
+  "carabiner-with-compass-37075": {
+    "setupCost": null,
+    "netCost": [
+      [100, 0.96],
+      [500, 0.672],
+      [3000, 0.594],
+      [5000, 0.516],
+      [10000, 0.492]
+    ]
+  },
+  "carpenter-woodworking-tools-7-inch-speed-square-ruler-66794": {
+    "setupCost": 50,
+    "netCost": [
+      [500, 2.33],
+      [1000, 2.29],
+      [2000, 2.24],
+      [5000, 2.22],
+      [10000, 2.01],
+      [20000, 1.97],
+      [50000, 1.95],
+      [80000, 1.91]
+    ]
+  },
+  "cedar-creek-25-foot-tape-measure-73894": {
+    "setupCost": 56,
+    "netCost": [
+      [24, 12],
+      [144, 11.55],
+      [288, 11.1]
+    ]
+  },
+  "cedar-creek-bamboo-pocket-knife-10489": {
+    "setupCost": 56,
+    "netCost": [
+      [48, 12.3],
+      [144, 12],
+      [288, 11.7]
+    ]
+  },
+  "cedar-creek-cutlass-pocket-knife-35829": {
+    "setupCost": 56,
+    "netCost": [
+      [48, 13.2],
+      [144, 12.6],
+      [288, 12]
+    ]
+  },
+  "cedar-creek-handyman-junior-51901": {
+    "setupCost": 56,
+    "netCost": [
+      [72, 6.3],
+      [144, 6],
+      [576, 5.7]
+    ]
+  },
+  "cedar-creek-lunar-multi-tool-10213": {
+    "setupCost": 56,
+    "netCost": [
+      [24, 24.6],
+      [144, 24],
+      [288, 23.4]
+    ]
+  },
+  "cedar-creek-matrix-multi-tool-38988": {
+    "setupCost": 56,
+    "netCost": [
+      [24, 21.9],
+      [144, 21],
+      [288, 20.4]
+    ]
+  },
+  "cedar-creek-odyssey-rechargeable-flashlight-37797": {
+    "setupCost": 56,
+    "netCost": [
+      [24, 19.5],
+      [144, 18.9],
+      [288, 17.85]
+    ]
+  },
+  "cedar-creek-razor-sharp-utility-knife-10337": {
+    "setupCost": 56,
+    "netCost": [
+      [48, 12.3],
+      [72, 11.7],
+      [288, 11.1]
+    ]
+  },
+  "cedar-creek-rechargeable-led-neck-light-24245": {
+    "setupCost": 56,
+    "netCost": [
+      [48, 15.6],
+      [144, 15.3],
+      [288, 14.7]
+    ]
+  },
+  "cedar-creek-valor-pocket-knife": {
+    "setupCost": 56,
+    "netCost": [
+      [48, 7.05],
+      [144, 6.75],
+      [288, 6.3]
+    ]
+  },
+  "cedar-creek-woodland-multi-function-tool-11983": {
+    "setupCost": 56,
+    "netCost": [
+      [24, 16.8],
+      [72, 16.2],
+      [144, 15.9],
+      [300, 15]
+    ]
+  },
+  "chaz-carabiner-bottle-opener-64186": {
+    "setupCost": 36,
+    "netCost": [
+      [250, 1.158],
+      [500, 1.008],
+      [1000, 0.876],
+      [2500, 0.762],
+      [5000, 0.66]
+    ]
+  },
+  "chroma-laser-engraved-metal-led-flashlight-with-keyring-08183": {
+    "setupCost": 40,
+    "netCost": [
+      [100, 0.918],
+      [250, 0.876],
+      [500, 0.834],
+      [1000, 0.792],
+      [2500, 0.756]
+    ]
+  },
+  "chroma-softy-monochrome-classic-led-flashlight-74462": {
+    "setupCost": 40,
+    "netCost": [
+      [100, 1.26],
+      [250, 1.2],
+      [500, 1.14],
+      [1000, 1.086],
+      [2500, 1.032]
+    ]
+  },
+  "clip-on-pull-apart-plastic-flashlight-90158": {
+    "setupCost": null,
+    "netCost": [
+      [100, 2.934],
+      [250, 2.514],
+      [500, 2.46],
+      [1000, 2.394]
+    ]
+  },
+  "colorblock-screwdriver-kit-with-led-light-77662": {
+    "setupCost": 50,
+    "netCost": [
+      [200, 1.84],
+      [500, 1.71],
+      [1000, 1.61],
+      [1500, 1.51],
+      [3000, 1.26],
+      [5000, 1.17],
+      [10000, 1.09],
+      [20000, 1.02]
+    ]
+  },
+  "compact-tool-kit-39774": {
+    "setupCost": 32,
+    "netCost": [
+      [250, 2.022],
+      [2500, 1.758],
+      [5000, 1.53]
+    ]
+  },
+  "crossover-outdoor-multi-tool-pen-with-led-light-49621": {
+    "setupCost": 48,
+    "netCost": [
+      [200, 1.632],
+      [500, 1.584],
+      [1000, 1.536],
+      [2500, 1.494]
+    ]
+  },
+  "deco-led-flashlight-with-keychain-48055": {
+    "setupCost": 48,
+    "netCost": [
+      [250, 0.906],
+      [600, 0.846],
+      [1200, 0.768],
+      [2600, 0.702]
+    ]
+  },
+  "dual-shine-led-light-carabiner-38762": {
+    "setupCost": 48,
+    "netCost": [
+      [150, 1.362],
+      [500, 1.29],
+      [1000, 1.218],
+      [2500, 1.182],
+      [5000, 1.14]
+    ]
+  },
+  "dualbeam-rechargeable-flashlight-35655": {
+    "setupCost": 60,
+    "netCost": [
+      [100, 3.372],
+      [250, 3.27],
+      [500, 3.174],
+      [1000, 3.084],
+      [2500, 2.994]
+    ]
+  },
+  "electric-screwdriver-31364": {
+    "setupCost": 30,
+    "netCost": [
+      [50, 38],
+      [100, 35.93],
+      [300, 32.85],
+      [500, 30.97],
+      [1000, 26.97],
+      [2000, 24.45]
+    ]
+  },
+  "emergency-cob-flashlight-multi-tool-2-0-10555": {
+    "setupCost": 36,
+    "netCost": [
+      [50, 15.732],
+      [100, 13.68],
+      [250, 11.898],
+      [500, 10.344],
+      [1000, 8.994]
+    ]
+  },
+  "geber-vise-mini-multi-tool-black-74637": {
+    "setupCost": 48,
+    "netCost": [
+      [12, 32.165],
+      [24, 31.465],
+      [48, 30.765]
+    ]
+  },
   "100-cotton-canvas-apron-74411": {
     "setupCost": null,
     "netCost": [
