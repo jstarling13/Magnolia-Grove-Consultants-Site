@@ -157,10 +157,12 @@ for (const [slug, all] of bySlug) {
   if (catalog.length > 0) entry.catalog = catalog;
 
   entry.estimated = estimated;
-  // Quote-only is for products ESP+ gives no usable price for at all. A quote-on-request setup,
+  // Quote-only is for products ESP+ gives no usable price for at all, or no longer lists (a
+  // NOT-FOUND / NOT-LOADED page means the item may be discontinued, so there is nothing to price). A quote-on-request setup,
   // die charge or far-out quantity tier is not: those stay on sale at the high-side estimates
   // (setup defaults to ESTIMATED_SETUP) rather than sending the customer away to ask for a price.
-  if (rows.some((r) => r.data_status === "QUR") && catalog.length === 0) {
+  const pageGone = rows.some((r) => /NOT-FOUND|NOT-LOADED/.test(r.notes ?? ""));
+  if (pageGone || (rows.some((r) => r.data_status === "QUR") && catalog.length === 0)) {
     entry.qur = true;
     qur++;
   }

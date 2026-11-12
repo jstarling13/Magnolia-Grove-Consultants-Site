@@ -1735,11 +1735,30 @@ function espCatalogPlausible(
   return ratio >= 0.6 && ratio <= 1.6;
 }
 
+/**
+ * Products whose stored site price disagreed with ESP+ by more than espCatalogPlausible allows,
+ * reviewed on 2026-11-12: the site price was wrong (a copied grid, a stale price or another
+ * size), and ESP+ is the stated base price, so ESP+ is used. The 30 oz Intrepid tumbler was
+ * confirmed by hand on ESP+ (#551036, $17.43 at 36, against a site price of $73.35). The mini
+ * umbrella is deliberately not listed: its first ESP+ grid is the 7-day rush version.
+ */
+const ESP_PRICE_CONFIRMED = new Set<string>([
+  "30-oz-full-color-intrepid-recycled-stainless-steel-tumbler-38806",
+  "brand-diplomat-custom-branded-logo-rug-4-ft-91626",
+  "2-5-inch-round-pu-foam-stress-ball-90211",
+  "magnet-4-x-6-square-corners-74699",
+  "luxsling-soft-pu-premium-shoulder-backpack-54567",
+  "samsonite-better-than-basic-laptop-backpack-29605",
+  "a7-pu-leather-notebook-with-pen-loop-and-elastic-closure-21512",
+  "custom-mylar-balloon-01859",
+]);
+
 function withAllInPricing(product: MerchProduct): MerchProduct {
   const known = productFees[product.id];
   // Use ESP+'s own catalog prices when collected (they are the prices quotes are built from).
   const catalogTiers: MerchPriceTier[] =
-    known?.catalog && espCatalogPlausible(product.priceTiers, known.catalog)
+    known?.catalog &&
+    (ESP_PRICE_CONFIRMED.has(product.id) || espCatalogPlausible(product.priceTiers, known.catalog))
       ? known.catalog.map(([quantity, price]) => ({ quantity, price }))
       : product.priceTiers;
   const base = estimatedFees(product.category, catalogTiers[0]?.price);
