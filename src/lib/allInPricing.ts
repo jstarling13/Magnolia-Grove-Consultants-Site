@@ -199,25 +199,39 @@ export const ESTIMATED_UNIT_LB: Record<string, number> = {
   "Knives & Tools": 1,
   "Gifts & Entertaining": 3.5,
   "Outdoor & Sports": 8,
-  "Health & Wellness": 0.6,
-  "Home & Decor": 3,
-  "Food & Treats": 1.5,
-  Automotive: 2,
+  "Health & Wellness": 0.8,
+  "Home & Decor": 9,
+  "Food & Treats": 4,
+  Automotive: 2.5,
   "Seasonal & Holiday": 1.5,
   "Kids & Toys": 1,
-  "Awards & Recognition": 3,
-  "Print & Collateral": 0.5,
+  "Awards & Recognition": 6,
+  "Print & Collateral": 0.6,
   "Promo Giveaways": 0.5,
   "Lanyards & Badges": 0.2,
 };
 export const ESTIMATED_UNIT_LB_FALLBACK = 2;
 
-/** Fees for a product with no supplier fee data at all. */
-export function estimatedFees(category: string): PublicFees {
+/**
+ * Per-unit weight as a share of the lowest-tier catalog price. In the collected carton data
+ * (1,710 products) billable weight per unit is at most about 0.21 lb per catalog dollar for 95%
+ * of products, so 0.25 stays on the high side while keeping a $0.10 item from being priced as
+ * if it weighed as much as the typical item in its category.
+ */
+export const ESTIMATED_LB_PER_PRICE_DOLLAR = 0.25;
+export const ESTIMATED_UNIT_LB_FLOOR = 0.05;
+
+/** Fees for a product with no supplier carton data: high-side estimates. */
+export function estimatedFees(category: string, unitPrice?: number): PublicFees {
+  const categoryLb = ESTIMATED_UNIT_LB[category] ?? ESTIMATED_UNIT_LB_FALLBACK;
+  const priceLb =
+    unitPrice !== undefined && unitPrice > 0
+      ? Math.max(unitPrice * ESTIMATED_LB_PER_PRICE_DOLLAR, ESTIMATED_UNIT_LB_FLOOR)
+      : categoryLb;
   return {
     setup: ESTIMATED_SETUP,
     run: 0,
-    unitLb: ESTIMATED_UNIT_LB[category] ?? ESTIMATED_UNIT_LB_FALLBACK,
+    unitLb: Math.round(Math.min(categoryLb, priceLb) * 100) / 100,
     estimated: true,
   };
 }

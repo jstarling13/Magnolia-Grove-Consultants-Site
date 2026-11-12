@@ -130,7 +130,16 @@ for (const [slug, all] of bySlug) {
   if (perCarton && perCarton > 0 && lb && lb > 0) {
     const dim = l && w && h ? (l * w * h) / DIM_DIVISOR : 0;
     const billable = Math.max(lb, dim);
-    if (billable <= MAX_PLAUSIBLE_CARTON_LB) {
+    // A "1 per carton" record with 1x1x1 dimensions is a single-unit placeholder, and a cheap item
+    // is never packed one to a carton. Billing each piece as its own carton is wildly wrong, so
+    // these fall back to the per-unit estimate like any other missing carton data.
+    const minPrice = Math.min(
+      ...rows.map((r) => num(r.catalog_price)).filter((v) => v !== undefined && v > 0),
+      Infinity
+    );
+    const placeholder =
+      perCarton === 1 && ((l && w && h && l <= 1 && w <= 1 && h <= 1) || minPrice < 15);
+    if (!placeholder && billable <= MAX_PLAUSIBLE_CARTON_LB) {
       entry.perCarton = perCarton;
       entry.billableLb = round2(billable);
       withCarton++;
@@ -148,7 +157,10 @@ for (const [slug, all] of bySlug) {
   if (catalog.length > 0) entry.catalog = catalog;
 
   entry.estimated = estimated;
-  if (rows.some((r) => r.data_status === "QUR")) {
+  // Quote-only is for products ESP+ gives no usable price for at all. A quote-on-request setup,
+  // die charge or far-out quantity tier is not: those stay on sale at the high-side estimates
+  // (setup defaults to ESTIMATED_SETUP) rather than sending the customer away to ask for a price.
+  if (rows.some((r) => r.data_status === "QUR") && catalog.length === 0) {
     entry.qur = true;
     qur++;
   }

@@ -1742,7 +1742,7 @@ function withAllInPricing(product: MerchProduct): MerchProduct {
     known?.catalog && espCatalogPlausible(product.priceTiers, known.catalog)
       ? known.catalog.map(([quantity, price]) => ({ quantity, price }))
       : product.priceTiers;
-  const base = estimatedFees(product.category);
+  const base = estimatedFees(product.category, catalogTiers[0]?.price);
   const fees: PublicFees = {
     ...base,
     ...(known?.setup !== undefined ? { setup: known.setup } : {}),

@@ -95,3 +95,16 @@ describe("allocateCents and breakdownLine", () => {
     );
   });
 });
+
+describe("estimated weight bounded by the product's own price", () => {
+  it("keeps a cheap item in a heavy category from being estimated at the category weight", () => {
+    const cheap = estimatedFees("Health & Wellness", 0.1);
+    expect(cheap.unitLb).toBe(0.05);
+    expect(estimatedFees("Health & Wellness").unitLb).toBe(0.8);
+  });
+
+  it("never exceeds the category weight, and scales with price below it", () => {
+    expect(estimatedFees("Apparel", 400).unitLb).toBe(2);
+    expect(estimatedFees("Apparel", 4).unitLb).toBe(1);
+  });
+});
