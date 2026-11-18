@@ -7,7 +7,7 @@ import { useProductSelection } from "@/components/merchandise/ProductSelectionCo
 import { useQuantityDraft } from "@/hooks/useQuantityDraft";
 import { cleanColorName } from "@/lib/colorSwatches";
 import { minimumOrderQuantity } from "@/lib/cartPricing";
-import { breakdownLine } from "@/lib/allInPricing";
+import { SETUP_ONCE_NOTE, breakdownLine } from "@/lib/allInPricing";
 import { trackAddToCart, trackViewItem } from "@/lib/merchAnalytics";
 import {
   formatPrice,
@@ -173,6 +173,7 @@ export default function ProductDetailActions({ product }: { product: CatalogProd
       <p className="mt-3 text-xs leading-5 text-onyx/70" data-testid="price-breakdown">
         {breakdownLine(quote)}
         {quote.estimated && " (shipping and setup estimated)"}
+        {quote.setup > 0 && <span className="block">{SETUP_ONCE_NOTE}</span>}
       </p>
 
       {inlineMessage && (

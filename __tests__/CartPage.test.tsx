@@ -97,7 +97,7 @@ describe("cart page", () => {
       expect(within(line).getByText("$540.00")).toBeInTheDocument();
     }
     expect(
-      screen.getByText("Setup, shipping and volume pricing are shared across colors.")
+      screen.getByText("One setup, one shipment and volume pricing are shared across colors.")
     ).toBeInTheDocument();
     expect(screen.getByText("$1,080.00")).toBeInTheDocument();
   });
@@ -105,7 +105,7 @@ describe("cart page", () => {
   it("omits the cross-color note for a product with a single line", () => {
     renderCart([{ productId: "vest", color: "Navy", quantity: 6 }]);
     expect(
-      screen.queryByText("Setup, shipping and volume pricing are shared across colors.")
+      screen.queryByText("One setup, one shipment and volume pricing are shared across colors.")
     ).not.toBeInTheDocument();
   });
 

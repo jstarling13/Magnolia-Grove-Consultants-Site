@@ -53,7 +53,7 @@ import {
   trackViewCart,
   type CartEventLine,
 } from "@/lib/merchAnalytics";
-import { breakdownLine } from "@/lib/allInPricing";
+import { SETUP_ONCE_NOTE, breakdownLine } from "@/lib/allInPricing";
 import { formatPrice, isRealBrand, normalizeColors, type CartProduct } from "@/lib/merchCatalog";
 import Turnstile from "@/components/Turnstile";
 import { FOCUS_RING, FOCUS_RING_ON_DARK, fieldClasses } from "@/components/global/focusRing";
@@ -788,10 +788,11 @@ function CartProductGroup({
         <p className="text-onyx/70" data-testid="cart-breakdown">
           {breakdownLine(summary.quote)}
           {summary.quote.estimated && " (shipping and setup estimated)"}
+          {summary.quote.setup > 0 && <span className="block">{SETUP_ONCE_NOTE}</span>}
         </p>
         {lines.length > 1 && (
           <p className="text-onyx/60">
-            Setup, shipping and volume pricing are shared across colors.
+            One setup, one shipment and volume pricing are shared across colors.
           </p>
         )}
       </div>

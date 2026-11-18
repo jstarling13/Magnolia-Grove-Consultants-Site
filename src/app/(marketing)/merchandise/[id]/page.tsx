@@ -190,7 +190,8 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                     </h2>
                     <table className="mt-3 w-full max-w-sm overflow-hidden rounded-md border border-gold/25 text-sm">
                       <caption className="sr-only">
-                        All-in price per unit by order quantity, including setup and shipping
+                        All-in price per unit by order quantity, including shipping and a one-time
+                        setup charge spread across the order
                       </caption>
                       <thead className="bg-cream-100">
                         <tr className="text-left text-xs uppercase tracking-wide text-onyx/60">

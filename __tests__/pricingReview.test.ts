@@ -24,3 +24,23 @@ describe("pricing review decisions (2026-11-12)", () => {
     expect(byId("sugarfina-sea-salt-caramels-candy-cube-gift-bag-05077").requestQuote).toBe(true);
   });
 });
+
+describe("setup is charged once per item, never per unit or per color", () => {
+  it("charges one $75 setup for 30 plaques split across two color lines", async () => {
+    const { priceCart } = await import("@/lib/cartPricing");
+    const p = byId("clear-desk-plaque-full-color-with-slotted-base-23973");
+    const lookup = () => ({ ...p, tiers: p.priceTiers });
+    const split = priceCart(
+      [
+        { productId: p.id, color: "A", quantity: 15 },
+        { productId: p.id, color: "B", quantity: 15 },
+      ],
+      lookup
+    );
+    const whole = quoteAllIn(p.pricing!, 30);
+    expect(split.products[0].quote.setup).toBe(75);
+    expect(split.subtotal).toBe(whole.total);
+    // 30 units x catalog + ONE setup + shipping: setup is not multiplied by the units
+    expect(whole.total).toBeCloseTo(30 * whole.catalogUnit + 75 + whole.shipping + whole.run, 2);
+  });
+});

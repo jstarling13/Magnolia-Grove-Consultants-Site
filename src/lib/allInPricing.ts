@@ -27,6 +27,9 @@ export const DIM_WEIGHT_DIVISOR = 139;
 /** Heaviest carton the estimator assumes (used only when the supplier gave no carton data). */
 export const ESTIMATED_CARTON_LB = 40;
 
+/** Shown under every price breakdown: setup is charged once per item ordered, never per unit. */
+export const SETUP_ONCE_NOTE = "Setup is a one-time charge for this item, not per unit.";
+
 export const PRICE_INCLUDES_NOTE =
   "Price includes setup and shipping. Sales tax, if any, added at checkout.";
 
