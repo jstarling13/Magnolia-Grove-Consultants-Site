@@ -107,12 +107,12 @@ export default function OrderStatusView({ order }: { order: OrderView }) {
                     <div>
                       <p
                         className={`text-sm font-semibold ${
-                          current ? "text-onyx" : done ? "text-onyx/80" : "text-onyx/40"
+                          current ? "text-onyx" : done ? "text-onyx/80" : "text-onyx/60"
                         }`}
                       >
                         {step.label}
                         {current && (
-                          <span className="ml-2 text-xs font-semibold uppercase tracking-wide text-gold-dark">
+                          <span className="ml-2 text-xs font-semibold uppercase tracking-wide text-gold-text">
                             Current
                           </span>
                         )}

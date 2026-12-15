@@ -45,7 +45,7 @@ export default function ClientLoginPage() {
         onSubmit={handleSubmit}
         className="w-full max-w-sm rounded-lg border border-gold/25 bg-cream-100 p-8 shadow-card"
       >
-        <div className="flex h-12 w-12 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-dark">
+        <div className="flex h-12 w-12 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-text">
           <User size={20} />
         </div>
         <h1 className="mt-6 text-xl font-semibold text-onyx">Client Login</h1>
@@ -63,7 +63,7 @@ export default function ClientLoginPage() {
           autoFocus
           value={email}
           onChange={(event) => setEmail(event.target.value)}
-          className="mt-2 w-full rounded-md border border-gold/25 bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/50 focus:outline-none focus:ring-2 focus:ring-gold/60"
+          className="mt-2 w-full rounded-md border border-gold/25 bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold/60"
         />
 
         <label htmlFor="password" className="mt-4 block text-sm font-medium text-onyx/80">
@@ -75,7 +75,7 @@ export default function ClientLoginPage() {
           autoComplete="current-password"
           value={password}
           onChange={(event) => setPassword(event.target.value)}
-          className="mt-2 w-full rounded-md border border-gold/25 bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/50 focus:outline-none focus:ring-2 focus:ring-gold/60"
+          className="mt-2 w-full rounded-md border border-gold/25 bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold/60"
         />
 
         {error && (
@@ -94,7 +94,7 @@ export default function ClientLoginPage() {
 
         <p className="mt-4 text-center text-xs text-onyx/60">
           Don&apos;t have an account?{" "}
-          <Link href="/account/signup" className="text-gold-dark hover:underline">
+          <Link href="/account/signup" className="text-gold-text hover:underline">
             Create one
           </Link>
         </p>

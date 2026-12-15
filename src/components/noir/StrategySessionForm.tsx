@@ -121,7 +121,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
   if (status === "success") {
     return (
       <div className="flex flex-col items-center justify-center rounded-lg border border-gold/25 bg-cream/85 px-8 py-16 text-center">
-        <div className="flex h-16 w-16 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-dark">
+        <div className="flex h-16 w-16 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-text">
           <CheckCircle2 size={32} />
         </div>
         <h3 className="mt-6 font-heading text-2xl font-semibold text-onyx">
@@ -133,7 +133,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
         <button
           type="button"
           onClick={resetToIdle}
-          className="mt-8 inline-flex items-center rounded-md border border-gold/60 px-6 py-3 text-xs font-semibold uppercase tracking-wider text-gold-dark transition-colors hover:bg-gold/10"
+          className="mt-8 inline-flex items-center rounded-md border border-gold/60 px-6 py-3 text-xs font-semibold uppercase tracking-wider text-gold-text transition-colors hover:bg-gold/10"
         >
           Submit another request
         </button>
@@ -203,7 +203,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
           <span>
             Step {step + 1} of {STEPS.length}
           </span>
-          <span className="text-gold-dark">{currentStep.label}</span>
+          <span className="text-gold-text">{currentStep.label}</span>
         </div>
         <div className="mt-3 flex gap-1.5">
           {STEPS.map((s, index) => (

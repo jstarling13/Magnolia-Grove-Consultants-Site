@@ -542,7 +542,7 @@ export default function TermsPage() {
           Formed under the laws of the State of Georgia
           <br />
           Contact:{" "}
-          <a href="mailto:ben@magnoliagrovega.com" className="text-gold-dark hover:text-onyx">
+          <a href="mailto:ben@magnoliagrovega.com" className="text-gold-text hover:text-onyx">
             ben@magnoliagrovega.com
           </a>{" "}
           | (706) 573-1719

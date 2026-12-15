@@ -35,7 +35,7 @@ export default function Services() {
                     />
                     <div className="absolute inset-0 bg-cream/70" />
                     <div className="absolute inset-0 bg-gradient-to-t from-cream via-cream/10 to-transparent" />
-                    <span className="absolute bottom-4 left-4 font-heading text-3xl font-bold text-gold-dark drop-shadow-[0_1px_2px_rgba(255,255,255,0.6)]">
+                    <span className="absolute bottom-4 left-4 font-heading text-3xl font-bold text-gold-text drop-shadow-[0_1px_2px_rgba(255,255,255,0.6)]">
                       0{index + 1}
                     </span>
                   </div>
@@ -57,7 +57,7 @@ export default function Services() {
 
                     <Link
                       href={`/pillars/${pillar.pillarSlug}`}
-                      className="group/link mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-dark transition-colors hover:text-onyx"
+                      className="group/link mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-text transition-colors hover:text-onyx"
                     >
                       View Pillar Details
                       <ArrowRight

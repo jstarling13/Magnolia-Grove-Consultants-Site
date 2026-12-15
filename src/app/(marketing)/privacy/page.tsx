@@ -312,14 +312,14 @@ export default function PrivacyPage() {
           <strong className="text-onyx">Magnolia Grove Consultants</strong>
           <br />
           Email:{" "}
-          <a href="mailto:ben@magnoliagrovega.com" className="text-gold-dark hover:text-onyx">
+          <a href="mailto:ben@magnoliagrovega.com" className="text-gold-text hover:text-onyx">
             ben@magnoliagrovega.com
           </a>
           <br />
           Website:{" "}
           <a
             href="https://magnoliagrovega.com"
-            className="text-gold-dark hover:text-onyx"
+            className="text-gold-text hover:text-onyx"
             target="_blank"
             rel="noopener noreferrer"
           >

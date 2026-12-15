@@ -80,7 +80,7 @@ export default function PillarCardGrid({ cards, eyebrow, title }: PillarCardGrid
               onMouseLeave={() => setHoverIndex(null)}
               className="group rounded-lg border border-gold/25 bg-cream/70 p-8 shadow-card backdrop-blur-sm transition-all duration-300 will-change-transform hover:-translate-y-1 hover:border-gold/50 hover:shadow-[0_16px_40px_-12px_rgba(197,160,89,0.35)]"
             >
-              <span className="font-heading text-sm font-bold tracking-wider text-gold-dark">
+              <span className="font-heading text-sm font-bold tracking-wider text-gold-text">
                 {card.index}
               </span>
               <h3 className="mt-3 font-heading text-xl font-semibold text-onyx">{card.title}</h3>

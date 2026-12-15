@@ -23,7 +23,7 @@ export default function PaymentPage() {
           </p>
 
           <div className="mt-10 flex items-start gap-4">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-dark">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-text">
               <ShieldCheck size={18} />
             </div>
             <div>

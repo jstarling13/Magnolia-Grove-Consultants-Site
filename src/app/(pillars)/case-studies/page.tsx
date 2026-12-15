@@ -23,7 +23,7 @@ export default function CaseStudiesPage() {
       <section className="bg-cream-100 px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
         <div className="mx-auto max-w-8xl">
           <div className="mb-14 flex items-start gap-3 rounded-lg border border-gold/25 bg-cream/85 px-6 py-5 shadow-card">
-            <ShieldCheck size={20} className="mt-0.5 shrink-0 text-gold-dark" />
+            <ShieldCheck size={20} className="mt-0.5 shrink-0 text-gold-text" />
             <p className="text-left text-base leading-relaxed text-onyx/60">
               {caseStudiesPage.confidentialityNote}
             </p>
@@ -36,12 +36,12 @@ export default function CaseStudiesPage() {
                 className="grid grid-cols-1 gap-8 rounded-lg border border-gold/25 bg-cream/85 p-8 shadow-card transition-colors hover:border-gold/60 hover:shadow-card-hover lg:grid-cols-[minmax(0,1fr)_260px] lg:p-10"
               >
                 <div>
-                  <span className="text-xs font-semibold uppercase tracking-wider text-gold-dark">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-gold-text">
                     {study.pillar}
                   </span>
-                  <h3 className="mt-3 font-heading text-xl font-semibold text-onyx sm:text-2xl">
+                  <h2 className="mt-3 font-heading text-xl font-semibold text-onyx sm:text-2xl">
                     {study.district}
-                  </h3>
+                  </h2>
 
                   <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-3">
                     <div>
@@ -84,7 +84,7 @@ export default function CaseStudiesPage() {
                 </div>
 
                 <div className="flex flex-col items-start justify-center rounded-lg border border-gold/20 bg-cream-200 p-6 shadow-card lg:items-center lg:text-center">
-                  <span className="font-heading text-4xl font-bold text-gold-dark sm:text-5xl">
+                  <span className="font-heading text-4xl font-bold text-gold-text sm:text-5xl">
                     {study.metric}
                   </span>
                   <p className="mt-2 text-xs font-semibold uppercase tracking-[0.16em] text-onyx/60">

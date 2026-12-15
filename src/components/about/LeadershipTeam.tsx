@@ -26,7 +26,7 @@ function MemberAvatar({ member }: { member: (typeof teamSection.members)[number]
     );
   }
   return (
-    <div className="flex h-28 w-28 shrink-0 items-center justify-center rounded-full border border-gold/40 bg-cream font-heading text-3xl font-bold text-gold-dark sm:h-32 sm:w-32">
+    <div className="flex h-28 w-28 shrink-0 items-center justify-center rounded-full border border-gold/40 bg-cream font-heading text-3xl font-bold text-gold-text sm:h-32 sm:w-32">
       {getInitials(member.name)}
     </div>
   );
@@ -56,7 +56,7 @@ export default function LeadershipTeam() {
                 <MemberAvatar member={member} />
                 <div>
                   <h3 className="font-heading text-xl font-semibold text-onyx">{member.name}</h3>
-                  <span className="mt-1 block text-xs font-semibold uppercase tracking-[0.16em] text-gold-dark">
+                  <span className="mt-1 block text-xs font-semibold uppercase tracking-[0.16em] text-gold-text">
                     {member.role}
                   </span>
                   <p className="mt-4 text-base leading-relaxed text-onyx/60 sm:text-base">
@@ -75,7 +75,7 @@ export default function LeadershipTeam() {
                   <h3 className="mt-5 font-heading text-xl font-semibold text-onyx">
                     {member.name}
                   </h3>
-                  <span className="mt-1 text-xs font-semibold uppercase tracking-[0.16em] text-gold-dark">
+                  <span className="mt-1 text-xs font-semibold uppercase tracking-[0.16em] text-gold-text">
                     {member.role}
                   </span>
                   <p className="mt-4 text-base leading-relaxed text-onyx/60">{member.bio}</p>

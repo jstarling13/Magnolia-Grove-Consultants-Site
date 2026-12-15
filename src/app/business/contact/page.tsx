@@ -21,7 +21,7 @@ export default function BusinessContactPage() {
           <ul className="mt-10 flex flex-col gap-3">
             {businessContactDetails.map((detail) => (
               <li key={detail.label} className="flex items-baseline gap-3">
-                <span className="text-xs font-semibold uppercase tracking-[0.14em] text-onyx/50">
+                <span className="text-xs font-semibold uppercase tracking-[0.14em] text-onyx/60">
                   {detail.label}
                 </span>
                 {detail.href ? (

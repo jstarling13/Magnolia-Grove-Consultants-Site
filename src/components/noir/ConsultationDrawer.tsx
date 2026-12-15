@@ -60,7 +60,7 @@ export default function ConsultationDrawer() {
         >
           <div className="flex items-center justify-between border-b border-gold/15 px-6 py-5 sm:px-8">
             <div>
-              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-gold-dark">
+              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-gold-text">
                 High-Intent Intake
               </span>
               <h2 className="mt-1 font-heading text-xl font-semibold text-onyx">

@@ -30,7 +30,7 @@ export default function Leadership() {
             </p>
             <Link
               href="/about"
-              className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-dark transition-colors hover:text-onyx"
+              className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-text transition-colors hover:text-onyx"
             >
               Meet the Team
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />

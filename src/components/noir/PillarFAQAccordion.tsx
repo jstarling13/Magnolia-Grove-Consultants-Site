@@ -36,7 +36,7 @@ export default function PillarFAQAccordion({ faqs }: PillarFAQAccordionProps) {
                   </span>
                   <ChevronDown
                     size={20}
-                    className={`shrink-0 text-gold-dark transition-transform duration-300 ${
+                    className={`shrink-0 text-gold-text transition-transform duration-300 ${
                       isOpen ? "rotate-180" : ""
                     }`}
                   />

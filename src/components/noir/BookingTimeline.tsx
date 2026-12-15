@@ -17,7 +17,7 @@ export default function BookingTimeline() {
             const Icon = icons[index] ?? ShieldCheck;
             return (
               <div key={step.step} className="flex flex-1 items-center last:flex-none">
-                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-gold/40 bg-cream-200 text-gold-dark">
+                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-gold/40 bg-cream-200 text-gold-text">
                   <Icon size={22} strokeWidth={1.75} />
                 </div>
                 {index < whatHappensNext.steps.length - 1 && (
@@ -33,10 +33,10 @@ export default function BookingTimeline() {
             const Icon = icons[index] ?? ShieldCheck;
             return (
               <div key={step.step} className="flex flex-col items-start">
-                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-gold/40 bg-cream-200 text-gold-dark sm:hidden">
+                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-gold/40 bg-cream-200 text-gold-text sm:hidden">
                   <Icon size={22} strokeWidth={1.75} />
                 </div>
-                <span className="mt-4 font-heading text-xs font-bold tracking-wider text-gold-dark sm:mt-0">
+                <span className="mt-4 font-heading text-xs font-bold tracking-wider text-gold-text sm:mt-0">
                   {step.step}
                 </span>
                 <h3 className="mt-2 font-heading text-base font-semibold text-onyx sm:text-lg">

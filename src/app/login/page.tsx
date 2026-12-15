@@ -13,7 +13,10 @@ export default function LoginChooserPage() {
   return (
     <>
       <Header />
-      <main className="flex min-h-[70vh] flex-col items-center justify-center bg-cream px-6 py-20">
+      <main
+        id="main-content"
+        className="flex min-h-[70vh] flex-col items-center justify-center bg-cream px-6 py-20"
+      >
         <h1 className="text-2xl font-semibold text-onyx sm:text-3xl">Log In</h1>
         <p className="mt-2 text-sm text-onyx/60">Choose the account that applies to you.</p>
 
@@ -22,7 +25,7 @@ export default function LoginChooserPage() {
             href="/account/login"
             className="group flex flex-col items-start gap-3 rounded-lg border border-gold/25 bg-cream-100 p-6 shadow-card transition-colors hover:border-gold/50 hover:shadow-card-hover"
           >
-            <div className="flex h-11 w-11 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-dark">
+            <div className="flex h-11 w-11 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-text">
               <User size={20} />
             </div>
             <div>
@@ -31,7 +34,7 @@ export default function LoginChooserPage() {
                 For clients tracking requests, payments, and saved info.
               </p>
             </div>
-            <span className="mt-auto inline-flex items-center gap-1 text-xs font-medium text-gold-dark">
+            <span className="mt-auto inline-flex items-center gap-1 text-xs font-medium text-gold-text">
               Continue
               <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" />
             </span>
@@ -41,7 +44,7 @@ export default function LoginChooserPage() {
             href="/admin/login"
             className="group flex flex-col items-start gap-3 rounded-lg border border-gold/25 bg-cream-100 p-6 transition-colors hover:border-gold/50"
           >
-            <div className="flex h-11 w-11 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-dark">
+            <div className="flex h-11 w-11 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-text">
               <ShieldCheck size={20} />
             </div>
             <div>
@@ -50,7 +53,7 @@ export default function LoginChooserPage() {
                 For Magnolia Grove team members only.
               </p>
             </div>
-            <span className="mt-auto inline-flex items-center gap-1 text-xs font-medium text-gold-dark">
+            <span className="mt-auto inline-flex items-center gap-1 text-xs font-medium text-gold-text">
               Continue
               <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" />
             </span>

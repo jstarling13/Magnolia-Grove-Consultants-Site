@@ -17,8 +17,7 @@ export default function BusinessCrossSellCallout({ items }: BusinessCrossSellCal
       return pillar ? { ...item, pillar } : null;
     })
     .filter(
-      (item): item is CrossSellItem & { pillar: (typeof businessPillars)[number] } =>
-        item !== null
+      (item): item is CrossSellItem & { pillar: (typeof businessPillars)[number] } => item !== null
     );
 
   if (resolved.length === 0) return null;
@@ -40,12 +39,12 @@ export default function BusinessCrossSellCallout({ items }: BusinessCrossSellCal
               className="group flex flex-col justify-between rounded-lg border border-gold/25 bg-cream p-8 transition-all duration-300 hover:-translate-y-1 hover:border-gold/50 hover:shadow-[0_16px_40px_-12px_rgba(197,160,89,0.35)]"
             >
               <div>
-                <span className="text-xs font-semibold uppercase tracking-[0.16em] text-gold-dark">
+                <span className="text-xs font-semibold uppercase tracking-[0.16em] text-gold-text">
                   {pillar.navLabel}
                 </span>
                 <p className="mt-3 text-base leading-relaxed text-onyx/80 sm:text-base">{blurb}</p>
               </div>
-              <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-onyx transition-colors group-hover:text-gold-dark">
+              <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-onyx transition-colors group-hover:text-gold-text">
                 Explore Pillar
                 <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
               </span>

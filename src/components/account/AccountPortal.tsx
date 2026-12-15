@@ -60,7 +60,7 @@ function StatusBadge({ status }: { status: PaymentStatus | null }) {
   }
   if (status === "pending") {
     return (
-      <span className="inline-flex items-center gap-1 rounded-full border border-gold/40 bg-gold/10 px-3 py-1 text-xs font-medium text-gold-dark">
+      <span className="inline-flex items-center gap-1 rounded-full border border-gold/40 bg-gold/10 px-3 py-1 text-xs font-medium text-gold-text">
         <Clock size={12} /> Pending
       </span>
     );
@@ -105,7 +105,7 @@ export default function AccountPortal({
       </div>
 
       <section className="mt-10">
-        <h2 className="text-sm font-semibold uppercase tracking-wide text-gold-dark">
+        <h2 className="text-sm font-semibold uppercase tracking-wide text-gold-text">
           Your Activity
         </h2>
 
@@ -125,14 +125,14 @@ export default function AccountPortal({
                   className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
                 >
                   <div className="min-w-0 flex-1">
-                    <span className="text-xs font-semibold uppercase tracking-wide text-gold-dark">
+                    <span className="text-xs font-semibold uppercase tracking-wide text-gold-text">
                       {TYPE_LABELS[row.type]}
                     </span>
                     <p className="mt-1 truncate text-sm text-onyx">{summarize(row)}</p>
                   </div>
                   <div className="flex shrink-0 items-center gap-3 text-xs text-onyx/60">
                     {row.deliverables.length > 0 && (
-                      <span className="inline-flex items-center gap-1 rounded-full border border-gold/40 bg-gold/10 px-3 py-1 text-xs font-medium text-gold-dark">
+                      <span className="inline-flex items-center gap-1 rounded-full border border-gold/40 bg-gold/10 px-3 py-1 text-xs font-medium text-gold-text">
                         <FileDown size={12} /> {row.deliverables.length} File
                         {row.deliverables.length === 1 ? "" : "s"}
                       </span>
@@ -150,7 +150,7 @@ export default function AccountPortal({
                   <div className="border-t border-gold/15 px-5 py-4">
                     {row.deliverables.length > 0 && (
                       <div className="mb-5">
-                        <span className="text-xs font-semibold uppercase tracking-wide text-gold-dark">
+                        <span className="text-xs font-semibold uppercase tracking-wide text-gold-text">
                           Your Files
                         </span>
                         <div className="mt-2 space-y-2">
@@ -163,7 +163,7 @@ export default function AccountPortal({
                               className="flex items-center justify-between gap-3 rounded-md border border-gold/25 bg-cream px-4 py-3 text-sm text-onyx transition-colors hover:border-gold/50"
                             >
                               <span className="truncate">{d.label}</span>
-                              <FileDown size={16} className="shrink-0 text-gold-dark" />
+                              <FileDown size={16} className="shrink-0 text-gold-text" />
                             </a>
                           ))}
                         </div>
@@ -201,7 +201,7 @@ export default function AccountPortal({
 
       {unusedPillars.length > 0 && (
         <section className="mt-12">
-          <h2 className="text-sm font-semibold uppercase tracking-wide text-gold-dark">
+          <h2 className="text-sm font-semibold uppercase tracking-wide text-gold-text">
             More Ways We Can Help
           </h2>
           <p className="mt-2 text-sm text-onyx/60">
@@ -219,7 +219,7 @@ export default function AccountPortal({
                 <span className="text-sm font-medium text-onyx">{pillar.navLabel}</span>
                 <ArrowRight
                   size={16}
-                  className="text-gold-dark transition-transform group-hover:translate-x-1"
+                  className="text-gold-text transition-transform group-hover:translate-x-1"
                 />
               </Link>
             ))}

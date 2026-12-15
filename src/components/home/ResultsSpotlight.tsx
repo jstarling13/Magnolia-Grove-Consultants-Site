@@ -27,7 +27,7 @@ export default function ResultsSpotlight() {
           {stats.map((stat, index) => (
             <Reveal key={stat.id} delayMs={index * 100}>
               <div className="flex h-full flex-col items-center rounded-lg border border-gold/25 bg-cream/70 px-6 py-10 text-center shadow-card backdrop-blur-sm">
-                <span className="font-heading text-4xl font-bold text-gold-dark sm:text-5xl">
+                <span className="font-heading text-4xl font-bold text-gold-text sm:text-5xl">
                   {stat.metric}
                 </span>
                 <span className="mt-3 text-sm font-medium uppercase tracking-wide text-onyx/60">
@@ -42,7 +42,7 @@ export default function ResultsSpotlight() {
         <Reveal delayMs={300} className="mt-12 flex justify-center">
           <Link
             href="/case-studies"
-            className="group inline-flex items-center gap-2 text-sm font-semibold text-gold-dark transition-colors hover:text-onyx"
+            className="group inline-flex items-center gap-2 text-sm font-semibold text-gold-text transition-colors hover:text-onyx"
           >
             View the Full Track Record
             <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />

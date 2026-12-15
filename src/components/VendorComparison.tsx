@@ -39,7 +39,7 @@ export default function VendorComparison() {
 
           <Reveal delayMs={100}>
             <div className="flex h-full flex-col rounded-lg border border-gold/40 bg-cream/70 p-8 shadow-[0_16px_40px_-12px_rgba(197,160,89,0.25)]">
-              <span className="text-xs font-semibold uppercase tracking-[0.16em] text-gold-dark">
+              <span className="text-xs font-semibold uppercase tracking-[0.16em] text-gold-text">
                 The Magnolia Grove Way
               </span>
               <div className="mt-6 flex flex-1 flex-col items-center justify-center rounded-lg border border-gold/30 bg-cream px-6 py-10 text-center">
@@ -48,12 +48,12 @@ export default function VendorComparison() {
                     <span key={pillar} className="flex items-center gap-3">
                       <span className="text-lg font-semibold text-onyx sm:text-xl">{pillar}</span>
                       {index < pillars.length - 1 && (
-                        <span className="text-lg text-gold-dark">+</span>
+                        <span className="text-lg text-gold-text">+</span>
                       )}
                     </span>
                   ))}
                 </div>
-                <span className="mt-4 text-xs font-semibold uppercase tracking-[0.16em] text-gold-dark">
+                <span className="mt-4 text-xs font-semibold uppercase tracking-[0.16em] text-gold-text">
                   One Invoice. One Team.
                 </span>
               </div>

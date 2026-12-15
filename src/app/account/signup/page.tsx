@@ -6,7 +6,7 @@ import Link from "next/link";
 import { Loader2, UserPlus } from "lucide-react";
 
 const inputClasses =
-  "mt-2 w-full rounded-md border border-gold/25 bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/50 focus:outline-none focus:ring-2 focus:ring-gold/60";
+  "mt-2 w-full rounded-md border border-gold/25 bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold/60";
 const labelClasses = "mt-4 block text-sm font-medium text-onyx/80";
 
 function SignupForm() {
@@ -61,7 +61,7 @@ function SignupForm() {
         onSubmit={handleSubmit}
         className="w-full max-w-sm rounded-lg border border-gold/25 bg-cream-100 p-8 shadow-card"
       >
-        <div className="flex h-12 w-12 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-dark">
+        <div className="flex h-12 w-12 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-text">
           <UserPlus size={20} />
         </div>
         <h1 className="mt-6 text-xl font-semibold text-onyx">Create an Account</h1>
@@ -158,7 +158,7 @@ function SignupForm() {
 
         <p className="mt-4 text-center text-xs text-onyx/60">
           Already have an account?{" "}
-          <Link href="/account/login" className="text-gold-dark hover:underline">
+          <Link href="/account/login" className="text-gold-text hover:underline">
             Log in
           </Link>
         </p>

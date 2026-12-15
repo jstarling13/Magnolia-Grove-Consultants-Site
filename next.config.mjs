@@ -95,6 +95,11 @@ const securityHeaders = [
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Put the title and description in <head> for every visitor, not just the bots
+  // Next recognizes. On pages that read the URL (booking, payment) Next otherwise
+  // streams them in after the body, and link previews and audit tools miss them.
+  // Our metadata is static, so this costs nothing.
+  htmlLimitedBots: /.*/,
   reactStrictMode: true,
   // Product photos are already compressed WebP files (at most 900 px wide) in /public.
   // Vercel's Hobby plan includes only 5,000 image transformations a month and returns an

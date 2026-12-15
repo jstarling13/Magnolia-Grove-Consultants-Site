@@ -17,7 +17,7 @@ export default function HistoryTimeline() {
           {historySection.milestones.map((milestone, index) => (
             <Reveal key={`${milestone.year}-${index}`} delayMs={index * 100} className="relative">
               <span className="absolute -left-[calc(2rem+5px)] top-1 h-2.5 w-2.5 rounded-full bg-gold-bright sm:-left-[calc(2.5rem+5px)]" />
-              <span className="font-heading text-sm font-bold tracking-wider text-gold-dark">
+              <span className="font-heading text-sm font-bold tracking-wider text-gold-text">
                 {milestone.year}
               </span>
               <h3 className="mt-2 font-heading text-xl font-semibold text-onyx">

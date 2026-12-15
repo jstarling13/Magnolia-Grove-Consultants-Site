@@ -19,9 +19,7 @@ export function generateStaticParams() {
   return businessPillars.map((pillar) => ({ slug: pillar.slug }));
 }
 
-export async function generateMetadata({
-  params,
-}: BusinessPillarPageProps): Promise<Metadata> {
+export async function generateMetadata({ params }: BusinessPillarPageProps): Promise<Metadata> {
   const { slug } = await params;
   const pillar = businessPillars.find((item) => item.slug === slug);
   if (!pillar) return {};
@@ -77,7 +75,7 @@ export default async function BusinessPillarPage({ params }: BusinessPillarPageP
           </div>
           <Link
             href={`/business/pillars/${nextPillar.slug}`}
-            className="group inline-flex items-center gap-2 rounded-md border border-gold/40 px-6 py-3 text-xs font-semibold uppercase tracking-wider text-gold-dark transition-all hover:bg-gold hover:text-onyx"
+            className="group inline-flex items-center gap-2 rounded-md border border-gold/40 px-6 py-3 text-xs font-semibold uppercase tracking-wider text-gold-text transition-all hover:bg-gold hover:text-onyx"
           >
             Continue
             <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />

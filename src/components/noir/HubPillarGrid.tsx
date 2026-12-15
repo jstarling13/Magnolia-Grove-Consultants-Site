@@ -19,9 +19,7 @@ export default function HubPillarGrid() {
               href={`/pillars/${pillar.slug}`}
               className="group flex h-full flex-col rounded-lg border border-gold/25 bg-cream/85 p-8 shadow-card transition-all hover:border-gold/70 hover:bg-cream hover:shadow-card-hover"
             >
-              <span className="font-heading text-3xl font-bold text-gold-dark">
-                0{index + 1}
-              </span>
+              <span className="font-heading text-3xl font-bold text-gold-text">0{index + 1}</span>
 
               <h3 className="mt-6 font-heading text-xl font-semibold leading-snug text-onyx">
                 {pillar.heroTitle}
@@ -30,7 +28,7 @@ export default function HubPillarGrid() {
                 {pillar.heroSubheadline}
               </p>
 
-              <span className="mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold-dark">
+              <span className="mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold-text">
                 {pillar.ctaLabel}
                 <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" />
               </span>

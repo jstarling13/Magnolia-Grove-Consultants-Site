@@ -81,7 +81,7 @@ export const teamSection = {
       name: "Ben Garcia",
       role: "Founder & Principal",
       bio: "Ben Garcia founded Magnolia Grove Consultants in 2024 to solve the vendor fragmentation he saw across political consulting. A veteran of high-stakes campaigns, his focus is building operations that get real results — from the campaign headquarters to election night. Under his leadership, the firm has grown into a trusted partner for political campaigns and PACs who want one team handling everything, done well.",
-      photo: "/images/ben-garcia-headshot.jpg",
+      photo: "/images/ben-garcia-headshot.webp",
       photoAlt: "Ben Garcia, Founder & Principal of Magnolia Grove Consultants",
     },
   ] as TeamMember[],

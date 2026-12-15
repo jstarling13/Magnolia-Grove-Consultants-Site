@@ -17,7 +17,7 @@ export const businessBrand = {
   name: "Magnolia Grove Consultants",
   shortName: "Magnolia Grove",
   tagline: "Marketing & Growth Execution Built to Deliver | Magnolia Grove",
-  logoImage: "/images/logo-magnolia-grove-white.png",
+  logoImage: "/images/logo-magnolia-grove-white.webp",
   logoImageAlt: "Magnolia Grove Consultants",
 };
 
@@ -98,11 +98,7 @@ export const businessServicePillars: ServicePillar[] = [
     title: "Web Development & Digital",
     description:
       "We build fast, mobile-friendly websites with secure payment pages, and connect everything to your contact list automatically.",
-    subItems: [
-      "Fast-Loading Pages",
-      "Secure Online Payments",
-      "Automatic Text & Email Follow-Ups",
-    ],
+    subItems: ["Fast-Loading Pages", "Secure Online Payments", "Automatic Text & Email Follow-Ups"],
     image: "/images/pillar-4-web.webp",
     imageAlt: "Laptop displaying a marketing dashboard",
     pillarSlug: "web-development",
@@ -132,7 +128,8 @@ export const businessAbout = {
 export const businessLeadForm = {
   eyebrow: "Get Started",
   headline: "Schedule a Consultation",
-  subtitle: "Connect directly with our senior advisors to talk through your goals, timeline, and budget.",
+  subtitle:
+    "Connect directly with our senior advisors to talk through your goals, timeline, and budget.",
   serviceOptions: businessServicePillars.map((pillar) => pillar.title),
   messagePlaceholder: "Briefly tell us about your business, organization, or project...",
   submitLabel: "Submit Request",

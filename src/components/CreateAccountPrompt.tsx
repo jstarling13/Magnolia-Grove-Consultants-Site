@@ -24,10 +24,10 @@ export default function CreateAccountPrompt() {
 
   return (
     <div className="mt-6 flex max-w-md items-start gap-3 rounded-lg border border-gold/20 bg-cream-200 px-5 py-4 text-left shadow-card">
-      <UserPlus size={18} className="mt-0.5 shrink-0 text-gold-dark" />
+      <UserPlus size={18} className="mt-0.5 shrink-0 text-gold-text" />
       <p className="text-xs leading-relaxed text-onyx/60">
         Want to track this request and skip retyping your info next time?{" "}
-        <Link href={signupHref} className="text-gold-dark hover:underline">
+        <Link href={signupHref} className="text-gold-text hover:underline">
           Create a free account
         </Link>{" "}
         — totally optional.

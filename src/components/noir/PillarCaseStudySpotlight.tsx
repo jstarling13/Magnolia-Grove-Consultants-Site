@@ -27,7 +27,7 @@ export default function PillarCaseStudySpotlight({ caseStudy }: PillarCaseStudyS
           </div>
 
           <div className="flex shrink-0 flex-col items-start gap-2 border-t border-gold/20 pt-6 lg:items-end lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
-            <span className="font-heading text-4xl font-bold text-gold-dark sm:text-5xl">
+            <span className="font-heading text-4xl font-bold text-gold-text sm:text-5xl">
               {caseStudy.metric}
             </span>
             <span className="text-xs font-semibold uppercase tracking-[0.16em] text-onyx/60">
@@ -38,7 +38,7 @@ export default function PillarCaseStudySpotlight({ caseStudy }: PillarCaseStudyS
 
         <Link
           href="/case-studies"
-          className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-dark transition-colors hover:text-onyx"
+          className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-text transition-colors hover:text-onyx"
         >
           View Full Track Record
           <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />

@@ -27,7 +27,7 @@ export const brand = {
   shortName: "Magnolia Grove",
   tagline: "Political Campaign Consulting Built to Execute | Magnolia Grove",
   logoText: "Magnolia Grove",
-  logoImage: "/images/logo-magnolia-grove-white.png",
+  logoImage: "/images/logo-magnolia-grove-white.webp",
   logoImageAlt: "Magnolia Grove Consultants",
 };
 

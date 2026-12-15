@@ -9,8 +9,10 @@ const NO_STORE = { "Cache-Control": "private, no-store" };
 
 export async function GET(request: NextRequest) {
   const session = verifyClientSessionToken(request.cookies.get(CLIENT_SESSION_COOKIE)?.value);
+  // Signed out is the normal case for public forms that call this to autofill,
+  // so answer 200 with no profile rather than a 401 every visitor's console logs.
   if (!session) {
-    return NextResponse.json({ profile: null }, { status: 401, headers: NO_STORE });
+    return NextResponse.json({ profile: null }, { headers: NO_STORE });
   }
 
   try {

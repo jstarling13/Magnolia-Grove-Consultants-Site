@@ -111,9 +111,7 @@ export default function BusinessHome() {
                 href={`/business/pillars/${pillar.pillarSlug}`}
                 className="group flex h-full flex-col rounded-lg border border-gold/25 bg-cream-200/70 p-8 shadow-card transition-all hover:border-gold/70 hover:bg-cream-200 hover:shadow-card-hover"
               >
-                <span className="font-heading text-3xl font-bold text-gold-dark">
-                  0{index + 1}
-                </span>
+                <span className="font-heading text-3xl font-bold text-gold-text">0{index + 1}</span>
                 <h3 className="mt-6 text-xl text-onyx">{pillar.title}</h3>
                 <p className="mt-3 flex-1 text-base leading-relaxed text-onyx/60">
                   {pillar.description}
@@ -126,9 +124,12 @@ export default function BusinessHome() {
                     </li>
                   ))}
                 </ul>
-                <span className="mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold-dark">
+                <span className="mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold-text">
                   View Pillar Details
-                  <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" />
+                  <ArrowRight
+                    size={14}
+                    className="transition-transform group-hover:translate-x-1"
+                  />
                 </span>
               </Link>
             ))}
@@ -156,7 +157,7 @@ export default function BusinessHome() {
 
             <Link
               href="/business/about"
-              className="group mt-8 inline-flex items-center gap-2 text-sm font-semibold text-gold-dark transition-colors hover:text-onyx"
+              className="group mt-8 inline-flex items-center gap-2 text-sm font-semibold text-gold-text transition-colors hover:text-onyx"
             >
               Meet the Team
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />

@@ -19,7 +19,7 @@ export default function LegalLayout({ title, lastUpdated, sections, children }: 
       <div className="mx-auto max-w-6xl">
         <Link
           href="/"
-          className="group inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-gold-dark transition-colors hover:text-onyx"
+          className="group inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-gold-text transition-colors hover:text-onyx"
         >
           <ArrowLeft size={14} className="transition-transform group-hover:-translate-x-1" />
           Return to Home
@@ -44,7 +44,7 @@ export default function LegalLayout({ title, lastUpdated, sections, children }: 
                 <li key={section.id}>
                   <a
                     href={`#${section.id}`}
-                    className="text-sm text-onyx/80 transition-colors hover:text-gold-dark"
+                    className="text-sm text-onyx/80 transition-colors hover:text-gold-text"
                   >
                     {section.label}
                   </a>

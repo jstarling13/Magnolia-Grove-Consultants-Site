@@ -44,7 +44,7 @@ export default function PillarTabSwitcher() {
               onClick={() => setActiveIndex(index)}
               aria-pressed={index === activeIndex}
               className={`px-5 py-3 text-sm font-semibold uppercase tracking-wide transition-colors ${
-                index === activeIndex ? "text-gold-dark" : "text-onyx/60 hover:text-onyx"
+                index === activeIndex ? "text-gold-text" : "text-onyx/60 hover:text-onyx"
               }`}
             >
               {pillar.navLabel}
@@ -60,7 +60,7 @@ export default function PillarTabSwitcher() {
           key={activePillar.slug}
           className="animate-tab-fade mt-10 grid grid-cols-1 gap-8 lg:grid-cols-[auto_1fr] lg:gap-10"
         >
-          <div className="flex h-16 w-16 items-center justify-center rounded-md border border-gold/40 bg-gold/10 font-heading text-2xl font-bold text-gold-dark">
+          <div className="flex h-16 w-16 items-center justify-center rounded-md border border-gold/40 bg-gold/10 font-heading text-2xl font-bold text-gold-text">
             0{activeIndex + 1}
           </div>
 
@@ -78,7 +78,7 @@ export default function PillarTabSwitcher() {
                   key={card.index}
                   className="flex items-start gap-3 rounded-md border border-gold/15 bg-cream-100/60 p-4 text-sm text-onyx/80"
                 >
-                  <span className="font-heading text-xs font-bold text-gold-dark">
+                  <span className="font-heading text-xs font-bold text-gold-text">
                     {card.index}
                   </span>
                   <span>{card.title}</span>
@@ -88,7 +88,7 @@ export default function PillarTabSwitcher() {
 
             <Link
               href={`/pillars/${activePillar.slug}`}
-              className="group mt-8 inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-gold-dark transition-colors hover:text-onyx"
+              className="group mt-8 inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-gold-text transition-colors hover:text-onyx"
             >
               {activePillar.ctaLabel}
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />

@@ -46,7 +46,7 @@ export default function VerticalGate() {
     <div className="fixed inset-0 z-[999] flex items-center justify-center bg-onyx/95 px-6 backdrop-blur-sm">
       <div className="w-full max-w-2xl text-center">
         <Image
-          src="/images/logo-magnolia-grove-white.png"
+          src="/images/logo-magnolia-grove-white.webp"
           alt="Magnolia Grove Consultants"
           width={342}
           height={272}

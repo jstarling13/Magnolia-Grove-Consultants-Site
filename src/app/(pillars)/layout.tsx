@@ -10,7 +10,9 @@ export default function PillarsLayout({
   return (
     <div className="flex min-h-screen flex-col bg-cream font-sans text-onyx/80">
       <Header />
-      <main className="flex-1">{children}</main>
+      <main id="main-content" className="flex-1">
+        {children}
+      </main>
       <Footer />
       <ConsultationDrawer />
     </div>

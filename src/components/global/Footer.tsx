@@ -19,7 +19,7 @@ export default function Footer() {
               alt={brand.logoImageAlt}
               width={342}
               height={272}
-              className="h-10 w-auto"
+              className="h-16 w-auto"
             />
             <p className="mt-4 max-w-xs text-base leading-relaxed">{footer.description}</p>
 
@@ -110,7 +110,7 @@ export default function Footer() {
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-gold/15 pt-8 text-xs text-muted sm:flex-row">
           <p>
-            &copy; {year} {footer.copyrightName}. All rights reserved.
+            &copy; {year} {footer.legalDisclaimer}
           </p>
           <div className="flex items-center gap-4">
             <Link
@@ -125,7 +125,6 @@ export default function Footer() {
             >
               Terms of Service
             </Link>
-            <p>{footer.legalDisclaimer}</p>
           </div>
         </div>
       </div>

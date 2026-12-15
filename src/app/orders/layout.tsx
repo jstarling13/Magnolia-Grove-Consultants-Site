@@ -9,7 +9,7 @@ export default function OrdersLayout({
   return (
     <>
       <Header />
-      <main>{children}</main>
+      <main id="main-content">{children}</main>
       <Footer />
     </>
   );

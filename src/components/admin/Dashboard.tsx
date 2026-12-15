@@ -167,7 +167,7 @@ function DeliverablesPanel({
 
   return (
     <div className="mt-4 border-t border-gold/15 pt-4">
-      <span className="text-xs font-semibold uppercase tracking-wide text-gold-dark">
+      <span className="text-xs font-semibold uppercase tracking-wide text-gold-text">
         Deliverables
       </span>
 
@@ -189,7 +189,7 @@ function DeliverablesPanel({
                 href={d.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="truncate text-sm text-gold-dark hover:underline"
+                className="truncate text-sm text-gold-text hover:underline"
               >
                 {d.label}
               </a>
@@ -203,7 +203,7 @@ function DeliverablesPanel({
                   </span>
                 ) : (
                   <span
-                    className="inline-flex items-center gap-1 text-xs text-gold-dark"
+                    className="inline-flex items-center gap-1 text-xs text-gold-text"
                     title="Client will be emailed automatically once the invoice is marked paid"
                   >
                     <Clock size={12} /> Staged
@@ -274,7 +274,7 @@ function MerchOrderStatusControl({
 
   return (
     <div className="mt-4 border-t border-gold/15 pt-4">
-      <label className="text-xs font-semibold uppercase tracking-wide text-gold-dark">
+      <label className="text-xs font-semibold uppercase tracking-wide text-gold-text">
         Order Status
       </label>
       <p className="mt-1 text-xs text-onyx/60">
@@ -388,7 +388,7 @@ function MerchPaymentPanel({
   if (paidAt) {
     return (
       <div className="mt-4 border-t border-gold/15 pt-4">
-        <span className="text-xs font-semibold uppercase tracking-wide text-gold-dark">
+        <span className="text-xs font-semibold uppercase tracking-wide text-gold-text">
           Payment
         </span>
         <p className="mt-1 text-sm font-semibold text-onyx">
@@ -420,7 +420,7 @@ function MerchPaymentPanel({
 
   return (
     <div className="mt-4 border-t border-gold/15 pt-4">
-      <span className="text-xs font-semibold uppercase tracking-wide text-gold-dark">
+      <span className="text-xs font-semibold uppercase tracking-wide text-gold-text">
         Final Quote &amp; Payment
       </span>
       <p className="mt-1 text-xs text-onyx/60">
@@ -459,7 +459,7 @@ function MerchPaymentPanel({
             href={paymentUrl}
             target="_blank"
             rel="noreferrer"
-            className="text-gold-dark underline"
+            className="text-gold-text underline"
           >
             {paymentUrl}
           </a>
@@ -511,7 +511,7 @@ function MerchFulfillmentPanel({
   if (!paid) {
     return (
       <div className="mt-4 border-t border-gold/15 pt-4">
-        <span className="text-xs font-semibold uppercase tracking-wide text-gold-dark">
+        <span className="text-xs font-semibold uppercase tracking-wide text-gold-text">
           Fulfillment
         </span>
         <p className="mt-1 text-xs text-onyx/60">
@@ -570,7 +570,7 @@ function MerchFulfillmentPanel({
 
   return (
     <div className="mt-4 border-t border-gold/15 pt-4">
-      <span className="text-xs font-semibold uppercase tracking-wide text-gold-dark">
+      <span className="text-xs font-semibold uppercase tracking-wide text-gold-text">
         Fulfillment
       </span>
 
@@ -737,7 +737,7 @@ export default function Dashboard({
           { label: "This Month", value: stats.thisMonth },
         ].map((stat) => (
           <div key={stat.label} className="rounded-lg border border-gold/25 bg-cream-100 p-4">
-            <div className="text-2xl font-semibold text-gold-dark">{stat.value}</div>
+            <div className="text-2xl font-semibold text-gold-text">{stat.value}</div>
             <div className="mt-1 text-xs uppercase tracking-wide text-onyx/60">{stat.label}</div>
           </div>
         ))}
@@ -791,7 +791,7 @@ export default function Dashboard({
                         aria-label="Unread"
                       />
                     )}
-                    <span className="text-xs font-semibold uppercase tracking-wide text-gold-dark">
+                    <span className="text-xs font-semibold uppercase tracking-wide text-gold-text">
                       {TYPE_LABELS[row.type]}
                     </span>
                   </div>
@@ -870,7 +870,7 @@ export default function Dashboard({
                                     href={item.espUrl}
                                     target="_blank"
                                     rel="noreferrer"
-                                    className="font-medium text-gold-dark underline underline-offset-2 hover:text-onyx"
+                                    className="font-medium text-gold-text underline underline-offset-2 hover:text-onyx"
                                   >
                                     Open in ESP+
                                   </a>

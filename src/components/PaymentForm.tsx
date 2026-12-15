@@ -51,7 +51,7 @@ function validate(fields: FormFields): Partial<Record<keyof FormFields, string>>
 }
 
 const inputClasses =
-  "w-full rounded-md border bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/50 focus:outline-none focus:ring-2 focus:ring-gold/60 transition-colors";
+  "w-full rounded-md border bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold/60 transition-colors";
 
 const DEFAULT_ERROR_MESSAGE =
   "Something went wrong creating your payment link. Please try again or contact us directly.";
@@ -312,7 +312,7 @@ export default function PaymentForm() {
       </button>
 
       <p className="mt-4 flex items-center gap-2 text-xs leading-relaxed text-onyx/60">
-        <ShieldCheck size={14} className="shrink-0 text-gold-dark" />
+        <ShieldCheck size={14} className="shrink-0 text-gold-text" />
         Payments are processed securely by Square. We never see or store your card details.
       </p>
     </form>

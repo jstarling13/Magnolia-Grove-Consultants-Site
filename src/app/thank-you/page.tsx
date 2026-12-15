@@ -53,8 +53,11 @@ export default async function ThankYouPage({ searchParams }: ThankYouPageProps) 
       : copyBySource.default;
 
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-cream px-6 py-24 text-center">
-      <CheckCircle2 size={48} strokeWidth={1.5} className="text-gold-dark" />
+    <main
+      id="main-content"
+      className="flex min-h-screen flex-col items-center justify-center bg-cream px-6 py-24 text-center"
+    >
+      <CheckCircle2 size={48} strokeWidth={1.5} className="text-gold-text" />
       <span className="eyebrow mt-6">{copy.eyebrow}</span>
       <h1 className="mt-4 max-w-2xl text-4xl font-semibold text-onyx sm:text-5xl">
         {copy.headline}
@@ -65,7 +68,7 @@ export default async function ThankYouPage({ searchParams }: ThankYouPageProps) 
 
       {source !== "merch" && (
         <div className="mt-8 flex max-w-md items-start gap-3 rounded-lg border border-gold/20 bg-cream-200 px-5 py-4 text-left shadow-card">
-          <CalendarClock size={18} className="mt-0.5 shrink-0 text-gold-dark" />
+          <CalendarClock size={18} className="mt-0.5 shrink-0 text-gold-text" />
           <p className="text-xs leading-relaxed text-onyx/60">
             A calendar invite with your advisory call details will arrive in your inbox shortly.
           </p>
@@ -86,7 +89,7 @@ export default async function ThankYouPage({ searchParams }: ThankYouPageProps) 
         </Link>
         <Link
           href="/"
-          className="inline-flex items-center justify-center gap-2 rounded-full border border-gold/40 px-8 py-3 text-sm font-semibold uppercase tracking-wide text-gold-dark transition hover:bg-gold hover:text-onyx"
+          className="inline-flex items-center justify-center gap-2 rounded-full border border-gold/40 px-8 py-3 text-sm font-semibold uppercase tracking-wide text-gold-text transition hover:bg-gold hover:text-onyx"
         >
           Return to War Room
         </Link>

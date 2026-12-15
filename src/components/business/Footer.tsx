@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { FOCUS_RING_ON_DARK } from "@/components/global/focusRing";
 import { businessBrand, businessContactDetails, businessFooter } from "@/config/businessConfig";
 import { businessPillars } from "@/config/businessPillarsConfig";
 
@@ -16,16 +17,16 @@ export default function BusinessFooter() {
               alt={businessBrand.logoImageAlt}
               width={342}
               height={272}
-              className="h-10 w-auto"
+              className="h-16 w-auto"
             />
             <p className="mt-4 max-w-xs text-base leading-relaxed">{businessFooter.description}</p>
           </div>
 
           {businessFooter.columns.map((column) => (
             <div key={column.title}>
-              <h4 className="font-heading text-sm font-semibold uppercase tracking-wide text-white">
+              <h2 className="font-heading text-sm font-semibold uppercase tracking-wide text-white">
                 {column.title}
-              </h4>
+              </h2>
               <ul className="mt-4 flex flex-col gap-3">
                 {column.links.map((link) => (
                   <li key={link.label}>
@@ -42,9 +43,9 @@ export default function BusinessFooter() {
           ))}
 
           <div>
-            <h4 className="font-heading text-sm font-semibold uppercase tracking-wide text-white">
+            <h2 className="font-heading text-sm font-semibold uppercase tracking-wide text-white">
               4 Pillars
-            </h4>
+            </h2>
             <ul className="mt-4 flex flex-col gap-3">
               <li>
                 <Link
@@ -68,9 +69,9 @@ export default function BusinessFooter() {
           </div>
 
           <div>
-            <h4 className="font-heading text-sm font-semibold uppercase tracking-wide text-white">
+            <h2 className="font-heading text-sm font-semibold uppercase tracking-wide text-white">
               Contact
-            </h4>
+            </h2>
             <ul className="mt-4 flex flex-col gap-3">
               {businessContactDetails.map((detail) => (
                 <li key={detail.label} className="text-base leading-relaxed">
@@ -100,16 +101,21 @@ export default function BusinessFooter() {
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-gold/15 pt-8 text-xs text-muted sm:flex-row">
           <p>
-            &copy; {year} {businessFooter.copyrightName}. All rights reserved.
+            &copy; {year} {businessFooter.legalDisclaimer}
           </p>
           <div className="flex items-center gap-4">
-            <Link href="/privacy" className="transition-colors hover:text-gold-bright">
+            <Link
+              href="/privacy"
+              className={`inline-block rounded py-1.5 transition-colors hover:text-gold-bright ${FOCUS_RING_ON_DARK}`}
+            >
               Privacy Policy
             </Link>
-            <Link href="/terms" className="transition-colors hover:text-gold-bright">
+            <Link
+              href="/terms"
+              className={`inline-block rounded py-1.5 transition-colors hover:text-gold-bright ${FOCUS_RING_ON_DARK}`}
+            >
               Terms of Service
             </Link>
-            <p>{businessFooter.legalDisclaimer}</p>
           </div>
         </div>
       </div>

@@ -10,7 +10,9 @@ export default function AccountLayout({ children }: { children: React.ReactNode 
   return (
     <>
       <Header />
-      <main className="min-h-screen bg-cream">{children}</main>
+      <main id="main-content" className="min-h-screen bg-cream">
+        {children}
+      </main>
       <Footer />
     </>
   );

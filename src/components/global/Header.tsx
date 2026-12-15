@@ -58,7 +58,7 @@ export default function Header() {
         }`}
       >
         <div className="container-grove flex items-center justify-between px-6 py-4 sm:px-8 lg:px-12">
-          <Link href="/" className={`flex items-center rounded-md ${FOCUS_RING_ON_DARK}`}>
+          <Link href="/" className={`flex shrink-0 items-center rounded-md ${FOCUS_RING_ON_DARK}`}>
             <Image
               src={brand.logoImage}
               alt={brand.logoImageAlt}

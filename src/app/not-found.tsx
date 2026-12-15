@@ -2,7 +2,10 @@ import Link from "next/link";
 
 export default function NotFound() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-cream px-6 text-center">
+    <main
+      id="main-content"
+      className="flex min-h-screen flex-col items-center justify-center bg-cream px-6 text-center"
+    >
       <span className="eyebrow">404 // Page Not Found</span>
       <h1 className="mt-4 max-w-2xl text-4xl font-semibold text-onyx sm:text-5xl">
         This page has left the war room.

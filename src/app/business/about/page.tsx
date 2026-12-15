@@ -58,7 +58,7 @@ export default function BusinessAboutPage() {
             {values.map((item, index) => (
               <Reveal key={item.title} delayMs={index * 100}>
                 <div className="group h-full rounded-lg border border-gold/25 bg-cream-100/70 p-8 shadow-card backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-gold/50 hover:shadow-[0_16px_40px_-12px_rgba(197,160,89,0.35)]">
-                  <span className="font-heading text-3xl font-bold text-gold-dark">
+                  <span className="font-heading text-3xl font-bold text-gold-text">
                     0{index + 1}
                   </span>
                   <h3 className="mt-5 font-heading text-xl font-semibold text-onyx">
@@ -79,28 +79,28 @@ export default function BusinessAboutPage() {
             <h2 className="mt-3 text-4xl sm:text-5xl">The Team Behind the Strategy</h2>
             <p className="mt-4 text-base leading-relaxed text-onyx/60 sm:text-lg">
               Strategy doesn&apos;t get handed off to an account manager. Every engagement is led
-              directly by Magnolia Grove&apos;s founder, with one team coordinating execution
-              across every channel.
+              directly by Magnolia Grove&apos;s founder, with one team coordinating execution across
+              every channel.
             </p>
           </Reveal>
 
           <Reveal className="mx-auto mt-14 max-w-3xl">
             <div className="flex flex-col items-center gap-6 rounded-lg border border-gold/25 bg-cream/70 p-8 text-center backdrop-blur-sm sm:flex-row sm:items-start sm:text-left">
-              <div className="flex h-28 w-28 shrink-0 items-center justify-center rounded-full border border-gold/40 bg-cream font-heading text-3xl font-bold text-gold-dark sm:h-32 sm:w-32">
+              <div className="flex h-28 w-28 shrink-0 items-center justify-center rounded-full border border-gold/40 bg-cream font-heading text-3xl font-bold text-gold-text sm:h-32 sm:w-32">
                 BG
               </div>
               <div>
                 <h3 className="font-heading text-xl font-semibold text-onyx">Ben Garcia</h3>
-                <span className="mt-1 block text-xs font-semibold uppercase tracking-[0.16em] text-gold-dark">
+                <span className="mt-1 block text-xs font-semibold uppercase tracking-[0.16em] text-gold-text">
                   Founder & Principal
                 </span>
                 <p className="mt-4 text-base leading-relaxed text-onyx/60 sm:text-base">
                   Ben Garcia founded Magnolia Grove Consultants in 2024 to solve the vendor
-                  fragmentation he saw across marketing and outreach work — clients juggling a
-                  field team, an ad agency, a print shop, and a web developer, with no one owning
-                  the whole picture. His focus is building operations that get real results.
-                  Under his leadership, the firm has grown into a trusted partner for
-                  organizations who want one team handling everything, done well.
+                  fragmentation he saw across marketing and outreach work — clients juggling a field
+                  team, an ad agency, a print shop, and a web developer, with no one owning the
+                  whole picture. His focus is building operations that get real results. Under his
+                  leadership, the firm has grown into a trusted partner for organizations who want
+                  one team handling everything, done well.
                 </p>
               </div>
             </div>

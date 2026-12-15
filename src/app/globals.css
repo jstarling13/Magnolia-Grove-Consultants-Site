@@ -28,8 +28,16 @@
     @apply mx-auto w-full max-w-8xl;
   }
 
+  /* Small gold label above a heading. The site is mostly light now, so the
+     default is the darker gold that passes WCAG AA on every cream tier;
+     inside the black bands (hero, CTA, footer) it switches back to the
+     brighter gold. */
   .eyebrow {
-    @apply text-sm font-semibold uppercase tracking-[0.18em] text-gold-bright;
+    @apply text-sm font-semibold uppercase tracking-[0.18em] text-gold-text;
+  }
+
+  :where(.bg-onyx, .bg-onyx-100, .bg-onyx-200, .bg-black, footer) .eyebrow {
+    @apply text-gold-bright;
   }
 
   .glow-gold {
@@ -39,24 +47,30 @@
   }
 }
 
-.animate-in {
-  opacity: 0;
-}
+/* Scroll reveal (components/Reveal.tsx). Content is visible by default; only
+   browsers with scroll-driven animations, and only without reduced motion,
+   fade it in as it enters the viewport. Anything already on screen at load
+   has finished its entry, so it paints at full opacity on the first frame. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .animate-in {
+      animation: fadeUp linear both;
+      animation-timeline: view();
+      animation-range: entry var(--reveal-shift, 0%) entry calc(45% + var(--reveal-shift, 0%));
+    }
 
-.animate-in.is-visible {
-  animation: fadeUp 0.7s ease-out forwards;
-}
+    .animate-in[data-variant="scale-up"] {
+      animation-name: scaleUp;
+    }
 
-.animate-in[data-variant="scale-up"].is-visible {
-  animation: scaleUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
+    .animate-in[data-variant="fade-left"] {
+      animation-name: fadeLeft;
+    }
 
-.animate-in[data-variant="fade-left"].is-visible {
-  animation: fadeLeft 0.7s ease-out forwards;
-}
-
-.animate-in[data-variant="fade-right"].is-visible {
-  animation: fadeRight 0.7s ease-out forwards;
+    .animate-in[data-variant="fade-right"] {
+      animation-name: fadeRight;
+    }
+  }
 }
 
 @keyframes fadeUp {
