@@ -157,6 +157,7 @@ export const metrics: Metric[] = [
   { id: "years", value: 14, suffix: "+", prefix: "", label: "Years Experience" },
   { id: "campaigns", value: 15, suffix: "", prefix: "", label: "Campaigns Served" },
   { id: "raised", value: 500, suffix: "K+", prefix: "$", label: "Raised for Clients" },
+  { id: "views", value: 15, suffix: "M", prefix: "", label: "Views for Clients, 2026 Cycle" },
   { id: "execution", value: 100, suffix: "%", prefix: "", label: "Execution Rate" },
 ];
 
