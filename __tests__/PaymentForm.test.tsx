@@ -2,17 +2,23 @@ import { render, screen, fireEvent } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import PaymentForm from "@/components/PaymentForm";
 
-describe("PaymentForm package selector", () => {
-  it("fills in amount and memo when a fixed-price package is selected", () => {
+// Every client gets a custom package, so the form takes a plain amount and memo
+// (the fixed-price package selector was removed in September 2026).
+describe("PaymentForm amount", () => {
+  it("has no package selector", () => {
     render(<PaymentForm />);
+    expect(screen.queryByLabelText("What Are You Paying For?")).toBeNull();
+  });
 
-    const select = screen.getByLabelText("What Are You Paying For?");
-    fireEvent.change(select, { target: { value: "Website Creation ($3,000 one-time)" } });
+  it("takes a custom amount and memo as typed", () => {
+    render(<PaymentForm />);
+    const amount = screen.getByLabelText(/Amount/) as HTMLInputElement;
+    const memo = screen.getByLabelText(/Memo/) as HTMLInputElement;
 
-    const amount = screen.getByLabelText("Amount (USD)") as HTMLInputElement;
-    const memo = screen.getByLabelText("Memo / Invoice Reference") as HTMLInputElement;
+    fireEvent.change(amount, { target: { value: "1250" } });
+    fireEvent.change(memo, { target: { value: "Invoice 1042" } });
 
-    expect(amount.value).toBe("3000");
-    expect(memo.value).toBe("Website Creation");
+    expect(amount.value).toBe("1250");
+    expect(memo.value).toBe("Invoice 1042");
   });
 });
