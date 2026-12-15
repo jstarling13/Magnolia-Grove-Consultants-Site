@@ -5,6 +5,7 @@ import { merchandisePage, products } from "@/config/merchandiseConfig";
 import CartLink from "@/components/merchandise/CartLink";
 import ProductCard from "@/components/merchandise/ProductCard";
 import ProductDetailActions from "@/components/merchandise/ProductDetailActions";
+import MobileOrderBar from "@/components/merchandise/MobileOrderBar";
 import ProductGallery from "@/components/merchandise/ProductGallery";
 import { ProductSelectionProvider } from "@/components/merchandise/ProductSelectionContext";
 import RecentlyViewed from "@/components/merchandise/RecentlyViewed";
@@ -230,6 +231,12 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
               </div>
 
               {!product.requestQuote && <ProductDetailActions product={product} />}
+              {!product.requestQuote && (
+                <MobileOrderBar
+                  targetId="order"
+                  priceLabel={`${product.tiers.length > 1 ? "From " : ""}${formatPrice(first.price)} per unit, all-in`}
+                />
+              )}
             </div>
           </div>
         </ProductSelectionProvider>

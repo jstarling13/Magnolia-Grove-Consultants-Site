@@ -121,7 +121,10 @@ export default function ProductDetailActions({ product }: { product: CatalogProd
   const inlineMessage = quantityError || field.message;
 
   return (
-    <div className="mt-8 rounded-lg border border-gold/25 bg-cream-100/60 p-5 sm:p-6">
+    <div
+      id="order"
+      className="mt-8 scroll-mt-28 rounded-lg border border-gold/25 bg-cream-100/60 p-5 sm:p-6"
+    >
       <h2 className="font-heading text-lg text-onyx">Add to your order</h2>
 
       <div className="mt-4 grid grid-cols-[auto_1fr] items-end gap-x-5 gap-y-1">
