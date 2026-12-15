@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import HeroImage from "@/components/HeroImage";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { openConsultationDrawer } from "@/lib/consultationDrawer";
@@ -33,14 +33,7 @@ export default function PillarHero({
 }: PillarHeroProps) {
   return (
     <section className="relative flex min-h-[70vh] items-end overflow-hidden bg-onyx-200">
-      <Image
-        src={image}
-        alt={imageAlt}
-        fill
-        priority={priority}
-        sizes="100vw"
-        className="object-cover object-center"
-      />
+      <HeroImage src={image} alt={imageAlt} priority={priority} />
       {/* 80-85% black overlay per brand system */}
       <div className="absolute inset-0 bg-onyx/80" />
       <div className="absolute inset-0 bg-gradient-to-t from-onyx via-onyx/40 to-transparent" />

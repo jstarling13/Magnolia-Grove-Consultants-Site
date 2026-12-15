@@ -47,73 +47,56 @@
   }
 }
 
-/* Scroll reveal (components/Reveal.tsx). Content is visible by default; only
-   browsers with scroll-driven animations, and only without reduced motion,
-   fade it in as it enters the viewport. Anything already on screen at load
-   has finished its entry, so it paints at full opacity on the first frame. */
+/* Scroll reveal (components/Reveal.tsx). Content is always fully visible:
+   in browsers with scroll-driven animations, and without reduced motion, it
+   rises into place as it enters the viewport. Only position and scale move,
+   never opacity, so text is never shown half-faded (which would fail
+   contrast) and nothing waits on JavaScript. */
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
     .animate-in {
-      animation: fadeUp linear both;
+      animation: revealUp ease-out both;
       animation-timeline: view();
-      animation-range: entry var(--reveal-shift, 0%) entry calc(45% + var(--reveal-shift, 0%));
+      /* A fixed distance, not a share of the element, so tall sections
+         settle as quickly as short ones. */
+      animation-range: entry var(--reveal-shift, 0px) entry calc(140px + var(--reveal-shift, 0px));
     }
 
     .animate-in[data-variant="scale-up"] {
-      animation-name: scaleUp;
+      animation-name: revealScale;
     }
 
     .animate-in[data-variant="fade-left"] {
-      animation-name: fadeLeft;
+      animation-name: revealFromLeft;
     }
 
     .animate-in[data-variant="fade-right"] {
-      animation-name: fadeRight;
+      animation-name: revealFromRight;
     }
   }
 }
 
-@keyframes fadeUp {
+@keyframes revealUp {
   from {
-    opacity: 0;
-    transform: translateY(18px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
+    transform: translateY(28px);
   }
 }
 
-@keyframes scaleUp {
+@keyframes revealScale {
   from {
-    opacity: 0;
-    transform: scale(0.92) translateY(12px);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1) translateY(0);
+    transform: scale(0.94) translateY(16px);
   }
 }
 
-@keyframes fadeLeft {
+@keyframes revealFromLeft {
   from {
-    opacity: 0;
-    transform: translateX(-24px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
+    transform: translateX(-28px);
   }
 }
 
-@keyframes fadeRight {
+@keyframes revealFromRight {
   from {
-    opacity: 0;
-    transform: translateX(24px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
+    transform: translateX(28px);
   }
 }
 

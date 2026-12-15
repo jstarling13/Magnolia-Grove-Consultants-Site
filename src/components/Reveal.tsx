@@ -14,12 +14,12 @@ interface RevealProps {
  * fold waits on hydration, and browsers without scroll timelines (or with
  * reduced motion on) simply show it.
  *
- * `delayMs` staggers siblings: each 100 ms starts the fade a little later in
+ * `delayMs` staggers siblings: each 100 ms starts the fade 20px later in
  * the element's entry into the viewport.
  */
 export default function Reveal({ children, className = "", delayMs = 0, variant }: RevealProps) {
   const style = delayMs
-    ? ({ "--reveal-shift": `${Math.min(delayMs / 25, 30)}%` } as CSSProperties)
+    ? ({ "--reveal-shift": `${Math.min(delayMs / 5, 60)}px` } as CSSProperties)
     : undefined;
   return (
     <div data-variant={variant} className={`animate-in ${className}`} style={style}>

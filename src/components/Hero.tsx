@@ -1,4 +1,4 @@
-import Image from "next/image";
+import HeroImage from "@/components/HeroImage";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { hero } from "@/config/siteConfig";
@@ -6,14 +6,7 @@ import { hero } from "@/config/siteConfig";
 export default function Hero() {
   return (
     <section id="top" className="relative overflow-hidden bg-onyx">
-      <Image
-        src="/images/hero-columns.webp"
-        alt={hero.imageAlt}
-        fill
-        priority
-        sizes="100vw"
-        className="object-cover object-center"
-      />
+      <HeroImage src="/images/hero-columns.webp" alt={hero.imageAlt} priority />
       {/* 70% dark gradient overlay for text legibility */}
       <div className="absolute inset-0 bg-gradient-to-b from-onyx/70 via-onyx/80 to-onyx" />
       <div className="absolute inset-0 bg-onyx/40" />
