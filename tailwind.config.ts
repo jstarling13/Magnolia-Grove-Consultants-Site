@@ -48,6 +48,7 @@ const config: Config = {
         },
       },
       fontFamily: {
+        serif: ["var(--font-serif)", "Georgia", "Times New Roman", "serif"],
         sans: ["var(--font-sans)", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "sans-serif"],
         heading: [
           "var(--font-heading)",

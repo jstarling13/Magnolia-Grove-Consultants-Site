@@ -94,9 +94,18 @@ describe("VendorComparison", () => {
 
     fireEvent.click(unified);
     expect(unified).toHaveAttribute("aria-pressed", "true");
-    expect(screen.getByText(vendorCollapse.unified.caption)).toBeInTheDocument();
+    expect(document.querySelector('[data-caption="current"]')?.textContent).toBe(
+      vendorCollapse.unified.caption
+    );
     expect(screen.getByText("Data")).toBeInTheDocument();
     expect(screen.queryByText("PR")).not.toBeInTheDocument();
+  });
+
+  it("lights one discipline's path and says what it adds", () => {
+    render(<VendorComparison section={vendorCollapse} />);
+    fireEvent.click(screen.getByRole("button", { name: "One Magnolia Grove Team" }));
+    fireEvent.mouseEnter(screen.getByRole("button", { name: /^Print/ }));
+    expect(screen.getByText(vendorCollapse.unified.notes[2])).toBeInTheDocument();
   });
 });
 

@@ -261,17 +261,33 @@ export interface OperationalSystemSection {
 export interface VendorCollapseSection {
   eyebrow: string;
   headline: string;
-  /** Label for the client node both diagrams converge on, e.g. "Campaign". */
+  /** Small editorial label printed at the top of the figure. */
+  figureLabel: string;
+  /** Label for the band both diagrams land on, e.g. "Campaign". */
   clientLabel: string;
   fragmented: {
     toggleLabel: string;
+    ownerLabel: string;
+    ownerNote: string;
     vendors: string[];
+    /** One short scope line per vendor, same order as vendors. */
+    scopes: string[];
+    clientNote: string;
     caption: string;
+    /** Words in the caption to set in italic serif. */
+    emphasis: string[];
   };
   unified: {
     toggleLabel: string;
     hubLabel: string;
+    ownerNote: string;
     capabilities: string[];
+    /** One short scope line per capability, same order as capabilities. */
+    scopes: string[];
+    /** What each capability adds to the single plan; shown on hover/focus. */
+    notes: string[];
+    clientNote: string;
     caption: string;
+    emphasis: string[];
   };
 }

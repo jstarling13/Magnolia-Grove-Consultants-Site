@@ -71,18 +71,47 @@ export const operationalSystem: OperationalSystemSection = {
 export const vendorCollapse: VendorCollapseSection = {
   eyebrow: "The Difference",
   headline: "One Team Instead of Five",
+  figureLabel: "Fig. 01 / Single-point accountability",
   clientLabel: "Campaign",
   fragmented: {
     toggleLabel: "5 Separate Vendors",
+    ownerLabel: "No single owner",
+    ownerNote: "Accountable for the whole plan: no one",
     vendors: ["Field", "Digital", "Print", "Web", "PR"],
+    scopes: [
+      "Doors and walk lists",
+      "Ads and video",
+      "Mail and signs",
+      "Site and donations",
+      "Press and media",
+    ],
+    clientNote: "Five contacts. Five invoices.",
     caption:
       "Five vendors means five schedules, five reports and five invoices, and nobody is responsible for how it all fits together.",
+    emphasis: ["nobody"],
   },
   unified: {
     toggleLabel: "One Magnolia Grove Team",
     hubLabel: "Magnolia Grove",
+    ownerNote: "Accountable for the whole plan: us",
     capabilities: ["Field", "Digital", "Print", "Web", "Data"],
+    scopes: [
+      "Doors and walk lists",
+      "Ads and video",
+      "Mail and signs",
+      "Site and donations",
+      "Targeting and reports",
+    ],
+    notes: [
+      "Field: door-knocking and walk lists, reported daily.",
+      "Digital: ads and video aimed at the same voters.",
+      "Print: mail and signs timed to the same calendar.",
+      "Web: the site and donation page every piece points to.",
+      "Data: one voter file and one report behind all of it.",
+    ],
+    clientNote: "One contact. One invoice.",
     caption: "You get one plan, and one person who answers for all of it.",
+    emphasis: ["one plan", "one person"],
   },
 };
 
