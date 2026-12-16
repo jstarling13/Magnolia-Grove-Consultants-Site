@@ -129,20 +129,33 @@ export default function VendorComparison({ section }: Props) {
           {/* Hub slot: "no single owner" vs the Magnolia Grove team. */}
           <div className="relative grid" aria-hidden="true">
             <div
-              className={`mx-auto flex h-14 w-full max-w-md items-center justify-center gap-3 border border-dashed border-white/25 bg-black/20 transition-all [grid-area:1/1] ${EASE} ${show(
+              className={`mx-auto flex h-24 w-full max-w-xl items-center justify-center gap-4 border border-dashed border-white/25 bg-black/20 transition-all [grid-area:1/1] sm:h-28 ${EASE} ${show(
                 !unified
               )}`}
             >
-              <span className="h-px w-6 bg-white/20" />
+              <span className="h-px w-8 bg-white/20" />
               <span className="caps-label text-white/50">No Single Owner</span>
-              <span className="h-px w-6 bg-white/20" />
+              <span className="h-px w-8 bg-white/20" />
             </div>
             <div
-              className={`mx-auto flex h-14 w-full max-w-md items-center justify-center bg-gradient-to-b from-gold-bright to-gold shadow-[0_0_0_1px_rgb(212_188_150/0.6),0_18px_50px_-12px_rgb(212_188_150/0.55)] transition-all [grid-area:1/1] ${EASE} ${
+              className={`relative mx-auto flex h-24 w-full max-w-xl flex-col items-center justify-center border border-gold-bright/60 bg-gradient-to-b from-[#1d1912] to-[#0b0a08] shadow-[inset_0_1px_0_rgb(212_188_150/0.25),0_24px_60px_-18px_rgb(212_188_150/0.5)] transition-all [grid-area:1/1] sm:h-28 ${EASE} ${
                 unified ? "translate-y-0 opacity-100" : "invisible -translate-y-2 opacity-0"
               }`}
             >
-              <span className="font-sans text-sm font-bold uppercase tracking-[0.24em] text-onyx">
+              {/* Gold corner brackets. */}
+              {[
+                "left-0 top-0 border-l-2 border-t-2",
+                "right-0 top-0 border-r-2 border-t-2",
+                "bottom-0 left-0 border-b-2 border-l-2",
+                "bottom-0 right-0 border-b-2 border-r-2",
+              ].map((corner) => (
+                <span
+                  key={corner}
+                  className={`absolute -m-px h-4 w-4 border-gold-bright ${corner}`}
+                />
+              ))}
+              <span className="caps-label text-[0.65rem] text-gold-bright/75">Your Whole Team</span>
+              <span className="mt-1 font-heading text-3xl font-semibold uppercase leading-none tracking-[0.08em] text-gold-bright sm:text-5xl">
                 {one.hubLabel}
               </span>
             </div>
