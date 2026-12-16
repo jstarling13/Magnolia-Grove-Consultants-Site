@@ -26,7 +26,7 @@ export default function FeaturedCaseStudy() {
               <p className="mt-5 text-base leading-relaxed text-onyx/80">{study.execution}</p>
 
               <blockquote className="mt-8 flex items-start gap-3 border-t border-gold/15 pt-6">
-                <Quote size={20} className="mt-0.5 shrink-0 text-gold/40" />
+                <Quote size={20} className="mt-0.5 shrink-0 text-gold-text" />
                 <div>
                   <p className="text-sm italic leading-relaxed text-onyx/80 sm:text-base">
                     &ldquo;{study.quote}&rdquo;

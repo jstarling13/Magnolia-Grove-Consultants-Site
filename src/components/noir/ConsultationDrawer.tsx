@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { FocusTrap } from "focus-trap-react";
 import { X } from "lucide-react";
 import { CONSULTATION_DRAWER_EVENT, type ConsultationDrawerDetail } from "@/lib/consultationDrawer";
@@ -9,6 +9,8 @@ import StrategySessionForm from "./StrategySessionForm";
 export default function ConsultationDrawer() {
   const [isOpen, setIsOpen] = useState(false);
   const [pillar, setPillar] = useState<string | undefined>(undefined);
+  const containerRef = useRef<HTMLDivElement>(null);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     const handleOpen = (event: Event) => {
@@ -22,7 +24,14 @@ export default function ConsultationDrawer() {
   }, []);
 
   useEffect(() => {
+    const el = containerRef.current;
+    if (el) {
+      (el as HTMLDivElement & { inert: boolean }).inert = !isOpen;
+    }
     document.body.style.overflow = isOpen ? "hidden" : "";
+    if (isOpen) {
+      closeButtonRef.current?.focus();
+    }
     return () => {
       document.body.style.overflow = "";
     };
@@ -30,6 +39,7 @@ export default function ConsultationDrawer() {
 
   return (
     <div
+      ref={containerRef}
       className={`fixed inset-0 z-[60] transition-opacity duration-300 motion-reduce:transition-none ${
         isOpen ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"
       }`}
@@ -47,6 +57,7 @@ export default function ConsultationDrawer() {
           clickOutsideDeactivates: true,
           escapeDeactivates: true,
           allowOutsideClick: true,
+          initialFocus: () => closeButtonRef.current ?? "#consultation-drawer-close",
           fallbackFocus: "#consultation-drawer-close",
         }}
       >
@@ -68,13 +79,14 @@ export default function ConsultationDrawer() {
               </h2>
             </div>
             <button
+              ref={closeButtonRef}
               id="consultation-drawer-close"
               type="button"
               aria-label="Close"
               onClick={() => setIsOpen(false)}
               className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-gold/25 text-onyx/60 transition-colors hover:border-gold/60 hover:text-onyx"
             >
-              <X size={18} />
+              <X size={18} aria-hidden="true" />
             </button>
           </div>
 

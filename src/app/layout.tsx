@@ -91,7 +91,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        {children}
+        <div id="app-shell">{children}</div>
         <VerticalGate />
         <Analytics />
       </body>

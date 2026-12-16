@@ -131,7 +131,7 @@ describe("Header", () => {
     expect(toggle.className).toContain("h-11");
     expect(toggle.className).toContain("w-11");
     const current = screen
-      .getAllByRole("link", { name: "Merchant" })
+      .getAllByRole("link", { name: "Shop" })
       .filter((link) => link.getAttribute("aria-current") === "page");
     expect(current.length).toBeGreaterThan(0);
   });

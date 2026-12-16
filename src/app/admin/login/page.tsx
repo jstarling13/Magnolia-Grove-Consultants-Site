@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { Loader2, Lock } from "lucide-react";
+import { Loader2 } from "lucide-react";
 
 export default function AdminLoginPage() {
   const router = useRouter();
@@ -44,10 +44,8 @@ export default function AdminLoginPage() {
         onSubmit={handleSubmit}
         className="w-full max-w-sm rounded-lg border border-gold/25 bg-cream-100 p-8 shadow-card"
       >
-        <div className="flex h-12 w-12 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-text">
-          <Lock size={20} />
-        </div>
-        <h1 className="mt-6 text-xl font-semibold text-onyx">Admin Login</h1>
+        <span className="eyebrow">Admin Access</span>
+        <h1 className="mt-2 text-xl font-semibold text-onyx">Admin Login</h1>
         <p className="mt-2 text-sm text-onyx/60">Magnolia Grove Consultants</p>
 
         <label htmlFor="username" className="mt-6 block text-sm font-medium text-onyx/80">

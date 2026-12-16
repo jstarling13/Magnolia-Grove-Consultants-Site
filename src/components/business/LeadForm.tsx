@@ -1,6 +1,6 @@
 "use client";
 
-import { CheckCircle2, Loader2, Send } from "lucide-react";
+import { Loader2, Send } from "lucide-react";
 import { businessLeadForm } from "@/config/businessConfig";
 import { useContactForm } from "@/hooks/useContactForm";
 import Turnstile from "@/components/Turnstile";
@@ -47,7 +47,7 @@ function validate(fields: FormFields): Partial<Record<keyof FormFields, string>>
 }
 
 const inputClasses =
-  "w-full rounded-md border bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60/50 focus:outline-none focus:ring-2 focus:ring-gold/60 transition-colors";
+  "w-full rounded-md border bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold/60 transition-colors";
 
 export default function BusinessLeadForm() {
   const {
@@ -69,17 +69,15 @@ export default function BusinessLeadForm() {
   if (status === "success") {
     return (
       <div className="flex flex-col items-center justify-center rounded-lg border border-gold/25 bg-cream/85 px-8 py-16 text-center">
-        <div className="flex h-16 w-16 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-bright">
-          <CheckCircle2 size={32} />
-        </div>
-        <h3 className="mt-6 text-2xl text-onyx">{businessLeadForm.successTitle}</h3>
+        <span className="eyebrow">Confirmed</span>
+        <h3 className="mt-3 text-2xl text-onyx">{businessLeadForm.successTitle}</h3>
         <p className="mt-3 max-w-md text-base leading-relaxed text-onyx/60">
           {businessLeadForm.successMessage}
         </p>
         <button
           type="button"
           onClick={resetToIdle}
-          className="mt-8 inline-flex items-center rounded-md border border-gold/60 px-6 py-3 text-sm font-semibold text-gold-bright transition-colors hover:bg-gold/10"
+          className="mt-8 inline-flex items-center rounded-md border border-gold/60 px-6 py-3 text-sm font-semibold text-gold-text transition-colors hover:bg-gold/10"
         >
           Submit another request
         </button>

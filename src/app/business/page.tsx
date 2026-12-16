@@ -37,7 +37,7 @@ export default function BusinessHome() {
           <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
             <span className="eyebrow mb-6">{businessHero.eyebrow}</span>
 
-            <h1 className="text-5xl uppercase leading-[0.95] text-white sm:text-6xl lg:text-7xl lg:leading-[0.95]">
+            <h1 className="text-4xl font-semibold leading-tight text-white sm:text-5xl lg:text-6xl lg:leading-tight">
               {businessHero.headline}
             </h1>
 
@@ -81,16 +81,20 @@ export default function BusinessHome() {
           <span className="text-xs font-semibold uppercase tracking-[0.16em] text-onyx/60">
             {businessTrustBadgesLabel}
           </span>
-          <div className="flex flex-wrap items-center justify-center gap-3">
+          <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
             {businessTrustBadges.map((badge) => (
-              <span
+              <li
                 key={badge.id}
-                className="inline-flex items-center rounded-full border border-gold/25 bg-cream px-4 py-2 text-xs font-semibold uppercase tracking-wide text-onyx/80"
+                className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-onyx/80"
               >
+                <span
+                  className="h-1.5 w-1.5 shrink-0 rounded-full bg-gold-text"
+                  aria-hidden="true"
+                />
                 {badge.label}
-              </span>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 

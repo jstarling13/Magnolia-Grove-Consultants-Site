@@ -30,7 +30,7 @@ const copyBySource = {
   },
   merch: {
     eyebrow: "Payment Received",
-    headline: "Thank You — We're Placing Your Order.",
+    headline: "Thank You. We're Placing Your Order.",
     message:
       "Your payment cleared. We're placing your merchandise order now. You'll get a receipt by email, and we'll email tracking details as soon as your order ships.",
   },
@@ -82,14 +82,14 @@ export default async function ThankYouPage({ searchParams }: ThankYouPageProps) 
       <div className="mt-10 flex flex-col gap-4 sm:flex-row">
         <Link
           href="/case-studies"
-          className="group inline-flex items-center justify-center gap-2 rounded-full bg-gold px-8 py-3 text-sm font-semibold uppercase tracking-wide text-onyx transition hover:bg-gold-bright"
+          className="group inline-flex items-center justify-center gap-2 rounded-md bg-gold px-8 py-3 text-sm font-semibold uppercase tracking-wide text-onyx transition hover:bg-gold-bright"
         >
           View Our Track Record
           <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
         </Link>
         <Link
           href="/"
-          className="inline-flex items-center justify-center gap-2 rounded-full border border-gold/40 px-8 py-3 text-sm font-semibold uppercase tracking-wide text-gold-text transition hover:bg-gold hover:text-onyx"
+          className="inline-flex items-center justify-center gap-2 rounded-md border border-gold/40 px-8 py-3 text-sm font-semibold uppercase tracking-wide text-gold-text transition hover:bg-gold hover:text-onyx"
         >
           Return to War Room
         </Link>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { ArrowLeft, ArrowRight, CheckCircle2, Loader2, Send } from "lucide-react";
+import { ArrowLeft, ArrowRight, Loader2, Send } from "lucide-react";
 import { bookingPage } from "@/config/pillarsConfig";
 import { useContactForm } from "@/hooks/useContactForm";
 import { useClientProfile } from "@/hooks/useClientProfile";
@@ -121,10 +121,8 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
   if (status === "success") {
     return (
       <div className="flex flex-col items-center justify-center rounded-lg border border-gold/25 bg-cream/85 px-8 py-16 text-center">
-        <div className="flex h-16 w-16 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-text">
-          <CheckCircle2 size={32} />
-        </div>
-        <h3 className="mt-6 font-heading text-2xl font-semibold text-onyx">
+        <span className="eyebrow">Confirmed</span>
+        <h3 className="mt-3 font-heading text-2xl font-semibold text-onyx">
           {bookingPage.successTitle}
         </h3>
         <p className="mt-3 max-w-md text-base leading-relaxed text-onyx/60">
@@ -251,7 +249,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
               type="text"
               value={fields.role}
               onChange={handleChange}
-              placeholder="[Candidate / PAC Director / Chief of Staff]"
+              placeholder="e.g. Campaign Manager"
               aria-invalid={Boolean(fieldError(stepErrors, "role"))}
               className={`${inputClasses} ${
                 fieldError(stepErrors, "role") ? "border-red-500" : "border-gold/25"

@@ -55,7 +55,7 @@ export const businessPillars: Pillar[] = [
         index: "03",
         title: "An Outreach Team You Don't Have to Manage",
         description:
-          "We recruit, train, and send a trained outreach team to represent you — you don't have to manage a thing.",
+          "We recruit, train, and send a trained outreach team to represent you so you don't have to manage a thing.",
       },
       {
         index: "04",
@@ -83,7 +83,7 @@ export const businessPillars: Pillar[] = [
     caseStudy: {
       context: "One Team, Every Channel",
       description:
-        "The same field-tested outreach process we've run for competitive races — recruiting, training, and managing a team so you don't have to.",
+        "The same field-tested outreach process we've run for competitive races: recruiting, training, and managing a team so you don't have to.",
       metric: "One Team",
       metricLabel: "Coordinating Every Channel",
     },
@@ -95,15 +95,18 @@ export const businessPillars: Pillar[] = [
     faqs: [
       {
         question: "How quickly can an outreach team be deployed?",
-        answer: "We can have a trained outreach team ready within 72 hours, fully briefed with talking points and territory maps.",
+        answer:
+          "We can have a trained outreach team ready within 72 hours, fully briefed with talking points and territory maps.",
       },
       {
         question: "How do you verify outreach was actually performed?",
-        answer: "Every outreach attempt is logged and time-stamped, so we can confirm what happened and when.",
+        answer:
+          "Every outreach attempt is logged and time-stamped, so we can confirm what happened and when.",
       },
       {
         question: "Do you provide bilingual or multilingual outreach teams?",
-        answer: "Yes — we can staff outreach teams and prepare materials in the languages your customers speak.",
+        answer:
+          "Yes. We can staff outreach teams and prepare materials in the languages your customers speak.",
       },
       {
         question: "What geographic radius do you cover?",
@@ -111,8 +114,14 @@ export const businessPillars: Pillar[] = [
       },
     ],
     crossSell: [
-      { slug: "print-collateral", blurb: "Pair your outreach routes with printed collateral your team can hand out." },
-      { slug: "web-development", blurb: "Send the contacts your outreach team collects straight into your contact list." },
+      {
+        slug: "print-collateral",
+        blurb: "Pair your outreach routes with printed collateral your team can hand out.",
+      },
+      {
+        slug: "web-development",
+        blurb: "Send the contacts your outreach team collects straight into your contact list.",
+      },
     ],
   },
   {
@@ -128,22 +137,26 @@ export const businessPillars: Pillar[] = [
       {
         index: "01",
         title: "Finding Your Audience",
-        description: "We use available data to figure out exactly who to target, so your budget isn't wasted before an ad even goes live.",
+        description:
+          "We use available data to figure out exactly who to target, so your budget isn't wasted before an ad even goes live.",
       },
       {
         index: "02",
         title: "Professional Video & Design",
-        description: "We produce professional video, graphics, and copy in-house — built to grab attention and build trust.",
+        description:
+          "We produce professional video, graphics, and copy in-house, built to grab attention and build trust.",
       },
       {
         index: "03",
         title: "Ads Everywhere Your Audience Is",
-        description: "We place your ads across Facebook, Instagram, Google, and streaming TV, so your message shows up everywhere your audience already spends time.",
+        description:
+          "We place your ads across Facebook, Instagram, Google, and streaming TV, so your message shows up everywhere your audience already spends time.",
       },
       {
         index: "04",
         title: "Fast Adjustments When Things Change",
-        description: "We watch how your ads are performing in real time, so we can respond to the market, shift your message, or move budget within hours — not days.",
+        description:
+          "We watch how your ads are performing in real time, so we can respond to the market, shift your message, or move budget within hours instead of days.",
       },
     ],
     ctaLabel: "SCHEDULE A CONSULTATION",
@@ -160,7 +173,7 @@ export const businessPillars: Pillar[] = [
     caseStudy: {
       context: "One Team, Every Channel",
       description:
-        "The same location-targeted, real-time-adjusted media strategy we've run for competitive campaigns — built for a business audience instead.",
+        "The same location-targeted, real-time-adjusted media strategy we've run for competitive campaigns, built for a business audience instead.",
       metric: "One Team",
       metricLabel: "Coordinating Every Channel",
     },
@@ -172,7 +185,8 @@ export const businessPillars: Pillar[] = [
     faqs: [
       {
         question: "How do you ensure ad budget isn't wasted?",
-        answer: "Every ad is targeted using available data, not broad guesswork — so your budget reaches real, likely customers.",
+        answer:
+          "Every ad is targeted using available data rather than broad guesswork, so your budget reaches real, likely customers.",
       },
       {
         question: "What is your turnaround time for a rapid-response ad?",
@@ -180,16 +194,24 @@ export const businessPillars: Pillar[] = [
       },
       {
         question: "Can you produce content for multiple audience segments?",
-        answer: "Yes — we build different versions of your ads tailored to each audience group you're trying to reach.",
+        answer:
+          "Yes. We build different versions of your ads tailored to each audience group you're trying to reach.",
       },
       {
         question: "Do you handle compliant ad disclaimers where required?",
-        answer: "Yes — any required disclaimers are included and reviewed before an ad goes live.",
+        answer: "Yes. Any required disclaimers are included and reviewed before an ad goes live.",
       },
     ],
     crossSell: [
-      { slug: "web-development", blurb: "Send ad clicks straight to an easy, high-converting landing page." },
-      { slug: "sales-outreach", blurb: "Reach the same prospects your outreach team is contacting with matching digital ads." },
+      {
+        slug: "web-development",
+        blurb: "Send ad clicks straight to an easy, high-converting landing page.",
+      },
+      {
+        slug: "sales-outreach",
+        blurb:
+          "Reach the same prospects your outreach team is contacting with matching digital ads.",
+      },
     ],
   },
   {
@@ -205,17 +227,20 @@ export const businessPillars: Pillar[] = [
       {
         index: "01",
         title: "Personalized to Every Recipient",
-        description: "Every mail piece can be personalized to the person or business it's going to — at full production scale.",
+        description:
+          "Every mail piece can be personalized to the person or business it's going to, at full production scale.",
       },
       {
         index: "02",
         title: "Fast, High-Volume Printing",
-        description: "Our print lines produce mailers, signage, and marketing materials quickly, without sacrificing quality.",
+        description:
+          "Our print lines produce mailers, signage, and marketing materials quickly, without sacrificing quality.",
       },
       {
         index: "03",
         title: "Getting It Into the Mail",
-        description: "We handle all the USPS paperwork and sorting so your mail goes out on time and by the book.",
+        description:
+          "We handle all the USPS paperwork and sorting so your mail goes out on time and by the book.",
       },
       {
         index: "04",
@@ -233,11 +258,16 @@ export const businessPillars: Pillar[] = [
       "Postage Handling & Delivery Tracking",
       "Trackable QR Codes on Your Mail",
     ],
-    techStack: ["High-Volume Printing Equipment", "USPS Mail Processing", "Delivery Tracking", "Personalized Printing at Scale"],
+    techStack: [
+      "High-Volume Printing Equipment",
+      "USPS Mail Processing",
+      "Delivery Tracking",
+      "Personalized Printing at Scale",
+    ],
     caseStudy: {
       context: "One Team, Every Channel",
       description:
-        "The same personalized, tracked direct-mail infrastructure we've run for multi-precinct campaigns — applied to business marketing.",
+        "The same personalized, tracked direct-mail infrastructure we've run for multi-precinct campaigns, applied to business marketing.",
       metric: "One Team",
       metricLabel: "Coordinating Every Channel",
     },
@@ -249,24 +279,33 @@ export const businessPillars: Pillar[] = [
     faqs: [
       {
         question: "What is your standard turnaround time on direct mail drops?",
-        answer: "48 hours from an approved proof to being handed off to USPS, with 24-hour rush jobs available.",
+        answer:
+          "48 hours from an approved proof to being handed off to USPS, with 24-hour rush jobs available.",
       },
       {
         question: "Can we track when mailers arrive?",
-        answer: "Yes — every mail piece is trackable, so we can tell you when it lands.",
+        answer: "Yes. Every mail piece is trackable, so we can tell you when it lands.",
       },
       {
         question: "What is your minimum order volume?",
-        answer: "We scale from a single targeted run to high volume, with no minimum order penalty.",
+        answer:
+          "We scale from a single targeted run to high volume, with no minimum order penalty.",
       },
       {
         question: "Do you handle both design and physical production in-house?",
-        answer: "Yes. Design, proofing, printing, and mailing are all handled in-house, start to finish.",
+        answer:
+          "Yes. Design, proofing, printing, and mailing are all handled in-house, start to finish.",
       },
     ],
     crossSell: [
-      { slug: "sales-outreach", blurb: "Give your outreach team matching printed materials to hand out." },
-      { slug: "digital-marketing", blurb: "Follow up with digital ads for anyone who scans a QR code on your mail." },
+      {
+        slug: "sales-outreach",
+        blurb: "Give your outreach team matching printed materials to hand out.",
+      },
+      {
+        slug: "digital-marketing",
+        blurb: "Follow up with digital ads for anyone who scans a QR code on your mail.",
+      },
     ],
   },
   {
@@ -282,22 +321,26 @@ export const businessPillars: Pillar[] = [
       {
         index: "01",
         title: "Planning & Security Check",
-        description: "Before we write any code, we map out the visitor's experience and check for security gaps.",
+        description:
+          "Before we write any code, we map out the visitor's experience and check for security gaps.",
       },
       {
         index: "02",
         title: "A Site Built to Convert Visitors",
-        description: "We build custom, mobile-friendly pages with one goal: turning visitors into customers.",
+        description:
+          "We build custom, mobile-friendly pages with one goal: turning visitors into customers.",
       },
       {
         index: "03",
         title: "Connected to Your Contact List & Payments",
-        description: "We connect your website directly to your payment processor and contact list, so every signup and sale is captured in one place.",
+        description:
+          "We connect your website directly to your payment processor and contact list, so every signup and sale is captured in one place.",
       },
       {
         index: "04",
         title: "Testing Before We Launch",
-        description: "We test the site under heavy traffic and check for security issues before launch, backed by strong protection against attacks.",
+        description:
+          "We test the site under heavy traffic and check for security issues before launch, backed by strong protection against attacks.",
       },
     ],
     ctaLabel: "SCHEDULE A CONSULTATION",
@@ -314,7 +357,7 @@ export const businessPillars: Pillar[] = [
     caseStudy: {
       context: "One Team, Every Channel",
       description:
-        "The same fast, secure, automation-connected website build we've delivered for time-critical campaign launches — applied to your business.",
+        "The same fast, secure, automation-connected website build we've delivered for time-critical campaign launches, applied to your business.",
       metric: "One Team",
       metricLabel: "Coordinating Every Channel",
     },
@@ -330,7 +373,8 @@ export const businessPillars: Pillar[] = [
       },
       {
         question: "Is the website protected against traffic spikes or malicious attacks?",
-        answer: "Yes. Every site we build includes strong protection against attacks and traffic spikes.",
+        answer:
+          "Yes. Every site we build includes strong protection against attacks and traffic spikes.",
       },
       {
         question: "Do you provide ongoing maintenance after launch?",
@@ -338,19 +382,27 @@ export const businessPillars: Pillar[] = [
       },
       {
         question: "Can the site integrate with our existing CRM?",
-        answer: "In most cases, yes — reach out with what you're running and we'll confirm compatibility.",
+        answer:
+          "In most cases, yes. Reach out with what you're running and we'll confirm compatibility.",
       },
     ],
     crossSell: [
-      { slug: "digital-marketing", blurb: "Send ad traffic straight to a page built to turn visitors into customers." },
-      { slug: "sales-outreach", blurb: "Send new signups from your website straight into your outreach team's lists." },
+      {
+        slug: "digital-marketing",
+        blurb: "Send ad traffic straight to a page built to turn visitors into customers.",
+      },
+      {
+        slug: "sales-outreach",
+        blurb: "Send new signups from your website straight into your outreach team's lists.",
+      },
     ],
   },
 ];
 
 export const businessContactPage = {
   heroTitle: "GET STARTED",
-  heroSubheadline: "Pick your timeline and request a consultation directly with our leadership team.",
+  heroSubheadline:
+    "Pick your timeline and request a consultation directly with our leadership team.",
   heroImage: "/images/hero-columns.webp",
   heroImageAlt: "Low-angle view of classical stone columns",
 };

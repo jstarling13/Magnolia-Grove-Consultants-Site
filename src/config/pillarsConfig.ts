@@ -52,7 +52,7 @@ export const pillars: Pillar[] = [
         index: "03",
         title: "A Canvassing Team You Don't Have to Manage",
         description:
-          "We recruit, train, and send a background-checked, uniformed canvassing team straight to your district — you don't have to manage a thing.",
+          "We recruit, train, and send a background-checked, uniformed canvassing team straight to your district so you don't have to manage a thing.",
       },
       {
         index: "04",
@@ -73,7 +73,7 @@ export const pillars: Pillar[] = [
     ],
     techStack: ["L2 Voter Data", "TargetSmart", "NGP VAN", "Aristotle", "Custom GPS Tracking"],
     caseStudy: {
-      context: "State Senate District — Competitive Suburb",
+      context: "State Senate District: Competitive Suburb",
       description:
         "Ran targeted door-to-door canvassing alongside daily personalized mailers to win over undecided voters in a close race.",
       metric: "+7.4 PTS",
@@ -98,7 +98,7 @@ export const pillars: Pillar[] = [
       {
         question: "Do you provide bilingual or multilingual canvassing teams?",
         answer:
-          "Yes — we can staff canvassing teams and prepare materials in the languages your voters speak.",
+          "Yes. We can staff canvassing teams and prepare materials in the languages your voters speak.",
       },
       {
         question: "What geographic radius do you cover?",
@@ -137,7 +137,7 @@ export const pillars: Pillar[] = [
         index: "02",
         title: "Professional Video & Design",
         description:
-          "We produce professional video, graphics, and copy in-house — built to grab attention and build trust.",
+          "We produce professional video, graphics, and copy in-house, built to grab attention and build trust.",
       },
       {
         index: "03",
@@ -149,7 +149,7 @@ export const pillars: Pillar[] = [
         index: "04",
         title: "Fast Adjustments When Things Change",
         description:
-          "We watch how your ads are performing in real time, so we can respond to the news, shift your message, or move budget within hours — not days.",
+          "We watch how your ads are performing in real time, so we can respond to the news, shift your message, or move budget within hours instead of days.",
       },
     ],
     ctaLabel: "SCHEDULE STRATEGY SESSION",
@@ -170,7 +170,7 @@ export const pillars: Pillar[] = [
       "LiveRamp",
     ],
     caseStudy: {
-      context: "Congressional PAC — Multi-County Media Push",
+      context: "Congressional PAC: Multi-County Media Push",
       description:
         "Ran a location-targeted streaming and digital ad campaign paired with donor pages built to turn visitors into givers.",
       metric: "3.2x ROI",
@@ -185,7 +185,7 @@ export const pillars: Pillar[] = [
       {
         question: "How do you ensure ad budget isn't wasted on non-voters?",
         answer:
-          "Every ad is targeted using verified voter data, not broad guesswork — so your budget reaches real, confirmed voters.",
+          "Every ad is targeted using verified voter data rather than broad guesswork, so your budget reaches real, confirmed voters.",
       },
       {
         question: "What is your turnaround time for a rapid-response ad?",
@@ -194,11 +194,11 @@ export const pillars: Pillar[] = [
       {
         question: "Can you produce content for multiple audience segments?",
         answer:
-          "Yes — we build different versions of your ads tailored to each audience group you're trying to reach.",
+          "Yes. We build different versions of your ads tailored to each audience group you're trying to reach.",
       },
       {
         question: "Do you handle compliant ad disclaimers?",
-        answer: "Yes — every ad includes the required disclaimers, reviewed before it goes live.",
+        answer: "Yes. Every ad includes the required disclaimers, reviewed before it goes live.",
       },
     ],
     crossSell: [
@@ -226,7 +226,7 @@ export const pillars: Pillar[] = [
         index: "01",
         title: "Personalized to Every Household",
         description:
-          "Every mail piece can be personalized to the household it's going to — at full production scale.",
+          "Every mail piece can be personalized to the household it's going to, at full production scale.",
       },
       {
         index: "02",
@@ -263,7 +263,7 @@ export const pillars: Pillar[] = [
       "Personalized Printing at Scale",
     ],
     caseStudy: {
-      context: "County Commission Race — Multi-Precinct Mail Program",
+      context: "County Commission Race: Multi-Precinct Mail Program",
       description:
         "Sent 12 rounds of personalized direct mail alongside a matching yard sign campaign across key precincts.",
       metric: "+5.1 PTS",
@@ -283,7 +283,7 @@ export const pillars: Pillar[] = [
       {
         question: "Can we track when mailers hit voter mailboxes?",
         answer:
-          "Yes — every mail piece is trackable, so we can tell you when it lands in mailboxes.",
+          "Yes. Every mail piece is trackable, so we can tell you when it lands in mailboxes.",
       },
       {
         question: "What is your minimum order volume?",
@@ -361,7 +361,7 @@ export const pillars: Pillar[] = [
       "HubSpot / NGP VAN",
     ],
     caseStudy: {
-      context: "Municipal Ballot Initiative — Urban Center",
+      context: "Municipal Ballot Initiative: Urban Center",
       description:
         "Built a fast, custom website with automatic text messaging and a quick, simple voter registration process.",
       metric: "89% Turnout",
@@ -412,11 +412,11 @@ export const caseStudiesPage = {
   heroImage: "/images/hero-aerial-map.webp",
   heroImageAlt: "Aerial night map of a district with illuminated roads",
   confidentialityNote:
-    "To protect our clients' privacy, we've removed specific names and district numbers from these examples. All figures are real — just not tied to a specific race.",
+    "To protect our clients' privacy, we've removed specific names and district numbers from these examples. All figures are real, just not tied to a specific race.",
   studies: [
     {
       id: "case-1",
-      district: "State Senate District — High-Growth Suburb",
+      district: "State Senate District: High-Growth Suburb",
       pillar: "Field Execution & Ground Operations",
       challenge:
         "Trailing by 4.2 points 30 days out, with inconsistent voter outreach across the district.",
@@ -431,7 +431,7 @@ export const caseStudiesPage = {
     },
     {
       id: "case-2",
-      district: "Congressional PAC — Multi-County Media Push",
+      district: "Congressional PAC: Multi-County Media Push",
       pillar: "Digital Marketing & Media Strategy",
       challenge:
         "Ad spend spread across multiple counties was producing low-quality donor leads and inconsistent messaging.",
@@ -442,12 +442,12 @@ export const caseStudiesPage = {
       metric: "3.2x ROI",
       metricLabel: "Donor Conversion",
       quote:
-        "Their ad spend was more disciplined than the larger agencies we'd worked with before — every dollar had a job.",
+        "Their ad spend was more disciplined than the larger agencies we'd worked with before. Every dollar had a job.",
       quoteAttribution: "— PAC Director, Multi-County Media Program",
     },
     {
       id: "case-3",
-      district: "Municipal Ballot Initiative — Urban Center",
+      district: "Municipal Ballot Initiative: Urban Center",
       pillar: "Web Development & Digital Automation",
       challenge:
         "An outdated website was losing registration traffic and donor conversions to slow load times and a broken mobile experience.",
@@ -463,7 +463,7 @@ export const caseStudiesPage = {
     },
     {
       id: "case-4",
-      district: "County Commission Race — Multi-Precinct Mail Program",
+      district: "County Commission Race: Multi-Precinct Mail Program",
       pillar: "Print Media & Logistical Infrastructure",
       challenge:
         "A late entry into a crowded county commission race left no time for a traditional canvassing program to build name recognition.",
@@ -530,7 +530,7 @@ export const bookingPage = {
         step: "02",
         title: "Direct Advisory Call",
         detail:
-          "A 30-minute strategy call with senior leadership — not a sales rep — to talk through your goals and timeline.",
+          "A 30-minute strategy call with senior leadership, not a sales rep, to talk through your goals and timeline.",
       },
       {
         step: "03",
@@ -543,7 +543,7 @@ export const bookingPage = {
     {
       question: "Is there a minimum engagement or contract length?",
       answer:
-        "No set minimum — most engagements are scoped around your election cycle or campaign timeline, whether that's a 30-day sprint or a full season.",
+        "No set minimum. Most engagements are scoped around your election cycle or campaign timeline, whether that's a 30-day sprint or a full season.",
     },
     {
       question: "How do you handle confidentiality?",
@@ -553,7 +553,7 @@ export const bookingPage = {
     {
       question: "What's a typical project timeline?",
       answer:
-        "It depends on scope — some services launch within days (emergency canvassing, rapid-response ads), others take a few weeks to build (a new website). You'll get a real timeline on your strategy call, not a guess.",
+        "It depends on scope. Some services launch within days (emergency canvassing, rapid-response ads), while others take a few weeks to build (a new website). You'll get a real timeline on your strategy call, not a guess.",
     },
     {
       question: "What areas do you serve?",

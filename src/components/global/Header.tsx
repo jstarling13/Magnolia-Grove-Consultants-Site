@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { FocusTrap } from "focus-trap-react";
-import { Menu, X, User } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { brand, nav, navLinks } from "@/config/siteConfig";
 import { FOCUS_RING_ON_DARK } from "@/components/global/focusRing";
 import VerticalSwitch from "@/components/VerticalSwitch";
@@ -69,40 +69,27 @@ export default function Header() {
             />
           </Link>
 
-          <nav aria-label="Primary" className="hidden items-center gap-2 md:flex lg:gap-3">
+          <nav aria-label="Primary" className="hidden items-center gap-3 xl:flex">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 aria-current={isCurrent(link.href) ? "page" : undefined}
-                className={`inline-flex min-h-11 items-center rounded-md px-2 font-heading text-base font-medium text-muted-light transition-colors hover:text-gold-bright aria-[current=page]:text-gold-bright motion-reduce:transition-none lg:px-2.5 ${FOCUS_RING_ON_DARK}`}
+                className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-md px-2.5 font-heading text-base font-medium text-muted-light transition-colors hover:text-gold-bright aria-[current=page]:text-gold-bright motion-reduce:transition-none ${FOCUS_RING_ON_DARK}`}
               >
                 {link.label}
               </Link>
             ))}
           </nav>
 
-          <div className="hidden items-center gap-3 md:flex">
+          <div className="hidden items-center gap-4 xl:flex">
             <VerticalSwitch
               to="business"
               className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-md px-2 font-heading text-sm font-medium text-muted-light transition-colors hover:text-gold-bright motion-reduce:transition-none ${FOCUS_RING_ON_DARK}`}
             />
             <Link
-              href="/login"
-              aria-label="Log In"
-              className={`inline-flex h-11 w-11 items-center justify-center rounded-md text-muted-light transition-colors hover:text-gold-bright motion-reduce:transition-none ${FOCUS_RING_ON_DARK}`}
-            >
-              <User size={20} aria-hidden="true" />
-            </Link>
-            <Link
-              href="/payment"
-              className={`inline-flex min-h-11 items-center rounded-md border border-gold/40 px-4 py-2.5 font-heading text-sm font-semibold text-gold-bright transition-all hover:bg-gold/10 motion-reduce:transition-none lg:px-5 lg:py-3 ${FOCUS_RING_ON_DARK}`}
-            >
-              Pay an Invoice
-            </Link>
-            <Link
               href={nav.primaryCtaHref}
-              className={`inline-flex min-h-11 items-center rounded-md bg-gold px-5 py-2.5 font-heading text-sm font-semibold text-onyx transition-all hover:bg-gold-bright motion-reduce:transition-none lg:px-6 lg:py-3 ${FOCUS_RING_ON_DARK}`}
+              className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-md bg-gold px-6 py-3 font-heading text-sm font-semibold text-onyx transition-all hover:bg-gold-bright motion-reduce:transition-none ${FOCUS_RING_ON_DARK}`}
             >
               {nav.primaryCta}
             </Link>
@@ -114,7 +101,7 @@ export default function Header() {
             aria-label="Toggle menu"
             aria-expanded={isOpen}
             aria-controls={MOBILE_MENU_ID}
-            className={`inline-flex h-11 w-11 items-center justify-center rounded-md text-white md:hidden ${FOCUS_RING_ON_DARK}`}
+            className={`inline-flex h-11 w-11 items-center justify-center rounded-md text-white xl:hidden ${FOCUS_RING_ON_DARK}`}
             onClick={() => setIsOpen((prev) => !prev)}
           >
             {isOpen ? <X size={26} aria-hidden="true" /> : <Menu size={26} aria-hidden="true" />}
@@ -133,7 +120,7 @@ export default function Header() {
         >
           <div
             id={MOBILE_MENU_ID}
-            className={`border-t border-gold/20 bg-onyx px-6 pb-8 pt-4 md:hidden ${
+            className={`border-t border-gold/20 bg-onyx px-6 pb-8 pt-4 xl:hidden ${
               isOpen ? "block" : "hidden"
             }`}
           >

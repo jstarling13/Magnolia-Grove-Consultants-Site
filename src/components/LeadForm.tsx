@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { CheckCircle2, Loader2, Send } from "lucide-react";
+import { Loader2, Send } from "lucide-react";
 import { leadForm } from "@/config/siteConfig";
 import { useContactForm } from "@/hooks/useContactForm";
 import { useClientProfile } from "@/hooks/useClientProfile";
@@ -84,10 +84,8 @@ export default function LeadForm() {
   if (status === "success") {
     return (
       <div className="flex flex-col items-center justify-center rounded-lg border border-gold/25 bg-cream/85 px-8 py-16 text-center shadow-card">
-        <div className="flex h-16 w-16 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-text">
-          <CheckCircle2 size={32} />
-        </div>
-        <h3 className="mt-6 text-2xl text-onyx">{leadForm.successTitle}</h3>
+        <span className="eyebrow">Confirmed</span>
+        <h3 className="mt-3 text-2xl text-onyx">{leadForm.successTitle}</h3>
         <p className="mt-3 max-w-md text-base leading-relaxed text-onyx/60">
           {leadForm.successMessage}
         </p>

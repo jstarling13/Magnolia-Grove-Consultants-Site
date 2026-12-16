@@ -40,7 +40,7 @@ export default function PillarHero({
 
       <div className="relative mx-auto w-full max-w-8xl px-6 pb-16 pt-32 sm:px-8 lg:px-12 lg:pb-24">
         {eyebrow && <span className="eyebrow mb-5 block">{eyebrow}</span>}
-        <h1 className="max-w-4xl text-4xl uppercase leading-[0.95] text-white sm:text-5xl lg:text-6xl">
+        <h1 className="max-w-4xl text-4xl font-semibold leading-tight text-white sm:text-5xl lg:text-6xl">
           {title}
         </h1>
         <p className="mt-6 max-w-2xl text-left text-base leading-relaxed text-muted-light sm:text-lg">

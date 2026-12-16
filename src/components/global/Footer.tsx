@@ -12,7 +12,7 @@ export default function Footer() {
   return (
     <footer className="border-t border-gold/40 bg-onyx text-muted">
       <div className="container-grove px-6 py-16 sm:px-8 lg:px-12">
-        <div className="grid grid-cols-1 items-start gap-10 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-[1.3fr_0.85fr_0.85fr_0.85fr_0.85fr] lg:gap-8">
+        <div className="grid grid-cols-1 items-start gap-10 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-[1.4fr_0.9fr_0.9fr_1fr] lg:gap-8">
           <div>
             <Image
               src={brand.logoImage}
@@ -57,14 +57,14 @@ export default function Footer() {
             </nav>
           ))}
 
-          <nav aria-label="4 Pillars">
+          <nav aria-label="Services">
             <h2 className="font-heading text-sm font-semibold uppercase tracking-wide text-white">
-              4 Pillars
+              Services
             </h2>
             <ul className="mt-3 flex flex-col">
               <li>
                 <Link href="/pillars" className={LINK}>
-                  All Pillars
+                  All Services
                 </Link>
               </li>
               {pillars.map((pillar) => (

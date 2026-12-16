@@ -11,7 +11,7 @@ export const historySection = {
   eyebrow: "Our Story",
   headline: "Founded to Close the Gap Between Strategy and Execution",
   intro:
-    "Campaigns were being forced to manage five separate vendors for field, digital, print, and web work — wasted time, mixed messaging, no one owning the whole picture. Ben Garcia founded Magnolia Grove to give campaigns one unified team instead.",
+    "Campaigns were being forced to manage five separate vendors for field, digital, print, and web work. That meant wasted time, mixed messaging, and no one owning the whole picture. Ben Garcia founded Magnolia Grove to give campaigns one unified team instead.",
   milestones: [
     {
       year: "2024",
@@ -23,7 +23,7 @@ export const historySection = {
       year: "2024",
       title: "First Major Win",
       description:
-        "The unified-execution model was validated fast — Magnolia Grove ran the entire digital and social media lifecycle for a competitive district race, delivering cost savings and a decisive win.",
+        "The unified-execution model was validated fast. Magnolia Grove ran the entire digital and social media lifecycle for a competitive district race, delivering cost savings and a decisive win.",
     },
     {
       year: "2025",
@@ -60,13 +60,13 @@ export const valuesSection = {
       icon: Zap,
       title: "Relentless Execution",
       description:
-        "Execution is what separates a plan from a result. Our teams move fast, adapt on the fly, and deliver when it matters most — including the final 72 hours of a race.",
+        "Execution is what separates a plan from a result. Our teams move fast, adapt on the fly, and deliver when it matters most, including the final 72 hours of a race.",
     },
     {
       icon: Handshake,
       title: "Partnership, Not Vendorship",
       description:
-        "We embed ourselves in our clients' missions and treat their goals as our own — a strategic partner invested in the outcome, not a vendor filling a contract.",
+        "We embed ourselves in our clients' missions and treat their goals as our own. We work as a strategic partner invested in the outcome, not a vendor filling a contract.",
     },
   ] as ValueCard[],
 };
@@ -80,7 +80,7 @@ export const teamSection = {
     {
       name: "Ben Garcia",
       role: "Founder & Principal",
-      bio: "Ben Garcia founded Magnolia Grove Consultants in 2024 to solve the vendor fragmentation he saw across political consulting. A veteran of high-stakes campaigns, his focus is building operations that get real results — from the campaign headquarters to election night. Under his leadership, the firm has grown into a trusted partner for political campaigns and PACs who want one team handling everything, done well.",
+      bio: "Ben Garcia founded Magnolia Grove Consultants in 2024 to solve the vendor fragmentation he saw across political consulting. A veteran of high-stakes campaigns, his focus is building operations that get real results from headquarters to election night. Under his leadership, the firm has grown into a trusted partner for political campaigns and PACs that want one team handling everything well.",
       photo: "/images/ben-garcia-headshot.webp",
       photoAlt: "Ben Garcia, Founder & Principal of Magnolia Grove Consultants",
     },
@@ -90,7 +90,7 @@ export const teamSection = {
 export const candidatesSection = {
   eyebrow: "Client Roster",
   headline: "Candidates & Clients We've Worked With",
-  note: "Client roster available upon request — ask during your strategy session for references from past campaigns and engagements.",
+  note: "Client roster available upon request. Ask during your strategy session for references from past campaigns and engagements.",
   clients: [] as string[],
 };
 

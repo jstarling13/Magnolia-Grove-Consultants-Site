@@ -33,9 +33,8 @@ export default function Services() {
                       sizes="(min-width: 640px) 50vw, 100vw"
                       className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
                     />
-                    <div className="absolute inset-0 bg-cream/70" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-cream via-cream/10 to-transparent" />
-                    <span className="absolute bottom-4 left-4 font-heading text-3xl font-bold text-gold-text drop-shadow-[0_1px_2px_rgba(255,255,255,0.6)]">
+                    <div className="absolute inset-0 bg-gradient-to-t from-onyx/80 via-onyx/20 to-transparent" />
+                    <span className="absolute bottom-4 left-4 font-heading text-3xl font-bold text-gold-bright">
                       0{index + 1}
                     </span>
                   </div>

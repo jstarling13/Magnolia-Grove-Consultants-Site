@@ -37,11 +37,11 @@ export const brand = {
 
 export const navLinks: NavLink[] = [
   { label: "Home", href: "/" },
-  { label: "Services / 4 Pillars", href: "/pillars" },
-  { label: "Results / Track Record", href: "/case-studies" },
+  { label: "Services", href: "/pillars" },
+  { label: "Results", href: "/case-studies" },
   { label: "About", href: "/about" },
-  { label: "Merchant", href: "/merchandise" },
-  { label: "Contact / Booking", href: "/booking" },
+  { label: "Shop", href: "/merchandise" },
+  { label: "Contact", href: "/booking" },
 ];
 
 export const nav = {
@@ -57,7 +57,7 @@ export const hero = {
   eyebrow: "CAMPAIGN STRATEGY & EXECUTION",
   headline: "One Team. Every Part of the Campaign.",
   subtitle:
-    "Field, digital, print, and web — coordinated under one roof for campaigns and political organizations who can't afford a dropped ball.",
+    "Field, digital, print, and web, coordinated under one roof for campaigns and political organizations that can't afford a dropped ball.",
   primaryCta: "Request a Strategy Session",
   primaryCtaHref: "/booking",
   secondaryCta: "See Our Track Record",
@@ -74,7 +74,7 @@ export const hero = {
 export const servicesIntro = {
   eyebrow: "What We Do",
   headline: "Four Pillars. One Team.",
-  subtitle: "Field, digital, print, and web — run by one team instead of five vendors.",
+  subtitle: "Field, digital, print, and web, run by one team instead of five vendors.",
 };
 
 export const servicePillars: ServicePillar[] = [
@@ -113,7 +113,7 @@ export const servicePillars: ServicePillar[] = [
     icon: Printer,
     title: "Printing & Media Collateral",
     description:
-      "We design and print mailers, yard signs, and campaign materials — personalized where it counts, delivered on time.",
+      "We design and print mailers, yard signs, and campaign materials, personalized where it counts and delivered on time.",
     subItems: ["Personalized Direct Mail", "Trackable QR Codes", "Yard Signs & Banners"],
     image: "/images/pillar-3-print.webp",
     imageAlt: "Offset printing press running a paper feed",
@@ -168,7 +168,7 @@ export const metrics: Metric[] = [
 export const about = {
   eyebrow: "Why Magnolia Grove",
   headline: "Strategy and Execution, Under One Roof.",
-  body: "Magnolia Grove Consultants brings strategy and hands-on execution together under one roof for campaigns, PACs, and political organizations — so you're not juggling five vendors when it matters most.",
+  body: "Magnolia Grove Consultants brings strategy and hands-on execution together under one roof for campaigns, PACs, and political organizations, so you're not juggling five vendors when it matters most.",
   bullets: [
     "One Team, Every Channel: A single point of contact for field, print, digital, and your website.",
     "Smart Targeting: Budget goes toward the voters most likely to respond, not wasted reach.",
@@ -191,7 +191,7 @@ export const leadForm = {
   submittingLabel: "Submitting...",
   successTitle: "Request Received",
   successMessage:
-    "Request received. A senior advisor will reach out within 12 hours — everything you share stays confidential.",
+    "Request received. A senior advisor will reach out within 12 hours. Everything you share stays confidential.",
   errorMessage:
     "Something went wrong. Please double-check your contact information or reach out directly via ben@magnoliagrovega.com.",
   privacyNote: "Everything you share with us is kept strictly confidential.",
@@ -227,25 +227,19 @@ export const contactDetails: ContactDetail[] = [
 
 export const footer = {
   description:
-    "Magnolia Grove Consultants provides field, digital, print, and web strategy for political campaigns and PACs — with capacity for advocacy organizations and enterprise clients.",
+    "Magnolia Grove Consultants provides field, digital, print, and web strategy for political campaigns and PACs, with capacity for advocacy organizations and enterprise clients.",
   legalDisclaimer: "Magnolia Grove Consultants, LLC. All rights reserved.",
   columns: [
     {
       title: "Company",
       links: [
         { label: "About", href: "/about" },
-        { label: "Services", href: "/services" },
-        { label: "Track Record", href: "/case-studies" },
-        { label: "Contact", href: "/contact" },
+        { label: "Results", href: "/case-studies" },
+        { label: "Shop", href: "/merchandise" },
+        { label: "Contact", href: "/booking" },
         { label: "Pay an Invoice", href: "/payment" },
+        { label: "Log In", href: "/login" },
       ],
-    },
-    {
-      title: "Services",
-      links: servicePillars.map((pillar) => ({
-        label: pillar.title,
-        href: `/services#${pillar.id}`,
-      })),
     },
   ] as FooterColumn[],
   copyrightName: brand.name,

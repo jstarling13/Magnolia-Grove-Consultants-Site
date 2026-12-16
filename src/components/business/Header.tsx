@@ -45,19 +45,19 @@ export default function BusinessHeader() {
           />
         </Link>
 
-        <nav className="hidden items-center gap-6 md:flex lg:gap-8">
+        <nav className="hidden items-center gap-6 lg:gap-8 xl:flex">
           {businessNavLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="font-heading text-base font-medium text-muted-light transition-colors hover:text-gold-bright motion-reduce:transition-none"
+              className="whitespace-nowrap font-heading text-base font-medium text-muted-light transition-colors hover:text-gold-bright motion-reduce:transition-none"
             >
               {link.label}
             </Link>
           ))}
         </nav>
 
-        <div className="hidden items-center gap-3 md:flex">
+        <div className="hidden items-center gap-3 xl:flex">
           <VerticalSwitch
             to="political"
             className="inline-flex items-center whitespace-nowrap px-2 font-heading text-sm font-medium text-muted-light transition-colors hover:text-gold-bright motion-reduce:transition-none"
@@ -75,7 +75,7 @@ export default function BusinessHeader() {
           type="button"
           aria-label="Toggle menu"
           aria-expanded={isOpen}
-          className="inline-flex items-center justify-center rounded-md p-2 text-white md:hidden"
+          className="inline-flex items-center justify-center rounded-md p-2 text-white xl:hidden"
           onClick={() => setIsOpen((prev) => !prev)}
         >
           {isOpen ? <X size={26} /> : <Menu size={26} />}
@@ -93,7 +93,7 @@ export default function BusinessHeader() {
         }}
       >
         <div
-          className={`border-t border-gold/20 bg-onyx px-6 pb-8 pt-4 md:hidden ${
+          className={`border-t border-gold/20 bg-onyx px-6 pb-8 pt-4 xl:hidden ${
             isOpen ? "block" : "hidden"
           }`}
         >

@@ -23,9 +23,9 @@ export const businessBrand = {
 
 export const businessNavLinks: NavLink[] = [
   { label: "Home", href: "/business" },
-  { label: "Services / 4 Pillars", href: "/business/pillars" },
+  { label: "Services", href: "/business/pillars" },
   { label: "About", href: "/business/about" },
-  { label: "Merchant", href: "/merchandise" },
+  { label: "Shop", href: "/merchandise" },
   { label: "Contact", href: "/business/contact" },
 ];
 
@@ -38,7 +38,7 @@ export const businessHero = {
   eyebrow: "MARKETING & GROWTH EXECUTION",
   headline: "One Team. Every Part of Your Growth.",
   subtitle:
-    "Outreach, digital, print, and web — coordinated under one roof for businesses and organizations who don't have time to manage five different vendors.",
+    "Outreach, digital, print, and web, coordinated under one roof for businesses and organizations that don't have time to manage five different vendors.",
   primaryCta: "Schedule a Consultation",
   primaryCtaHref: "/business/contact",
   secondaryCta: "See Our Capabilities",
@@ -51,7 +51,7 @@ export const businessHero = {
 export const businessServicesIntro = {
   eyebrow: "What We Do",
   headline: "Four Pillars. One Team.",
-  subtitle: "Outreach, digital, print, and web — run by one team instead of five vendors.",
+  subtitle: "Outreach, digital, print, and web, run by one team instead of five vendors.",
 };
 
 export const businessServicePillars: ServicePillar[] = [
@@ -86,7 +86,7 @@ export const businessServicePillars: ServicePillar[] = [
     icon: Printer,
     title: "Printing & Media Collateral",
     description:
-      "We design and print mailers, signage, and marketing materials — personalized where it counts, delivered on time.",
+      "We design and print mailers, signage, and marketing materials, personalized where it counts and delivered on time.",
     subItems: ["Personalized Direct Mail", "Trackable QR Codes", "Signage & Banners"],
     image: "/images/pillar-3-print.webp",
     imageAlt: "Offset printing press running a paper feed",
@@ -117,7 +117,7 @@ export const businessTrustBadges = [
 export const businessAbout = {
   eyebrow: "Why Magnolia Grove",
   headline: "Strategy and Execution, Under One Roof.",
-  body: "Magnolia Grove Consultants brings strategy and hands-on execution together under one roof for businesses and organizations — so you're not juggling five vendors when it matters most.",
+  body: "Magnolia Grove Consultants brings strategy and hands-on execution together under one roof for businesses and organizations, so you're not juggling five vendors when it matters most.",
   bullets: [
     "One Team, Every Channel: A single point of contact for outreach, print, digital, and your website.",
     "Smart Targeting: Budget goes toward the customers most likely to respond, not wasted reach.",
@@ -136,7 +136,7 @@ export const businessLeadForm = {
   submittingLabel: "Submitting...",
   successTitle: "Request Received",
   successMessage:
-    "Request received. A senior advisor will reach out within 12 hours — everything you share stays confidential.",
+    "Request received. A senior advisor will reach out within 12 hours. Everything you share stays confidential.",
   errorMessage:
     "Something went wrong. Please double-check your contact information or reach out directly via ben@magnoliagrovega.com.",
   privacyNote: "Everything you share with us is kept strictly confidential.",
