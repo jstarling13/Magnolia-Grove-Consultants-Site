@@ -1,0 +1,163 @@
+[
+  {
+    "item": "6. Mobile Office Pencil Case (Gemline 100063) - pres 504060649",
+    "qty": 75,
+    "ship_from": "Lawrence, MA 01843 (FOB; ESP estimator origin 01843-1066)",
+    "zone": "6 (calc ~1,035 mi straight-line; borderline 5/6, used 6)",
+    "cartons": 1,
+    "units_per_carton": 100,
+    "billable_lb_per_carton": 26,
+    "carrier_method": "Ground parcel (UPS/FedEx Ground), commercial",
+    "estimate_low": 35.56,
+    "estimate_expected": 51.03,
+    "estimate_high": 88.78,
+    "confidence": "medium-high",
+    "sources": [
+      "ESP+ __ship/__full 504060649: 100/carton, 18 lb, 13x25x11, FOB Lawrence MA",
+      "ESP+ Estimate Shipping (product 552156180) to 31904, qty 75: FedEx Ground $35.56, UPS Ground $88.78, USPS Ground Adv $94.93",
+      "UPS Ground 2026 daily commercial rates (idshipthat.app/shipping-rates/ups-ground, quadient.com/en-us/postage-rates/ups); fuel 29% per FedEx Ground historical fuel surcharge page (29.00-29.75% late Sep 2026) / UPS Ground ~27.25% Aug 2026 tracker"
+    ],
+    "notes": "Partial carton (75 of 100; actual ~15 lb) billed at full-carton dim weight 3575/139=25.7->26 lb. Base UPS daily zone6 26 lb ~$39.56. Low = ESP FedEx Ground figure; high = ESP UPS Ground figure. Item is on CLOSEOUT (169 available) - confirm stock. Supplier handling fee not listed."
+  },
+  {
+    "item": "7. Tres-Chic w/ Stylus metal pen (Goldstar LWJ) - pres 504074158",
+    "qty": 500,
+    "ship_from": "San Diego, CA 92154 (FOB). Note: ESP estimator defaults Goldstar origin to Shelbyville, TN 37160",
+    "zone": "8 (San Diego); zone 3 if it ships from TN",
+    "cartons": 1,
+    "units_per_carton": 100,
+    "billable_lb_per_carton": 20,
+    "carrier_method": "Ground parcel, 5 x 100-pc inner cartons (4 lb each) assumed consolidated in one ~17x13x11 master box",
+    "estimate_low": 41.92,
+    "estimate_expected": 55.9,
+    "estimate_high": 149.8,
+    "confidence": "medium",
+    "sources": [
+      "ESP+ __ship 504074158: 100/carton, 4 lb/carton, no dims, FOB San Diego 92154",
+      "ESP+ Estimate Shipping (product 552220153), 1 pkg 20 lb 17x13x11 (assumed dims), CA 92154 -> 31904: FedEx Ground $47.62, UPS Ground $149.80, USPS GA $33.44; same box TN 37160 -> 31811: UPS Ground $28.85, FedEx Ground $30.96",
+      "UPS Ground 2026 daily commercial rates (idshipthat.app/shipping-rates/ups-ground, quadient.com/en-us/postage-rates/ups); fuel 29% per FedEx Ground historical fuel surcharge page (29.00-29.75% late Sep 2026) / UPS Ground ~27.25% Aug 2026 tracker"
+    ],
+    "notes": "No carton dims published; total actual weight 5 x 4 lb = 20 lb. Base UPS daily zone8 20 lb $43.33. If shipped as 5 separate 4-lb cartons, cost could run ~$90-110. If Goldstar ships from TN, freight drops to ~$30. ESP UPS figure was erratic ($78.35 to 31811 vs $149.80 to 31904) - used as high bound only."
+  },
+  {
+    "item": "8. 3 LED Portable Mini Flashlight Key Chain (Anytime Promo ATTZ3681) - pres 504060690",
+    "qty": 200,
+    "ship_from": "Los Angeles, CA 90801 (FOB; ESP estimator origin 90040 Commerce, CA)",
+    "zone": "8",
+    "cartons": 1,
+    "units_per_carton": 500,
+    "billable_lb_per_carton": 22,
+    "carrier_method": "Ground parcel, one partial case",
+    "estimate_low": 32.37,
+    "estimate_expected": 60.73,
+    "estimate_high": 205.22,
+    "confidence": "medium",
+    "sources": [
+      "ESP+ __full 504060690: only price grid is 'Base on 1 color 1 side logo and shipping to CA' ($1.84 @200), no shipping charges listed",
+      "ESP+ __ship: 500/case, 28.66 lb, 21.65x11.42x12.2, FOB Los Angeles 90801",
+      "ESP+ Estimate Shipping (product 554956928) qty 200 (1 pkg @ full 28.66 lb) to 31904: FedEx Ground $65.53, UPS Ground $205.22, USPS GA $101.28",
+      "UPS Ground 2026 daily commercial rates (idshipthat.app/shipping-rates/ups-ground, quadient.com/en-us/postage-rates/ups); fuel 29% per FedEx Ground historical fuel surcharge page (29.00-29.75% late Sep 2026) / UPS Ground ~27.25% Aug 2026 tracker"
+    ],
+    "notes": "Price note means the $1.84 unit price includes freight ONLY to a California destination; shipping to GA is NOT included, so out-of-state freight must be added (supplier may bill full freight, or the difference over its CA cost). 200 pcs = 40% of a case, ~11.5 lb actual; expected uses full-case dims (3016/139=21.7->22 lb, $47.08 base); low assumes a smaller ~14 lb billable box at 25% off. Confirm with supplier that the GA freight is billed at cost."
+  },
+  {
+    "item": "9. 24 oz Large Heavyweight Cotton Canvas Tote (Premium Imprint PI781) - pres 504089534",
+    "qty": 25,
+    "ship_from": "Lafayette/Louisville, CO 80026 (no FOB listed; this is the supplier origin ESP's estimator pre-fills)",
+    "zone": "6",
+    "cartons": 2,
+    "units_per_carton": 20,
+    "billable_lb_per_carton": 56,
+    "carrier_method": "Ground parcel, 2 cartons (1 full 20-pc + 1 partial 5-pc)",
+    "estimate_low": 103.94,
+    "estimate_expected": 189.02,
+    "estimate_high": 436.88,
+    "confidence": "medium-low",
+    "sources": [
+      "ESP+ __ship 504089534: 20/case, 33 lb, 35x17x13, no FOB",
+      "ESP+ product page 556188032 Production & Shipping: no FOB points listed",
+      "ESP+ Estimate Shipping qty 25 (2 pkgs) CO 80026 -> 31904: FedEx Ground $148.86, UPS Ground $436.88, USPS GA $316.04",
+      "UPS Ground 2026 daily commercial rates (idshipthat.app/shipping-rates/ups-ground, quadient.com/en-us/postage-rates/ups); fuel 29% per FedEx Ground historical fuel surcharge page (29.00-29.75% late Sep 2026) / UPS Ground ~27.25% Aug 2026 tracker"
+    ],
+    "notes": "Dim weight dominates: 35x17x13=7735/139=55.6->56 lb vs 33 lb actual. Expected assumes both cartons billed at 56 lb ($73.26 base each); low assumes the 5-pc remainder goes in a smaller ~22 lb-billable box at 25% off. Origin not confirmed - get FOB and freight quote from supplier. Biggest freight risk among items 6-9."
+  },
+  {
+    "item": "ALT. 48in Arc Two-Tone Inversion Umbrella (Brand It PELA0091) - pres 504089481",
+    "qty": 50,
+    "ship_from": "Not listed (price includes shipping)",
+    "zone": "n/a",
+    "cartons": 1,
+    "units_per_carton": 50,
+    "billable_lb_per_carton": 54,
+    "carrier_method": "Included in unit price ('1 Color 1 Side 1 Location Imprint and shipping to one location mainland in US')",
+    "estimate_low": 0.0,
+    "estimate_expected": 0.0,
+    "estimate_high": 0.0,
+    "confidence": "high",
+    "sources": [
+      "ESP+ __full 504089481 price grid 'includes': shipping to one location mainland US ($13.15 @50-99)",
+      "ESP+ __ship: 50/carton, 54 lb, 27x12x14"
+    ],
+    "notes": "One carton (dim 4536/139=32.6; 54 lb actual). Freight $0 extra if single ship-to holds. Confirm the inclusion covers standard ground, not expedited."
+  },
+  {
+    "item": "ALT. The Rebel Umbrella (Peerless 800IN) - pres 504076247",
+    "qty": 50,
+    "ship_from": "Newark, NJ 07105",
+    "zone": "5",
+    "cartons": 2,
+    "units_per_carton": 25,
+    "billable_lb_per_carton": 34,
+    "carrier_method": "Ground parcel, 2 cartons + $3.00 supplier handling charge",
+    "estimate_low": 79.17,
+    "estimate_expected": 104.56,
+    "estimate_high": 268.72,
+    "confidence": "medium-high",
+    "sources": [
+      "ESP+ __ship/__full 504076247: 25/carton, 34 lb, 32x10x10, FOB Newark NJ; Shipping Charge 'Handling charge' $3.00",
+      "ESP+ product page 551774115 note: shipping estimates based on rates to commercial delivery locations",
+      "ESP+ Estimate Shipping qty 50 (2 pkgs) to 31904: FedEx Ground $86.58, UPS Ground $265.72",
+      "UPS Ground 2026 daily commercial rates (idshipthat.app/shipping-rates/ups-ground, quadient.com/en-us/postage-rates/ups); fuel 29% per FedEx Ground historical fuel surcharge page (29.00-29.75% late Sep 2026) / UPS Ground ~27.25% Aug 2026 tracker"
+    ],
+    "notes": "Actual 34 lb > dim 3200/139=23 lb. Base UPS daily zone5 34 lb $39.36/carton. $3 handling assumed once per order (could be per carton). Optional individual remailer $5.35/ea is packaging, not freight."
+  },
+  {
+    "item": "ALT. The Madelyn Cotton Canvas Tote (Hit 30052) - pres 504060448",
+    "qty": 20,
+    "ship_from": "Largo, FL 33777 (ESP estimator origin 33733)",
+    "zone": "3",
+    "cartons": 2,
+    "units_per_carton": 10,
+    "billable_lb_per_carton": 40,
+    "carrier_method": "Ground parcel, 2 boxes",
+    "estimate_low": 61.86,
+    "estimate_expected": 82.48,
+    "estimate_high": 209.56,
+    "confidence": "medium-high",
+    "sources": [
+      "ESP+ __ship 504060448: 10/box, 22 lb, 25x17x13, FOB Largo FL",
+      "ESP+ Estimate Shipping qty 20 (2 pkgs) to 31904: FedEx Ground $82.04, UPS Ground $209.56",
+      "UPS Ground 2026 daily commercial rates (idshipthat.app/shipping-rates/ups-ground, quadient.com/en-us/postage-rates/ups); fuel 29% per FedEx Ground historical fuel surcharge page (29.00-29.75% late Sep 2026) / UPS Ground ~27.25% Aug 2026 tracker"
+    ],
+    "notes": "Dim 5525/139=39.7->40 lb billable vs 22 lb actual. Base UPS daily zone3 40 lb $31.97/box."
+  },
+  {
+    "item": "ALT. Slim Cooler Pocket Can Coolie (First Stage FS50) - pres 504061041",
+    "qty": 300,
+    "ship_from": "Not listed (made in China; price includes shipping)",
+    "zone": "n/a",
+    "cartons": 1,
+    "units_per_carton": 500,
+    "billable_lb_per_carton": 33,
+    "carrier_method": "Included in unit price ('1 color 1 location logo imprint and shipping cost')",
+    "estimate_low": 0.0,
+    "estimate_expected": 0.0,
+    "estimate_high": 0.0,
+    "confidence": "medium-high",
+    "sources": [
+      "ESP+ __full 504061041 price grid 'includes': 1 color 1 location logo imprint and shipping cost ($0.62 @300-499)",
+      "ESP+ __ship: 500/carton, 10 lb, 24x14x17"
+    ],
+    "notes": "Freight included. Confirm it covers a single US ground delivery to GA (no stated restriction). If it were not included: 1 carton, dim 5712/139=41 lb, origin unknown - roughly $45-90 ground."
+  }
+]

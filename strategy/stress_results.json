@@ -1,0 +1,752 @@
+{
+  "assumptions": {
+    "tax": 0.09,
+    "ship_to_zip": "31904",
+    "budget": 8000.0,
+    "gap_target": 50.0,
+    "levels": {
+      "cheapest": "Cheapest option",
+      "low": "Low",
+      "expected": "Expected",
+      "high": "High"
+    },
+    "fallback_freight_share": 0.08121667907669397,
+    "fallback_factors": {
+      "cheapest": 1.0,
+      "low": 0.85,
+      "expected": 1.0,
+      "high": 1.5
+    },
+    "freight_files": [
+      "freight_estimates_part1.json",
+      "freight_estimates_part2.json",
+      "manual estimate"
+    ],
+    "excluded_one_color": ["The Rebel Inverted Umbrella"],
+    "proofs": {
+      "Collapsible Can Cooler": [20.0, 10.0],
+      "Neoprene Slim Can Cooler": [20.0, 10.0],
+      "Leatherman® Rev": [12.5, 10.0]
+    }
+  },
+  "packages": {
+    "RECOMMENDED (Peerless Rebel)": {
+      "package": {
+        "Leatherman® Rev": 24,
+        "Stainless Steel Cup": 125,
+        "Two-Tone Inversion Umbrella": 50,
+        "Collapsible Can Cooler": 1710,
+        "Neoprene Slim Can Cooler": 500,
+        "Mobile Office Pencil Case": 75,
+        "Tres-Chic Metal Stylus Pen": 500,
+        "3-LED Mini Flashlight": 100,
+        "Large Canvas Boat Tote": 25
+      },
+      "merch": 7716.19,
+      "cost": 4493.02,
+      "profit": 3223.17,
+      "ours_60": 1933.9,
+      "pieces": 3109,
+      "freight": {
+        "cheapest": 425.66,
+        "low": 296.85,
+        "expected": 773.66,
+        "high": 1890.8
+      },
+      "allin": {
+        "cheapest": 8874.62,
+        "low": 8734.21,
+        "expected": 9253.94,
+        "high": 10471.62
+      },
+      "gap_cheapest": -874.62,
+      "under": {
+        "cheapest": false,
+        "low": false,
+        "expected": false,
+        "high": false
+      },
+      "freight_basis": {
+        "Leatherman® Rev": "study",
+        "Stainless Steel Cup": "study",
+        "Two-Tone Inversion Umbrella": "included",
+        "Collapsible Can Cooler": "free std (cheapest)",
+        "Neoprene Slim Can Cooler": "free std (cheapest)",
+        "Mobile Office Pencil Case": "study",
+        "Tres-Chic Metal Stylus Pen": "study",
+        "3-LED Mini Flashlight": "study",
+        "Large Canvas Boat Tote": "study"
+      }
+    },
+    "Recommended + Brand It umbrella": {
+      "package": {
+        "Leatherman® Rev": 24,
+        "Stainless Steel Cup": 125,
+        "Two-Tone Inversion Umbrella": 50,
+        "Collapsible Can Cooler": 1710,
+        "Neoprene Slim Can Cooler": 500,
+        "Mobile Office Pencil Case": 75,
+        "Tres-Chic Metal Stylus Pen": 500,
+        "3-LED Mini Flashlight": 100,
+        "Large Canvas Boat Tote": 25
+      },
+      "merch": 7716.19,
+      "cost": 4493.02,
+      "profit": 3223.17,
+      "ours_60": 1933.9,
+      "pieces": 3109,
+      "freight": {
+        "cheapest": 425.66,
+        "low": 296.85,
+        "expected": 773.66,
+        "high": 1890.8
+      },
+      "allin": {
+        "cheapest": 8874.62,
+        "low": 8734.21,
+        "expected": 9253.94,
+        "high": 10471.62
+      },
+      "gap_cheapest": -874.62,
+      "under": {
+        "cheapest": false,
+        "low": false,
+        "expected": false,
+        "high": false
+      },
+      "freight_basis": {
+        "Leatherman® Rev": "study",
+        "Stainless Steel Cup": "study",
+        "Two-Tone Inversion Umbrella": "included",
+        "Collapsible Can Cooler": "free std (cheapest)",
+        "Neoprene Slim Can Cooler": "free std (cheapest)",
+        "Mobile Office Pencil Case": "study",
+        "Tres-Chic Metal Stylus Pen": "study",
+        "3-LED Mini Flashlight": "study",
+        "Large Canvas Boat Tote": "study"
+      }
+    },
+    "Package A (client PDF)": {
+      "package": {
+        "Leatherman® Rev": 24,
+        "Stainless Steel Cup": 100,
+        "The Rebel Umbrella": 50,
+        "Collapsible Can Cooler": 1000,
+        "Slim Can Cooler": 300,
+        "Mobile Office Pencil Case": 65,
+        "Tres-Chic Metal Stylus Pen": 500,
+        "3-LED Mini Flashlight": 100,
+        "The Madelyn Cotton Canvas Tote Bag": 20
+      },
+      "merch": 6872.75,
+      "cost": 4255.0,
+      "profit": 2617.75,
+      "ours_60": 1570.65,
+      "pieces": 2159,
+      "freight": {
+        "cheapest": 443.14,
+        "low": 315.71,
+        "expected": 559.14,
+        "high": 1313.36
+      },
+      "allin": {
+        "cheapest": 7974.32,
+        "low": 7835.42,
+        "expected": 8100.76,
+        "high": 8922.86
+      },
+      "gap_cheapest": 25.68,
+      "under": {
+        "cheapest": true,
+        "low": true,
+        "expected": false,
+        "high": false
+      },
+      "freight_basis": {
+        "Leatherman® Rev": "study",
+        "Stainless Steel Cup": "study",
+        "The Rebel Umbrella": "study",
+        "Collapsible Can Cooler": "free std (cheapest)",
+        "Slim Can Cooler": "included",
+        "Mobile Office Pencil Case": "study",
+        "Tres-Chic Metal Stylus Pen": "study",
+        "3-LED Mini Flashlight": "study",
+        "The Madelyn Cotton Canvas Tote Bag": "study"
+      }
+    }
+  },
+  "max_profit_under_cap_at_high": {
+    "swaps": ["Large Canvas Boat Tote", "Two-Tone Inversion Umbrella"],
+    "as_is": {
+      "merch": 5980.55,
+      "cost": 3649.48,
+      "profit": 2331.07,
+      "ours_60": 1398.64,
+      "pieces": 2164,
+      "freight": {
+        "cheapest": 425.66,
+        "low": 296.85,
+        "expected": 541.66,
+        "high": 1190.8
+      },
+      "allin": {
+        "cheapest": 6982.77,
+        "low": 6842.37,
+        "expected": 7109.21,
+        "high": 7816.77
+      },
+      "gap_cheapest": 1017.23,
+      "under": {
+        "cheapest": true,
+        "low": true,
+        "expected": true,
+        "high": true
+      },
+      "freight_basis": {
+        "Leatherman® Rev": "study",
+        "Stainless Steel Cup": "study",
+        "Collapsible Can Cooler": "free std (cheapest)",
+        "Slim Can Cooler": "included",
+        "Mobile Office Pencil Case": "study",
+        "Tres-Chic Metal Stylus Pen": "study",
+        "3-LED Mini Flashlight": "study",
+        "Large Canvas Boat Tote": "study",
+        "Two-Tone Inversion Umbrella": "included"
+      }
+    },
+    "best_refill": {
+      "merch": 6090.55,
+      "cost": 3715.48,
+      "profit": 2375.07,
+      "ours_60": 1425.04,
+      "pieces": 2264,
+      "freight": {
+        "cheapest": 425.66,
+        "low": 296.85,
+        "expected": 541.66,
+        "high": 1190.8
+      },
+      "allin": {
+        "cheapest": 7102.67,
+        "low": 6962.27,
+        "expected": 7229.11,
+        "high": 7936.67
+      },
+      "gap_cheapest": 897.33,
+      "under": {
+        "cheapest": true,
+        "low": true,
+        "expected": true,
+        "high": true
+      },
+      "freight_basis": {
+        "Leatherman® Rev": "study",
+        "Stainless Steel Cup": "study",
+        "Collapsible Can Cooler": "free std (cheapest)",
+        "Slim Can Cooler": "included",
+        "Mobile Office Pencil Case": "study",
+        "Tres-Chic Metal Stylus Pen": "study",
+        "3-LED Mini Flashlight": "study",
+        "Large Canvas Boat Tote": "study",
+        "Two-Tone Inversion Umbrella": "included"
+      }
+    },
+    "best_package": {
+      "Leatherman® Rev": 24,
+      "Stainless Steel Cup": 100,
+      "Collapsible Can Cooler": 1000,
+      "Slim Can Cooler": 300,
+      "Mobile Office Pencil Case": 65,
+      "Tres-Chic Metal Stylus Pen": 500,
+      "3-LED Mini Flashlight": 200,
+      "Large Canvas Boat Tote": 25,
+      "Two-Tone Inversion Umbrella": 50
+    }
+  },
+  "best_near_cap": {
+    "Peerless Rebel": {
+      "package": {
+        "Leatherman® Rev": 24,
+        "Stainless Steel Cup": 100,
+        "Collapsible Can Cooler": 1024,
+        "Mobile Office Pencil Case": 65,
+        "Tres-Chic Metal Stylus Pen": 500,
+        "3-LED Mini Flashlight": 100,
+        "The Rebel Umbrella": 50,
+        "The Madelyn Cotton Canvas Tote Bag": 20,
+        "Slim Can Cooler": 300
+      },
+      "merch": 6895.89,
+      "cost": 4266.57,
+      "profit": 2629.32,
+      "ours_60": 1577.59,
+      "pieces": 2183,
+      "freight": {
+        "cheapest": 443.14,
+        "low": 315.71,
+        "expected": 617.14,
+        "high": 1488.36
+      },
+      "allin": {
+        "cheapest": 7999.54,
+        "low": 7860.64,
+        "expected": 8189.2,
+        "high": 9138.83
+      },
+      "gap_cheapest": 0.46,
+      "under": {
+        "cheapest": true,
+        "low": true,
+        "expected": false,
+        "high": false
+      },
+      "freight_basis": {
+        "Leatherman® Rev": "study",
+        "Stainless Steel Cup": "study",
+        "Collapsible Can Cooler": "free std (cheapest)",
+        "Mobile Office Pencil Case": "study",
+        "Tres-Chic Metal Stylus Pen": "study",
+        "3-LED Mini Flashlight": "study",
+        "The Rebel Umbrella": "study",
+        "The Madelyn Cotton Canvas Tote Bag": "study",
+        "Slim Can Cooler": "included"
+      }
+    },
+    "Brand It umbrella": {
+      "package": {
+        "Leatherman® Rev": 24,
+        "Stainless Steel Cup": 100,
+        "Two-Tone Inversion Umbrella": 50,
+        "Collapsible Can Cooler": 1397,
+        "Mobile Office Pencil Case": 65,
+        "Tres-Chic Metal Stylus Pen": 500,
+        "3-LED Mini Flashlight": 100,
+        "The Madelyn Cotton Canvas Tote Bag": 20,
+        "Full-Color Slim Can Cooler": 500
+      },
+      "merch": 6985.96,
+      "cost": 4141.45,
+      "profit": 2844.51,
+      "ours_60": 1706.7,
+      "pieces": 2756,
+      "freight": {
+        "cheapest": 353.14,
+        "low": 243.71,
+        "expected": 607.14,
+        "high": 1660.36
+      },
+      "allin": {
+        "cheapest": 7999.62,
+        "low": 7880.34,
+        "expected": 8276.48,
+        "high": 9424.49
+      },
+      "gap_cheapest": 0.38,
+      "under": {
+        "cheapest": true,
+        "low": true,
+        "expected": false,
+        "high": false
+      },
+      "freight_basis": {
+        "Leatherman® Rev": "study",
+        "Stainless Steel Cup": "study",
+        "Two-Tone Inversion Umbrella": "included",
+        "Collapsible Can Cooler": "free std (cheapest)",
+        "Mobile Office Pencil Case": "study",
+        "Tres-Chic Metal Stylus Pen": "study",
+        "3-LED Mini Flashlight": "study",
+        "The Madelyn Cotton Canvas Tote Bag": "study",
+        "Full-Color Slim Can Cooler": "free std (cheapest)"
+      }
+    }
+  },
+  "variants": [
+    {
+      "swaps": ["Large Canvas Boat Tote", "Two-Tone Inversion Umbrella"],
+      "as_is": {
+        "merch": 5980.55,
+        "cost": 3649.48,
+        "profit": 2331.07,
+        "ours_60": 1398.64,
+        "pieces": 2164,
+        "freight": {
+          "cheapest": 425.66,
+          "low": 296.85,
+          "expected": 541.66,
+          "high": 1190.8
+        },
+        "allin": {
+          "cheapest": 6982.77,
+          "low": 6842.37,
+          "expected": 7109.21,
+          "high": 7816.77
+        },
+        "gap_cheapest": 1017.23,
+        "under": {
+          "cheapest": true,
+          "low": true,
+          "expected": true,
+          "high": true
+        },
+        "freight_basis": {
+          "Leatherman® Rev": "study",
+          "Stainless Steel Cup": "study",
+          "Collapsible Can Cooler": "free std (cheapest)",
+          "Slim Can Cooler": "included",
+          "Mobile Office Pencil Case": "study",
+          "Tres-Chic Metal Stylus Pen": "study",
+          "3-LED Mini Flashlight": "study",
+          "Large Canvas Boat Tote": "study",
+          "Two-Tone Inversion Umbrella": "included"
+        }
+      },
+      "best_refill": {
+        "merch": 6090.55,
+        "cost": 3715.48,
+        "profit": 2375.07,
+        "ours_60": 1425.04,
+        "pieces": 2264,
+        "freight": {
+          "cheapest": 425.66,
+          "low": 296.85,
+          "expected": 541.66,
+          "high": 1190.8
+        },
+        "allin": {
+          "cheapest": 7102.67,
+          "low": 6962.27,
+          "expected": 7229.11,
+          "high": 7936.67
+        },
+        "gap_cheapest": 897.33,
+        "under": {
+          "cheapest": true,
+          "low": true,
+          "expected": true,
+          "high": true
+        },
+        "freight_basis": {
+          "Leatherman® Rev": "study",
+          "Stainless Steel Cup": "study",
+          "Collapsible Can Cooler": "free std (cheapest)",
+          "Slim Can Cooler": "included",
+          "Mobile Office Pencil Case": "study",
+          "Tres-Chic Metal Stylus Pen": "study",
+          "3-LED Mini Flashlight": "study",
+          "Large Canvas Boat Tote": "study",
+          "Two-Tone Inversion Umbrella": "included"
+        }
+      },
+      "best_package": {
+        "Leatherman® Rev": 24,
+        "Stainless Steel Cup": 100,
+        "Collapsible Can Cooler": 1000,
+        "Slim Can Cooler": 300,
+        "Mobile Office Pencil Case": 65,
+        "Tres-Chic Metal Stylus Pen": 500,
+        "3-LED Mini Flashlight": 200,
+        "Large Canvas Boat Tote": 25,
+        "Two-Tone Inversion Umbrella": 50
+      }
+    },
+    {
+      "swaps": ["none (package A)"],
+      "as_is": {
+        "merch": 6872.75,
+        "cost": 4255.0,
+        "profit": 2617.75,
+        "ours_60": 1570.65,
+        "pieces": 2159,
+        "freight": {
+          "cheapest": 443.14,
+          "low": 315.71,
+          "expected": 559.14,
+          "high": 1313.36
+        },
+        "allin": {
+          "cheapest": 7974.32,
+          "low": 7835.42,
+          "expected": 8100.76,
+          "high": 8922.86
+        },
+        "gap_cheapest": 25.68,
+        "under": {
+          "cheapest": true,
+          "low": true,
+          "expected": false,
+          "high": false
+        },
+        "freight_basis": {
+          "Leatherman® Rev": "study",
+          "Stainless Steel Cup": "study",
+          "The Rebel Umbrella": "study",
+          "Collapsible Can Cooler": "free std (cheapest)",
+          "Slim Can Cooler": "included",
+          "Mobile Office Pencil Case": "study",
+          "Tres-Chic Metal Stylus Pen": "study",
+          "3-LED Mini Flashlight": "study",
+          "The Madelyn Cotton Canvas Tote Bag": "study"
+        }
+      },
+      "best_refill": null,
+      "best_package": null
+    },
+    {
+      "swaps": ["Two-Tone Inversion Umbrella"],
+      "as_is": {
+        "merch": 6169.25,
+        "cost": 3776.7,
+        "profit": 2392.55,
+        "ours_60": 1435.53,
+        "pieces": 2159,
+        "freight": {
+          "cheapest": 353.14,
+          "low": 243.71,
+          "expected": 469.14,
+          "high": 1185.36
+        },
+        "allin": {
+          "cheapest": 7109.41,
+          "low": 6990.13,
+          "expected": 7235.85,
+          "high": 8016.52
+        },
+        "gap_cheapest": 890.59,
+        "under": {
+          "cheapest": true,
+          "low": true,
+          "expected": true,
+          "high": false
+        },
+        "freight_basis": {
+          "Leatherman® Rev": "study",
+          "Stainless Steel Cup": "study",
+          "Collapsible Can Cooler": "free std (cheapest)",
+          "Slim Can Cooler": "included",
+          "Mobile Office Pencil Case": "study",
+          "Tres-Chic Metal Stylus Pen": "study",
+          "3-LED Mini Flashlight": "study",
+          "The Madelyn Cotton Canvas Tote Bag": "study",
+          "Two-Tone Inversion Umbrella": "included"
+        }
+      },
+      "best_refill": null,
+      "best_package": null
+    },
+    {
+      "swaps": ["Full-Color Slim Can Cooler"],
+      "as_is": {
+        "merch": 7068.75,
+        "cost": 4309.4,
+        "profit": 2759.35,
+        "ours_60": 1655.61,
+        "pieces": 2159,
+        "freight": {
+          "cheapest": 443.14,
+          "low": 315.71,
+          "expected": 599.14,
+          "high": 1463.36
+        },
+        "allin": {
+          "cheapest": 8187.96,
+          "low": 8049.06,
+          "expected": 8358.0,
+          "high": 9300.0
+        },
+        "gap_cheapest": -187.96,
+        "under": {
+          "cheapest": false,
+          "low": false,
+          "expected": false,
+          "high": false
+        },
+        "freight_basis": {
+          "Leatherman® Rev": "study",
+          "Stainless Steel Cup": "study",
+          "The Rebel Umbrella": "study",
+          "Collapsible Can Cooler": "free std (cheapest)",
+          "Mobile Office Pencil Case": "study",
+          "Tres-Chic Metal Stylus Pen": "study",
+          "3-LED Mini Flashlight": "study",
+          "The Madelyn Cotton Canvas Tote Bag": "study",
+          "Full-Color Slim Can Cooler": "free std (cheapest)"
+        }
+      },
+      "best_refill": null,
+      "best_package": null
+    },
+    {
+      "swaps": ["Full-Color Slim Can Cooler", "Two-Tone Inversion Umbrella"],
+      "as_is": {
+        "merch": 6365.25,
+        "cost": 3831.1,
+        "profit": 2534.15,
+        "ours_60": 1520.49,
+        "pieces": 2159,
+        "freight": {
+          "cheapest": 353.14,
+          "low": 243.71,
+          "expected": 509.14,
+          "high": 1335.36
+        },
+        "allin": {
+          "cheapest": 7323.05,
+          "low": 7203.77,
+          "expected": 7493.09,
+          "high": 8393.66
+        },
+        "gap_cheapest": 676.95,
+        "under": {
+          "cheapest": true,
+          "low": true,
+          "expected": true,
+          "high": false
+        },
+        "freight_basis": {
+          "Leatherman® Rev": "study",
+          "Stainless Steel Cup": "study",
+          "Collapsible Can Cooler": "free std (cheapest)",
+          "Mobile Office Pencil Case": "study",
+          "Tres-Chic Metal Stylus Pen": "study",
+          "3-LED Mini Flashlight": "study",
+          "The Madelyn Cotton Canvas Tote Bag": "study",
+          "Full-Color Slim Can Cooler": "free std (cheapest)",
+          "Two-Tone Inversion Umbrella": "included"
+        }
+      },
+      "best_refill": null,
+      "best_package": null
+    },
+    {
+      "swaps": ["Large Canvas Boat Tote"],
+      "as_is": {
+        "merch": 6684.05,
+        "cost": 4127.78,
+        "profit": 2556.27,
+        "ours_60": 1533.76,
+        "pieces": 2164,
+        "freight": {
+          "cheapest": 515.66,
+          "low": 368.85,
+          "expected": 631.66,
+          "high": 1318.8
+        },
+        "allin": {
+          "cheapest": 7847.68,
+          "low": 7687.66,
+          "expected": 7974.12,
+          "high": 8723.11
+        },
+        "gap_cheapest": 152.32,
+        "under": {
+          "cheapest": true,
+          "low": true,
+          "expected": true,
+          "high": false
+        },
+        "freight_basis": {
+          "Leatherman® Rev": "study",
+          "Stainless Steel Cup": "study",
+          "The Rebel Umbrella": "study",
+          "Collapsible Can Cooler": "free std (cheapest)",
+          "Slim Can Cooler": "included",
+          "Mobile Office Pencil Case": "study",
+          "Tres-Chic Metal Stylus Pen": "study",
+          "3-LED Mini Flashlight": "study",
+          "Large Canvas Boat Tote": "study"
+        }
+      },
+      "best_refill": null,
+      "best_package": null
+    },
+    {
+      "swaps": ["Large Canvas Boat Tote", "Full-Color Slim Can Cooler"],
+      "as_is": {
+        "merch": 6880.05,
+        "cost": 4182.18,
+        "profit": 2697.87,
+        "ours_60": 1618.72,
+        "pieces": 2164,
+        "freight": {
+          "cheapest": 515.66,
+          "low": 368.85,
+          "expected": 671.66,
+          "high": 1468.8
+        },
+        "allin": {
+          "cheapest": 8061.32,
+          "low": 7901.3,
+          "expected": 8231.36,
+          "high": 9100.25
+        },
+        "gap_cheapest": -61.32,
+        "under": {
+          "cheapest": false,
+          "low": true,
+          "expected": false,
+          "high": false
+        },
+        "freight_basis": {
+          "Leatherman® Rev": "study",
+          "Stainless Steel Cup": "study",
+          "The Rebel Umbrella": "study",
+          "Collapsible Can Cooler": "free std (cheapest)",
+          "Mobile Office Pencil Case": "study",
+          "Tres-Chic Metal Stylus Pen": "study",
+          "3-LED Mini Flashlight": "study",
+          "Large Canvas Boat Tote": "study",
+          "Full-Color Slim Can Cooler": "free std (cheapest)"
+        }
+      },
+      "best_refill": null,
+      "best_package": null
+    },
+    {
+      "swaps": [
+        "Large Canvas Boat Tote",
+        "Full-Color Slim Can Cooler",
+        "Two-Tone Inversion Umbrella"
+      ],
+      "as_is": {
+        "merch": 6176.55,
+        "cost": 3703.88,
+        "profit": 2472.67,
+        "ours_60": 1483.6,
+        "pieces": 2164,
+        "freight": {
+          "cheapest": 425.66,
+          "low": 296.85,
+          "expected": 581.66,
+          "high": 1340.8
+        },
+        "allin": {
+          "cheapest": 7196.41,
+          "low": 7056.01,
+          "expected": 7366.45,
+          "high": 8193.91
+        },
+        "gap_cheapest": 803.59,
+        "under": {
+          "cheapest": true,
+          "low": true,
+          "expected": true,
+          "high": false
+        },
+        "freight_basis": {
+          "Leatherman® Rev": "study",
+          "Stainless Steel Cup": "study",
+          "Collapsible Can Cooler": "free std (cheapest)",
+          "Mobile Office Pencil Case": "study",
+          "Tres-Chic Metal Stylus Pen": "study",
+          "3-LED Mini Flashlight": "study",
+          "Large Canvas Boat Tote": "study",
+          "Full-Color Slim Can Cooler": "free std (cheapest)",
+          "Two-Tone Inversion Umbrella": "included"
+        }
+      },
+      "best_refill": null,
+      "best_package": null
+    }
+  ]
+}

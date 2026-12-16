@@ -1,0 +1,267 @@
+{
+  "_note": "ESP+ Shipping Estimator (espplus.com product pages), FedEx Ground per carton to Columbus, GA 31904, read Nov 12, 2026. Shipping = rate per carton x ceil(qty / units per carton), the way ESP+ computes it (every carton billed at full weight). carton 'ESP+' = supplier data in ESP+; 'est' = our October estimate where ESP+ has none or it is implausible.",
+  "Collapsible Can Cooler": {
+    "fedex": 42.39,
+    "per": 500,
+    "lb": 15,
+    "dims": [20, 16, 14],
+    "from": "Sugar Land, TX",
+    "carton": "est"
+  },
+  "Neoprene Slim Can Cooler": {
+    "fedex": 42.39,
+    "per": 250,
+    "lb": 16,
+    "dims": [20, 16, 14],
+    "from": "Sugar Land, TX",
+    "carton": "est"
+  },
+  "2L Waterproof Dry Bag": {
+    "fedex": 34.24,
+    "per": 100,
+    "lb": 37,
+    "dims": [20, 16, 16],
+    "from": "Jacksonville, FL",
+    "carton": "ESP+"
+  },
+  "Basic Manicure Set": {
+    "fedex": 30.47,
+    "per": 250,
+    "lb": 20,
+    "dims": [1, 1, 1],
+    "from": "Sugar Land, TX",
+    "carton": "ESP+"
+  },
+  "Deluxe First Aid Event Kit": {
+    "fedex": 77.5,
+    "per": 500,
+    "lb": 35,
+    "dims": [18, 18, 15],
+    "from": "Garden Grove, CA",
+    "carton": "ESP+"
+  },
+  "Sound Zone Wireless Earbuds": {
+    "fedex": 20.59,
+    "per": 10,
+    "lb": 8,
+    "dims": [18, 10, 7],
+    "from": "St. Petersburg, FL",
+    "carton": "ESP+"
+  },
+  "Boxed Cleaner Kit": {
+    "fedex": 27.38,
+    "per": 100,
+    "lb": 20,
+    "dims": [16, 16, 12],
+    "from": "Boca Raton, FL",
+    "carton": "est"
+  },
+  "Stainless Steel Cup": {
+    "fedex": 84.55,
+    "per": 240,
+    "lb": 28.66,
+    "dims": [20.47, 18.11, 15.35],
+    "from": "Diamond Bar, CA",
+    "carton": "ESP+"
+  },
+  "Premium Caddy Golf Towel": {
+    "fedex": 38.43,
+    "per": 50,
+    "lb": 25,
+    "dims": [20, 16, 12],
+    "from": "Golden Valley, MN",
+    "carton": "est"
+  },
+  "Leatherman® Rev": {
+    "fedex": 27.99,
+    "per": 24,
+    "lb": 18,
+    "dims": [11, 7, 6],
+    "from": "New York, NY",
+    "carton": "ESP+"
+  },
+  "3-LED Mini Flashlight": {
+    "fedex": 66.42,
+    "per": 500,
+    "lb": 28.66,
+    "dims": [21.65, 11.42, 12.2],
+    "from": "Los Angeles, CA",
+    "carton": "ESP+"
+  },
+  "Mobile Office Pencil Case": {
+    "fedex": 36.04,
+    "per": 100,
+    "lb": 18,
+    "dims": [13, 25, 11],
+    "from": "Lawrence, MA",
+    "carton": "ESP+"
+  },
+  "3\" × 5\" Waterproof Notebook": {
+    "fedex": 38.73,
+    "per": 200,
+    "lb": 28.66,
+    "dims": [13, 12.2, 5.9],
+    "from": "New York, NY",
+    "carton": "ESP+ (13 kg, 33x31x15 cm)"
+  },
+  "Magnetic Wireless Power Bank": {
+    "fedex": 50.36,
+    "per": 50,
+    "lb": 30,
+    "dims": [20, 14, 12],
+    "from": "Lakewood, CO",
+    "carton": "ESP+"
+  },
+  "15 Oz. BruMate Muv Fashion Colors": {
+    "fedex": 23.11,
+    "per": 12,
+    "lb": 17,
+    "dims": [17, 17, 8],
+    "from": "St. Petersburg, FL",
+    "carton": "ESP+"
+  },
+  "Tres-Chic Metal Stylus Pen": {
+    "fedex": 17.38,
+    "per": 100,
+    "lb": 4,
+    "dims": [12, 10, 6],
+    "from": "Shelbyville, TN",
+    "carton": "ESP+ (dims est)"
+  },
+  "Platinum Golf Kit": {
+    "fedex": 47.06,
+    "per": 25,
+    "lb": 30,
+    "dims": [20, 16, 16],
+    "from": "Golden Valley, MN",
+    "carton": "est"
+  },
+  "The Rebel Umbrella": {
+    "fedex": 43.87,
+    "per": 25,
+    "lb": 34,
+    "dims": [32, 10, 10],
+    "from": "Newark, NJ",
+    "carton": "ESP+"
+  },
+  "16 ft Locking Tape Measure": {
+    "fedex": 30.22,
+    "per": 100,
+    "lb": 30,
+    "dims": [18, 12, 12],
+    "from": "Hixson, TN",
+    "carton": "est"
+  },
+  "Women's Ponytail Cap": {
+    "fedex": 48.18,
+    "per": 100,
+    "lb": 16.5,
+    "dims": [18, 16, 18],
+    "from": "Greenvale, NY",
+    "carton": "ESP+"
+  },
+  "Men's Relaxed Golf Cap": {
+    "fedex": 28.28,
+    "per": 144,
+    "lb": 28,
+    "dims": [30, 9, 19],
+    "from": "Norcross, GA",
+    "carton": "ESP+ (Norcross is one of the supplier's listed ship points; Gardena, CA would be $81.33)"
+  },
+  "Large Canvas Boat Tote": {
+    "fedex": 75.44,
+    "per": 20,
+    "lb": 33,
+    "dims": [35, 17, 13],
+    "from": "Lafayette, CO",
+    "carton": "ESP+"
+  },
+  "Two-Tone Inversion Umbrella": {
+    "included": true,
+    "from": "Supplier",
+    "carton": "price includes shipping to one mainland-US address"
+  },
+  "prov1": {
+    "fedex": 47.06,
+    "per": 24,
+    "lb": 37,
+    "dims": [16, 12, 9],
+    "from": "Golden Valley, MN",
+    "carton": "est"
+  },
+  "golfset": {
+    "fedex": 24.76,
+    "per": 48,
+    "lb": 12,
+    "dims": [16, 12, 14],
+    "from": "Manassas, VA",
+    "carton": "est (ESP+ lists 288 in a 6x12x8 box)"
+  },
+  "pen": {
+    "fedex": 48.18,
+    "per": 1000,
+    "lb": 37.5,
+    "dims": [18, 16, 14],
+    "from": "Bridgeport, CT",
+    "carton": "ESP+"
+  },
+  "stand": {
+    "included": true
+  },
+  "callaway-chrome": {
+    "fedex": 44.46,
+    "per": 12,
+    "lb": 18,
+    "dims": [15, 15, 6],
+    "from": "Carlsbad, CA",
+    "carton": "ESP+ (12 boxes per carton; weight est, ESP+ lists 1.5 lb)"
+  },
+  "callaway-supersoft": {
+    "fedex": 44.46,
+    "per": 12,
+    "lb": 18,
+    "dims": [15, 15, 6],
+    "from": "Carlsbad, CA",
+    "carton": "ESP+ (12 boxes per carton; weight est)"
+  },
+  "sydney-cooler": {
+    "fedex": 41.58,
+    "per": 50,
+    "lb": 19,
+    "dims": [25, 17, 13],
+    "from": "Largo, FL",
+    "carton": "ESP+"
+  },
+  "koolpak-12": {
+    "fedex": 41.58,
+    "per": 20,
+    "lb": 15,
+    "dims": [25, 17, 13],
+    "from": "Largo, FL",
+    "carton": "ESP+"
+  },
+  "koolpak-36": {
+    "fedex": 41.58,
+    "per": 10,
+    "lb": 12,
+    "dims": [25, 17, 13],
+    "from": "Largo, FL",
+    "carton": "ESP+"
+  },
+  "yacht-tote-small": {
+    "fedex": 41.58,
+    "per": 25,
+    "lb": 26,
+    "dims": [25, 17, 13],
+    "from": "Largo, FL",
+    "carton": "ESP+"
+  },
+  "mini-boat-tote": {
+    "fedex": 49.76,
+    "per": 50,
+    "lb": 21,
+    "dims": [14, 15, 13],
+    "from": "El Monte, CA",
+    "carton": "ESP+"
+  }
+}

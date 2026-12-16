@@ -1,0 +1,82 @@
+[
+  {
+    "question_no": 1,
+    "product": "I Promotion Pro 'The Rebel' umbrella IPBX160A (presentation 504089484, ProductId 553446066)",
+    "answer": "ESP+ does NOT document full-color decoration. Full Color Process is 'No'. The methods listed are Heat Transfer, Screen Printed, and Unimprinted. Imprint colors are 'All colors / PMS Colors', and the base price includes only '1 color 1 location'. The $60 Heat Transfer charge is a required 'Imprint Method Charge' (type IMCH) with price = cost = $60, price code Z. It has no usage basis (raw data usage 'NONE', and the page shows no 'Per Order' label), no description of what it covers, and no color count. So whether it is per order or per color, and whether it covers multiple colors, is not stated. The listing has no run charges and no additional-color charges at all. Screen Printed has its own $35 required imprint method charge. The two-tone colorways are Navy Blue/White, Red/White, Royal Blue/White, and Black/Gray. The solid colors are Cyan Blue, Royal Blue, Red, Orange, Black, Yellow, Clouds, White, and Lime Green. Imprint area: 7\"w x 5\"h on the umbrella panel. Production 7-9 business days (rush 5), FOB Fredericksburg, TX, made in China.",
+    "confirmed": "partial",
+    "evidence": [
+      "Imprint Information: \"Full Color Process  No\"",
+      "\"Heat Transfer Charges ... Imprint Method Charge $60.00 $60.00 Z\" (no Per Order label)",
+      "__full: {type:IMCH, desc:'Heat Transfer', required:true, usage:'NONE', prices:[[1,0],60,60]}",
+      "\"Imprint Colors All colors PMS Colors\"; \"Price Includes: 1 color 1 location,imprint\"",
+      "Color: \"Navy Blue/White, Red/White, Royal Blue/White, Black/Gray\"",
+      "\"Imprint Sizes 7\\\" w x 5\\\" h\"; \"FOB Points Fredericksburg, TX 78624 USA\"; \"Production Time 7-9 business days\""
+    ],
+    "price_impact": "The $60 is net (price code Z, price = cost), so our margin has to be added on top. The 5-color logo cannot be priced from ESP+ data. Only 1 color is included, and no extra-color or full-color pricing exists. If the supplier quotes per color or adds a run charge, cost rises above $60 + the unit price. Treat the full-color logo on this item as unpriced, or quote a 1-color version.",
+    "still_needs_supplier": "Can heat transfer reproduce the 5-color logo (full-color/CMYK transfer)? Is the $60 per order, per color, or per location, and how many colors does it cover? Are there run charges per piece or per extra color? Is $60 net or retail?"
+  },
+  {
+    "question_no": 2,
+    "product": "Premium Imprint '24 oz Large Heavyweight Cotton Canvas Tote' PI781 (presentation 504089534, ProductId 556188032)",
+    "answer": "Full color is available: Full Color Process 'Yes', and the imprint methods are Full Color and Silkscreen. One $50 set-up charge (cost $35, code T) is labeled 'Per Order' and is listed under both the Full Color and Silkscreen methods. Neither ESP+ nor the raw data says it is per color. No run charges exist for full color or extra colors, and no extra-location charge is listed. However, the price includes only '1 color / 1 location', and ESP+ does not say whether a full-color imprint at the grid price carries a surcharge. Dimensions are confirmed: 'Size: 14\" H x 24\" W x 7\" D' (Sizes field 7\" x 24\" x 14\"). The body is natural canvas 'accented with bold colored trim'. The product image shows a natural body with solid colored handles and a solid colored bottom panel, no stripes. It also has a zippered top, a front slip pocket between the handles, and dual 30\" handles. Trim colors: Black, Red, Gray, Orange, Purple, Forest Green, Royal Blue, Light Blue, Navy Blue, Lime Green. Imprint: Front center pocket 6\"Hx6\"W or Back 6\"Hx6\"W. Virtual proof and art services are free. Production 5-7 business days (rush 3-5). No FOB point or country of origin is listed.",
+    "confirmed": "partial",
+    "evidence": [
+      "\"Full Color Process  Yes\"; \"Imprint Methods Full Color, Silkscreen\"",
+      "\"Full Color Charges ... Set-up Charge $50.00 $35.00 T Per Order\"",
+      "__full: STCH desc 'Full Color, Silkscreen, Laser Engraved', usage PORD, [[1,0],50,35]",
+      "\"Price Includes: 1 color / 1 location\"",
+      "\"The thick natural canvas is accented with bold colored trim\" ... \"Size: 14\\\" H x 24\\\" W x 7\\\" D.\"",
+      "\"Back: 6\\\" H x 6\\\" W Front Center Pocket: 6\\\" H x 6\\\" W\"; \"Virtual Proof Free\""
+    ],
+    "price_impact": "Per ESP+, a full-color quote is the unit price plus a single $50 per-order setup (net $35), not $50 per color. No run charge is listed. Dimensions and trim colors are unchanged. Note the zipper top and 6\"x6\" maximum imprint, which fit within the front pocket.",
+    "still_needs_supplier": "Is the full-color imprint included at the '1 color / 1 location' grid price, or is there a full-color run charge? What is the setup charge for each extra location (back)? What are the FOB/ship-from point and freight costs?"
+  },
+  {
+    "question_no": 3,
+    "product": "WBPromotion 'One or Full Color Can Cooler Beverage Holder- Slim' CanCooler-Slim (presentation 504089283, ProductId 554183723)",
+    "answer": "The product sells only 12oz Slim options: '12oz Slim One Color Imprint with Solid Color Background', '12oz Slim Full Color Imprint with Solid Color Background', and '12oz Slim Full Color Imprint with Full Color Background'. The grid titled '16oz Slim Full Color Imprint with Solid Color Background' is mislabeled. In the 'View all Price Grids' dialog it is attached to the option '12oz Slim Full Color Imprint with Solid Color Background'. So, for a full-color logo on a solid-color 12oz slim cooler, use that grid: $1.76 at 300-499 (net $0.88). For full-color artwork with a full-color background, the grid is $1.44 at 300-499 (net $0.72). Oddly, it is cheaper than the solid-background grid, which is likely a data error. ESP+ lists NO setup charge and NO proof charge for this product. The only charges are an optional $80 bottom-print location (cost $40, 'set up') and Shipping 'QUR' (required, price/cost QUR). Production is 4 business days ('Production: 4 Business Days - Free'). Made in China, with no FOB point listed. The supplier office is in Texas (8.25% TX sales tax if shipped to TX without a resale certificate). Materials conflict: the description says 4mm polyurethane foam, but the Materials field says Neoprene.",
+    "confirmed": "partial",
+    "evidence": [
+      "Price grid dialog: \"16oz Slim Full Color Imprint with Solid Color Background / Other: 12oz Slim Full Color Imprint with Solid Color Background ... 300 $1.76 $0.88\"",
+      "\"12oz Slim Full Color Imprint with Full Color Background ... 300 $1.44 $0.72\"",
+      "Sizes: \"12oz Slim One Color..., 12oz Slim Full Color Imprint with Solid Color Background, 12oz Slim Full Color...Full Color Background\"",
+      "\"Shipping Charge QUR QUR N/A\"; allCharges contain only LOCH $80 and SPCH QUR",
+      "\"Production: 4 Business Days - Free. Second side print, Full color Background print and Bottom Print is additional cost.\"",
+      "\"Manufactured In CHINA\"; \"made of soft and insulative 4mm thick polyurethane foam\" vs Materials \"Neoprene\""
+    ],
+    "price_impact": "For a full-color logo on a solid-color 12oz slim, use $1.76 at 300 (net $0.88), not $1.44. The $1.44 grid is the full-color-background version. ESP+ lists $0 setup and $0 proof for this item. However, the sibling WBPromotion listing (Collapsible, KZ98409-FullM) shows $50 full-color setup and a required $20 proof. The supplier may apply these here too, so budget about $70 contingency. Shipping is QUR and must be added separately.",
+    "still_needs_supplier": "Confirm which grid applies, and why full-color background ($1.44) is cheaper than solid background ($1.76). Does a setup or proof charge apply (the sibling listing shows $50 setup + $20 required proof)? Is the material foam or neoprene? What is the freight quote and ship-from point (China vs. TX)?"
+  },
+  {
+    "question_no": 4,
+    "product": "Brand It '48 inch Arc Two-Tone Inversion Umbrella' PELA0091 (presentation 504089481, ProductId 554834037)",
+    "answer": "ESP+ lists only single color names: Brown, Light Blue, Yellow, Orange, Red, Purple, Pink, Royal Blue, Gray, Burgundy. It does not list explicit two-tone combinations. The product image shows a black outer canopy with the colored inner layer, so 'two-tone' appears to be black outside plus the listed color inside. This comes from the image, not the data. Full color is offered (Full Color Process 'Yes'). The only full-color decoration charge is the $80 'Heat Transfer, Full Color' set-up (cost $48, code R, Per Order, required). No run charges or proof charges are listed. Silkscreen setup is $50/$30. However, the price includes '1 Color 1 Side 1 Location', and ESP+ does not say whether full color is included at grid price. Shipping is confirmed: the price includes 'shipping to one location mainland in US'. Notes: orders of 500+ 'qualify for sea shipping', and the price drops from $12.45 to $6.05 at 500, which implies longer transit. Production is 4 business days (rush 2). No country of origin is listed.",
+    "confirmed": "partial",
+    "evidence": [
+      "Color: \"Brown, Light Blue, Yellow, Orange, Red, Purple, Pink, Royal Blue, Gray, Burgundy\"",
+      "\"Full Color Charges ... Set-up Charge $80.00 $48.00 R Per Order\"",
+      "__full allCharges: only STCH Silkscreen $50/$30 and STCH 'Heat Transfer, Full Color' $80/$48",
+      "\"Price Includes: 1 Color 1 Side 1 Location Imprint and shipping to one location mainland in US\"",
+      "\"Orders of 500 pieces or more qualify for sea shipping.\"",
+      "\"Full Color Process  Yes\"; \"Imprint Sizes 7.88\\\"Lx5.91\\\"H\"; \"Production Time 4 business days\""
+    ],
+    "price_impact": "Per ESP+: unit price + $80 full-color setup (net $48), with freight to one mainland-US address included. No freight line is needed for a single drop. If 500+ pieces ship by sea at the $6.05 tier, lead time is likely weeks, not 4 days. Check the in-hands date.",
+    "still_needs_supplier": "List the exact two-tone combos (is the outer always black?). Is full color included at grid price with no run charge? What is the transit time for sea shipping at 500+? What is the country of origin?"
+  },
+  {
+    "question_no": 5,
+    "product": "WBPromotion 'Collapsible Can Cooler Holder' KZ98409-FullM (presentation 504088777, ProductId 554854710)",
+    "answer": "The $20 virtual proof (cost $10, code P) is labeled 'Required' on the product page. The raw charge data is inconsistent: required:false, but includes:'Required'. Treat it as required. Shipping is QUR: three required QUR shipping charges are tied to 'Imprint Option: Lowest Full Color Price' at 7 days, 4 days, and 2 days. ESP+ lists no FOB/ship-from point. Country of origin is China, and the distributor comments say the supplier office is in Texas (8.25% TX tax if shipped to TX). Other charges: setup $40 one color / $50 full color (Per Order), optional bottom print $80. Production is 4 business days, and 'different sizes will be considered as separate orders'.",
+    "confirmed": "partial",
+    "evidence": [
+      "\"Virtual Proof Charges ... Proof Charge $20.00 $10.00 P Required\"",
+      "__full: {type:PROF, required:false, includes:'Required', prices:[[1,0],20,10]}",
+      "\"Imprint Option: Lowest Full Color Price 7 days ... Shipping Charge QUR QUR N/A\" (also 4 days, 2 days)",
+      "\"Manufactured In CHINA\"; no FOB Points field shown",
+      "\"Set up Cost $40 (P) One Color. $50 (P) - Full Color.\"",
+      "\"Please note different sizes will be considered as separate orders.\""
+    ],
+    "price_impact": "Add the $20 proof (net $10) per order. Freight is not included and must be quoted (QUR), possibly with tiered speeds of 7/4/2 days. If multiple sizes are ordered, each size is a separate order, so setup and proof may apply per size.",
+    "still_needs_supplier": "Freight quote and ship-from location (China vs. TX). Do the 7/4/2-day QUR shipping options refer to production speed or transit? Is the proof per order or per size/design?"
+  }
+]

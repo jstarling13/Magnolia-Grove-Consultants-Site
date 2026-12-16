@@ -1,0 +1,334 @@
+[
+  {
+    "presentation_id": 504076247,
+    "name": "The Rebel Umbrella (#800IN)",
+    "supplier": "Peerless Umbrella Co Inc",
+    "qty": 50,
+    "grid_options": [
+      {
+        "grid": "(unnamed) - includes Single Color, Single Location Screen Print or Heat Transfer",
+        "unit_price_at_qty": 23.2,
+        "cost": 13.92,
+        "breaks": "25-99 $23.20 / 100-249 $22.30 / 250-599 $21.90 / 600-1199 $21.40 / 1200+ $20.50"
+      }
+    ],
+    "matching_grid": "(unnamed) single grid at $23.20 (the only grid); full-color logo requires the 4CP heat-transfer add-ons ($156 setup + $2.50/pc run), which the PDF already includes.",
+    "charges_classified": {
+      "a_required_in_pdf": [
+        "Set-up 4 color/4CP Heat Transfer $156 per design (once) - in PDF",
+        "Run charge first location 4 color/4CP Heat Transfer $2.50/pc x 50 = $125 - in PDF"
+      ],
+      "b_required_missing": [],
+      "c_likely_optional": [
+        "Shipping option: Handling charge $3.00 (usage NONE; treated as once per order)"
+      ],
+      "d_optional_or_na": [
+        "Less than Minimum $75/order - flagged required but only applies below 25 pcs (12 absolute min); N/A at 50",
+        "Screen Print setup $56 per color/design - flagged required but applies only to Screen Print; N/A for heat transfer",
+        "Heat Transfer 1-color setup $56 and 2-3 color setup $125 - alternatives to the $156 4CP setup",
+        "Run charges: 2-color HT $1.25/pc, 3-color HT $2.00/pc (alternatives); additional color screen print $1.25/pc",
+        "Additional location: screen print $2.50/pc; HT 1-2 color $1.25/pc; HT 3 color $2.00/pc; HT 4CP $2.50/pc",
+        "Re-order: screen print $25/color; heat transfer $35/design",
+        "PMS Matching (screen print only) $45/color",
+        "Packaging: corrugated remailer $5.35/pc; holiday tubes $8.75/pc"
+      ]
+    },
+    "arithmetic": "50 x $23.20 = $1,160.00 + $156 setup + 50 x $2.50 run = $1,441.00 required; + $3 handling = $1,444.00. Overhead (1441-1160)/1441 = 19.50%; (1444-1160)/1444 = 19.67%.",
+    "unknowns": [
+      "Confirm the $156 4CP setup replaces (not stacks on) the $56 base Heat Transfer setup; if stacked, +$56 ($1,497.00)",
+      "Handling charge $3 basis (per order vs per carton) - usage listed as NONE",
+      "Freight not in data; imported from China (longer lead time, possible freight surcharges)"
+    ],
+    "deal_rating": 3,
+    "deal_reason": "PDF is accurate (only ~$3 handling missing) but ~$28.82/pc all-in with ~19.5% fee overhead from the 4CP heat-transfer setup/run at only 50 pcs; one grid so no cheaper full-color option (1-color would be $1,216 / $24.32/pc but loses the full-color look).",
+    "notes": [
+      "Origin: CHINA.",
+      "No credit-card surcharge in data.",
+      "Qty 100 drops grid to $22.30.",
+      "Grid price/cost = 1.667 (cost is 60% of list, i.e. 40% distributor margin) - below the 2x baseline in the brief but identical across all six products in this group, so not product-specific. Setup/run charges carry cost = 80% of list (20% margin).",
+      "Odd: Heat Transfer 1-color setup cost $28 on $56 list (50% margin) and handling $2.70 on $3 list, unlike the 20% on other charges."
+    ],
+    "true_cost_required": 1441.0,
+    "true_cost_with_likely": 1444.0,
+    "per_piece_required": 28.82,
+    "per_piece_likely": 28.88,
+    "pdf_total": 1441.0,
+    "delta_vs_pdf": {
+      "required": 0.0,
+      "with_likely": 3.0
+    },
+    "fee_overhead_pct": {
+      "required": 19.5,
+      "with_likely": 19.67
+    }
+  },
+  {
+    "presentation_id": 504060649,
+    "name": "Mobile Office Pencil Case (#100063)",
+    "supplier": "Gemline",
+    "qty": 75,
+    "grid_options": [
+      {
+        "grid": "Black - includes 1 color/1 location transfer or 1 color/1 location print",
+        "unit_price_at_qty": 7.12,
+        "cost": 4.272,
+        "breaks": "65+ $7.12 (single tier, no quantity breaks)"
+      }
+    ],
+    "matching_grid": "Black ($7.12) - the only grid; matches the PDF's one-color print.",
+    "charges_classified": {
+      "a_required_in_pdf": ["Set-up One Color (Print) $70 per order - in PDF"],
+      "b_required_missing": [],
+      "c_likely_optional": [],
+      "d_optional_or_na": [
+        "Multi-Color Set-Up $110/order (listed twice in data - same charge, do not double count)",
+        "Multi-color run charge $1.25/pc (print) / Heat Transfer multi-color run $1.25/pc",
+        "Heat Transfer 1-color setup $70 (alternative to print setup)",
+        "Each additional location $1.25/pc (two listings)"
+      ]
+    },
+    "arithmetic": "75 x $7.12 = $534.00 + $70 setup = $604.00 (no likely-fee data). Overhead 70/604 = 11.59%.",
+    "unknowns": [
+      "If the client logo is actually multi-color (PDF says one-color): $110 multi-color setup instead of $70 (+$40) and +$1.25 x 75 = $93.75 -> $737.75 ($9.84/pc)",
+      "No proof/handling/shipping charges in data - freight unknown"
+    ],
+    "deal_rating": 4,
+    "deal_reason": "Clean: one required $70 setup, PDF exact, $8.05/pc all-in for a Gemline pencil case with ~11.6% fee overhead; no cheaper grid or quantity break exists.",
+    "notes": [
+      "Origin: CHINA.",
+      "No credit-card surcharge in data.",
+      "Grid price/cost = 1.667 (cost is 60% of list, i.e. 40% distributor margin) - below the 2x baseline in the brief but identical across all six products in this group, so not product-specific. Setup/run charges carry cost = 80% of list (20% margin)."
+    ],
+    "true_cost_required": 604.0,
+    "true_cost_with_likely": 604.0,
+    "per_piece_required": 8.0533,
+    "per_piece_likely": 8.0533,
+    "pdf_total": 604.0,
+    "delta_vs_pdf": {
+      "required": 0.0,
+      "with_likely": 0.0
+    },
+    "fee_overhead_pct": {
+      "required": 11.59,
+      "with_likely": 11.59
+    }
+  },
+  {
+    "presentation_id": 504074158,
+    "name": "Tres-Chic w/ Stylus - Laser Engraved - Metal Pen (#LWJ)",
+    "supplier": "Goldstar",
+    "qty": 500,
+    "grid_options": [
+      {
+        "grid": "Unimprinted",
+        "unit_price_at_qty": 0.76,
+        "cost": 0.456,
+        "breaks": "100-499 $0.78 / 500-999 $0.76 / 1000-2499 $0.74 / 2500-4999 $0.72 / 5000+ $0.70"
+      },
+      {
+        "grid": "Laser, Laser Max, Color Jet",
+        "unit_price_at_qty": 0.96,
+        "cost": 0.576,
+        "breaks": "100-499 $0.98 / 500-999 $0.96 / 1000-2499 $0.94 / 2500-4999 $0.92 / 5000+ $0.90"
+      }
+    ],
+    "matching_grid": "'Laser, Laser Max, Color Jet' at $0.96 (standard laser engraving).",
+    "charges_classified": {
+      "a_required_in_pdf": [],
+      "b_required_missing": [],
+      "c_likely_optional": [],
+      "d_optional_or_na": [
+        "Laser Max run charge $0.20/pc - flagged required but only if Laser Max method is chosen (+$100 at 500)",
+        "Color Jet run charge $0.30/pc - flagged required only for Color Jet (+$150 at 500)",
+        "2nd side laser $0.10/pc",
+        "2nd side color jet $0.20 (usage NONE)",
+        "Art Services $80 (optional)"
+      ]
+    },
+    "arithmetic": "500 x $0.96 = $480.00; no setup or required charges for standard laser. Overhead 0%.",
+    "unknowns": [
+      "No setup charge appears in the data at all - confirm with Goldstar that setup is free/included",
+      "Confirm standard laser (not Laser Max, +$100) is what the client expects",
+      "Origin not listed; freight unknown"
+    ],
+    "deal_rating": 5,
+    "deal_reason": "$0.96/pc all-in for a laser-engraved metal stylus pen with zero fees; decoration adds only $0.20 over blank.",
+    "notes": [
+      "No credit-card surcharge in data.",
+      "Pen cannot carry a full-color logo with laser; Color Jet (full color) would be $0.96 + $0.30 = $1.26/pc ($630).",
+      "Grid price/cost = 1.667 (cost is 60% of list, i.e. 40% distributor margin) - below the 2x baseline in the brief but identical across all six products in this group, so not product-specific. Setup/run charges carry cost = 80% of list (20% margin)."
+    ],
+    "true_cost_required": 480.0,
+    "true_cost_with_likely": 480.0,
+    "per_piece_required": 0.96,
+    "per_piece_likely": 0.96,
+    "pdf_total": 480.0,
+    "delta_vs_pdf": {
+      "required": 0.0,
+      "with_likely": 0.0
+    },
+    "fee_overhead_pct": {
+      "required": 0.0,
+      "with_likely": 0.0
+    }
+  },
+  {
+    "presentation_id": 504060448,
+    "name": "The Madelyn Cotton Canvas Tote Bag (#30052)",
+    "supplier": "Hit Promotional Products",
+    "qty": 20,
+    "grid_options": [
+      {
+        "grid": "NATURAL/BLACK, NATURAL/FOREST GREEN, NATURAL/NAVY, NATURAL/RED, NATURAL/ROYAL BLUE, EMBROIDERY SIDE1, S... (includes field not given)",
+        "unit_price_at_qty": 30.41,
+        "cost": 18.246,
+        "breaks": "10-19 $34.97 / 20-49 $30.41 / 50-99 $26.44 / 100-249 $22.99 / 250+ $19.99"
+      }
+    ],
+    "matching_grid": "The single grid at $30.41 with Transfer Side1 decoration.",
+    "charges_classified": {
+      "a_required_in_pdf": ["Transfer Side1 setup $95 per order - in PDF"],
+      "b_required_missing": [],
+      "c_likely_optional": [
+        "Transfer Side1 extra color charge $0.65 (run charge, usage NONE; assumed per piece per extra color) - 1 extra color x 20 = $13.00; up to $39.00 if a 4-color logo is billed as 3 extra colors"
+      ],
+      "d_optional_or_na": [
+        "Silk Screen Side1 setup $45 - flagged required but only for silk screen (N/A)",
+        "Silk screen extra color $0.50",
+        "Embroidery Side1 per-piece charge $6.99/$6.08/$5.29/$4.00 (N/A)",
+        "Embroidery tape charge $100 - flagged required, embroidery only (N/A)",
+        "Embroidery metallic thread $0.35/pc - flagged required, embroidery only (N/A)",
+        "Embroidery additional tape charge $35 (N/A)"
+      ]
+    },
+    "arithmetic": "20 x $30.41 = $608.20 + $95 setup = $703.20 required; + $0.65 x 20 = $13 extra color = $716.20. Overhead 95/703.20 = 13.51%; 108/716.20 = 15.08%.",
+    "unknowns": [
+      "Whether a full-color transfer incurs the $0.65 extra-color charge, and how many colors are counted (range $0-$39)",
+      "Grid 'includes' text not provided - confirm what decoration the base price covers",
+      "Freight unknown; imported from China"
+    ],
+    "deal_rating": 2,
+    "deal_reason": "~$35.16-$35.81/pc all-in for a cotton canvas tote is expensive, driven by the tiny 20-pc run (50 pcs would be $26.44) and a $95 setup; no cheaper full-color option on this product.",
+    "notes": [
+      "Origin: CHINA.",
+      "No credit-card surcharge in data.",
+      "Several charges flagged required:true (silk screen setup, embroidery tape, metallic thread) only apply to other imprint methods.",
+      "Grid price/cost = 1.667 (cost is 60% of list, i.e. 40% distributor margin) - below the 2x baseline in the brief but identical across all six products in this group, so not product-specific. Setup/run charges carry cost = 80% of list (20% margin)."
+    ],
+    "true_cost_required": 703.2,
+    "true_cost_with_likely": 716.2,
+    "per_piece_required": 35.16,
+    "per_piece_likely": 35.81,
+    "pdf_total": 703.2,
+    "delta_vs_pdf": {
+      "required": 0.0,
+      "with_likely": 13.0
+    },
+    "fee_overhead_pct": {
+      "required": 13.51,
+      "with_likely": 15.08
+    }
+  },
+  {
+    "presentation_id": 504076373,
+    "name": "16 Ft Tape Measure (#16TM)",
+    "supplier": "Gold Bond",
+    "qty": 250,
+    "grid_options": [
+      {
+        "grid": "(unnamed) - includes One color imprint",
+        "unit_price_at_qty": 6.25,
+        "cost": 3.75,
+        "breaks": "250-499 $6.25 / 500-749 $5.95 / 750-999 $5.65 / 1000-2499 $5.35 / 2500+ $5.05"
+      }
+    ],
+    "matching_grid": "(unnamed) single grid at $6.25 (priced for one-color imprint); full-color digital print is via the Full Color Digital Print setup charge, which the PDF includes.",
+    "charges_classified": {
+      "a_required_in_pdf": ["Full Color Digital Print setup $50 (usage NONE; once) - in PDF"],
+      "b_required_missing": [],
+      "c_likely_optional": [
+        "PMS Matching (Full Color Digital Print) $50 per color - assumed 1 brand color = $50"
+      ],
+      "d_optional_or_na": [
+        "Less than Minimum $50 (N/A at 250 = minimum)",
+        "Third-party shipping handling fee $7.50 per invoice (listed PQTY but text says per invoice; only if using a 3rd-party account)",
+        "Truck shipment handling $40 (3rd-party, truck only)",
+        "Drop shipments $6.25 / $5.63 / $5.00 per location",
+        "Spec sample $50",
+        "Art services $10 from the 3rd revision",
+        "Re-order $25 within 24 months"
+      ]
+    },
+    "arithmetic": "250 x $6.25 = $1,562.50 + $50 setup = $1,612.50 required; + $50 PMS match = $1,662.50. Overhead 50/1612.50 = 3.10%; 100/1662.50 = 6.02%.",
+    "unknowns": [
+      "Grid says 'One color imprint' - confirm full-color digital print has no extra per-piece run charge (none listed)",
+      "Number of PMS colors to match (if any) - $50 each",
+      "Origin not listed; freight unknown"
+    ],
+    "deal_rating": 3,
+    "deal_reason": "Low fee overhead (~3%) and PDF accurate at $6.45/pc, but $6.25 at the 250 minimum is a mid-to-high price for a 16 ft tape; 500 pcs would drop to $5.95.",
+    "notes": [
+      "No credit-card surcharge in data.",
+      "Handling fees ($40, $7.50) have cost = price (no distributor margin).",
+      "Grid price/cost = 1.667 (cost is 60% of list, i.e. 40% distributor margin) - below the 2x baseline in the brief but identical across all six products in this group, so not product-specific. Setup/run charges carry cost = 80% of list (20% margin)."
+    ],
+    "true_cost_required": 1612.5,
+    "true_cost_with_likely": 1662.5,
+    "per_piece_required": 6.45,
+    "per_piece_likely": 6.65,
+    "pdf_total": 1612.5,
+    "delta_vs_pdf": {
+      "required": 0.0,
+      "with_likely": 50.0
+    },
+    "fee_overhead_pct": {
+      "required": 3.1,
+      "with_likely": 6.02
+    }
+  },
+  {
+    "presentation_id": 504074150,
+    "name": "Platinum Golf Kit (#GKP20-TPVN)",
+    "supplier": "Ball Pro / Diversified Quality Kitchenware",
+    "qty": 25,
+    "grid_options": [
+      {
+        "grid": "(unnamed) - includes Full Color Imprint",
+        "unit_price_at_qty": 56.99,
+        "cost": 34.194,
+        "breaks": "25-74 $56.99 / 75-149 $55.99 / 150+ $54.99"
+      }
+    ],
+    "matching_grid": "(unnamed) single grid at $56.99 - includes full-color imprint, matching the PDF.",
+    "charges_classified": {
+      "a_required_in_pdf": ["Set Up Charge $80 (new order setup, usage NONE; once) - in PDF"],
+      "b_required_missing": [],
+      "c_likely_optional": [],
+      "d_optional_or_na": []
+    },
+    "arithmetic": "25 x $56.99 = $1,424.75 + $80 setup = $1,504.75. Overhead 80/1504.75 = 5.32%.",
+    "unknowns": [
+      "Only one charge listed - no data on proofs, handling, shipping or kit packaging; ask supplier",
+      "Origin not listed; freight unknown"
+    ],
+    "deal_rating": 3,
+    "deal_reason": "Transparent pricing (PDF exact, 5.3% fee overhead) at $60.19/pc all-in; value depends on kit contents, and quantity breaks are shallow ($1-$2).",
+    "notes": [
+      "No credit-card surcharge in data.",
+      "Grid price/cost = 1.667 (cost is 60% of list, i.e. 40% distributor margin) - below the 2x baseline in the brief but identical across all six products in this group, so not product-specific. Setup/run charges carry cost = 80% of list (20% margin)."
+    ],
+    "true_cost_required": 1504.75,
+    "true_cost_with_likely": 1504.75,
+    "per_piece_required": 60.19,
+    "per_piece_likely": 60.19,
+    "pdf_total": 1504.75,
+    "delta_vs_pdf": {
+      "required": 0.0,
+      "with_likely": 0.0
+    },
+    "fee_overhead_pct": {
+      "required": 5.32,
+      "with_likely": 5.32
+    }
+  }
+]

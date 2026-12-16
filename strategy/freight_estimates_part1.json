@@ -1,0 +1,286 @@
+{
+  "meta": {
+    "ship_to_zip_used": "31904 (per coordinator correction; original brief said Hamilton GA 31811)",
+    "ship_to_note": "Same zones for 31811 and 31904. ESP+ calculator adds ~$7.14 per package for 31811 (rural Delivery Area Surcharge); 31904 gets none. If goods actually go to 680 Mountain Dr, Hamilton 31811, add ~$7/carton.",
+    "primary_rate_source": "ESP+ 'Estimate Shipping' calculator (carrier daily rates), FedEx Ground line. It applies dim weight (L*W*H/139): Madelyn 22 lb actual in 25x17x13 priced the same as 40 lb. Its numbers match UPS 2026 Ground daily list rates (Quadient table) x ~1.26 fuel within about 5%.",
+    "ups_list_anchor_ground_2026": {
+      "z5": { "10lb": 20.46, "20lb": 26.97, "30lb": 35.95 },
+      "z6": { "20lb": 31.47, "30lb": 44.95 },
+      "z8": { "10lb": 26.29, "20lb": 43.33, "30lb": 62.08 }
+    },
+    "fuel_surcharge_ground_pct": 26,
+    "fuel_note": "Third-party report of the FedEx US Ground surcharge: 25.75% effective 2026-07-27. FedEx international express is 46% (05-Oct to 01-Nov-2026).",
+    "dim_divisor": 139,
+    "residential_surcharge": "not applied (commercial ship-to)",
+    "zones_to_319xx_318xx": {
+      "Buffalo NY 142": 5,
+      "Fredericksburg TX 786": 5,
+      "Sugar Land TX 774": 5,
+      "Diamond Bar CA 917": 8,
+      "San Diego/LA CA": 8,
+      "Lawrence MA 018": 6,
+      "Lafayette CO 800": 6,
+      "Largo FL 337": 4,
+      "Newark NJ 071": 5
+    },
+    "calculator_caveat": "UPS Ground lines from the ESP+ calculator were erratic and are not used: the same input returned $41.22 and $82.44, and UPS often came out 2-3x FedEx. Some runs also returned exactly 2x results until I waited for the result table to settle. All FedEx values below are settled single-run values.",
+    "low_expected_high_rule": "expected = ESP+ FedEx Ground calc (list + fuel). low = about 0.8x expected (supplier account discount), or $0 where the supplier says shipping is included or free. high = about 1.4-1.5x expected (supplier handling/markup, UPS list + DAS, extra carton), or an air-express scenario for China-origin items."
+  },
+  "items": [
+    {
+      "item": "Leatherman Rev (Compass Industries LM50) - pres 504060709",
+      "qty": 24,
+      "ship_from": "Buffalo, NY 14225",
+      "zone": 5,
+      "cartons": 1,
+      "units_per_carton": 24,
+      "billable_lb_per_carton": 18,
+      "carrier_method": "UPS/FedEx Ground",
+      "estimate_low": 22,
+      "estimate_expected": 28,
+      "estimate_high": 42,
+      "confidence": "high",
+      "sources": [
+        "ESP+ presentation helper __ship/__full 504060709",
+        "ESP+ Estimate Shipping calc: FedEx Ground $27.62 to 31904 ($34.76 to 31811)",
+        "https://www.quadient.com/en-us/postage-rates/ups"
+      ],
+      "notes": "Carton 11x7x6 in, 18 lb (dim 3.3 lb, so actual weight governs). The 18 lb listed for 24 units looks heavy (about 0.75 lb each), so this is conservative. The $9 'Drop or split shipments' charge does not apply to a single destination."
+    },
+    {
+      "item": "Stainless Steel Cup (Lifeel YP031) - pres 504060823",
+      "qty": 100,
+      "ship_from": "Diamond Bar, CA 91765 (supplier HQ; no FOB listed; may ship from China)",
+      "zone": 8,
+      "cartons": 1,
+      "units_per_carton": 240,
+      "billable_lb_per_carton": 25,
+      "carrier_method": "UPS/FedEx Ground",
+      "estimate_low": 50,
+      "estimate_expected": 75,
+      "estimate_high": 140,
+      "confidence": "low",
+      "sources": [
+        "ESP+ product page /products/555272708",
+        "ESP+ supplier page /suppliers/9334598",
+        "ESP+ Estimate Shipping calc FedEx Ground to 31904: partial box 14 lb in 18x16x12 = $58.05; 30 lb = $67.61; full carton 28.66 lb in 20.47x18.11x15.35 (dim 41 lb) = $83.42"
+      ],
+      "notes": "No FOB point or production time listed. The listed carton weight (28.66 lb) is identical to an unrelated supplier's flashlight carton, so it may be a placeholder. That weight implies 0.12 lb per cup; a real single-wall 304 cup is more like 0.2 lb, so 100 cups would be about 20-25 lb. Expected is roughly 25-30 lb billable, zone 8. High covers a China-direct or two-carton shipment. Get a supplier quote."
+    },
+    {
+      "item": "I Promotion Pro 'The Rebel' IPBX160A - pres 504089484",
+      "qty": 50,
+      "ship_from": "Fredericksburg, TX 78624",
+      "zone": 5,
+      "cartons": 2,
+      "units_per_carton": 25,
+      "billable_lb_per_carton": 34,
+      "carrier_method": "UPS/FedEx Ground",
+      "estimate_low": 70,
+      "estimate_expected": 87,
+      "estimate_high": 125,
+      "confidence": "high",
+      "sources": [
+        "https://espplus.com/products/553446066 (Production and Shipping)",
+        "ESP+ Estimate Shipping calc: FedEx Ground $86.58 to 31904 ($100.86 to 31811)"
+      ],
+      "notes": "Each case is 32x14x10 in (dim 32.2 lb) at 34 lb actual, so actual weight governs. No handling charges are listed. Made in China but ships from the TX FOB."
+    },
+    {
+      "item": "Collapsible Can Cooler Holder (WBPromotion KZ98409-FullM) - pres 504088777",
+      "qty": 1000,
+      "ship_from": "China (made in China); supplier HQ Sugar Land, TX 77479",
+      "zone": 5,
+      "cartons": 2,
+      "units_per_carton": 500,
+      "billable_lb_per_carton": 50,
+      "carrier_method": "Supplier-arranged (2/4/7-day options; quote on request)",
+      "estimate_low": 0,
+      "estimate_expected": 116,
+      "estimate_high": 350,
+      "confidence": "low",
+      "sources": [
+        "ESP+ __full 504088777: required SPCH 2/4/7 days = QUR",
+        "https://espplus.com/suppliers/564440",
+        "https://www.wbpromotion.com/shipping-delivery-policy (free US shipping on 4-7 day options; rush, insurance and international cost extra)",
+        "ESP+ calc FedEx Ground, Sugar Land TX to 31904, 2 x 28 lb at 24x18x16 = $116.00"
+      ],
+      "notes": "ESP+ gives no weight or carton data. Assumed about 0.05 lb each, so about 50-56 lb in 2 cartons. Low ($0) is WB's stated free standard US shipping, using the 7-day option. Expected is the cost as if shipped domestic ground from TX. High is 2-day air express from China (about 45 kg volumetric at roughly $6-8/kg including the 46% intl fuel surcharge). Get a WB quote for the 7-day option."
+    },
+    {
+      "item": "WBPromotion One or Full Color Can Cooler - Slim (CanCooler-Slim) - pres 504089283",
+      "qty": 300,
+      "ship_from": "China (made in China); supplier HQ Sugar Land, TX 77479",
+      "zone": 5,
+      "cartons": 1,
+      "units_per_carton": 300,
+      "billable_lb_per_carton": 28,
+      "carrier_method": "Supplier-arranged (quote on request)",
+      "estimate_low": 0,
+      "estimate_expected": 40,
+      "estimate_high": 150,
+      "confidence": "low",
+      "sources": [
+        "ESP+ __full 504089283: required SPCH 'Shipping' = QUR",
+        "https://www.wbpromotion.com/shipping-delivery-policy",
+        "ESP+ calc FedEx Ground, TX to 31904, 1 x 22 lb at 20x16x12 (dim 28) = $37.92"
+      ],
+      "notes": "No weight or carton data. Assumed neoprene slim at about 0.065 lb each, so about 20-22 lb. Low is WB's free standard shipping; high is air express from China. Get a WB quote."
+    },
+    {
+      "item": "[cross-check] Gemline Mobile Office Pencil Case - pres 504060649",
+      "qty": 75,
+      "ship_from": "Lawrence, MA 01843",
+      "zone": 6,
+      "cartons": 1,
+      "units_per_carton": 100,
+      "billable_lb_per_carton": 26,
+      "carrier_method": "UPS/FedEx Ground",
+      "estimate_low": 28,
+      "estimate_expected": 36,
+      "estimate_high": 55,
+      "confidence": "medium",
+      "sources": [
+        "ESP+ __ship 504060649",
+        "ESP+ calc FedEx Ground to 31811 $42.71, minus ~$7.14 DAS = ~$35.6 to 31904"
+      ],
+      "notes": "Carton 25x13x11 in (dim 25.7 lb) vs 18 lb actual, so dim weight governs. Gemline usually adds its own handling; high covers that."
+    },
+    {
+      "item": "[cross-check] Tres-Chic stylus pen (Goldstar LWJ) - pres 504074158",
+      "qty": 500,
+      "ship_from": "San Diego, CA 92154",
+      "zone": 8,
+      "cartons": 5,
+      "units_per_carton": 100,
+      "billable_lb_per_carton": 6,
+      "carrier_method": "UPS/FedEx Ground",
+      "estimate_low": 45,
+      "estimate_expected": 70,
+      "estimate_high": 120,
+      "confidence": "medium",
+      "sources": [
+        "ESP+ __ship 504074158 (4 lb per 100; no dims)",
+        "ESP+ calc to 31811: 5 cartons x 4 lb at assumed 12x10x6 = $154.45 (about $119 to 31904)",
+        "UPS z8 list anchor: ~20 lb x1.26 = ~$55"
+      ],
+      "notes": "Carton dimensions not given. Likely consolidated into 1-2 boxes of about 20 lb total. High is 5 separate cartons."
+    },
+    {
+      "item": "[cross-check] 3-LED Mini Flashlight (Anytime Promo ATTZ3681) - pres 504060690",
+      "qty": 200,
+      "ship_from": "Los Angeles, CA 90801 (FOB); product made overseas",
+      "zone": 8,
+      "cartons": 1,
+      "units_per_carton": 500,
+      "billable_lb_per_carton": 13,
+      "carrier_method": "Air freight to CA included; domestic leg to GA TBD",
+      "estimate_low": 0,
+      "estimate_expected": 40,
+      "estimate_high": 66,
+      "confidence": "low",
+      "sources": [
+        "ESP+ product page /products/554956928: grid 'Base on 1 color 1 side logo and shipping to CA'; 'price of quantity more than 12,000 pcs is based on sea freight'",
+        "ESP+ calc full carton 28.66 lb (dim 22) to 31811 = $72.68 (~$65.5 to 31904)"
+      ],
+      "notes": "The price includes freight to a California address (air freight under 12,000 pcs). Delivery to GA probably adds an upcharge of about the CA-to-GA ground leg: 200 units at about 0.057 lb each is roughly 12-13 lb, zone 8. Ask the supplier whether delivery to GA is included."
+    },
+    {
+      "item": "[cross-check] Premium Imprint 24 oz Canvas Tote PI781 - pres 504089534",
+      "qty": 25,
+      "ship_from": "Lafayette, CO 80026 (supplier HQ; no FOB listed)",
+      "zone": 6,
+      "cartons": 2,
+      "units_per_carton": 20,
+      "billable_lb_per_carton": 56,
+      "carrier_method": "UPS/FedEx Ground",
+      "estimate_low": 115,
+      "estimate_expected": 155,
+      "estimate_high": 215,
+      "confidence": "medium",
+      "sources": [
+        "ESP+ product page /products/556188032 (20/case, 33 lb, 35x17x13)",
+        "ESP+ supplier page /suppliers/9551198",
+        "UPS z6 list anchors x1.26 fuel"
+      ],
+      "notes": "Not run in the calculator. Case 1: 35x17x13 = dim 55.6 lb, about $100. Case 2 holds 5 totes, about 10 lb, in a smaller box (about dim 29 lb, ~$55). High assumes two full-size cases."
+    },
+    {
+      "item": "[alt cross-check] Peerless The Rebel 800IN - pres 504076247",
+      "qty": 50,
+      "ship_from": "Newark, NJ 07105",
+      "zone": 5,
+      "cartons": 2,
+      "units_per_carton": 25,
+      "billable_lb_per_carton": 34,
+      "carrier_method": "UPS/FedEx Ground",
+      "estimate_low": 72,
+      "estimate_expected": 90,
+      "estimate_high": 128,
+      "confidence": "high",
+      "sources": [
+        "ESP+ __ship/__full 504076247 (handling charge $3)",
+        "ESP+ calc to 31811 $100.86 (2 x 34 lb), about $86.6 to 31904"
+      ],
+      "notes": "Includes the $3 handling charge."
+    },
+    {
+      "item": "[alt cross-check] Brand It 48in Arc Two-Tone Inversion Umbrella PELA0091 - pres 504089481",
+      "qty": 50,
+      "ship_from": "n/a (shipping included)",
+      "zone": null,
+      "cartons": 1,
+      "units_per_carton": 50,
+      "billable_lb_per_carton": 54,
+      "carrier_method": "Included in unit price",
+      "estimate_low": 0,
+      "estimate_expected": 0,
+      "estimate_high": 0,
+      "confidence": "high",
+      "sources": [
+        "ESP+ __full 504089481: price includes '1 Color 1 Side 1 Location Imprint and shipping to one location mainland in US'"
+      ],
+      "notes": "Freight is included for one mainland-US location."
+    },
+    {
+      "item": "[alt cross-check] Madelyn Cotton Canvas Tote (Hit 30052) - pres 504060448",
+      "qty": 20,
+      "ship_from": "Largo, FL 33777",
+      "zone": 4,
+      "cartons": 2,
+      "units_per_carton": 10,
+      "billable_lb_per_carton": 40,
+      "carrier_method": "UPS/FedEx Ground",
+      "estimate_low": 66,
+      "estimate_expected": 82,
+      "estimate_high": 115,
+      "confidence": "medium",
+      "sources": [
+        "ESP+ __ship 504060448 (10/box, 22 lb, 25x17x13)",
+        "ESP+ calc to 31811 $96.34 (dim 40 lb x2), about $82 to 31904"
+      ],
+      "notes": "Dim weight governs."
+    },
+    {
+      "item": "[alt cross-check] First Stage Slim Cooler Pocket Can Coolie FS50 - pres 504061041",
+      "qty": 300,
+      "ship_from": "n/a (shipping included)",
+      "zone": null,
+      "cartons": 1,
+      "units_per_carton": 500,
+      "billable_lb_per_carton": null,
+      "carrier_method": "Included in unit price",
+      "estimate_low": 0,
+      "estimate_expected": 0,
+      "estimate_high": 0,
+      "confidence": "high",
+      "sources": [
+        "ESP+ __full 504061041: price includes '1 color 1 location logo imprint and shipping cost'"
+      ],
+      "notes": "Freight is included."
+    }
+  ],
+  "totals_items_1_5": { "low": 142, "expected": 346, "high": 807 },
+  "totals_items_6_9_crosscheck": { "low": 188, "expected": 301, "high": 456 },
+  "totals_items_1_9": { "low": 330, "expected": 647, "high": 1263 }
+}

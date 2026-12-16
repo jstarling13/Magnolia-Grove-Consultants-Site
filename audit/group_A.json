@@ -1,0 +1,478 @@
+[
+  {
+    "presentation_id": 504088777,
+    "name": "Collapsible Can Cooler Holder (KZ98409-FullM)",
+    "supplier": "WBPromotion",
+    "grid_options": [
+      {
+        "grid": "Foam Can Coolers - One Color Imprint 12oz",
+        "unit_at_1000": 0.658,
+        "cost": 0.329
+      },
+      {
+        "grid": "Neoprene Can Coolers - One Color Imprint 12oz",
+        "unit_at_1000": 0.97,
+        "cost": 0.485
+      },
+      {
+        "grid": "Foam Can Coolers - Full Color Print with Solid Color Background 12oz",
+        "unit_at_1000": 0.964,
+        "cost": 0.482
+      },
+      {
+        "grid": "Neoprene Can Coolers - Full Color Print with Solid Color Background 12oz",
+        "unit_at_1000": 1.898,
+        "cost": 0.949
+      },
+      {
+        "grid": "Foam Can Coolers - Full Color Print with Full Color Background 12oz (front+back)",
+        "unit_at_1000": 0.98,
+        "cost": 0.49
+      },
+      {
+        "grid": "Neoprene Can Coolers - Full Color Print with Full Color Background 12oz (front+back)",
+        "unit_at_1000": 2.258,
+        "cost": 1.129
+      },
+      {
+        "grid": "Neoprene - One Color Imprint Slim 12oz",
+        "unit_at_1000": 1.27,
+        "cost": 0.635
+      },
+      {
+        "grid": "Neoprene - Full Color w/ Solid Color Background Slim 12oz",
+        "unit_at_1000": 2.078,
+        "cost": 1.039
+      },
+      {
+        "grid": "Neoprene - Full Color w/ Full Color Background Slim 12oz",
+        "unit_at_1000": 2.458,
+        "cost": 1.229
+      },
+      {
+        "grid": "Neoprene - One Color Imprint Slim 16oz",
+        "unit_at_1000": 1.4,
+        "cost": 0.7
+      },
+      {
+        "grid": "Neoprene - Full Color w/ Solid Color Background Slim 16oz",
+        "unit_at_1000": 1.13,
+        "cost": 0.565
+      },
+      {
+        "grid": "Neoprene - Full Color w/ Full Color Background Slim 16oz",
+        "unit_at_1000": 1.18,
+        "cost": 0.59
+      },
+      {
+        "grid": "Order Less Than MOQ - One Color Imprint Foam 12oz",
+        "unit_at_1000": "n/a (sub-MOQ grid, 0.88 flat)",
+        "cost": 0.44
+      }
+    ],
+    "matching_grid": "Foam Can Coolers - Full Color Print with Solid Color Background 12oz @ $0.964 (1,000-2,499). PDF shows $0.96 (rounded/understated by $0.004/pc = $4). Note $0.96 is also the 100-199 price of the Foam ONE-color grid, so confirm which grid the PDF intended.",
+    "charges_classified": {
+      "a_required_in_pdf": [
+        {
+          "name": "Set-up - Full Color Dye-Sublimated Imprint",
+          "usage": "PORD",
+          "amount": 50.0
+        }
+      ],
+      "b_required_missing": [
+        {
+          "name": "Proof Charge - Virtual Proof",
+          "usage": "NONE (treated once/order)",
+          "amount": 20.0,
+          "note": "required flag=false but charge 'includes' field says 'Required'"
+        },
+        {
+          "name": "Shipping Charge (2/4/7-day options)",
+          "usage": "NONE",
+          "amount": "QUR",
+          "note": "flagged required; price quote-on-request"
+        }
+      ],
+      "c_likely_optional": [],
+      "d_optional": [
+        {
+          "name": "Add. Location - Printing on bottom",
+          "usage": "PORD",
+          "amount": 80.0
+        },
+        {
+          "name": "Set-up - One Color Imprint",
+          "usage": "PORD",
+          "amount": 40.0,
+          "note": "only for one-color grids, not applicable to full color"
+        }
+      ]
+    },
+    "true_cost_required": 1034.0,
+    "true_cost_with_likely": 1034.0,
+    "per_piece_required": 1.034,
+    "per_piece_likely": 1.034,
+    "pdf_total": 1010.0,
+    "delta_vs_pdf": 24.0,
+    "fee_overhead_pct": {
+      "required": 6.77,
+      "likely": 6.77
+    },
+    "arithmetic": "0.964x1000=964 + setup 50 + virtual proof 20 = 1034.00 (+ shipping QUR). Overhead 70/1034=6.77%.",
+    "unknowns": [
+      "Shipping charge (required, QUR) - imported from China",
+      "Which grid PDF meant ($0.96 vs $0.964)"
+    ],
+    "deal_rating": 4,
+    "deal_reason": "~$1.03/pc all-in for a full-color collapsible cooler with only ~7% fee overhead; normal 2x markup; main risk is QUR shipping on a China import.",
+    "notes": "Origin CHINA. All grids and charges priced exactly 2x cost (normal). Foam full-color FRONT+BACK grid is only $0.98 (+$16 total) - better look for almost the same money. Foam one-color is $0.658 (+$40 setup = $698) if a 1-color logo is acceptable (different look). No credit-card surcharge in data."
+  },
+  {
+    "presentation_id": 504061056,
+    "name": "Collapsible Insulated Can Cooler Sleeve (CH100)",
+    "supplier": "Prime Line",
+    "grid_options": [
+      {
+        "grid": "Single color grid (BLACK, BLUE-NAVY, ... )",
+        "unit_at_1000": 0.83,
+        "cost": 0.498,
+        "note": "blank/base price; decoration billed via run charges"
+      },
+      {
+        "grid": "Method: 4CP Transfer (full color)",
+        "effective_unit": 1.78,
+        "calc": "0.83 + 0.95 run"
+      },
+      {
+        "grid": "Method: Spot Color Transfer",
+        "effective_unit": 1.48,
+        "calc": "0.83 + 0.65 run, setup $60"
+      },
+      {
+        "grid": "Method: Silkscreen 1 color",
+        "effective_unit": 0.83,
+        "calc": "setup $60; +0.45/pc per added color/location"
+      }
+    ],
+    "matching_grid": "Base grid @ $0.83 (600-1,199) + 4CP Transfer run charge $0.95 = $1.78 - matches PDF.",
+    "charges_classified": {
+      "a_required_in_pdf": [
+        {
+          "name": "Setup - 4CP Transfer",
+          "usage": "PORD",
+          "amount": 30.0
+        },
+        {
+          "name": "Run Charge - 4CP Transfer",
+          "usage": "PQTY",
+          "amount": 0.95,
+          "total": 950.0
+        }
+      ],
+      "b_required_missing": [
+        {
+          "name": "Shipping - Insurance fee",
+          "usage": "NONE",
+          "amount": 3.0,
+          "note": "flag optional but text says 'applied to every order'"
+        },
+        {
+          "name": "Shipping - Per box handling fee",
+          "usage": "per carton",
+          "amount": 4.5,
+          "note": "text says applies in addition to billed freight on all orders; carton count unknown, 1 carton minimum used"
+        }
+      ],
+      "c_likely_optional": [
+        {
+          "name": "PMS Match - per color matched",
+          "usage": "NONE",
+          "amount": 40.0,
+          "note": "1 color assumed; often unnecessary for 4CP process print"
+        }
+      ],
+      "d_optional": [
+        {
+          "name": "Re-order setup 4CP",
+          "amount": 16.25
+        },
+        {
+          "name": "Color change",
+          "amount": 35.0
+        },
+        {
+          "name": "Exact quantity charge",
+          "amount": 30.0
+        },
+        {
+          "name": "Copy change",
+          "amount": 25.0
+        },
+        {
+          "name": "Spot Color Transfer setup/run",
+          "amount": "60 + 0.65/pc",
+          "note": "alternate method"
+        },
+        {
+          "name": "Silkscreen setup / re-order",
+          "amount": "60 / 30",
+          "note": "alternate method"
+        },
+        {
+          "name": "Run - additional colors/locations (pad/screen)",
+          "amount": "0.45/pc",
+          "note": "flagged required but only for added screen colors/locations"
+        },
+        {
+          "name": "Drop/split shipment",
+          "amount": "5/location after first"
+        },
+        {
+          "name": "Third-party shipment",
+          "amount": "4.50/carton"
+        },
+        {
+          "name": "International admin fee",
+          "amount": 25.0
+        },
+        {
+          "name": "Export documentation",
+          "amount": 50.0
+        },
+        {
+          "name": "3-day upgrade",
+          "amount": "QUR"
+        }
+      ]
+    },
+    "true_cost_required": 1817.5,
+    "true_cost_with_likely": 1857.5,
+    "per_piece_required": 1.8175,
+    "per_piece_likely": 1.8575,
+    "pdf_total": 1810.0,
+    "delta_vs_pdf": 7.5,
+    "fee_overhead_pct": {
+      "required": 54.33,
+      "likely": 55.32
+    },
+    "arithmetic": "0.83x1000=830 + 4CP run 0.95x1000=950 + setup 30 = 1810 (PDF) + insurance 3 + handling 4.50x1 carton = 1817.50; + PMS 40 = 1857.50. Overhead 987.5/1817.5=54.33%.",
+    "unknowns": [
+      "Billed freight (not listed)",
+      "Carton count for per-box handling fee",
+      "Origin not stated"
+    ],
+    "deal_rating": 2,
+    "deal_reason": "$1.82/pc all-in, 54% of cost is fees (the $0.95 4CP run charge alone exceeds the item price); the new collapsible cooler gives full color for ~$1.03/pc.",
+    "notes": "Margin: price/cost 1.667 (40% margin, below 2x norm, standard Prime Line discount); charges at 80% cost (20% margin). COMPARISON @1,000 vs new 504088777: new = $1,034.00 ($1.034/pc) vs old = $1,817.50 ($1.8175/pc) -> new saves $783.50 (43.1%); vs old likely $1,857.50 the saving is $823.50. Even the new Neoprene full-color 12oz ($1,968) costs more than old, so the saving relies on the FOAM full-color grid. Old one is domestic-supplier (Prime Line) with listed shipping fees; new is China import with QUR shipping."
+  },
+  {
+    "presentation_id": 504061041,
+    "name": "Slim Cooler Pocket Can Coolie (FS50)",
+    "supplier": "First Stage Promotion",
+    "grid_options": [
+      {
+        "grid": "(unnamed) - includes 1 color 1 location imprint and shipping cost",
+        "unit_at_300": 0.62,
+        "cost": 0.372
+      }
+    ],
+    "matching_grid": "Only grid: $0.62 (300-499), 1-color 1-location silkscreen incl. shipping - matches PDF (silkscreen). No full-color option exists in the data.",
+    "charges_classified": {
+      "a_required_in_pdf": [
+        {
+          "name": "Set-up - Silkscreen",
+          "usage": "PORD",
+          "amount": 50.0
+        }
+      ],
+      "b_required_missing": [],
+      "c_likely_optional": [],
+      "d_optional": []
+    },
+    "true_cost_required": 236.0,
+    "true_cost_with_likely": 236.0,
+    "per_piece_required": 0.7867,
+    "per_piece_likely": 0.7867,
+    "pdf_total": 236.0,
+    "delta_vs_pdf": 0.0,
+    "fee_overhead_pct": {
+      "required": 21.19,
+      "likely": 21.19
+    },
+    "arithmetic": "0.62x300=186 + setup 50 = 236.00. Overhead 50/236=21.19%.",
+    "unknowns": [
+      "Full-color imprint not offered - if mockup shows full-color logo, ask supplier (unknown/QUR)",
+      "Extra colors/PMS not listed"
+    ],
+    "deal_rating": 4,
+    "deal_reason": "$0.79/pc all-in with shipping included and no hidden fees; fee overhead 21% only because $50 setup is spread over 300 pcs.",
+    "notes": "Origin CHINA. Qty 300 sits exactly on a price break (299 pcs would be $0.98). Product margin 1.667 (below 2x norm); setup $50 price = $50 cost (zero margin on setup - unusual). No credit-card surcharge in data."
+  },
+  {
+    "presentation_id": 504060823,
+    "name": "Stainless Steel Cup (YP031)",
+    "supplier": "Lifeel Inc",
+    "grid_options": [
+      {
+        "grid": "(unnamed), includes field empty",
+        "unit_at_150": 3.38,
+        "cost": 2.028
+      }
+    ],
+    "matching_grid": "Only grid: $3.38 (100-249) - matches PDF (silkscreen).",
+    "charges_classified": {
+      "a_required_in_pdf": [
+        {
+          "name": "Set-up - Silkscreen",
+          "usage": "PORD",
+          "amount": 50.0
+        }
+      ],
+      "b_required_missing": [],
+      "c_likely_optional": [],
+      "d_optional": []
+    },
+    "true_cost_required": 557.0,
+    "true_cost_with_likely": 557.0,
+    "per_piece_required": 3.7133,
+    "per_piece_likely": 3.7133,
+    "pdf_total": 557.0,
+    "delta_vs_pdf": 0.0,
+    "fee_overhead_pct": {
+      "required": 8.98,
+      "likely": 8.98
+    },
+    "arithmetic": "3.38x150=507 + setup 50 = 557.00. Overhead 50/557=8.98%.",
+    "unknowns": [
+      "Grid 'includes' is blank - imprint colors/location included not stated",
+      "Freight not listed",
+      "Run charges for extra colors not listed",
+      "Origin not stated"
+    ],
+    "deal_rating": 4,
+    "deal_reason": "$3.71/pc all-in for stainless drinkware with only a $50 setup (9% overhead); confirm imprint and freight since the listing is sparse.",
+    "notes": "Margin 1.667 on product (below 2x norm); setup 50 vs cost 35. No credit-card surcharge in data."
+  },
+  {
+    "presentation_id": 504060709,
+    "name": "Leatherman Rev (LM50)",
+    "supplier": "Compass Industries Inc",
+    "grid_options": [
+      {
+        "grid": "Leatherman Rev",
+        "unit_at_24": 66.5,
+        "cost": 43.225,
+        "next_breaks": "48-143 $65.50; 144+ $62.95"
+      }
+    ],
+    "matching_grid": "Only grid: $66.50 (24-47) - matches PDF (laser engraving).",
+    "charges_classified": {
+      "a_required_in_pdf": [
+        {
+          "name": "Laser Engraving Setup (per location)",
+          "usage": "NONE",
+          "amount": 70.0
+        }
+      ],
+      "b_required_missing": [
+        {
+          "name": "Paper Proof",
+          "usage": "PORD",
+          "amount": 12.5,
+          "note": "flagged required"
+        }
+      ],
+      "c_likely_optional": [
+        {
+          "name": "Art Services",
+          "amount": "QUR",
+          "note": "flagged required; only if art not engrave-ready"
+        }
+      ],
+      "d_optional": [
+        {
+          "name": "2nd Location Engraving",
+          "usage": "PQTY",
+          "amount": "QUR"
+        },
+        {
+          "name": "Laser Re-order",
+          "amount": 40.0
+        },
+        {
+          "name": "Spec Sample",
+          "amount": "35 + item + setup"
+        },
+        {
+          "name": "Rush Service",
+          "amount": "QUR"
+        },
+        {
+          "name": "Drop/split shipment",
+          "amount": "9/location (max 5)"
+        },
+        {
+          "name": "Less than Minimum",
+          "amount": 40.0,
+          "note": "N/A at 24 (catalog min); absolute min 12"
+        }
+      ]
+    },
+    "true_cost_required": 1678.5,
+    "true_cost_with_likely": 1678.5,
+    "per_piece_required": 69.9375,
+    "per_piece_likely": 69.9375,
+    "pdf_total": 1666.0,
+    "delta_vs_pdf": 12.5,
+    "fee_overhead_pct": {
+      "required": 4.92,
+      "likely": 4.92
+    },
+    "arithmetic": "66.50x24=1596 + setup 70 + paper proof 12.50 = 1678.50. Overhead 82.5/1678.5=4.92%.",
+    "unknowns": ["Art Services QUR", "2nd location QUR", "Rush QUR", "Freight not listed"],
+    "deal_rating": 3,
+    "deal_reason": "Fair for a name-brand (MAP-priced) Leatherman: low ~5% fee load, but ~$69.94/pc and only a $1/pc break at 48.",
+    "notes": "Origin U.S.A. Supplier flags EVERY charge required (incl. rush, re-order, samples, drop-ship) - a data-entry artifact; only paper proof treated as truly required. Margin 66.50/43.225 = 1.54x (35% margin, below 2x norm, typical for branded goods); setup 70 vs cost 56. No credit-card surcharge in data."
+  },
+  {
+    "presentation_id": 504060690,
+    "name": "3 LED Portable Mini Flashlight Key Chain (ATTZ3681)",
+    "supplier": "ANYTIME PROMO INC",
+    "grid_options": [
+      {
+        "grid": "Base on 1 color 1 side logo and shipping to CA",
+        "unit_at_100": 2.58,
+        "cost": 1.548,
+        "next_break": "200-399 $1.84"
+      }
+    ],
+    "matching_grid": "Only grid: $2.58 (100-199), includes 1-color 1-side logo and shipping to CA - matches PDF (decoration not stated).",
+    "charges_classified": {
+      "a_required_in_pdf": [],
+      "b_required_missing": [],
+      "c_likely_optional": [],
+      "d_optional": [],
+      "note": "No charges listed in ESP+ at all (no setup listed)."
+    },
+    "true_cost_required": 258.0,
+    "true_cost_with_likely": 258.0,
+    "per_piece_required": 2.58,
+    "per_piece_likely": 2.58,
+    "pdf_total": 258.0,
+    "delta_vs_pdf": 0.0,
+    "fee_overhead_pct": {
+      "required": 0.0,
+      "likely": 0.0
+    },
+    "arithmetic": "2.58x100=258.00, no charges in data. Overhead 0%.",
+    "unknowns": [
+      "Setup charge - none listed; confirm it is truly included",
+      "Shipping included only to CA - freight elsewhere unknown",
+      "Full-color logo not offered (1-color only) - QUR if needed",
+      "Origin not stated"
+    ],
+    "deal_rating": 3,
+    "deal_reason": "No disclosed fees, but $2.58/pc at 100 is the top tier (200 pcs = $1.84/pc, $368 total) and the listing has no charge data, so setup/freight outside CA are unknowns.",
+    "notes": "Margin 1.667 (below 2x norm). No credit-card surcharge in data."
+  }
+]

@@ -1,0 +1,306 @@
+[
+  {
+    "presentation_id": 504077032,
+    "name": "6 Panels Relaxed Golf Hat Dad Cap (#7648) [PDF: Men's Relaxed Golf Cap]",
+    "supplier": "Direct Caps",
+    "quantity": 48,
+    "grid_unit_price": 6.583,
+    "true_cost_required": 720.14,
+    "true_cost_with_likely": 720.14,
+    "per_piece_required": 15.0,
+    "per_piece_likely": 15.0,
+    "pdf_total": 720.0,
+    "delta_vs_pdf": 0.14,
+    "delta_vs_pdf_with_likely": 0.14,
+    "fee_overhead_pct": 56.1,
+    "fee_overhead_pct_with_likely": 56.1,
+    "grid_options": [
+      {
+        "grid": "Blank",
+        "includes": "Blank (no decoration)",
+        "unit_at_48": 6.583,
+        "cost_at_48": 3.95,
+        "note": "only grid; all decoration is via charges"
+      },
+      {
+        "grid": "Blank + Embroidered run (up to 7k stitches)",
+        "unit_at_48": 13.253,
+        "calc": "6.583 + 6.67 run = 13.253 (+ $84 setup)"
+      },
+      {
+        "grid": "Blank + Heat Transfer run (1 loc 2.5x4.5)",
+        "unit_at_48": 11.583,
+        "calc": "6.583 + 5.00 run = 11.583 (+ $84 setup) -> 11.583*48+84 = 640.00"
+      }
+    ],
+    "matching_grid": "Blank grid + Embroidered run charge (PDF assumes embroidery; PDF unit 13.25 = 6.583 + 6.67)",
+    "charges_classified": {
+      "a_required_in_pdf": [
+        "Embroidered Setup $84/logo (STCH, flagged optional in ESP but mandatory for embroidery; cost $50.40) - in PDF",
+        "Embroidered Run Charge up to 7k stitches $6.67/pc at 48+ (PQTY, cost $4.002) - in PDF: 6.67*48 = $320.16"
+      ],
+      "b_required_missing": [],
+      "c_likely_optional": [
+        "Additional stitches $0.67/pc per 1k stitches over 7k (PQTY) - stitch count of logo unknown; each extra 1k = 0.67*48 = $32.16. Not added to likely total because count is unknown."
+      ],
+      "d_truly_optional": [
+        "Heat Transfer setup $84 + run $5.00/pc (alternative method, not chosen)"
+      ],
+      "QUR": [],
+      "credit_card_surcharge": "none in data"
+    },
+    "arithmetic": "6.583*48 = 315.98; run 6.67*48 = 320.16; setup 84 -> 720.14. PDF 720.00 (rounding +0.14). Overhead (720.14-315.98)/720.14 = 56.1% (grid is blank so decoration is entirely in charges).",
+    "unknowns": [
+      "Logo stitch count (>7k adds $32.16 per extra 1k at 48 pcs)",
+      "Freight/lead time (origin China)",
+      "48 pc is the decorated minimum - no less-than-minimum option listed"
+    ],
+    "deal_rating": 3,
+    "deal_reason": "~$15.00/pc all-in for an embroidered imported dad cap at the 48-pc minimum is fair; high fee overhead is structural (blank grid + run/setup), no hidden required fees; heat transfer would be $13.33/pc but is a different look.",
+    "notes": "Origin CHINA. All ESP 'required' flags are false, yet setup+run are de facto required for any decoration (48 pc decorated minimum). Margin: price/cost = 6.583/3.95 = 1.667x (40% discount code), same 1.667x on setup and run charges - below the 2x norm, nothing unusual otherwise. PDF matches data exactly."
+  },
+  {
+    "presentation_id": 504076466,
+    "name": "Women's Hat Ponytail Baseball Cap (#EYSK027)",
+    "supplier": "Flyer Sourcing Inc",
+    "quantity": 100,
+    "grid_unit_price": 9.75,
+    "true_cost_required": 1025.0,
+    "true_cost_with_likely": 1025.0,
+    "per_piece_required": 10.25,
+    "per_piece_likely": 10.25,
+    "pdf_total": 1025.0,
+    "delta_vs_pdf": 0.0,
+    "delta_vs_pdf_with_likely": 0.0,
+    "fee_overhead_pct": 4.9,
+    "fee_overhead_pct_with_likely": 4.9,
+    "grid_options": [
+      {
+        "grid": "Breathable Ponytail Baseball Cap",
+        "includes": "1 Color 1 Side 1 Location",
+        "unit_at_100": 9.75,
+        "cost_at_100": 5.85
+      }
+    ],
+    "matching_grid": "Breathable Ponytail Baseball Cap (only grid; heat transfer per PDF)",
+    "charges_classified": {
+      "a_required_in_pdf": [
+        "Set-up Charge Heat Transfer $50 per order (required, PORD; cost $35) - in PDF"
+      ],
+      "b_required_missing": [],
+      "c_likely_optional": [],
+      "d_truly_optional": [],
+      "QUR": [],
+      "credit_card_surcharge": "none in data"
+    },
+    "arithmetic": "9.75*100 = 975.00 + 50 = 1025.00. Delta 0. Overhead 50/1025 = 4.9%.",
+    "unknowns": [
+      "Grid includes only 1 color; no extra-color/full-color charge is listed - if mockup's full-color logo is wanted, cost must be confirmed",
+      "Origin not stated in data (likely imported - freight/lead time unknown)",
+      "Shipping not listed"
+    ],
+    "deal_rating": 4,
+    "deal_reason": "$10.25/pc all-in with only a $50 setup (4.9% overhead), PDF exactly matches; caveat that only 1-color is included.",
+    "notes": "Margin: 9.75/5.85 = 1.667x on product; setup 50/35 = 1.43x (different discount code than product - minor oddity). Only one charge on record, unusually sparse data - confirm no proof/shipping fees."
+  },
+  {
+    "presentation_id": 504060959,
+    "name": "2L Waterproof Dry Bag (#SW2710)",
+    "supplier": "Top Line Promos Inc",
+    "quantity": 100,
+    "grid_unit_price": 9.417,
+    "true_cost_required": 991.7,
+    "true_cost_with_likely": 991.7,
+    "per_piece_required": 9.92,
+    "per_piece_likely": 9.92,
+    "pdf_total": 992.0,
+    "delta_vs_pdf": -0.3,
+    "delta_vs_pdf_with_likely": -0.3,
+    "fee_overhead_pct": 5.0,
+    "fee_overhead_pct_with_likely": 5.0,
+    "grid_options": [
+      {
+        "grid": "(unnamed)",
+        "includes": "One color one location",
+        "unit_at_100": 9.417,
+        "cost_at_100": 5.65
+      }
+    ],
+    "matching_grid": "(unnamed) one color/one location grid, silkscreen per PDF",
+    "charges_classified": {
+      "a_required_in_pdf": [
+        "Imprint Method Charge Silkscreen $50 (required, usage NONE -> once per order; cost $50) - in PDF"
+      ],
+      "b_required_missing": [],
+      "c_likely_optional": [],
+      "d_truly_optional": [],
+      "QUR": [],
+      "credit_card_surcharge": "none in data"
+    },
+    "arithmetic": "9.417*100 = 941.70 + 50 = 991.70. PDF 992.00 used rounded 9.42 (delta -0.30). Overhead 50/991.70 = 5.0%.",
+    "unknowns": [
+      "Only 1 color included; no additional-color charge listed - a multi-color logo would need a quote",
+      "Freight/lead time (origin China)",
+      "No proof/shipping charges listed"
+    ],
+    "deal_rating": 2,
+    "deal_reason": "Fees are transparent and low (5%), but ~$9.92/pc for a small 2L dry bag is on the high side for the item class.",
+    "notes": "Origin CHINA. Margin: 9.417/5.65 = 1.667x on product; the $50 imprint charge has price = cost (1.0x, zero margin) - unusual."
+  },
+  {
+    "presentation_id": 504060939,
+    "name": "Basic Manicure Set (#AA-FE77)",
+    "supplier": "Promoful/PMGOA",
+    "quantity": 250,
+    "grid_unit_price": 2.92,
+    "true_cost_required": 770.0,
+    "true_cost_with_likely": 770.0,
+    "per_piece_required": 3.08,
+    "per_piece_likely": 3.08,
+    "pdf_total": 770.0,
+    "delta_vs_pdf": 0.0,
+    "delta_vs_pdf_with_likely": 0.0,
+    "fee_overhead_pct": 5.2,
+    "fee_overhead_pct_with_likely": 5.2,
+    "grid_options": [
+      {
+        "grid": "Base Pricing",
+        "includes": "1 Color, 1 Side, 1 Location",
+        "unit_at_250": 2.92,
+        "cost_at_250": 1.752
+      }
+    ],
+    "matching_grid": "Base Pricing (pad print per PDF)",
+    "charges_classified": {
+      "a_required_in_pdf": [
+        "Set-up Charge PAD PRINT $40 per order (required, PORD; cost $32) - in PDF"
+      ],
+      "b_required_missing": [],
+      "c_likely_optional": [],
+      "d_truly_optional": [
+        "Re-order Charge PAD PRINT $25 (flagged required:true in ESP but applies only to re-orders - not applicable to a first order)"
+      ],
+      "QUR": [],
+      "credit_card_surcharge": "none in data"
+    },
+    "arithmetic": "2.92*250 = 730.00 + 40 = 770.00. Delta 0. Overhead 40/770 = 5.2%.",
+    "unknowns": [
+      "Only 1 color included; no extra-color charge listed",
+      "Freight/lead time (origin China)",
+      "No proof/shipping charges listed"
+    ],
+    "deal_rating": 4,
+    "deal_reason": "$3.08/pc all-in for a manicure set, only a $40 setup (5.2% overhead), PDF exact; future re-orders add $25.",
+    "notes": "Origin CHINA. Margin: 2.92/1.752 = 1.667x product; setup 40/32 = 1.25x, re-order 25/20 = 1.25x. Re-order charge mis-flagged as required."
+  },
+  {
+    "presentation_id": 504060913,
+    "name": "Deluxe First Aid Event Kit (#3552)",
+    "supplier": "Evans Manufacturing, LLC",
+    "quantity": 100,
+    "grid_unit_price": 4.65,
+    "true_cost_required": 520.0,
+    "true_cost_with_likely": 582.5,
+    "per_piece_required": 5.2,
+    "per_piece_likely": 5.83,
+    "pdf_total": 520.0,
+    "delta_vs_pdf": 0.0,
+    "delta_vs_pdf_with_likely": 62.5,
+    "fee_overhead_pct": 10.6,
+    "fee_overhead_pct_with_likely": 20.2,
+    "grid_options": [
+      {
+        "grid": "(unnamed)",
+        "includes": "1-color/1-position imprint",
+        "unit_at_100": 4.65,
+        "cost_at_100": 2.79
+      }
+    ],
+    "matching_grid": "(unnamed) 1-color/1-position grid, screen print per PDF",
+    "charges_classified": {
+      "a_required_in_pdf": [
+        "Set-up Charge Screen Printed $55 per color/position (required, PORD; cost $44) - in PDF for 1 color"
+      ],
+      "b_required_missing": [],
+      "c_likely_optional": [
+        "Virtual Proof $10 (cost $8) - included in likely total",
+        "PMS Matching $50 (cost $40) - included in likely total (brand-color match)",
+        "Packaging Box Charge $2.50 per box, added to freight - box count unknown; 1 box ($2.50) included in likely total as a floor",
+        "Shipping: Drop Shipment $10 / 3rd Party Billing $10 - apply only if those shipping arrangements are used; not added",
+        "Additional imprint colors: +$55 setup per extra color (per color/position) - needed only if logo is multi-color; not added"
+      ],
+      "d_truly_optional": [
+        "Pre-production Proof $50 (physical)",
+        "2nd Side setup $55 + run $0.35/pc",
+        "Re-order $25/color",
+        "Change of Ink $25",
+        "Spec Sample $50",
+        "Random Sample QUR (free up to $10)",
+        "Special Packaging QUR",
+        "Less than Minimum $50 (not applicable at 100 = minimum)"
+      ],
+      "QUR": ["Special Packaging", "Random Sample"],
+      "credit_card_surcharge": "none in data"
+    },
+    "arithmetic": "Required: 4.65*100 = 465.00 + 55 = 520.00 (delta 0, overhead 55/520 = 10.6%). Likely: 520 + 10 proof + 50 PMS + 2.50 box = 582.50 (+62.50 vs PDF, overhead 117.50/582.50 = 20.2%).",
+    "unknowns": [
+      "Box count for $2.50/box packaging charge",
+      "Special Packaging (QUR)",
+      "Random Sample (QUR)",
+      "Extra colors if logo is multi-color (+$55 each)",
+      "Freight/lead time (origin China)"
+    ],
+    "deal_rating": 3,
+    "deal_reason": "$5.20/pc required ($5.83 likely) is reasonable for an event first-aid kit, but a long list of add-on fees can push overhead to ~20%.",
+    "notes": "Origin CHINA. 100 pcs = catalog minimum. Margin: 4.65/2.79 = 1.667x product; setup/proof/PMS charges 1.25x; packaging box charge price = cost (pass-through)."
+  },
+  {
+    "presentation_id": 504060880,
+    "name": "Sound Zone TWS & ANC Earbuds Set (#26511)",
+    "supplier": "Hit Promotional Products",
+    "quantity": 10,
+    "grid_unit_price": 46.89,
+    "true_cost_required": 518.9,
+    "true_cost_with_likely": 521.9,
+    "per_piece_required": 51.89,
+    "per_piece_likely": 52.19,
+    "pdf_total": 518.9,
+    "delta_vs_pdf": 0.0,
+    "delta_vs_pdf_with_likely": 3.0,
+    "fee_overhead_pct": 9.6,
+    "fee_overhead_pct_with_likely": 10.2,
+    "grid_options": [
+      {
+        "grid": "BLACK,WHITE/BLUE,WHITE/LIME,WHITE/RED,DIGIBRITE FRONT,SILK SCREEN FRONT",
+        "includes": "(blank in data)",
+        "unit_at_10": 46.89,
+        "cost_at_10": 28.134,
+        "note": "single grid covers both Digibrite and Silk Screen methods; method only changes setup"
+      }
+    ],
+    "matching_grid": "Single grid, Digibrite Front method (full color per PDF)",
+    "charges_classified": {
+      "a_required_in_pdf": [
+        "Digibrite Front Setup $50 per order (required, PORD; cost $40) - in PDF"
+      ],
+      "b_required_missing": [],
+      "c_likely_optional": [
+        "Digibrite Front Extra Color Charge $0.30 (usage NONE, treated as per piece) - ambiguous for a full-color process; 0.30*10 = $3.00 included in likely total"
+      ],
+      "d_truly_optional": [
+        "Silk Screen Front Setup $40 (required only if silk screen is chosen instead; $10 cheaper but not full color)"
+      ],
+      "QUR": [],
+      "credit_card_surcharge": "none in data"
+    },
+    "arithmetic": "Required: 46.89*10 = 468.90 + 50 = 518.90 (delta 0, overhead 50/518.90 = 9.6%). Likely: +0.30*10 = 521.90 (overhead 10.2%).",
+    "unknowns": [
+      "Whether/how the Digibrite 'extra color' $0.30 applies (usage NONE)",
+      "Freight/lead time (origin China, electronics)",
+      "No proof/shipping charges listed"
+    ],
+    "deal_rating": 3,
+    "deal_reason": "~$51.89/pc all-in at the 10-pc minimum is premium but fees are small and the PDF is accurate; 20+ pcs drops unit to $45.52.",
+    "notes": "Origin CHINA. Margin: 46.89/28.134 = 1.667x product; setups 1.25x. Silk screen (1-color) would save only $10 total."
+  }
+]

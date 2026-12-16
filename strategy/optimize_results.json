@@ -1,0 +1,4799 @@
+{
+  "current": {
+    "rows": [
+      {
+        "product": "Leatherman® Rev",
+        "qty": 24,
+        "unit": 66.5,
+        "client": 1666.0,
+        "cost": 1093.4,
+        "profit": 572.6,
+        "margin": 0.3437,
+        "share_of_spend": 0.2395
+      },
+      {
+        "product": "Stainless Steel Cup",
+        "qty": 150,
+        "unit": 3.38,
+        "client": 557.0,
+        "cost": 339.2,
+        "profit": 217.8,
+        "margin": 0.391,
+        "share_of_spend": 0.0801
+      },
+      {
+        "product": "The Rebel Umbrella",
+        "qty": 50,
+        "unit": 25.7,
+        "client": 1441.0,
+        "cost": 920.8,
+        "profit": 520.2,
+        "margin": 0.361,
+        "share_of_spend": 0.2072
+      },
+      {
+        "product": "Collapsible Can Cooler",
+        "qty": 1000,
+        "unit": 0.96,
+        "client": 1010.0,
+        "cost": 507.0,
+        "profit": 503.0,
+        "margin": 0.498,
+        "share_of_spend": 0.1452
+      },
+      {
+        "product": "Slim Can Cooler",
+        "qty": 300,
+        "unit": 0.62,
+        "client": 236.0,
+        "cost": 161.6,
+        "profit": 74.4,
+        "margin": 0.3153,
+        "share_of_spend": 0.0339
+      },
+      {
+        "product": "Mobile Office Pencil Case",
+        "qty": 75,
+        "unit": 7.12,
+        "client": 604.0,
+        "cost": 376.4,
+        "profit": 227.6,
+        "margin": 0.3768,
+        "share_of_spend": 0.0868
+      },
+      {
+        "product": "Tres-Chic Metal Stylus Pen",
+        "qty": 500,
+        "unit": 0.96,
+        "client": 480.0,
+        "cost": 288.0,
+        "profit": 192.0,
+        "margin": 0.4,
+        "share_of_spend": 0.069
+      },
+      {
+        "product": "3-LED Mini Flashlight",
+        "qty": 100,
+        "unit": 2.58,
+        "client": 258.0,
+        "cost": 154.8,
+        "profit": 103.2,
+        "margin": 0.4,
+        "share_of_spend": 0.0371
+      },
+      {
+        "product": "The Madelyn Cotton Canvas Tote Bag",
+        "qty": 20,
+        "unit": 30.41,
+        "client": 703.2,
+        "cost": 440.92,
+        "profit": 262.28,
+        "margin": 0.373,
+        "share_of_spend": 0.1011
+      }
+    ],
+    "merch": 6955.2,
+    "cost": 4282.12,
+    "profit_merch": 2673.08,
+    "fees_client": 35.5,
+    "fees_cost": 22.7,
+    "profit": 2685.88,
+    "margin": 0.3842,
+    "our_share": 1611.53,
+    "value": 7423.74,
+    "pieces": 2219,
+    "types": 9,
+    "freight_est": 545.37,
+    "tax_all_in": 602.89,
+    "grand": {
+      "merch_only": 6990.7,
+      "all_in": 8138.96,
+      "all_in_cushion": 8286.21
+    },
+    "leftover": {
+      "merch_only": 1009.3,
+      "all_in": -138.96,
+      "all_in_cushion": -286.21
+    }
+  },
+  "search": {
+    "client/new0": {
+      "merch_only": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 1000,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 7964.2,
+          "cost": 4840.52,
+          "profit_merch": 3123.68,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3136.48,
+          "margin": 0.3921,
+          "our_share": 1881.89,
+          "value": 8715.54,
+          "pieces": 3369,
+          "types": 9,
+          "freight_est": 702.79,
+          "tax_all_in": 696.2,
+          "grand": {
+            "merch_only": 7999.7,
+            "all_in": 9398.69,
+            "all_in_cushion": 9588.44
+          },
+          "leftover": {
+            "merch_only": 0.3,
+            "all_in": -1398.69,
+            "all_in_cushion": -1588.44
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        }
+      },
+      "all_in": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        }
+      },
+      "all_in_cushion": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7020.54,
+          "pieces": 1919,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        }
+      }
+    },
+    "client/new1": {
+      "merch_only": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 1000,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 7964.2,
+          "cost": 4840.52,
+          "profit_merch": 3123.68,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3136.48,
+          "margin": 0.3921,
+          "our_share": 1881.89,
+          "value": 8715.54,
+          "pieces": 3369,
+          "types": 9,
+          "freight_est": 702.79,
+          "tax_all_in": 696.2,
+          "grand": {
+            "merch_only": 7999.7,
+            "all_in": 9398.69,
+            "all_in_cushion": 9588.44
+          },
+          "leftover": {
+            "merch_only": 0.3,
+            "all_in": -1398.69,
+            "all_in_cushion": -1588.44
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        }
+      },
+      "all_in": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        }
+      },
+      "all_in_cushion": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7020.54,
+          "pieces": 1919,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        }
+      }
+    },
+    "client/new2": {
+      "merch_only": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 1000,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 7964.2,
+          "cost": 4840.52,
+          "profit_merch": 3123.68,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3136.48,
+          "margin": 0.3921,
+          "our_share": 1881.89,
+          "value": 8715.54,
+          "pieces": 3369,
+          "types": 9,
+          "freight_est": 702.79,
+          "tax_all_in": 696.2,
+          "grand": {
+            "merch_only": 7999.7,
+            "all_in": 9398.69,
+            "all_in_cushion": 9588.44
+          },
+          "leftover": {
+            "merch_only": 0.3,
+            "all_in": -1398.69,
+            "all_in_cushion": -1588.44
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7959.8,
+          "cost": 4837.88,
+          "profit_merch": 3121.92,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3134.72,
+          "margin": 0.3921,
+          "our_share": 1880.83,
+          "value": 9118.43,
+          "pieces": 2764,
+          "types": 9,
+          "freight_est": 686.43,
+          "tax_all_in": 694.54,
+          "grand": {
+            "merch_only": 7995.3,
+            "all_in": 9376.27,
+            "all_in_cushion": 9561.6
+          },
+          "leftover": {
+            "merch_only": 4.7,
+            "all_in": -1376.27,
+            "all_in_cushion": -1561.6
+          }
+        }
+      },
+      "all_in": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6825.0,
+          "cost": 4204.0,
+          "profit_merch": 2621.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2633.8,
+          "margin": 0.3839,
+          "our_share": 1580.28,
+          "value": 7417.42,
+          "pieces": 2259,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 592.47,
+          "grand": {
+            "merch_only": 6860.5,
+            "all_in": 7998.34,
+            "all_in_cushion": 8145.59
+          },
+          "leftover": {
+            "merch_only": 1139.5,
+            "all_in": 1.66,
+            "all_in_cushion": -145.59
+          }
+        }
+      },
+      "all_in_cushion": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 75,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7020.54,
+          "pieces": 1919,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 50,
+            "Collapsible Can Cooler": 750,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 75,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6665.2,
+          "cost": 4131.62,
+          "profit_merch": 2533.58,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2546.38,
+          "margin": 0.38,
+          "our_share": 1527.83,
+          "value": 7113.74,
+          "pieces": 2119,
+          "types": 9,
+          "freight_est": 545.37,
+          "tax_all_in": 579.69,
+          "grand": {
+            "merch_only": 6700.7,
+            "all_in": 7825.76,
+            "all_in_cushion": 7973.01
+          },
+          "leftover": {
+            "merch_only": 1299.3,
+            "all_in": 174.24,
+            "all_in_cushion": 26.99
+          }
+        }
+      }
+    },
+    "open/new0": {
+      "merch_only": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 250,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 500,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7960.0,
+          "cost": 4825.5,
+          "profit_merch": 3134.5,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3147.3,
+          "margin": 0.3936,
+          "our_share": 1888.38,
+          "value": 9014.55,
+          "pieces": 2849,
+          "types": 9,
+          "freight_est": 701.13,
+          "tax_all_in": 695.73,
+          "grand": {
+            "merch_only": 7995.5,
+            "all_in": 9392.36,
+            "all_in_cushion": 9581.67
+          },
+          "leftover": {
+            "merch_only": 4.5,
+            "all_in": -1392.36,
+            "all_in_cushion": -1581.67
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 1000,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7955.3,
+          "cost": 4822.68,
+          "profit_merch": 3132.62,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3145.42,
+          "margin": 0.3936,
+          "our_share": 1887.25,
+          "value": 9175.43,
+          "pieces": 3464,
+          "types": 9,
+          "freight_est": 760.35,
+          "tax_all_in": 700.09,
+          "grand": {
+            "merch_only": 7990.8,
+            "all_in": 9451.24,
+            "all_in_cushion": 9656.54
+          },
+          "leftover": {
+            "merch_only": 9.2,
+            "all_in": -1451.24,
+            "all_in_cushion": -1656.54
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 250,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7954.0,
+          "cost": 4821.9,
+          "profit_merch": 3132.1,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3144.9,
+          "margin": 0.3936,
+          "our_share": 1886.94,
+          "value": 9199.05,
+          "pieces": 2899,
+          "types": 9,
+          "freight_est": 656.33,
+          "tax_all_in": 691.67,
+          "grand": {
+            "merch_only": 7989.5,
+            "all_in": 9337.5,
+            "all_in_cushion": 9514.71
+          },
+          "leftover": {
+            "merch_only": 10.5,
+            "all_in": -1337.5,
+            "all_in_cushion": -1514.71
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 250,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7954.0,
+          "cost": 4821.9,
+          "profit_merch": 3132.1,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3144.9,
+          "margin": 0.3936,
+          "our_share": 1886.94,
+          "value": 9199.05,
+          "pieces": 2899,
+          "types": 9,
+          "freight_est": 656.33,
+          "tax_all_in": 691.67,
+          "grand": {
+            "merch_only": 7989.5,
+            "all_in": 9337.5,
+            "all_in_cushion": 9514.71
+          },
+          "leftover": {
+            "merch_only": 10.5,
+            "all_in": -1337.5,
+            "all_in_cushion": -1514.71
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 250,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7954.0,
+          "cost": 4821.9,
+          "profit_merch": 3132.1,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3144.9,
+          "margin": 0.3936,
+          "our_share": 1886.94,
+          "value": 9199.05,
+          "pieces": 2899,
+          "types": 9,
+          "freight_est": 656.33,
+          "tax_all_in": 691.67,
+          "grand": {
+            "merch_only": 7989.5,
+            "all_in": 9337.5,
+            "all_in_cushion": 9514.71
+          },
+          "leftover": {
+            "merch_only": 10.5,
+            "all_in": -1337.5,
+            "all_in_cushion": -1514.71
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 250,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7954.0,
+          "cost": 4821.9,
+          "profit_merch": 3132.1,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3144.9,
+          "margin": 0.3936,
+          "our_share": 1886.94,
+          "value": 9199.05,
+          "pieces": 2899,
+          "types": 9,
+          "freight_est": 656.33,
+          "tax_all_in": 691.67,
+          "grand": {
+            "merch_only": 7989.5,
+            "all_in": 9337.5,
+            "all_in_cushion": 9514.71
+          },
+          "leftover": {
+            "merch_only": 10.5,
+            "all_in": -1337.5,
+            "all_in_cushion": -1514.71
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 500,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7932.3,
+          "cost": 4855.88,
+          "profit_merch": 3076.42,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3089.22,
+          "margin": 0.3877,
+          "our_share": 1853.53,
+          "value": 9214.93,
+          "pieces": 2614,
+          "types": 9,
+          "freight_est": 663.72,
+          "tax_all_in": 690.52,
+          "grand": {
+            "merch_only": 7967.8,
+            "all_in": 9322.04,
+            "all_in_cushion": 9501.25
+          },
+          "leftover": {
+            "merch_only": 32.2,
+            "all_in": -1322.04,
+            "all_in_cushion": -1501.25
+          }
+        }
+      },
+      "all_in": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6854.7,
+          "cost": 4162.32,
+          "profit_merch": 2692.38,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2705.18,
+          "margin": 0.3926,
+          "our_share": 1623.11,
+          "value": 7415.04,
+          "pieces": 2669,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 591.85,
+          "grand": {
+            "merch_only": 6890.2,
+            "all_in": 7989.92,
+            "all_in_cushion": 8127.04
+          },
+          "leftover": {
+            "merch_only": 1109.8,
+            "all_in": 10.08,
+            "all_in_cushion": -127.04
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6854.7,
+          "cost": 4162.32,
+          "profit_merch": 2692.38,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2705.18,
+          "margin": 0.3926,
+          "our_share": 1623.11,
+          "value": 7415.04,
+          "pieces": 2669,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 591.85,
+          "grand": {
+            "merch_only": 6890.2,
+            "all_in": 7989.92,
+            "all_in_cushion": 8127.04
+          },
+          "leftover": {
+            "merch_only": 1109.8,
+            "all_in": 10.08,
+            "all_in_cushion": -127.04
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6854.7,
+          "cost": 4162.32,
+          "profit_merch": 2692.38,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2705.18,
+          "margin": 0.3926,
+          "our_share": 1623.11,
+          "value": 7415.04,
+          "pieces": 2669,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 591.85,
+          "grand": {
+            "merch_only": 6890.2,
+            "all_in": 7989.92,
+            "all_in_cushion": 8127.04
+          },
+          "leftover": {
+            "merch_only": 1109.8,
+            "all_in": 10.08,
+            "all_in_cushion": -127.04
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6845.7,
+          "cost": 4156.92,
+          "profit_merch": 2688.78,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2701.58,
+          "margin": 0.3926,
+          "our_share": 1620.95,
+          "value": 7477.04,
+          "pieces": 2569,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 591.13,
+          "grand": {
+            "merch_only": 6881.2,
+            "all_in": 7980.2,
+            "all_in_cushion": 8117.32
+          },
+          "leftover": {
+            "merch_only": 1118.8,
+            "all_in": 19.8,
+            "all_in_cushion": -117.32
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6845.7,
+          "cost": 4156.92,
+          "profit_merch": 2688.78,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2701.58,
+          "margin": 0.3926,
+          "our_share": 1620.95,
+          "value": 7477.04,
+          "pieces": 2569,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 591.13,
+          "grand": {
+            "merch_only": 6881.2,
+            "all_in": 7980.2,
+            "all_in_cushion": 8117.32
+          },
+          "leftover": {
+            "merch_only": 1118.8,
+            "all_in": 19.8,
+            "all_in_cushion": -117.32
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 6780.3,
+          "cost": 4164.68,
+          "profit_merch": 2615.62,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2628.42,
+          "margin": 0.3856,
+          "our_share": 1577.05,
+          "value": 7726.93,
+          "pieces": 2214,
+          "types": 9,
+          "freight_est": 558.13,
+          "tax_all_in": 589.91,
+          "grand": {
+            "merch_only": 6815.8,
+            "all_in": 7963.84,
+            "all_in_cushion": 8114.54
+          },
+          "leftover": {
+            "merch_only": 1184.2,
+            "all_in": 36.16,
+            "all_in_cushion": -114.54
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 6780.3,
+          "cost": 4164.68,
+          "profit_merch": 2615.62,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2628.42,
+          "margin": 0.3856,
+          "our_share": 1577.05,
+          "value": 7726.93,
+          "pieces": 2214,
+          "types": 9,
+          "freight_est": 558.13,
+          "tax_all_in": 589.91,
+          "grand": {
+            "merch_only": 6815.8,
+            "all_in": 7963.84,
+            "all_in_cushion": 8114.54
+          },
+          "leftover": {
+            "merch_only": 1184.2,
+            "all_in": 36.16,
+            "all_in_cushion": -114.54
+          }
+        }
+      },
+      "all_in_cushion": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6735.7,
+          "cost": 4090.92,
+          "profit_merch": 2644.78,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2657.58,
+          "margin": 0.3925,
+          "our_share": 1594.55,
+          "value": 7219.04,
+          "pieces": 2469,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 582.33,
+          "grand": {
+            "merch_only": 6771.2,
+            "all_in": 7861.4,
+            "all_in_cushion": 7998.52
+          },
+          "leftover": {
+            "merch_only": 1228.8,
+            "all_in": 138.6,
+            "all_in_cushion": 1.48
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6735.7,
+          "cost": 4090.92,
+          "profit_merch": 2644.78,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2657.58,
+          "margin": 0.3925,
+          "our_share": 1594.55,
+          "value": 7219.04,
+          "pieces": 2469,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 582.33,
+          "grand": {
+            "merch_only": 6771.2,
+            "all_in": 7861.4,
+            "all_in_cushion": 7998.52
+          },
+          "leftover": {
+            "merch_only": 1228.8,
+            "all_in": 138.6,
+            "all_in_cushion": 1.48
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6715.5,
+          "cost": 4078.8,
+          "profit_merch": 2636.7,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2649.5,
+          "margin": 0.3925,
+          "our_share": 1589.7,
+          "value": 7398.92,
+          "pieces": 2734,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 580.71,
+          "grand": {
+            "merch_only": 6751.0,
+            "all_in": 7839.58,
+            "all_in_cushion": 7976.7
+          },
+          "leftover": {
+            "merch_only": 1249.0,
+            "all_in": 160.42,
+            "all_in_cushion": 23.3
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6715.5,
+          "cost": 4078.8,
+          "profit_merch": 2636.7,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2649.5,
+          "margin": 0.3925,
+          "our_share": 1589.7,
+          "value": 7398.92,
+          "pieces": 2734,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 580.71,
+          "grand": {
+            "merch_only": 6751.0,
+            "all_in": 7839.58,
+            "all_in_cushion": 7976.7
+          },
+          "leftover": {
+            "merch_only": 1249.0,
+            "all_in": 160.42,
+            "all_in_cushion": 23.3
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6715.5,
+          "cost": 4078.8,
+          "profit_merch": 2636.7,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2649.5,
+          "margin": 0.3925,
+          "our_share": 1589.7,
+          "value": 7398.92,
+          "pieces": 2734,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 580.71,
+          "grand": {
+            "merch_only": 6751.0,
+            "all_in": 7839.58,
+            "all_in_cushion": 7976.7
+          },
+          "leftover": {
+            "merch_only": 1249.0,
+            "all_in": 160.42,
+            "all_in_cushion": 23.3
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6715.5,
+          "cost": 4078.8,
+          "profit_merch": 2636.7,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2649.5,
+          "margin": 0.3925,
+          "our_share": 1589.7,
+          "value": 7398.92,
+          "pieces": 2734,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 580.71,
+          "grand": {
+            "merch_only": 6751.0,
+            "all_in": 7839.58,
+            "all_in_cushion": 7976.7
+          },
+          "leftover": {
+            "merch_only": 1249.0,
+            "all_in": 160.42,
+            "all_in_cushion": 23.3
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 6718.5,
+          "cost": 4174.6,
+          "profit_merch": 2543.9,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2556.7,
+          "margin": 0.3785,
+          "our_share": 1534.02,
+          "value": 7547.05,
+          "pieces": 1799,
+          "types": 9,
+          "freight_est": 512.74,
+          "tax_all_in": 581.34,
+          "grand": {
+            "merch_only": 6754.0,
+            "all_in": 7848.08,
+            "all_in_cushion": 7986.52
+          },
+          "leftover": {
+            "merch_only": 1246.0,
+            "all_in": 151.92,
+            "all_in_cushion": 13.48
+          }
+        }
+      }
+    },
+    "open/new1": {
+      "merch_only": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 1000,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20,
+            "Men's Relaxed Golf Cap": 48
+          },
+          "merch": 7961.5,
+          "cost": 4826.5,
+          "profit_merch": 3135.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3147.8,
+          "margin": 0.3936,
+          "our_share": 1888.68,
+          "value": 8593.82,
+          "pieces": 3482,
+          "types": 10,
+          "freight_est": 687.76,
+          "tax_all_in": 694.78,
+          "grand": {
+            "merch_only": 7997.0,
+            "all_in": 9379.54,
+            "all_in_cushion": 9565.24
+          },
+          "leftover": {
+            "merch_only": 3.0,
+            "all_in": -1379.54,
+            "all_in_cushion": -1565.24
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 1000,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7955.3,
+          "cost": 4822.68,
+          "profit_merch": 3132.62,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3145.42,
+          "margin": 0.3936,
+          "our_share": 1887.25,
+          "value": 9175.43,
+          "pieces": 3464,
+          "types": 9,
+          "freight_est": 760.35,
+          "tax_all_in": 700.09,
+          "grand": {
+            "merch_only": 7990.8,
+            "all_in": 9451.24,
+            "all_in_cushion": 9656.54
+          },
+          "leftover": {
+            "merch_only": 9.2,
+            "all_in": -1451.24,
+            "all_in_cushion": -1656.54
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 250,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7954.0,
+          "cost": 4821.9,
+          "profit_merch": 3132.1,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3144.9,
+          "margin": 0.3936,
+          "our_share": 1886.94,
+          "value": 9199.05,
+          "pieces": 2899,
+          "types": 9,
+          "freight_est": 656.33,
+          "tax_all_in": 691.67,
+          "grand": {
+            "merch_only": 7989.5,
+            "all_in": 9337.5,
+            "all_in_cushion": 9514.71
+          },
+          "leftover": {
+            "merch_only": 10.5,
+            "all_in": -1337.5,
+            "all_in_cushion": -1514.71
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 250,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7954.0,
+          "cost": 4821.9,
+          "profit_merch": 3132.1,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3144.9,
+          "margin": 0.3936,
+          "our_share": 1886.94,
+          "value": 9199.05,
+          "pieces": 2899,
+          "types": 9,
+          "freight_est": 656.33,
+          "tax_all_in": 691.67,
+          "grand": {
+            "merch_only": 7989.5,
+            "all_in": 9337.5,
+            "all_in_cushion": 9514.71
+          },
+          "leftover": {
+            "merch_only": 10.5,
+            "all_in": -1337.5,
+            "all_in_cushion": -1514.71
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 250,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7954.0,
+          "cost": 4821.9,
+          "profit_merch": 3132.1,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3144.9,
+          "margin": 0.3936,
+          "our_share": 1886.94,
+          "value": 9199.05,
+          "pieces": 2899,
+          "types": 9,
+          "freight_est": 656.33,
+          "tax_all_in": 691.67,
+          "grand": {
+            "merch_only": 7989.5,
+            "all_in": 9337.5,
+            "all_in_cushion": 9514.71
+          },
+          "leftover": {
+            "merch_only": 10.5,
+            "all_in": -1337.5,
+            "all_in_cushion": -1514.71
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 250,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7954.0,
+          "cost": 4821.9,
+          "profit_merch": 3132.1,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3144.9,
+          "margin": 0.3936,
+          "our_share": 1886.94,
+          "value": 9199.05,
+          "pieces": 2899,
+          "types": 9,
+          "freight_est": 656.33,
+          "tax_all_in": 691.67,
+          "grand": {
+            "merch_only": 7989.5,
+            "all_in": 9337.5,
+            "all_in_cushion": 9514.71
+          },
+          "leftover": {
+            "merch_only": 10.5,
+            "all_in": -1337.5,
+            "all_in_cushion": -1514.71
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 500,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7932.3,
+          "cost": 4855.88,
+          "profit_merch": 3076.42,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3089.22,
+          "margin": 0.3877,
+          "our_share": 1853.53,
+          "value": 9214.93,
+          "pieces": 2614,
+          "types": 9,
+          "freight_est": 663.72,
+          "tax_all_in": 690.52,
+          "grand": {
+            "merch_only": 7967.8,
+            "all_in": 9322.04,
+            "all_in_cushion": 9501.25
+          },
+          "leftover": {
+            "merch_only": 32.2,
+            "all_in": -1322.04,
+            "all_in_cushion": -1501.25
+          }
+        }
+      },
+      "all_in": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6854.7,
+          "cost": 4162.32,
+          "profit_merch": 2692.38,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2705.18,
+          "margin": 0.3926,
+          "our_share": 1623.11,
+          "value": 7415.04,
+          "pieces": 2669,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 591.85,
+          "grand": {
+            "merch_only": 6890.2,
+            "all_in": 7989.92,
+            "all_in_cushion": 8127.04
+          },
+          "leftover": {
+            "merch_only": 1109.8,
+            "all_in": 10.08,
+            "all_in_cushion": -127.04
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6854.7,
+          "cost": 4162.32,
+          "profit_merch": 2692.38,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2705.18,
+          "margin": 0.3926,
+          "our_share": 1623.11,
+          "value": 7415.04,
+          "pieces": 2669,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 591.85,
+          "grand": {
+            "merch_only": 6890.2,
+            "all_in": 7989.92,
+            "all_in_cushion": 8127.04
+          },
+          "leftover": {
+            "merch_only": 1109.8,
+            "all_in": 10.08,
+            "all_in_cushion": -127.04
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6854.7,
+          "cost": 4162.32,
+          "profit_merch": 2692.38,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2705.18,
+          "margin": 0.3926,
+          "our_share": 1623.11,
+          "value": 7415.04,
+          "pieces": 2669,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 591.85,
+          "grand": {
+            "merch_only": 6890.2,
+            "all_in": 7989.92,
+            "all_in_cushion": 8127.04
+          },
+          "leftover": {
+            "merch_only": 1109.8,
+            "all_in": 10.08,
+            "all_in_cushion": -127.04
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6845.7,
+          "cost": 4156.92,
+          "profit_merch": 2688.78,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2701.58,
+          "margin": 0.3926,
+          "our_share": 1620.95,
+          "value": 7477.04,
+          "pieces": 2569,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 591.13,
+          "grand": {
+            "merch_only": 6881.2,
+            "all_in": 7980.2,
+            "all_in_cushion": 8117.32
+          },
+          "leftover": {
+            "merch_only": 1118.8,
+            "all_in": 19.8,
+            "all_in_cushion": -117.32
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6845.7,
+          "cost": 4156.92,
+          "profit_merch": 2688.78,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2701.58,
+          "margin": 0.3926,
+          "our_share": 1620.95,
+          "value": 7477.04,
+          "pieces": 2569,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 591.13,
+          "grand": {
+            "merch_only": 6881.2,
+            "all_in": 7980.2,
+            "all_in_cushion": 8117.32
+          },
+          "leftover": {
+            "merch_only": 1118.8,
+            "all_in": 19.8,
+            "all_in_cushion": -117.32
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 6780.3,
+          "cost": 4164.68,
+          "profit_merch": 2615.62,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2628.42,
+          "margin": 0.3856,
+          "our_share": 1577.05,
+          "value": 7726.93,
+          "pieces": 2214,
+          "types": 9,
+          "freight_est": 558.13,
+          "tax_all_in": 589.91,
+          "grand": {
+            "merch_only": 6815.8,
+            "all_in": 7963.84,
+            "all_in_cushion": 8114.54
+          },
+          "leftover": {
+            "merch_only": 1184.2,
+            "all_in": 36.16,
+            "all_in_cushion": -114.54
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 6780.3,
+          "cost": 4164.68,
+          "profit_merch": 2615.62,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2628.42,
+          "margin": 0.3856,
+          "our_share": 1577.05,
+          "value": 7726.93,
+          "pieces": 2214,
+          "types": 9,
+          "freight_est": 558.13,
+          "tax_all_in": 589.91,
+          "grand": {
+            "merch_only": 6815.8,
+            "all_in": 7963.84,
+            "all_in_cushion": 8114.54
+          },
+          "leftover": {
+            "merch_only": 1184.2,
+            "all_in": 36.16,
+            "all_in_cushion": -114.54
+          }
+        }
+      },
+      "all_in_cushion": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6735.7,
+          "cost": 4090.92,
+          "profit_merch": 2644.78,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2657.58,
+          "margin": 0.3925,
+          "our_share": 1594.55,
+          "value": 7219.04,
+          "pieces": 2469,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 582.33,
+          "grand": {
+            "merch_only": 6771.2,
+            "all_in": 7861.4,
+            "all_in_cushion": 7998.52
+          },
+          "leftover": {
+            "merch_only": 1228.8,
+            "all_in": 138.6,
+            "all_in_cushion": 1.48
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6735.7,
+          "cost": 4090.92,
+          "profit_merch": 2644.78,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2657.58,
+          "margin": 0.3925,
+          "our_share": 1594.55,
+          "value": 7219.04,
+          "pieces": 2469,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 582.33,
+          "grand": {
+            "merch_only": 6771.2,
+            "all_in": 7861.4,
+            "all_in_cushion": 7998.52
+          },
+          "leftover": {
+            "merch_only": 1228.8,
+            "all_in": 138.6,
+            "all_in_cushion": 1.48
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6715.5,
+          "cost": 4078.8,
+          "profit_merch": 2636.7,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2649.5,
+          "margin": 0.3925,
+          "our_share": 1589.7,
+          "value": 7398.92,
+          "pieces": 2734,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 580.71,
+          "grand": {
+            "merch_only": 6751.0,
+            "all_in": 7839.58,
+            "all_in_cushion": 7976.7
+          },
+          "leftover": {
+            "merch_only": 1249.0,
+            "all_in": 160.42,
+            "all_in_cushion": 23.3
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6715.5,
+          "cost": 4078.8,
+          "profit_merch": 2636.7,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2649.5,
+          "margin": 0.3925,
+          "our_share": 1589.7,
+          "value": 7398.92,
+          "pieces": 2734,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 580.71,
+          "grand": {
+            "merch_only": 6751.0,
+            "all_in": 7839.58,
+            "all_in_cushion": 7976.7
+          },
+          "leftover": {
+            "merch_only": 1249.0,
+            "all_in": 160.42,
+            "all_in_cushion": 23.3
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6715.5,
+          "cost": 4078.8,
+          "profit_merch": 2636.7,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2649.5,
+          "margin": 0.3925,
+          "our_share": 1589.7,
+          "value": 7398.92,
+          "pieces": 2734,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 580.71,
+          "grand": {
+            "merch_only": 6751.0,
+            "all_in": 7839.58,
+            "all_in_cushion": 7976.7
+          },
+          "leftover": {
+            "merch_only": 1249.0,
+            "all_in": 160.42,
+            "all_in_cushion": 23.3
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6715.5,
+          "cost": 4078.8,
+          "profit_merch": 2636.7,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2649.5,
+          "margin": 0.3925,
+          "our_share": 1589.7,
+          "value": 7398.92,
+          "pieces": 2734,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 580.71,
+          "grand": {
+            "merch_only": 6751.0,
+            "all_in": 7839.58,
+            "all_in_cushion": 7976.7
+          },
+          "leftover": {
+            "merch_only": 1249.0,
+            "all_in": 160.42,
+            "all_in_cushion": 23.3
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 6718.5,
+          "cost": 4174.6,
+          "profit_merch": 2543.9,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2556.7,
+          "margin": 0.3785,
+          "our_share": 1534.02,
+          "value": 7547.05,
+          "pieces": 1799,
+          "types": 9,
+          "freight_est": 512.74,
+          "tax_all_in": 581.34,
+          "grand": {
+            "merch_only": 6754.0,
+            "all_in": 7848.08,
+            "all_in_cushion": 7986.52
+          },
+          "leftover": {
+            "merch_only": 1246.0,
+            "all_in": 151.92,
+            "all_in_cushion": 13.48
+          }
+        }
+      }
+    },
+    "open/new2": {
+      "merch_only": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 1000,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20,
+            "Men's Relaxed Golf Cap": 48
+          },
+          "merch": 7961.5,
+          "cost": 4826.5,
+          "profit_merch": 3135.0,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3147.8,
+          "margin": 0.3936,
+          "our_share": 1888.68,
+          "value": 8593.82,
+          "pieces": 3482,
+          "types": 10,
+          "freight_est": 687.76,
+          "tax_all_in": 694.78,
+          "grand": {
+            "merch_only": 7997.0,
+            "all_in": 9379.54,
+            "all_in_cushion": 9565.24
+          },
+          "leftover": {
+            "merch_only": 3.0,
+            "all_in": -1379.54,
+            "all_in_cushion": -1565.24
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 1000,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7955.3,
+          "cost": 4822.68,
+          "profit_merch": 3132.62,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3145.42,
+          "margin": 0.3936,
+          "our_share": 1887.25,
+          "value": 9175.43,
+          "pieces": 3464,
+          "types": 9,
+          "freight_est": 760.35,
+          "tax_all_in": 700.09,
+          "grand": {
+            "merch_only": 7990.8,
+            "all_in": 9451.24,
+            "all_in_cushion": 9656.54
+          },
+          "leftover": {
+            "merch_only": 9.2,
+            "all_in": -1451.24,
+            "all_in_cushion": -1656.54
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 250,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7954.0,
+          "cost": 4821.9,
+          "profit_merch": 3132.1,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3144.9,
+          "margin": 0.3936,
+          "our_share": 1886.94,
+          "value": 9199.05,
+          "pieces": 2899,
+          "types": 9,
+          "freight_est": 656.33,
+          "tax_all_in": 691.67,
+          "grand": {
+            "merch_only": 7989.5,
+            "all_in": 9337.5,
+            "all_in_cushion": 9514.71
+          },
+          "leftover": {
+            "merch_only": 10.5,
+            "all_in": -1337.5,
+            "all_in_cushion": -1514.71
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 250,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7954.0,
+          "cost": 4821.9,
+          "profit_merch": 3132.1,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3144.9,
+          "margin": 0.3936,
+          "our_share": 1886.94,
+          "value": 9199.05,
+          "pieces": 2899,
+          "types": 9,
+          "freight_est": 656.33,
+          "tax_all_in": 691.67,
+          "grand": {
+            "merch_only": 7989.5,
+            "all_in": 9337.5,
+            "all_in_cushion": 9514.71
+          },
+          "leftover": {
+            "merch_only": 10.5,
+            "all_in": -1337.5,
+            "all_in_cushion": -1514.71
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 250,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7954.0,
+          "cost": 4821.9,
+          "profit_merch": 3132.1,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3144.9,
+          "margin": 0.3936,
+          "our_share": 1886.94,
+          "value": 9199.05,
+          "pieces": 2899,
+          "types": 9,
+          "freight_est": 656.33,
+          "tax_all_in": 691.67,
+          "grand": {
+            "merch_only": 7989.5,
+            "all_in": 9337.5,
+            "all_in_cushion": 9514.71
+          },
+          "leftover": {
+            "merch_only": 10.5,
+            "all_in": -1337.5,
+            "all_in_cushion": -1514.71
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 250,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7954.0,
+          "cost": 4821.9,
+          "profit_merch": 3132.1,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3144.9,
+          "margin": 0.3936,
+          "our_share": 1886.94,
+          "value": 9199.05,
+          "pieces": 2899,
+          "types": 9,
+          "freight_est": 656.33,
+          "tax_all_in": 691.67,
+          "grand": {
+            "merch_only": 7989.5,
+            "all_in": 9337.5,
+            "all_in_cushion": 9514.71
+          },
+          "leftover": {
+            "merch_only": 10.5,
+            "all_in": -1337.5,
+            "all_in_cushion": -1514.71
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 500,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 7932.3,
+          "cost": 4855.88,
+          "profit_merch": 3076.42,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 3089.22,
+          "margin": 0.3877,
+          "our_share": 1853.53,
+          "value": 9214.93,
+          "pieces": 2614,
+          "types": 9,
+          "freight_est": 663.72,
+          "tax_all_in": 690.52,
+          "grand": {
+            "merch_only": 7967.8,
+            "all_in": 9322.04,
+            "all_in_cushion": 9501.25
+          },
+          "leftover": {
+            "merch_only": 32.2,
+            "all_in": -1322.04,
+            "all_in_cushion": -1501.25
+          }
+        }
+      },
+      "all_in": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6854.7,
+          "cost": 4162.32,
+          "profit_merch": 2692.38,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2705.18,
+          "margin": 0.3926,
+          "our_share": 1623.11,
+          "value": 7415.04,
+          "pieces": 2669,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 591.85,
+          "grand": {
+            "merch_only": 6890.2,
+            "all_in": 7989.92,
+            "all_in_cushion": 8127.04
+          },
+          "leftover": {
+            "merch_only": 1109.8,
+            "all_in": 10.08,
+            "all_in_cushion": -127.04
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6854.7,
+          "cost": 4162.32,
+          "profit_merch": 2692.38,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2705.18,
+          "margin": 0.3926,
+          "our_share": 1623.11,
+          "value": 7415.04,
+          "pieces": 2669,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 591.85,
+          "grand": {
+            "merch_only": 6890.2,
+            "all_in": 7989.92,
+            "all_in_cushion": 8127.04
+          },
+          "leftover": {
+            "merch_only": 1109.8,
+            "all_in": 10.08,
+            "all_in_cushion": -127.04
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6854.7,
+          "cost": 4162.32,
+          "profit_merch": 2692.38,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2705.18,
+          "margin": 0.3926,
+          "our_share": 1623.11,
+          "value": 7415.04,
+          "pieces": 2669,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 591.85,
+          "grand": {
+            "merch_only": 6890.2,
+            "all_in": 7989.92,
+            "all_in_cushion": 8127.04
+          },
+          "leftover": {
+            "merch_only": 1109.8,
+            "all_in": 10.08,
+            "all_in_cushion": -127.04
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6845.7,
+          "cost": 4156.92,
+          "profit_merch": 2688.78,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2701.58,
+          "margin": 0.3926,
+          "our_share": 1620.95,
+          "value": 7477.04,
+          "pieces": 2569,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 591.13,
+          "grand": {
+            "merch_only": 6881.2,
+            "all_in": 7980.2,
+            "all_in_cushion": 8117.32
+          },
+          "leftover": {
+            "merch_only": 1118.8,
+            "all_in": 19.8,
+            "all_in_cushion": -117.32
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6845.7,
+          "cost": 4156.92,
+          "profit_merch": 2688.78,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2701.58,
+          "margin": 0.3926,
+          "our_share": 1620.95,
+          "value": 7477.04,
+          "pieces": 2569,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 591.13,
+          "grand": {
+            "merch_only": 6881.2,
+            "all_in": 7980.2,
+            "all_in_cushion": 8117.32
+          },
+          "leftover": {
+            "merch_only": 1118.8,
+            "all_in": 19.8,
+            "all_in_cushion": -117.32
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 6780.3,
+          "cost": 4164.68,
+          "profit_merch": 2615.62,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2628.42,
+          "margin": 0.3856,
+          "our_share": 1577.05,
+          "value": 7726.93,
+          "pieces": 2214,
+          "types": 9,
+          "freight_est": 558.13,
+          "tax_all_in": 589.91,
+          "grand": {
+            "merch_only": 6815.8,
+            "all_in": 7963.84,
+            "all_in_cushion": 8114.54
+          },
+          "leftover": {
+            "merch_only": 1184.2,
+            "all_in": 36.16,
+            "all_in_cushion": -114.54
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 100,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1000,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 6780.3,
+          "cost": 4164.68,
+          "profit_merch": 2615.62,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2628.42,
+          "margin": 0.3856,
+          "our_share": 1577.05,
+          "value": 7726.93,
+          "pieces": 2214,
+          "types": 9,
+          "freight_est": 558.13,
+          "tax_all_in": 589.91,
+          "grand": {
+            "merch_only": 6815.8,
+            "all_in": 7963.84,
+            "all_in_cushion": 8114.54
+          },
+          "leftover": {
+            "merch_only": 1184.2,
+            "all_in": 36.16,
+            "all_in_cushion": -114.54
+          }
+        }
+      },
+      "all_in_cushion": {
+        "0.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6735.7,
+          "cost": 4090.92,
+          "profit_merch": 2644.78,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2657.58,
+          "margin": 0.3925,
+          "our_share": 1594.55,
+          "value": 7219.04,
+          "pieces": 2469,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 582.33,
+          "grand": {
+            "merch_only": 6771.2,
+            "all_in": 7861.4,
+            "all_in_cushion": 7998.52
+          },
+          "leftover": {
+            "merch_only": 1228.8,
+            "all_in": 138.6,
+            "all_in_cushion": 1.48
+          }
+        },
+        "0.02": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 300,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 100,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6735.7,
+          "cost": 4090.92,
+          "profit_merch": 2644.78,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2657.58,
+          "margin": 0.3925,
+          "our_share": 1594.55,
+          "value": 7219.04,
+          "pieces": 2469,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 582.33,
+          "grand": {
+            "merch_only": 6771.2,
+            "all_in": 7861.4,
+            "all_in_cushion": 7998.52
+          },
+          "leftover": {
+            "merch_only": 1228.8,
+            "all_in": 138.6,
+            "all_in_cushion": 1.48
+          }
+        },
+        "0.05": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6715.5,
+          "cost": 4078.8,
+          "profit_merch": 2636.7,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2649.5,
+          "margin": 0.3925,
+          "our_share": 1589.7,
+          "value": 7398.92,
+          "pieces": 2734,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 580.71,
+          "grand": {
+            "merch_only": 6751.0,
+            "all_in": 7839.58,
+            "all_in_cushion": 7976.7
+          },
+          "leftover": {
+            "merch_only": 1249.0,
+            "all_in": 160.42,
+            "all_in_cushion": 23.3
+          }
+        },
+        "0.1": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6715.5,
+          "cost": 4078.8,
+          "profit_merch": 2636.7,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2649.5,
+          "margin": 0.3925,
+          "our_share": 1589.7,
+          "value": 7398.92,
+          "pieces": 2734,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 580.71,
+          "grand": {
+            "merch_only": 6751.0,
+            "all_in": 7839.58,
+            "all_in_cushion": 7976.7
+          },
+          "leftover": {
+            "merch_only": 1249.0,
+            "all_in": 160.42,
+            "all_in_cushion": 23.3
+          }
+        },
+        "0.2": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6715.5,
+          "cost": 4078.8,
+          "profit_merch": 2636.7,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2649.5,
+          "margin": 0.3925,
+          "our_share": 1589.7,
+          "value": 7398.92,
+          "pieces": 2734,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 580.71,
+          "grand": {
+            "merch_only": 6751.0,
+            "all_in": 7839.58,
+            "all_in_cushion": 7976.7
+          },
+          "leftover": {
+            "merch_only": 1249.0,
+            "all_in": 160.42,
+            "all_in_cushion": 23.3
+          }
+        },
+        "0.5": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 1500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 65,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 20
+          },
+          "merch": 6715.5,
+          "cost": 4078.8,
+          "profit_merch": 2636.7,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2649.5,
+          "margin": 0.3925,
+          "our_share": 1589.7,
+          "value": 7398.92,
+          "pieces": 2734,
+          "types": 9,
+          "freight_est": 507.87,
+          "tax_all_in": 580.71,
+          "grand": {
+            "merch_only": 6751.0,
+            "all_in": 7839.58,
+            "all_in_cushion": 7976.7
+          },
+          "leftover": {
+            "merch_only": 1249.0,
+            "all_in": 160.42,
+            "all_in_cushion": 23.3
+          }
+        },
+        "1000000.0": {
+          "package": {
+            "Leatherman® Rev": 24,
+            "Stainless Steel Cup": 150,
+            "The Rebel Umbrella": 25,
+            "Collapsible Can Cooler": 500,
+            "Slim Can Cooler": 500,
+            "Mobile Office Pencil Case": 100,
+            "Tres-Chic Metal Stylus Pen": 250,
+            "3-LED Mini Flashlight": 200,
+            "The Madelyn Cotton Canvas Tote Bag": 50
+          },
+          "merch": 6718.5,
+          "cost": 4174.6,
+          "profit_merch": 2543.9,
+          "fees_client": 35.5,
+          "fees_cost": 22.7,
+          "profit": 2556.7,
+          "margin": 0.3785,
+          "our_share": 1534.02,
+          "value": 7547.05,
+          "pieces": 1799,
+          "types": 9,
+          "freight_est": 512.74,
+          "tax_all_in": 581.34,
+          "grand": {
+            "merch_only": 6754.0,
+            "all_in": 7848.08,
+            "all_in_cushion": 7986.52
+          },
+          "leftover": {
+            "merch_only": 1246.0,
+            "all_in": 151.92,
+            "all_in_cushion": 13.48
+          }
+        }
+      }
+    }
+  },
+  "upgrades": [
+    {
+      "product": "Collapsible Can Cooler",
+      "from_qty": 1000,
+      "to_qty": 1250,
+      "add_client": 240.0,
+      "add_profit": 119.5,
+      "profit_per_dollar": 0.498,
+      "unit_before": 0.96,
+      "unit_after": 0.96
+    },
+    {
+      "product": "Stainless Steel Cup",
+      "from_qty": 150,
+      "to_qty": 250,
+      "add_client": 275.5,
+      "add_profit": 110.2,
+      "profit_per_dollar": 0.4,
+      "unit_before": 3.38,
+      "unit_after": 3.13
+    },
+    {
+      "product": "Slim Can Cooler",
+      "from_qty": 300,
+      "to_qty": 500,
+      "add_client": 119.0,
+      "add_profit": 47.6,
+      "profit_per_dollar": 0.4,
+      "unit_before": 0.62,
+      "unit_after": 0.61
+    },
+    {
+      "product": "Mobile Office Pencil Case",
+      "from_qty": 75,
+      "to_qty": 100,
+      "add_client": 178.0,
+      "add_profit": 71.2,
+      "profit_per_dollar": 0.4,
+      "unit_before": 7.12,
+      "unit_after": 7.12
+    },
+    {
+      "product": "Tres-Chic Metal Stylus Pen",
+      "from_qty": 500,
+      "to_qty": 1000,
+      "add_client": 460.0,
+      "add_profit": 184.0,
+      "profit_per_dollar": 0.4,
+      "unit_before": 0.96,
+      "unit_after": 0.94
+    },
+    {
+      "product": "3-LED Mini Flashlight",
+      "from_qty": 100,
+      "to_qty": 200,
+      "add_client": 110.0,
+      "add_profit": 44.0,
+      "profit_per_dollar": 0.4,
+      "unit_before": 2.58,
+      "unit_after": 1.84
+    },
+    {
+      "product": "The Madelyn Cotton Canvas Tote Bag",
+      "from_qty": 20,
+      "to_qty": 50,
+      "add_client": 713.8,
+      "add_profit": 285.52,
+      "profit_per_dollar": 0.4,
+      "unit_before": 30.41,
+      "unit_after": 26.44
+    },
+    {
+      "product": "The Rebel Umbrella",
+      "from_qty": 50,
+      "to_qty": 100,
+      "add_client": 1195.0,
+      "add_profit": 453.0,
+      "profit_per_dollar": 0.379,
+      "unit_before": 25.7,
+      "unit_after": 24.8
+    },
+    {
+      "product": "Leatherman® Rev",
+      "from_qty": 24,
+      "to_qty": 48,
+      "add_client": 1548.0,
+      "add_profit": 541.8,
+      "profit_per_dollar": 0.35,
+      "unit_before": 66.5,
+      "unit_after": 65.5
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+[
+  {
+    "presentation_id": 504060862,
+    "name": "Boxed Cleaner Kit (ESP: Boxed Cleaner Kit, no item #)",
+    "supplier": "Clothpromotions Plus",
+    "grid_options": [
+      {
+        "grid": "1-Color",
+        "unit_at_100": 4.75,
+        "cost_at_100": 2.85,
+        "price_to_cost": 1.667,
+        "includes": "(blank)"
+      },
+      {
+        "grid": "Full Color",
+        "unit_at_100": 5.2,
+        "cost_at_100": 3.12,
+        "price_to_cost": 1.667,
+        "includes": "(blank)"
+      }
+    ],
+    "matching_grid": "1-Color ($4.75 @100-249) - matches PDF (cleaner kit quoted 1-color only). Full Color alternative would be 5.20x100 + $65 setup = $585.00 ($5.85/pc), +$65 vs 1-color.",
+    "charges_classified": {
+      "a_required_in_pdf": [
+        {
+          "charge": "Set-up Charge, 1-Color",
+          "price": 45,
+          "usage": "PORD",
+          "calc": "45 x 1 = 45.00"
+        }
+      ],
+      "b_required_missing": [],
+      "c_likely_optional": [
+        {
+          "charge": "Proof Charge - Paper Proof",
+          "price": 23,
+          "usage": "PQTY in data (almost certainly a data-entry error for a per-order proof; literal reading would be 23x100 = $2,300)",
+          "calc": "23 x 1 order = 23.00 used"
+        }
+      ],
+      "d_truly_optional": [
+        {
+          "charge": "Rush Service Charge",
+          "price": "QUR",
+          "note": "flagged required=true but only applies if Rush Time option is selected; usage NONE"
+        },
+        {
+          "charge": "Re-order Charge 1-Color",
+          "price": 25,
+          "usage": "PORD"
+        },
+        {
+          "charge": "Copy Changes Charge 1-Color",
+          "price": 25,
+          "usage": "NONE"
+        },
+        {
+          "charge": "Insert Card 3.5x2 double-sided (Product Option)",
+          "price": "0.30/pc @250+ (no price bracket at 100)",
+          "usage": "PQTY",
+          "note": "plus required $25 insert-card set-up if chosen; not priced at qty 100 = unknown"
+        },
+        {
+          "charge": "Imprint Color Charge White/Silver/Gold",
+          "price": "0.25/pc @250+ (no bracket at 100)",
+          "usage": "PQTY",
+          "note": "only if logo is printed in white/silver/gold; price at 100 unknown"
+        },
+        {
+          "charge": "Imprint Option - Print Logo in Center of Cloth",
+          "price": "0.19/pc @250+ (no bracket at 100)",
+          "usage": "PQTY"
+        },
+        {
+          "charge": "Imprint Option - 4x4 Cloth Center Print Upgrade",
+          "price": "0.20/pc @250+ (no bracket at 100)",
+          "usage": "PQTY"
+        },
+        {
+          "charge": "Product Option - With/Without Screwdriver Keychain",
+          "price": "QUR",
+          "usage": "NONE"
+        },
+        {
+          "charge": "Set-up / Re-order ($35) / Copy change ($25) for Full Color",
+          "price": "n/a",
+          "note": "apply only if Full Color grid used ($65 setup)"
+        }
+      ]
+    },
+    "true_cost_required": 520.0,
+    "true_cost_with_likely": 543.0,
+    "per_piece_required": 5.2,
+    "per_piece_likely": 5.43,
+    "pdf_total": 520.0,
+    "delta_vs_pdf": {
+      "required": 0.0,
+      "likely": 23.0
+    },
+    "fee_overhead_pct": {
+      "required": 8.65,
+      "likely": 12.52
+    },
+    "unknowns": [
+      "Rush service QUR",
+      "Screwdriver keychain option QUR",
+      "Insert card, white/silver/gold imprint color, and center-print options have no price at qty 100 (lowest bracket 250)",
+      "Paper proof usage coded per-piece (data error?) - confirm $23 per order",
+      "Origin not listed; shipping not in data"
+    ],
+    "deal_rating": 4,
+    "deal_reason": "PDF total matches ESP exactly ($4.75x100 + $45 = $520, $5.20/pc); low fee overhead (8.7%); 1-color is already the cheaper grid.",
+    "notes": "Arithmetic: 4.75x100=475 + 45 setup = 520.00; + 23 paper proof = 543.00. Price/cost ratio 1.667 (cost = 60% of price, 40% margin) - below the normal 2x catalog markup, not unusual. Setup 45 vs cost 36. No credit-card surcharge in data."
+  },
+  {
+    "presentation_id": 504060798,
+    "name": "Premium Caddy Golf Towel (ESP: Caddy Golf Towel White with Black Stripes, #CHT0005)",
+    "supplier": "Ball Pro / Diversified Quality Kitchenware",
+    "grid_options": [
+      {
+        "grid": "(unnamed, only grid)",
+        "unit_at_50": 20.99,
+        "cost_at_50": 12.594,
+        "price_to_cost": 1.667,
+        "includes": "(blank - imprint inclusion not stated)"
+      }
+    ],
+    "matching_grid": "(unnamed) grid, 50-74 bracket $20.99 - only grid; matches PDF unit price. Only decoration method in data is Screen Print.",
+    "charges_classified": {
+      "a_required_in_pdf": [
+        {
+          "charge": "Set-up Charge, Screen Print (New Order Setup, PER COLOR)",
+          "price": 50,
+          "usage": "NONE (per color, per order)",
+          "calc": "50 x 1 color = 50.00"
+        }
+      ],
+      "b_required_missing": [],
+      "c_likely_optional": [
+        {
+          "charge": "Additional screen-print colors setup (same $50 per-color setup charge)",
+          "price": "50 per extra color",
+          "calc": "full-color mockup logo reproduced as 4-color screen print = 3 extra colors x 50 = 150.00 (2-color logo would be +50, 3-color +100)"
+        }
+      ],
+      "d_truly_optional": [
+        {
+          "charge": "Re-order Charge, Screen Print (Repeat Order Setup, per color)",
+          "price": 25,
+          "usage": "NONE"
+        }
+      ]
+    },
+    "true_cost_required": 1099.5,
+    "true_cost_with_likely": 1249.5,
+    "per_piece_required": 21.99,
+    "per_piece_likely": 24.99,
+    "pdf_total": 1099.5,
+    "delta_vs_pdf": {
+      "required": 0.0,
+      "likely": 150.0
+    },
+    "fee_overhead_pct": {
+      "required": 4.55,
+      "likely": 16.01
+    },
+    "unknowns": [
+      "Number of imprint colors in logo - setup is $50 PER COLOR",
+      "No full-color/4CP decoration method in data - full-color logo may not be reproducible; ask supplier",
+      "Grid 'includes' is blank - confirm price includes a 1-color imprint and whether per-color run charges apply for extra colors",
+      "Shipping, proofs not in data"
+    ],
+    "deal_rating": 3,
+    "deal_reason": "PDF is correct for a 1-color print ($21.99/pc), but per-color setup means a multi-color logo pushes it to ~$24.99/pc, and there is no full-color method listed.",
+    "notes": "Arithmetic: 20.99x50=1049.50 + 50 = 1099.50 ($21.99/pc). Likely (4-color screen): 1099.50 + 150 = 1249.50 ($24.99/pc). Price/cost 1.667 (40% margin), below 2x - normal. Next breaks: 75+ $20.49, 150+ $19.99. Origin not listed. No credit-card surcharge in data."
+  },
+  {
+    "presentation_id": 504060615,
+    "name": "3\" x 5\" Waterproof Notebook (ESP: 3\"x 5\" Waterproof Notebook Police Notepad, #2025FH114)",
+    "supplier": "4U PROMOTION INC",
+    "grid_options": [
+      {
+        "grid": "One color one location logo imprinting",
+        "unit_at_300": 2.11,
+        "cost_at_300": 1.477,
+        "price_to_cost": 1.429,
+        "includes": "One color one location logo imprinting"
+      }
+    ],
+    "matching_grid": "'One color one location logo imprinting' ($2.11 @300-499) - only grid. PDF states no decoration; grid includes a 1-color, 1-location imprint. Does NOT match a full-color mockup logo - no full-color option exists in data.",
+    "charges_classified": {
+      "a_required_in_pdf": [],
+      "b_required_missing": [],
+      "c_likely_optional": [],
+      "d_truly_optional": [],
+      "note": "allCharges is empty - ESP lists no setup, proof, run, or shipping charges."
+    },
+    "true_cost_required": 633.0,
+    "true_cost_with_likely": 633.0,
+    "per_piece_required": 2.11,
+    "per_piece_likely": 2.11,
+    "pdf_total": 633.0,
+    "delta_vs_pdf": {
+      "required": 0.0,
+      "likely": 0.0
+    },
+    "fee_overhead_pct": {
+      "required": 0.0,
+      "likely": 0.0
+    },
+    "unknowns": [
+      "No charges listed at all - confirm setup is truly $0/included (unusual)",
+      "Full-color logo (per mockup) not offered - extra colors/full-color price unknown, must ask",
+      "Imported from China: ocean/air freight, duties and lead time not in data",
+      "Proof charge unknown"
+    ],
+    "deal_rating": 4,
+    "deal_reason": "$2.11/pc with a 1-color imprint included and no listed setup is inexpensive for a waterproof notebook; main risk is the logo must be 1-color and import freight/lead time.",
+    "notes": "Arithmetic: 2.11x300 = 633.00, no charges. Price/cost 1.429 (cost = 70% of price, 30% margin) - thinner than the normal 2x markup; note only. Next breaks: 500+ $1.64, 1000+ $1.34. Origin CHINA. No credit-card surcharge in data."
+  },
+  {
+    "presentation_id": 504060584,
+    "name": "Magnetic Wireless Power Bank (ESP: Magnetic Two-way Fast Charging Power Bank, #10878)",
+    "supplier": "Brand Promos Inc",
+    "grid_options": [
+      {
+        "grid": "(unnamed, only grid)",
+        "unit_at_100": 33.95,
+        "cost_at_100": 20.37,
+        "price_to_cost": 1.667,
+        "includes": "(blank - imprint inclusion not stated)"
+      }
+    ],
+    "matching_grid": "(unnamed) grid, 100-249 bracket $33.95 - only grid; matches PDF. Decoration not stated in PDF or ESP, so a full-color logo is not confirmed as included.",
+    "charges_classified": {
+      "a_required_in_pdf": [],
+      "b_required_missing": [],
+      "c_likely_optional": [],
+      "d_truly_optional": [],
+      "note": "allCharges is empty - ESP lists no setup, run, proof, or shipping charges."
+    },
+    "true_cost_required": 3395.0,
+    "true_cost_with_likely": 3395.0,
+    "per_piece_required": 33.95,
+    "per_piece_likely": 33.95,
+    "pdf_total": 3395.0,
+    "delta_vs_pdf": {
+      "required": 0.0,
+      "likely": 0.0
+    },
+    "fee_overhead_pct": {
+      "required": 0.0,
+      "likely": 0.0
+    },
+    "unknowns": [
+      "Imprint method, whether logo is included in $33.95, and any setup/run charges - none in data; must ask (full-color logo per mockup)",
+      "Imported from China: freight/duties/lead time not in data",
+      "Battery shipping (lithium) restrictions/fees not in data"
+    ],
+    "deal_rating": 2,
+    "deal_reason": "Highest-ticket item ($33.95/pc, $3,395) with no decoration defined anywhere, so $3,395 is likely not truly all-in; priced at the upper end for a magnetic power bank.",
+    "notes": "Arithmetic: 33.95x100 = 3395.00, no charges. Price/cost 1.667 (40% margin), below 2x - normal. Odd break prices (32.333, 31.533, 28.383) are cost/0.6 - not suspicious. Next breaks: 250+ $33.15, 500+ $32.333. Origin CHINA. No credit-card surcharge in data."
+  },
+  {
+    "presentation_id": 504060558,
+    "name": "15 Oz. BruMate Muv Fashion Colors (#50260)",
+    "supplier": "Hit Promotional Products",
+    "grid_options": [
+      {
+        "grid": "DUNE,GUAVA,LAVENDER,LILAC DUSK,NIGHTFALL BLUE,SAGE, CB DRINKWARE SMALL SIDE1-TOP, LASER ENGRAVE SID... (single grid covering all colors/methods)",
+        "unit_at_24": 52.91,
+        "cost_at_24": 34.392,
+        "price_to_cost": 1.538,
+        "includes": "(none)"
+      },
+      {
+        "alt_decoration": "UV Print (full-color capable)",
+        "unit_all_in_note": "same grid 52.91 + $2.00/pc run + $45 setup (+$0.30/pc per extra color)"
+      },
+      {
+        "alt_decoration": "CB Drinkware Small Side1-Top (full color)",
+        "unit_all_in_note": "same grid 52.91 + $0.79/pc run + $95 setup = 1269.84+18.96+95 = $1,383.80 ($57.66/pc)"
+      }
+    ],
+    "matching_grid": "Single grid, 24-47 bracket $52.91, with Laser Engrave decoration (PDF). NOTE: PDF shows unit price $54.91 = $52.91 grid + $2.00 laser run charge folded in.",
+    "charges_classified": {
+      "a_required_in_pdf": [
+        {
+          "charge": "Run Charge - Laser Engrave (laser engraving charge)",
+          "price": 2.0,
+          "usage": "PQTY",
+          "calc": "2.00 x 24 = 48.00 (folded into PDF's $54.91 unit price)"
+        },
+        {
+          "charge": "Set-up Charge - Laser Engrave / UV Print",
+          "price": 45,
+          "usage": "PORD",
+          "calc": "45.00"
+        }
+      ],
+      "b_required_missing": [],
+      "c_likely_optional": [],
+      "d_truly_optional": [
+        {
+          "charge": "Set-up Charge CB Drinkware Small Side1-Top",
+          "price": 95,
+          "usage": "PORD",
+          "note": "required only if CB full-color method chosen - n/a for laser"
+        },
+        {
+          "charge": "Run Charge CB Drinkware Small",
+          "price": 0.79,
+          "usage": "NONE",
+          "note": "n/a for laser"
+        },
+        {
+          "charge": "Run Charge UV Print extra color",
+          "price": 0.3,
+          "usage": "NONE",
+          "note": "n/a for laser; would apply per extra color if UV full-color chosen"
+        }
+      ]
+    },
+    "true_cost_required": 1362.84,
+    "true_cost_with_likely": 1362.84,
+    "per_piece_required": 56.79,
+    "per_piece_likely": 56.79,
+    "pdf_total": 1362.84,
+    "delta_vs_pdf": {
+      "required": 0.0,
+      "likely": 0.0
+    },
+    "fee_overhead_pct": {
+      "required": 6.82,
+      "likely": 6.82
+    },
+    "unknowns": [
+      "Imported from China: freight/lead time not in data",
+      "Proof/shipping charges not listed",
+      "Charge appliesTo lists Laser Engrave Side2-Top/Side1-Bott but description names Side1-Top - confirm which location the $2 run/$45 setup covers"
+    ],
+    "deal_rating": 2,
+    "deal_reason": "PDF is accurate ($56.79/pc all-in, 6.8% fees), but $52.91/pc at the 24-pc minimum is a steep tumbler price; ordering 48 drops it to ~$48.95/pc all-in.",
+    "notes": "Arithmetic: 52.91x24 = 1269.84 + 2.00x24 = 48.00 + 45 = 1362.84 (=$56.785/pc). Matches PDF (PDF folded run charge into $54.91 unit). Price/cost 1.538 (cost = 65% of price, 35% margin) - thinner than 2x; note only. At 48 pcs: 46.01x48 + 2x48 + 45 = 2349.48 ($48.95/pc). Laser engrave is a 1-color tone-on-metal mark; if client expects the full-color mockup logo, CB Drinkware full color = $1,383.80 ($57.66/pc) or UV print = $1,362.84 + $0.30/pc per extra color. Origin CHINA. No credit-card surcharge in data."
+  }
+]

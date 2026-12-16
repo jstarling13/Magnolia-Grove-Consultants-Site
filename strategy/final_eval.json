@@ -1,0 +1,937 @@
+{
+  "all_in": {
+    "Max value for client": {
+      "rows": [
+        {
+          "product": "Leatherman® Rev",
+          "qty": 24,
+          "unit": 66.5,
+          "client": 1666.0,
+          "cost": 1093.4,
+          "profit": 572.6,
+          "margin": 0.3437,
+          "share_of_spend": 0.2441
+        },
+        {
+          "product": "Stainless Steel Cup",
+          "qty": 100,
+          "unit": 3.38,
+          "client": 388.0,
+          "cost": 237.8,
+          "profit": 150.2,
+          "margin": 0.3871,
+          "share_of_spend": 0.0568
+        },
+        {
+          "product": "The Rebel Umbrella",
+          "qty": 50,
+          "unit": 25.7,
+          "client": 1441.0,
+          "cost": 920.8,
+          "profit": 520.2,
+          "margin": 0.361,
+          "share_of_spend": 0.2111
+        },
+        {
+          "product": "Collapsible Can Cooler",
+          "qty": 1000,
+          "unit": 0.96,
+          "client": 1010.0,
+          "cost": 507.0,
+          "profit": 503.0,
+          "margin": 0.498,
+          "share_of_spend": 0.148
+        },
+        {
+          "product": "Slim Can Cooler",
+          "qty": 300,
+          "unit": 0.62,
+          "client": 236.0,
+          "cost": 161.6,
+          "profit": 74.4,
+          "margin": 0.3153,
+          "share_of_spend": 0.0346
+        },
+        {
+          "product": "Mobile Office Pencil Case",
+          "qty": 65,
+          "unit": 7.12,
+          "client": 532.8,
+          "cost": 333.68,
+          "profit": 199.12,
+          "margin": 0.3737,
+          "share_of_spend": 0.0781
+        },
+        {
+          "product": "Tres-Chic Metal Stylus Pen",
+          "qty": 500,
+          "unit": 0.96,
+          "client": 480.0,
+          "cost": 288.0,
+          "profit": 192.0,
+          "margin": 0.4,
+          "share_of_spend": 0.0703
+        },
+        {
+          "product": "3-LED Mini Flashlight",
+          "qty": 200,
+          "unit": 1.84,
+          "client": 368.0,
+          "cost": 220.8,
+          "profit": 147.2,
+          "margin": 0.4,
+          "share_of_spend": 0.0539
+        },
+        {
+          "product": "The Madelyn Cotton Canvas Tote Bag",
+          "qty": 20,
+          "unit": 30.41,
+          "client": 703.2,
+          "cost": 440.92,
+          "profit": 262.28,
+          "margin": 0.373,
+          "share_of_spend": 0.103
+        }
+      ],
+      "merch": 6825.0,
+      "cost": 4204.0,
+      "profit_merch": 2621.0,
+      "fees_client": 35.5,
+      "fees_cost": 22.7,
+      "profit": 2633.8,
+      "margin": 0.3839,
+      "our_share": 1580.28,
+      "value": 7417.42,
+      "pieces": 2259,
+      "types": 9,
+      "freight_est": 545.37,
+      "tax_all_in": 592.47,
+      "grand": {
+        "merch_only": 6860.5,
+        "all_in": 7998.34,
+        "all_in_cushion": 8145.59
+      },
+      "leftover": {
+        "merch_only": 1139.5,
+        "all_in": 1.66,
+        "all_in_cushion": -145.59
+      }
+    },
+    "Max profit for us": {
+      "rows": [
+        {
+          "product": "Leatherman® Rev",
+          "qty": 24,
+          "unit": 66.5,
+          "client": 1666.0,
+          "cost": 1093.4,
+          "profit": 572.6,
+          "margin": 0.3437,
+          "share_of_spend": 0.243
+        },
+        {
+          "product": "Stainless Steel Cup",
+          "qty": 150,
+          "unit": 3.38,
+          "client": 557.0,
+          "cost": 339.2,
+          "profit": 217.8,
+          "margin": 0.391,
+          "share_of_spend": 0.0813
+        },
+        {
+          "product": "The Rebel Umbrella",
+          "qty": 25,
+          "unit": 25.7,
+          "client": 798.5,
+          "cost": 522.8,
+          "profit": 275.7,
+          "margin": 0.3453,
+          "share_of_spend": 0.1165
+        },
+        {
+          "product": "Collapsible Can Cooler",
+          "qty": 1500,
+          "unit": 0.96,
+          "client": 1490.0,
+          "cost": 748.0,
+          "profit": 742.0,
+          "margin": 0.498,
+          "share_of_spend": 0.2174
+        },
+        {
+          "product": "Slim Can Cooler",
+          "qty": 500,
+          "unit": 0.61,
+          "client": 355.0,
+          "cost": 233.0,
+          "profit": 122.0,
+          "margin": 0.3437,
+          "share_of_spend": 0.0518
+        },
+        {
+          "product": "Mobile Office Pencil Case",
+          "qty": 100,
+          "unit": 7.12,
+          "client": 782.0,
+          "cost": 483.2,
+          "profit": 298.8,
+          "margin": 0.3821,
+          "share_of_spend": 0.1141
+        },
+        {
+          "product": "Tres-Chic Metal Stylus Pen",
+          "qty": 250,
+          "unit": 0.98,
+          "client": 245.0,
+          "cost": 147.0,
+          "profit": 98.0,
+          "margin": 0.4,
+          "share_of_spend": 0.0357
+        },
+        {
+          "product": "3-LED Mini Flashlight",
+          "qty": 100,
+          "unit": 2.58,
+          "client": 258.0,
+          "cost": 154.8,
+          "profit": 103.2,
+          "margin": 0.4,
+          "share_of_spend": 0.0376
+        },
+        {
+          "product": "The Madelyn Cotton Canvas Tote Bag",
+          "qty": 20,
+          "unit": 30.41,
+          "client": 703.2,
+          "cost": 440.92,
+          "profit": 262.28,
+          "margin": 0.373,
+          "share_of_spend": 0.1026
+        }
+      ],
+      "merch": 6854.7,
+      "cost": 4162.32,
+      "profit_merch": 2692.38,
+      "fees_client": 35.5,
+      "fees_cost": 22.7,
+      "profit": 2705.18,
+      "margin": 0.3926,
+      "our_share": 1623.11,
+      "value": 7415.04,
+      "pieces": 2669,
+      "types": 9,
+      "freight_est": 507.87,
+      "tax_all_in": 591.85,
+      "grand": {
+        "merch_only": 6890.2,
+        "all_in": 7989.92,
+        "all_in_cushion": 8127.04
+      },
+      "leftover": {
+        "merch_only": 1109.8,
+        "all_in": 10.08,
+        "all_in_cushion": -127.04
+      }
+    },
+    "Recommended balance": {
+      "rows": [
+        {
+          "product": "Leatherman® Rev",
+          "qty": 24,
+          "unit": 66.5,
+          "client": 1666.0,
+          "cost": 1093.4,
+          "profit": 572.6,
+          "margin": 0.3437,
+          "share_of_spend": 0.2481
+        },
+        {
+          "product": "Stainless Steel Cup",
+          "qty": 100,
+          "unit": 3.38,
+          "client": 388.0,
+          "cost": 237.8,
+          "profit": 150.2,
+          "margin": 0.3871,
+          "share_of_spend": 0.0578
+        },
+        {
+          "product": "The Rebel Umbrella",
+          "qty": 50,
+          "unit": 25.7,
+          "client": 1441.0,
+          "cost": 920.8,
+          "profit": 520.2,
+          "margin": 0.361,
+          "share_of_spend": 0.2146
+        },
+        {
+          "product": "Collapsible Can Cooler",
+          "qty": 1000,
+          "unit": 0.96,
+          "client": 1010.0,
+          "cost": 507.0,
+          "profit": 503.0,
+          "margin": 0.498,
+          "share_of_spend": 0.1504
+        },
+        {
+          "product": "Slim Can Cooler",
+          "qty": 300,
+          "unit": 0.62,
+          "client": 236.0,
+          "cost": 161.6,
+          "profit": 74.4,
+          "margin": 0.3153,
+          "share_of_spend": 0.0351
+        },
+        {
+          "product": "Mobile Office Pencil Case",
+          "qty": 65,
+          "unit": 7.12,
+          "client": 532.8,
+          "cost": 333.68,
+          "profit": 199.12,
+          "margin": 0.3737,
+          "share_of_spend": 0.0793
+        },
+        {
+          "product": "Tres-Chic Metal Stylus Pen",
+          "qty": 500,
+          "unit": 0.96,
+          "client": 480.0,
+          "cost": 288.0,
+          "profit": 192.0,
+          "margin": 0.4,
+          "share_of_spend": 0.0715
+        },
+        {
+          "product": "3-LED Mini Flashlight",
+          "qty": 100,
+          "unit": 2.58,
+          "client": 258.0,
+          "cost": 154.8,
+          "profit": 103.2,
+          "margin": 0.4,
+          "share_of_spend": 0.0384
+        },
+        {
+          "product": "The Madelyn Cotton Canvas Tote Bag",
+          "qty": 20,
+          "unit": 30.41,
+          "client": 703.2,
+          "cost": 440.92,
+          "profit": 262.28,
+          "margin": 0.373,
+          "share_of_spend": 0.1047
+        }
+      ],
+      "merch": 6715.0,
+      "cost": 4138.0,
+      "profit_merch": 2577.0,
+      "fees_client": 35.5,
+      "fees_cost": 22.7,
+      "profit": 2589.8,
+      "margin": 0.3836,
+      "our_share": 1553.88,
+      "value": 7159.42,
+      "pieces": 2159,
+      "types": 9,
+      "freight_est": 545.37,
+      "tax_all_in": 583.67,
+      "grand": {
+        "merch_only": 6750.5,
+        "all_in": 7879.54,
+        "all_in_cushion": 8026.79
+      },
+      "leftover": {
+        "merch_only": 1249.5,
+        "all_in": 120.46,
+        "all_in_cushion": -26.79
+      }
+    }
+  },
+  "merch_only": {
+    "Max value for client": {
+      "rows": [
+        {
+          "product": "Leatherman® Rev",
+          "qty": 24,
+          "unit": 66.5,
+          "client": 1666.0,
+          "cost": 1093.4,
+          "profit": 572.6,
+          "margin": 0.3437,
+          "share_of_spend": 0.2109
+        },
+        {
+          "product": "Stainless Steel Cup",
+          "qty": 100,
+          "unit": 3.38,
+          "client": 388.0,
+          "cost": 237.8,
+          "profit": 150.2,
+          "margin": 0.3871,
+          "share_of_spend": 0.0491
+        },
+        {
+          "product": "The Rebel Umbrella",
+          "qty": 50,
+          "unit": 25.7,
+          "client": 1441.0,
+          "cost": 920.8,
+          "profit": 520.2,
+          "margin": 0.361,
+          "share_of_spend": 0.1825
+        },
+        {
+          "product": "Collapsible Can Cooler",
+          "qty": 1250,
+          "unit": 0.96,
+          "client": 1250.0,
+          "cost": 627.5,
+          "profit": 622.5,
+          "margin": 0.498,
+          "share_of_spend": 0.1583
+        },
+        {
+          "product": "Slim Can Cooler",
+          "qty": 500,
+          "unit": 0.61,
+          "client": 355.0,
+          "cost": 233.0,
+          "profit": 122.0,
+          "margin": 0.3437,
+          "share_of_spend": 0.0449
+        },
+        {
+          "product": "Mobile Office Pencil Case",
+          "qty": 65,
+          "unit": 7.12,
+          "client": 532.8,
+          "cost": 333.68,
+          "profit": 199.12,
+          "margin": 0.3737,
+          "share_of_spend": 0.0675
+        },
+        {
+          "product": "Tres-Chic Metal Stylus Pen",
+          "qty": 500,
+          "unit": 0.96,
+          "client": 480.0,
+          "cost": 288.0,
+          "profit": 192.0,
+          "margin": 0.4,
+          "share_of_spend": 0.0608
+        },
+        {
+          "product": "3-LED Mini Flashlight",
+          "qty": 200,
+          "unit": 1.84,
+          "client": 368.0,
+          "cost": 220.8,
+          "profit": 147.2,
+          "margin": 0.4,
+          "share_of_spend": 0.0466
+        },
+        {
+          "product": "The Madelyn Cotton Canvas Tote Bag",
+          "qty": 50,
+          "unit": 26.44,
+          "client": 1417.0,
+          "cost": 869.2,
+          "profit": 547.8,
+          "margin": 0.3866,
+          "share_of_spend": 0.1794
+        }
+      ],
+      "merch": 7897.8,
+      "cost": 4824.18,
+      "profit_merch": 3073.62,
+      "fees_client": 35.5,
+      "fees_cost": 22.7,
+      "profit": 3086.42,
+      "margin": 0.389,
+      "our_share": 1851.85,
+      "value": 9087.43,
+      "pieces": 2739,
+      "types": 9,
+      "freight_est": 686.43,
+      "tax_all_in": 689.58,
+      "grand": {
+        "merch_only": 7933.3,
+        "all_in": 9309.31,
+        "all_in_cushion": 9494.64
+      },
+      "leftover": {
+        "merch_only": 66.7,
+        "all_in": -1309.31,
+        "all_in_cushion": -1494.64
+      }
+    },
+    "Max profit for us": {
+      "rows": [
+        {
+          "product": "Leatherman® Rev",
+          "qty": 24,
+          "unit": 66.5,
+          "client": 1666.0,
+          "cost": 1093.4,
+          "profit": 572.6,
+          "margin": 0.3437,
+          "share_of_spend": 0.2094
+        },
+        {
+          "product": "Stainless Steel Cup",
+          "qty": 100,
+          "unit": 3.38,
+          "client": 388.0,
+          "cost": 237.8,
+          "profit": 150.2,
+          "margin": 0.3871,
+          "share_of_spend": 0.0488
+        },
+        {
+          "product": "The Rebel Umbrella",
+          "qty": 25,
+          "unit": 25.7,
+          "client": 798.5,
+          "cost": 522.8,
+          "profit": 275.7,
+          "margin": 0.3453,
+          "share_of_spend": 0.1004
+        },
+        {
+          "product": "Collapsible Can Cooler",
+          "qty": 1500,
+          "unit": 0.96,
+          "client": 1490.0,
+          "cost": 748.0,
+          "profit": 742.0,
+          "margin": 0.498,
+          "share_of_spend": 0.1873
+        },
+        {
+          "product": "Slim Can Cooler",
+          "qty": 500,
+          "unit": 0.61,
+          "client": 355.0,
+          "cost": 233.0,
+          "profit": 122.0,
+          "margin": 0.3437,
+          "share_of_spend": 0.0446
+        },
+        {
+          "product": "Mobile Office Pencil Case",
+          "qty": 65,
+          "unit": 7.12,
+          "client": 532.8,
+          "cost": 333.68,
+          "profit": 199.12,
+          "margin": 0.3737,
+          "share_of_spend": 0.067
+        },
+        {
+          "product": "Tres-Chic Metal Stylus Pen",
+          "qty": 1000,
+          "unit": 0.94,
+          "client": 940.0,
+          "cost": 564.0,
+          "profit": 376.0,
+          "margin": 0.4,
+          "share_of_spend": 0.1182
+        },
+        {
+          "product": "3-LED Mini Flashlight",
+          "qty": 200,
+          "unit": 1.84,
+          "client": 368.0,
+          "cost": 220.8,
+          "profit": 147.2,
+          "margin": 0.4,
+          "share_of_spend": 0.0463
+        },
+        {
+          "product": "The Madelyn Cotton Canvas Tote Bag",
+          "qty": 50,
+          "unit": 26.44,
+          "client": 1417.0,
+          "cost": 869.2,
+          "profit": 547.8,
+          "margin": 0.3866,
+          "share_of_spend": 0.1781
+        }
+      ],
+      "merch": 7955.3,
+      "cost": 4822.68,
+      "profit_merch": 3132.62,
+      "fees_client": 35.5,
+      "fees_cost": 22.7,
+      "profit": 3145.42,
+      "margin": 0.3936,
+      "our_share": 1887.25,
+      "value": 9175.43,
+      "pieces": 3464,
+      "types": 9,
+      "freight_est": 760.35,
+      "tax_all_in": 700.09,
+      "grand": {
+        "merch_only": 7990.8,
+        "all_in": 9451.24,
+        "all_in_cushion": 9656.54
+      },
+      "leftover": {
+        "merch_only": 9.2,
+        "all_in": -1451.24,
+        "all_in_cushion": -1656.54
+      }
+    },
+    "Recommended balance": {
+      "rows": [
+        {
+          "product": "Leatherman® Rev",
+          "qty": 24,
+          "unit": 66.5,
+          "client": 1666.0,
+          "cost": 1093.4,
+          "profit": 572.6,
+          "margin": 0.3437,
+          "share_of_spend": 0.2092
+        },
+        {
+          "product": "Stainless Steel Cup",
+          "qty": 150,
+          "unit": 3.38,
+          "client": 557.0,
+          "cost": 339.2,
+          "profit": 217.8,
+          "margin": 0.391,
+          "share_of_spend": 0.0699
+        },
+        {
+          "product": "The Rebel Umbrella",
+          "qty": 50,
+          "unit": 25.7,
+          "client": 1441.0,
+          "cost": 920.8,
+          "profit": 520.2,
+          "margin": 0.361,
+          "share_of_spend": 0.181
+        },
+        {
+          "product": "Collapsible Can Cooler",
+          "qty": 1500,
+          "unit": 0.96,
+          "client": 1490.0,
+          "cost": 748.0,
+          "profit": 742.0,
+          "margin": 0.498,
+          "share_of_spend": 0.1871
+        },
+        {
+          "product": "Slim Can Cooler",
+          "qty": 300,
+          "unit": 0.62,
+          "client": 236.0,
+          "cost": 161.6,
+          "profit": 74.4,
+          "margin": 0.3153,
+          "share_of_spend": 0.0296
+        },
+        {
+          "product": "Mobile Office Pencil Case",
+          "qty": 100,
+          "unit": 7.12,
+          "client": 782.0,
+          "cost": 483.2,
+          "profit": 298.8,
+          "margin": 0.3821,
+          "share_of_spend": 0.0982
+        },
+        {
+          "product": "Tres-Chic Metal Stylus Pen",
+          "qty": 750,
+          "unit": 0.96,
+          "client": 720.0,
+          "cost": 432.0,
+          "profit": 288.0,
+          "margin": 0.4,
+          "share_of_spend": 0.0904
+        },
+        {
+          "product": "3-LED Mini Flashlight",
+          "qty": 200,
+          "unit": 1.84,
+          "client": 368.0,
+          "cost": 220.8,
+          "profit": 147.2,
+          "margin": 0.4,
+          "share_of_spend": 0.0462
+        },
+        {
+          "product": "The Madelyn Cotton Canvas Tote Bag",
+          "qty": 20,
+          "unit": 30.41,
+          "client": 703.2,
+          "cost": 440.92,
+          "profit": 262.28,
+          "margin": 0.373,
+          "share_of_spend": 0.0883
+        }
+      ],
+      "merch": 7963.2,
+      "cost": 4839.92,
+      "profit_merch": 3123.28,
+      "fees_client": 35.5,
+      "fees_cost": 22.7,
+      "profit": 3136.08,
+      "margin": 0.3921,
+      "our_share": 1881.65,
+      "value": 8787.04,
+      "pieces": 3094,
+      "types": 9,
+      "freight_est": 657.98,
+      "tax_all_in": 692.53,
+      "grand": {
+        "merch_only": 7998.7,
+        "all_in": 9349.21,
+        "all_in_cushion": 9526.87
+      },
+      "leftover": {
+        "merch_only": 1.3,
+        "all_in": -1349.21,
+        "all_in_cushion": -1526.87
+      }
+    }
+  },
+  "current": {
+    "rows": [
+      {
+        "product": "Leatherman® Rev",
+        "qty": 24,
+        "unit": 66.5,
+        "client": 1666.0,
+        "cost": 1093.4,
+        "profit": 572.6,
+        "margin": 0.3437,
+        "share_of_spend": 0.2395
+      },
+      {
+        "product": "Stainless Steel Cup",
+        "qty": 150,
+        "unit": 3.38,
+        "client": 557.0,
+        "cost": 339.2,
+        "profit": 217.8,
+        "margin": 0.391,
+        "share_of_spend": 0.0801
+      },
+      {
+        "product": "The Rebel Umbrella",
+        "qty": 50,
+        "unit": 25.7,
+        "client": 1441.0,
+        "cost": 920.8,
+        "profit": 520.2,
+        "margin": 0.361,
+        "share_of_spend": 0.2072
+      },
+      {
+        "product": "Collapsible Can Cooler",
+        "qty": 1000,
+        "unit": 0.96,
+        "client": 1010.0,
+        "cost": 507.0,
+        "profit": 503.0,
+        "margin": 0.498,
+        "share_of_spend": 0.1452
+      },
+      {
+        "product": "Slim Can Cooler",
+        "qty": 300,
+        "unit": 0.62,
+        "client": 236.0,
+        "cost": 161.6,
+        "profit": 74.4,
+        "margin": 0.3153,
+        "share_of_spend": 0.0339
+      },
+      {
+        "product": "Mobile Office Pencil Case",
+        "qty": 75,
+        "unit": 7.12,
+        "client": 604.0,
+        "cost": 376.4,
+        "profit": 227.6,
+        "margin": 0.3768,
+        "share_of_spend": 0.0868
+      },
+      {
+        "product": "Tres-Chic Metal Stylus Pen",
+        "qty": 500,
+        "unit": 0.96,
+        "client": 480.0,
+        "cost": 288.0,
+        "profit": 192.0,
+        "margin": 0.4,
+        "share_of_spend": 0.069
+      },
+      {
+        "product": "3-LED Mini Flashlight",
+        "qty": 100,
+        "unit": 2.58,
+        "client": 258.0,
+        "cost": 154.8,
+        "profit": 103.2,
+        "margin": 0.4,
+        "share_of_spend": 0.0371
+      },
+      {
+        "product": "The Madelyn Cotton Canvas Tote Bag",
+        "qty": 20,
+        "unit": 30.41,
+        "client": 703.2,
+        "cost": 440.92,
+        "profit": 262.28,
+        "margin": 0.373,
+        "share_of_spend": 0.1011
+      }
+    ],
+    "merch": 6955.2,
+    "cost": 4282.12,
+    "profit_merch": 2673.08,
+    "fees_client": 35.5,
+    "fees_cost": 22.7,
+    "profit": 2685.88,
+    "margin": 0.3842,
+    "our_share": 1611.53,
+    "value": 7423.74,
+    "pieces": 2219,
+    "types": 9,
+    "freight_est": 545.37,
+    "tax_all_in": 602.89,
+    "grand": {
+      "merch_only": 6990.7,
+      "all_in": 8138.96,
+      "all_in_cushion": 8286.21
+    },
+    "leftover": {
+      "merch_only": 1009.3,
+      "all_in": -138.96,
+      "all_in_cushion": -286.21
+    }
+  },
+  "ladder": [
+    {
+      "product": "Stainless Steel Cup",
+      "to_qty": 150,
+      "add_client": 169.0,
+      "add_profit": 67.6,
+      "cum_merch": 6884.0,
+      "cum_merch_only_total": 6919.5,
+      "cum_profit": 2657.4
+    },
+    {
+      "product": "Mobile Office Pencil Case",
+      "to_qty": 100,
+      "add_client": 249.2,
+      "add_profit": 99.68,
+      "cum_merch": 7133.2,
+      "cum_merch_only_total": 7168.7,
+      "cum_profit": 2757.08
+    },
+    {
+      "product": "Collapsible Can Cooler",
+      "to_qty": 1500,
+      "add_client": 480.0,
+      "add_profit": 239.0,
+      "cum_merch": 7613.2,
+      "cum_merch_only_total": 7648.7,
+      "cum_profit": 2996.08
+    },
+    {
+      "product": "3-LED Mini Flashlight",
+      "to_qty": 200,
+      "add_client": 110.0,
+      "add_profit": 44.0,
+      "cum_merch": 7723.2,
+      "cum_merch_only_total": 7758.7,
+      "cum_profit": 3040.08
+    },
+    {
+      "product": "Tres-Chic Metal Stylus Pen",
+      "to_qty": 750,
+      "add_client": 240.0,
+      "add_profit": 96.0,
+      "cum_merch": 7963.2,
+      "cum_merch_only_total": 7998.7,
+      "cum_profit": 3136.08
+    }
+  ],
+  "levers_current": [
+    {
+      "product": "Leatherman® Rev",
+      "qty": 24,
+      "eqp_cost_saving": 55.37,
+      "setup_cost_waiver": 56,
+      "fee_waiver": 10.0
+    },
+    {
+      "product": "Stainless Steel Cup",
+      "qty": 150,
+      "eqp_cost_saving": 43.2,
+      "setup_cost_waiver": 35,
+      "fee_waiver": 0
+    },
+    {
+      "product": "The Rebel Umbrella",
+      "qty": 50,
+      "eqp_cost_saving": 54.0,
+      "setup_cost_waiver": 124.8,
+      "fee_waiver": 2.7
+    },
+    {
+      "product": "Collapsible Can Cooler",
+      "qty": 1000,
+      "eqp_cost_saving": 10.0,
+      "setup_cost_waiver": 25,
+      "fee_waiver": 10.0
+    },
+    {
+      "product": "Slim Can Cooler",
+      "qty": 300,
+      "eqp_cost_saving": 3.9,
+      "setup_cost_waiver": 50,
+      "fee_waiver": 0
+    },
+    {
+      "product": "Mobile Office Pencil Case",
+      "qty": 75,
+      "eqp_cost_saving": 0.0,
+      "setup_cost_waiver": 56,
+      "fee_waiver": 0
+    },
+    {
+      "product": "Tres-Chic Metal Stylus Pen",
+      "qty": 500,
+      "eqp_cost_saving": 12.0,
+      "setup_cost_waiver": 0,
+      "fee_waiver": 0
+    },
+    {
+      "product": "3-LED Mini Flashlight",
+      "qty": 100,
+      "eqp_cost_saving": 82.2,
+      "setup_cost_waiver": 0,
+      "fee_waiver": 0
+    },
+    {
+      "product": "The Madelyn Cotton Canvas Tote Bag",
+      "qty": 20,
+      "eqp_cost_saving": 89.04,
+      "setup_cost_waiver": 76,
+      "fee_waiver": 0
+    }
+  ]
+}
