@@ -72,13 +72,6 @@ export const pillars: Pillar[] = [
       "Weekly Progress Updates",
     ],
     techStack: ["L2 Voter Data", "TargetSmart", "NGP VAN", "Aristotle", "Custom GPS Tracking"],
-    caseStudy: {
-      context: "State Senate District: Competitive Suburb",
-      description:
-        "Door-knocking backed up a race won mostly on daily personalized mail, digital ads and the campaign website.",
-      metric: "+7.4 PTS",
-      metricLabel: "Margin Shift",
-    },
     engagementScope: [
       { label: "Emergency Canvassing", duration: "72 Hours" },
       { label: "Primary Season Push", duration: "30 Days" },
@@ -169,13 +162,6 @@ export const pillars: Pillar[] = [
       "StackAdapt",
       "LiveRamp",
     ],
-    caseStudy: {
-      context: "Congressional PAC: Multi-County Media Push",
-      description:
-        "Ran a location-targeted streaming and digital ad campaign paired with donor pages built to turn visitors into givers.",
-      metric: "3.2x ROI",
-      metricLabel: "Donor Conversion",
-    },
     engagementScope: [
       { label: "Rapid Response", duration: "48 Hours" },
       { label: "Primary Season Push", duration: "30 Days" },
@@ -262,13 +248,6 @@ export const pillars: Pillar[] = [
       "Delivery Tracking",
       "Personalized Printing at Scale",
     ],
-    caseStudy: {
-      context: "County Commission Race: Multi-Precinct Mail Program",
-      description:
-        "Sent 12 rounds of personalized direct mail alongside a matching yard sign campaign across key precincts.",
-      metric: "+5.1 PTS",
-      metricLabel: "Margin Shift via Mail",
-    },
     engagementScope: [
       { label: "Emergency Print Run", duration: "24 Hours" },
       { label: "Standard Turnaround", duration: "48 Hours" },
@@ -360,13 +339,6 @@ export const pillars: Pillar[] = [
       "Cloudflare Turnstile",
       "HubSpot / NGP VAN",
     ],
-    caseStudy: {
-      context: "Municipal Ballot Initiative: Urban Center",
-      description:
-        "Built a fast, custom website with automatic text messaging and a quick, simple voter registration process.",
-      metric: "89% Turnout",
-      metricLabel: "Targeted Voter Reach",
-    },
     engagementScope: [
       { label: "Rapid Launch", duration: "2 Weeks" },
       { label: "Full Build", duration: "6 Weeks" },
@@ -413,91 +385,69 @@ export const caseStudiesPage = {
   heroImageAlt: "Aerial night map of a district with illuminated roads",
   confidentialityNote:
     "To protect our clients' privacy, we've removed specific names and district numbers from these examples. All figures are real, just not tied to a specific race.",
+  // Real 2026 races, anonymized: no candidate names on the site.
+  // Sources (checked 2026-12-16):
+  // - Senate Seat A: Georgia SOS results, Nov 3 2026 general,
+  //   https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection
+  //   (66.09%, 55,673 votes vs 33.91%; unofficial until certification)
+  // - Senate Seat B: LaGrange Daily News / Ledger-Enquirer, Nov 2026
+  //   (57.77%, 43,081 votes vs 42.23%)
+  // - Mayoral runoff: Muscogee County Elections unofficial results via WTVM,
+  //   https://www.wtvm.com/2026/06/17/hugley-wins-columbus-mayoral-runoff-becomes-citys-first-black-mayor/
+  //   (first round May 19: 25.2%, 9,188 votes; runoff June 16: 48.42%,
+  //   15,312 votes; election day 10,071 to 6,523; lost runoff by 997 votes)
+  // TODO [NEEDS OWNER]: Ben to supply what we planned and did in each race
+  // (strategy, execution, channels). Leave them out until then.
   studies: [
     {
-      id: "case-1",
-      shortLabel: "State Senate",
-      district: "State Senate District: High-Growth Suburb",
-      pillar: "Digital, Web & Direct Mail",
+      id: "senate-seat-a",
+      shortLabel: "Senate Seat A",
+      district: "State Senate: West Georgia District",
+      electionLabel: "2026 General Election",
       challenge:
-        "Down 4.2 points with 30 days to go, and outreach across the district had been spotty.",
-      strategy:
-        "Reach undecided voters through digital ads, the campaign website and personalized mail, with a smaller door-knocking program behind them.",
-      execution:
-        "We reached 14,000 undecided households with daily personalized mail, digital ads and the website, plus door-knocking where it counted most.",
-      channels: [
-        { channel: "Field", role: "Support" },
-        { channel: "Direct Mail", role: "Lead" },
-        { channel: "Digital", role: "Lead" },
-        { channel: "Web", role: "Lead" },
+        "Holding a State Senate seat in the 2026 general election against a Democratic challenger.",
+      result: "Won re-election with 66.1% of the vote, a 32-point margin.",
+      metric: "+32.2 PTS",
+      metricLabel: "Margin of Victory",
+      facts: [
+        { label: "Our vote share", value: "66.1%" },
+        { label: "Votes", value: "55,673" },
+        { label: "Opponent", value: "33.9%" },
       ],
-      result: "Turnout in our target precincts beat the district average by double digits.",
-      metric: "+7.4 PTS",
-      metricLabel: "Margin Shift",
-      quote: "Magnolia Grove came through when it mattered most in our ground game.",
-      quoteAttribution: "— Campaign Manager, State Senate Race",
     },
     {
-      id: "case-2",
-      shortLabel: "Congressional PAC",
-      district: "Congressional PAC: Multi-County Media Push",
-      pillar: "Digital Marketing & Media Strategy",
+      id: "senate-seat-b",
+      shortLabel: "Senate Seat B",
+      district: "State Senate: Three Rural Counties and Part of a Metro Area",
+      electionLabel: "2026 General Election",
       challenge:
-        "The PAC's ad money was spread across several counties, bringing in weak donor leads and mixed messages.",
-      strategy:
-        "Cut the spend down to people likely to give, and send every click to a page made for donating.",
-      execution:
-        "We ran streaming and digital ads targeted by location and pointed them at new donation pages.",
-      channels: [
-        { channel: "Digital", role: "Lead" },
-        { channel: "Web", role: "Support" },
+        "Re-election in a district that runs from three rural counties into part of a metro area, against a Democratic challenger.",
+      result: "Won re-election with 57.8% of the vote, a 15-point margin.",
+      metric: "+15.5 PTS",
+      metricLabel: "Margin of Victory",
+      facts: [
+        { label: "Our vote share", value: "57.8%" },
+        { label: "Votes", value: "43,081" },
+        { label: "Opponent", value: "42.2%" },
       ],
-      result:
-        "Donor conversion nearly tripled in the first month, which left the PAC with more money for the final stretch.",
-      metric: "3.2x ROI",
-      metricLabel: "Donor Conversion",
-      quote:
-        "Their ad spend was more disciplined than the larger agencies we'd worked with before. Every dollar had a job.",
-      quoteAttribution: "— PAC Director, Multi-County Media Program",
     },
     {
-      id: "case-3",
-      shortLabel: "Ballot Initiative",
-      district: "Municipal Ballot Initiative: Urban Center",
-      pillar: "Web Development & Digital Automation",
+      id: "mayoral-runoff",
+      shortLabel: "Mayoral Runoff",
+      district: "Mayoral Race: Georgia City, Nonpartisan",
+      electionLabel: "2026 Primary and Runoff",
       challenge:
-        "The old website was slow and broke on phones, so people gave up before they registered or donated.",
-      strategy:
-        "Rebuild the site so it works on a phone, and follow up with everyone who signed up by text.",
-      execution:
-        "We built a fast new site with a short registration form and automatic text reminders.",
-      channels: [{ channel: "Web", role: "Lead" }],
+        "A crowded open race for mayor. Our candidate finished second in the first round with 25% and went to a runoff against an opponent who had taken 45%.",
       result:
-        "Turnout among the voters we targeted hit 89%, which is rare for a city ballot measure.",
-      metric: "89% Turnout",
-      metricLabel: "Targeted Voter Reach",
-      quote:
-        "We went from an outdated website to one of our most effective organizing tools in six weeks.",
-      quoteAttribution: "— Campaign Digital Director, Municipal Initiative",
-    },
-    {
-      id: "case-4",
-      shortLabel: "County Commission",
-      district: "County Commission Race: Multi-Precinct Mail Program",
-      pillar: "Print Media & Logistical Infrastructure",
-      challenge:
-        "The candidate got into a crowded race late, with no time to build a canvassing program.",
-      strategy:
-        "Lead with mail to build name recognition fast, and put yard signs in the same precincts as each drop.",
-      execution:
-        "We sent 12 rounds of personalized mail, with matching yard signs in the target precincts.",
-      channels: [{ channel: "Direct Mail", role: "Lead" }],
-      result:
-        "Name recognition and favorability rose with each round of mail, and the final margin beat our internal polling.",
-      metric: "+5.1 PTS",
-      metricLabel: "Margin Shift via Mail",
-      quote: "Our mail program was one of the biggest factors in moving the numbers.",
-      quoteAttribution: "— County Commission Candidate",
+        "In four weeks our candidate went from 25.2% to 48.4% and won election-day voting 61% to 39%. Early voting decided it: the runoff was lost by 997 votes.",
+      metric: "+23.2 PTS",
+      metricLabel: "Gain Between Rounds",
+      facts: [
+        { label: "First round", value: "25.2%" },
+        { label: "Runoff", value: "48.4%" },
+        { label: "Election day", value: "61% to 39%" },
+        { label: "Final margin", value: "Lost by 997 votes" },
+      ],
     },
   ] as CaseStudy[],
   ctaLabel: "REQUEST A STRATEGY SESSION",

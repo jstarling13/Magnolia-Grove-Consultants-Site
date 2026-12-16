@@ -14,7 +14,7 @@ describe("Hero proof strip", () => {
     const { container } = render(<Hero />);
     const text = container.textContent ?? "";
     expect(text).toContain("Campaigns");
-    expect(text).toContain("+7.4 PT");
+    expect(text).toContain("+32 PT");
     expect(text).not.toMatch(/Years Experience/i);
     expect(text).not.toMatch(/Execution Rate/i);
   });
@@ -103,32 +103,46 @@ describe("VendorComparison", () => {
 describe("ResultsShowcase", () => {
   const props = { ...resultsShowcase, studies: caseStudiesPage.studies };
 
-  it("lists the four verified results", () => {
+  it("lists the three real 2026 races", () => {
     render(<ResultsShowcase {...props} />);
     const tabs = screen.getAllByRole("tab");
     expect(tabs.map((t) => t.textContent)).toEqual([
-      expect.stringContaining("+7.4 PTS"),
-      expect.stringContaining("3.2x ROI"),
-      expect.stringContaining("89% Turnout"),
-      expect.stringContaining("+5.1 PTS"),
+      expect.stringContaining("+32.2 PTS"),
+      expect.stringContaining("+15.5 PTS"),
+      expect.stringContaining("+23.2 PTS"),
     ]);
   });
 
-  it("shows challenge, strategy, execution and result for the selected race", () => {
+  it("is honest that the mayoral runoff was lost", () => {
     render(<ResultsShowcase {...props} />);
-    fireEvent.click(screen.getAllByRole("tab")[3]);
+    fireEvent.click(screen.getAllByRole("tab")[2]);
     const panel = screen.getByRole("tabpanel");
-    const study = caseStudiesPage.studies[3];
-    for (const text of [study.challenge, study.strategy, study.execution, study.result]) {
-      expect(within(panel).getByText(text)).toBeInTheDocument();
-    }
+    expect(within(panel).getByText("Lost by 997 votes")).toBeInTheDocument();
   });
 
-  it("never prints a percentage share for a channel", () => {
+  it("shows only the stages that have been written, never empty ones", () => {
+    render(<ResultsShowcase {...props} />);
+    const panel = screen.getByRole("tabpanel");
+    const study = caseStudiesPage.studies[0];
+    expect(within(panel).getByText(study.challenge)).toBeInTheDocument();
+    expect(within(panel).getByText(study.result)).toBeInTheDocument();
+    if (!study.strategy) expect(within(panel).queryByText(/The Plan/)).not.toBeInTheDocument();
+  });
+
+  it("never shows channel bars it was not given, and never a percentage share", () => {
     const { container } = render(<ResultsShowcase {...props} />);
-    for (const panel of container.querySelectorAll('[role="tabpanel"]')) {
-      const channelList = panel.querySelector("ul");
-      expect(channelList?.textContent ?? "").not.toMatch(/\d+\s*%/);
+    caseStudiesPage.studies.forEach((study, index) => {
+      const panel = container.querySelector(`#results-panel-${index}`)!;
+      const channels = panel.querySelector("[data-channels]");
+      if (!study.channels?.length) expect(channels).toBeNull();
+      else expect(channels?.textContent ?? "").not.toMatch(/\d+\s*%/);
+    });
+  });
+
+  it("never names a candidate", () => {
+    const text = JSON.stringify(caseStudiesPage.studies).toLowerCase();
+    for (const name of ["cogle", "hugley", "brass", "robertson"]) {
+      expect(text).not.toContain(name);
     }
   });
 });

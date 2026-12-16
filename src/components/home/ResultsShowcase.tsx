@@ -18,6 +18,36 @@ interface Props {
 
 const ROLE_WIDTH = { Lead: "100%", Support: "45%" } as const;
 
+/** The race as a story. Stages Ben hasn't described yet are left out. */
+function StageList({ study }: { study: CaseStudy }) {
+  const stages = [
+    { label: "The Problem", text: study.challenge },
+    { label: "The Plan", text: study.strategy },
+    { label: "What We Did", text: study.execution },
+    { label: "What Happened", text: study.result },
+  ].filter((stage): stage is { label: string; text: string } => Boolean(stage.text));
+
+  const cols =
+    stages.length >= 4
+      ? "sm:grid-cols-2 xl:grid-cols-4"
+      : stages.length === 3
+        ? "sm:grid-cols-3"
+        : "sm:grid-cols-2";
+
+  return (
+    <ol className={`grid grid-cols-1 gap-px border-t border-onyx/15 bg-onyx/15 ${cols}`}>
+      {stages.map((stage, stageIndex) => (
+        <li key={stage.label} className="bg-cream-100 px-6 py-6 sm:px-8">
+          <p className="caps-label text-gold-text">
+            {caseNumber(stageIndex)} {stage.label}
+          </p>
+          <p className="mt-3 text-sm leading-relaxed text-onyx/80">{stage.text}</p>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 function caseNumber(index: number) {
   return String(index + 1).padStart(2, "0");
 }
@@ -104,64 +134,62 @@ export default function ResultsShowcase(props: Props) {
                   </div>
 
                   <div>
-                    <p className="caps-label text-onyx/65">Channels Used</p>
-                    <ul className="mt-4 flex flex-col gap-4">
-                      {channels.map((channel) => {
-                        const use = study.channels.find((c) => c.channel === channel);
-                        return (
-                          <li
-                            key={channel}
-                            className="grid grid-cols-[6.5rem_1fr_4.5rem] items-center gap-3"
-                          >
-                            <span className="text-sm font-medium text-onyx">{channel}</span>
-                            <span className="h-2 bg-onyx/10" aria-hidden="true">
-                              {use && (
+                    <p className="caps-label text-onyx/65">The Numbers</p>
+                    <dl className="hairline-rows mt-3 border-y border-onyx/15">
+                      {study.facts.map((fact) => (
+                        <div
+                          key={fact.label}
+                          className="flex items-baseline justify-between gap-4 py-3"
+                        >
+                          <dt className="text-sm text-onyx/75">{fact.label}</dt>
+                          <dd className="text-right text-base font-semibold tabular-nums text-onyx">
+                            {fact.value}
+                          </dd>
+                        </div>
+                      ))}
+                    </dl>
+
+                    {study.channels && study.channels.length > 0 && (
+                      <div className="mt-8" data-channels>
+                        <p className="caps-label text-onyx/65">Channels Used</p>
+                        <ul className="mt-4 flex flex-col gap-4">
+                          {channels.map((channel) => {
+                            const use = study.channels?.find((c) => c.channel === channel);
+                            return (
+                              <li
+                                key={channel}
+                                className="grid grid-cols-[6.5rem_1fr_4.5rem] items-center gap-3"
+                              >
+                                <span className="text-sm font-medium text-onyx">{channel}</span>
+                                <span className="h-2 bg-onyx/10" aria-hidden="true">
+                                  {use && (
+                                    <span
+                                      className={`bar-grow block h-full ${use.role === "Lead" ? "bg-onyx" : "bg-gold-text"}`}
+                                      style={{ width: ROLE_WIDTH[use.role] }}
+                                    />
+                                  )}
+                                </span>
                                 <span
-                                  className={`bar-grow block h-full ${use.role === "Lead" ? "bg-onyx" : "bg-gold-text"}`}
-                                  style={{ width: ROLE_WIDTH[use.role] }}
-                                />
-                              )}
-                            </span>
-                            <span
-                              className={`text-right font-sans text-[0.7rem] font-medium uppercase tracking-[0.1em] ${
-                                use ? "text-onyx" : "text-onyx/65"
-                              }`}
-                            >
-                              {use ? use.role : "Not Used"}
-                            </span>
-                          </li>
-                        );
-                      })}
-                    </ul>
-                    <p className="mt-4 text-xs leading-relaxed text-onyx/65">
-                      Bars show which channel led and which backed it up. They are not shares of
-                      spending.
-                    </p>
+                                  className={`text-right font-sans text-[0.7rem] font-medium uppercase tracking-[0.1em] ${
+                                    use ? "text-onyx" : "text-onyx/65"
+                                  }`}
+                                >
+                                  {use ? use.role : "Not Used"}
+                                </span>
+                              </li>
+                            );
+                          })}
+                        </ul>
+                        <p className="mt-4 text-xs leading-relaxed text-onyx/65">
+                          Bars show which channel led and which backed it up. They are not shares of
+                          spending.
+                        </p>
+                      </div>
+                    )}
                   </div>
                 </div>
 
-                <ol className="grid grid-cols-1 border-t border-onyx/15 sm:grid-cols-2 xl:grid-cols-4">
-                  {[
-                    { label: "The Problem", text: study.challenge },
-                    { label: "The Plan", text: study.strategy },
-                    { label: "What We Did", text: study.execution },
-                    { label: "What Happened", text: study.result },
-                  ].map((stage, stageIndex) => (
-                    <li
-                      key={stage.label}
-                      className={`border-onyx/15 px-6 py-6 sm:px-8 ${
-                        stageIndex > 0 ? "border-t sm:border-t-0" : ""
-                      } ${stageIndex % 2 === 1 ? "sm:border-l" : ""} ${
-                        stageIndex > 1 ? "sm:border-t xl:border-t-0" : ""
-                      } ${stageIndex === 2 ? "xl:border-l" : ""}`}
-                    >
-                      <p className="caps-label text-gold-text">
-                        {caseNumber(stageIndex)} {stage.label}
-                      </p>
-                      <p className="mt-3 text-sm leading-relaxed text-onyx/80">{stage.text}</p>
-                    </li>
-                  ))}
-                </ol>
+                <StageList study={study} />
 
                 <div className="border-t border-onyx/15 px-6 py-4 sm:px-8">
                   <Link

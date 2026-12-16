@@ -95,7 +95,7 @@ export interface Pillar {
   ctaHref: string;
   deliverables: string[];
   techStack: string[];
-  caseStudy: CaseStudySpotlight;
+  caseStudy?: CaseStudySpotlight;
   engagementScope: EngagementOption[];
   faqs: PillarFAQItem[];
   crossSell: CrossSellItem[];
@@ -129,21 +129,33 @@ export interface CaseStudyChannelUse {
   role: "Lead" | "Support";
 }
 
+export interface CaseStudyFact {
+  label: string;
+  value: string;
+}
+
 export interface CaseStudy {
   id: string;
-  /** Short race label for compact readouts, e.g. "State Senate". */
+  /** Short race label for compact readouts, e.g. "Senate Seat A". */
   shortLabel: string;
+  /** Anonymized race description. Never a candidate's name. */
   district: string;
-  pillar: string;
+  /** Which election, e.g. "2026 General Election". */
+  electionLabel: string;
   challenge: string;
-  strategy: string;
-  execution: string;
-  channels: CaseStudyChannelUse[];
+  /** What we planned. Only from Ben's own account; omit rather than guess. */
+  strategy?: string;
+  /** What we did. Only from Ben's own account; omit rather than guess. */
+  execution?: string;
+  /** Channels we ran. Only from Ben's own account; omit rather than guess. */
+  channels?: CaseStudyChannelUse[];
   result: string;
   metric: string;
   metricLabel: string;
-  quote: string;
-  quoteAttribution: string;
+  /** Verified public numbers behind the headline figure. */
+  facts: CaseStudyFact[];
+  quote?: string;
+  quoteAttribution?: string;
 }
 
 export interface MerchPriceTier {

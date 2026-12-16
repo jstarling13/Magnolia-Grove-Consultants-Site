@@ -59,7 +59,7 @@ export default async function PillarPage({ params }: PillarPageProps) {
 
       <TechStackGrid items={pillar.techStack} />
 
-      <PillarCaseStudySpotlight caseStudy={pillar.caseStudy} />
+      {pillar.caseStudy && <PillarCaseStudySpotlight caseStudy={pillar.caseStudy} />}
 
       <EngagementScope options={pillar.engagementScope} />
 

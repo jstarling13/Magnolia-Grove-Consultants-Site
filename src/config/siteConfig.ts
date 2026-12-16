@@ -72,7 +72,7 @@ export const hero = {
     { value: "15", label: "Campaigns" },
     { value: "$500K+", label: "Raised for Clients" },
     { value: "15M", label: "Views in 2026" },
-    { value: "+7.4 PT", label: "Best Margin Swing" },
+    { value: "+32 PT", label: "Best 2026 Margin" },
   ],
   // Optional photo for the right side of the hero on desktop. Left empty on
   // purpose: real campaign or print-shop photography goes here, not stock.

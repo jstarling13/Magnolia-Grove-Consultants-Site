@@ -38,59 +38,69 @@ export default function CaseStudiesPage() {
               >
                 <div>
                   <span className="text-xs font-semibold uppercase tracking-wider text-gold-text">
-                    {study.pillar}
+                    {study.electionLabel}
                   </span>
                   <h2 className="mt-3 font-heading text-xl font-semibold text-onyx sm:text-2xl">
                     {study.district}
                   </h2>
 
-                  <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-3">
-                    <div>
-                      <span className="text-xs font-semibold uppercase tracking-[0.14em] text-onyx/60">
-                        The Challenge
-                      </span>
-                      <p className="mt-2 text-left text-base leading-relaxed text-onyx/80">
-                        {study.challenge}
-                      </p>
-                    </div>
-                    <div>
-                      <span className="text-xs font-semibold uppercase tracking-[0.14em] text-onyx/60">
-                        What We Executed
-                      </span>
-                      <p className="mt-2 text-left text-base leading-relaxed text-onyx/80">
-                        {study.execution}
-                      </p>
-                    </div>
-                    <div>
-                      <span className="text-xs font-semibold uppercase tracking-[0.14em] text-onyx/60">
-                        The Result
-                      </span>
-                      <p className="mt-2 text-left text-base leading-relaxed text-onyx/80">
-                        {study.result}
-                      </p>
-                    </div>
+                  <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2">
+                    {[
+                      { label: "The Problem", text: study.challenge },
+                      { label: "The Plan", text: study.strategy },
+                      { label: "What We Did", text: study.execution },
+                      { label: "What Happened", text: study.result },
+                    ]
+                      .filter((stage) => stage.text)
+                      .map((stage) => (
+                        <div key={stage.label}>
+                          <span className="text-xs font-semibold uppercase tracking-[0.14em] text-onyx/60">
+                            {stage.label}
+                          </span>
+                          <p className="mt-2 text-left text-base leading-relaxed text-onyx/80">
+                            {stage.text}
+                          </p>
+                        </div>
+                      ))}
                   </div>
 
-                  <blockquote className="mt-8 flex items-start gap-3 border-t border-gold/15 pt-6">
-                    <Quote size={20} className="mt-0.5 shrink-0 text-gold/40" />
-                    <div>
-                      <p className="text-left text-sm italic leading-relaxed text-onyx/80 sm:text-base">
-                        &ldquo;{study.quote}&rdquo;
-                      </p>
-                      <cite className="mt-2 block text-xs uppercase not-italic tracking-wide text-onyx/60">
-                        {study.quoteAttribution}
-                      </cite>
-                    </div>
-                  </blockquote>
+                  {study.quote && (
+                    <blockquote className="mt-8 flex items-start gap-3 border-t border-gold/15 pt-6">
+                      <Quote size={20} className="mt-0.5 shrink-0 text-gold/40" />
+                      <div>
+                        <p className="text-left text-sm italic leading-relaxed text-onyx/80 sm:text-base">
+                          &ldquo;{study.quote}&rdquo;
+                        </p>
+                        {study.quoteAttribution && (
+                          <cite className="mt-2 block text-xs uppercase not-italic tracking-wide text-onyx/60">
+                            {study.quoteAttribution}
+                          </cite>
+                        )}
+                      </div>
+                    </blockquote>
+                  )}
                 </div>
 
-                <div className="flex flex-col items-start justify-center rounded-lg border border-gold/20 bg-cream-200 p-6 shadow-card lg:items-center lg:text-center">
-                  <span className="font-heading text-4xl font-bold text-gold-text sm:text-5xl">
+                <div className="flex flex-col justify-center rounded-lg border border-gold/20 bg-cream-200 p-6 shadow-card">
+                  <span className="font-heading text-4xl font-bold text-onyx sm:text-5xl">
                     {study.metric}
                   </span>
-                  <p className="mt-2 text-xs font-semibold uppercase tracking-[0.16em] text-onyx/60">
+                  <p className="mt-2 text-xs font-semibold uppercase tracking-[0.16em] text-gold-text">
                     {study.metricLabel}
                   </p>
+                  <dl className="mt-5 border-t border-onyx/15">
+                    {study.facts.map((fact) => (
+                      <div
+                        key={fact.label}
+                        className="flex items-baseline justify-between gap-3 border-b border-onyx/10 py-2"
+                      >
+                        <dt className="text-xs text-onyx/70">{fact.label}</dt>
+                        <dd className="text-right text-sm font-semibold tabular-nums text-onyx">
+                          {fact.value}
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
                 </div>
               </div>
             ))}
