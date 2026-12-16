@@ -1,15 +1,15 @@
 import Hero from "@/components/Hero";
 import EditorialProof from "@/components/home/EditorialProof";
 import OperationalSystemTabs from "@/components/home/OperationalSystemTabs";
-import VendorComparison from "@/components/VendorComparison";
+import CampaignArchitecture from "@/components/home/CampaignArchitecture";
 import ResultsShowcase from "@/components/home/ResultsShowcase";
 import Leadership from "@/components/home/Leadership";
 import FinalCta from "@/components/home/FinalCta";
-import { operationalSystem, resultsShowcase, vendorCollapse } from "@/config/homeConfig";
+import { campaignArchitecture, operationalSystem, resultsShowcase } from "@/config/homeConfig";
 import { caseStudiesPage } from "@/config/pillarsConfig";
 
 // Section rhythm, top to bottom: dark hero, quiet paper positioning, the
-// pillar workflow on a drafting grid, the near-black vendor collapse, the
+// pillar workflow on a drafting grid, the campaign-control console, the
 // results readout, the founder, and a dark closing CTA. No two neighbors
 // share a composition.
 export default function Home() {
@@ -18,7 +18,7 @@ export default function Home() {
       <Hero />
       <EditorialProof />
       <OperationalSystemTabs section={operationalSystem} />
-      <VendorComparison section={vendorCollapse} />
+      <CampaignArchitecture section={campaignArchitecture} />
       <ResultsShowcase {...resultsShowcase} studies={caseStudiesPage.studies} />
       <Leadership />
       <FinalCta />

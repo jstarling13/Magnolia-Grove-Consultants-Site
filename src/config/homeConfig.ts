@@ -4,7 +4,7 @@
  * the same components its own config.
  */
 
-import type { OperationalSystemSection, VendorCollapseSection } from "@/types";
+import type { CampaignArchitectureSection, OperationalSystemSection } from "@/types";
 import { pillars } from "@/config/pillarsConfig";
 
 function deliverablesFor(slug: string, count = 4): string[] {
@@ -68,50 +68,74 @@ export const operationalSystem: OperationalSystemSection = {
   ],
 };
 
-export const vendorCollapse: VendorCollapseSection = {
+export const campaignArchitecture: CampaignArchitectureSection = {
   eyebrow: "The Difference",
   headline: "One Team Instead of Five",
-  figureLabel: "Fig. 01 / Single-point accountability",
-  clientLabel: "Campaign",
-  fragmented: {
-    toggleLabel: "5 Separate Vendors",
-    ownerLabel: "No single owner",
-    ownerNote: "Accountable for the whole plan: no one",
-    vendors: ["Field", "Digital", "Print", "Web", "PR"],
-    scopes: [
-      "Doors and walk lists",
-      "Ads and video",
-      "Mail and signs",
-      "Site and donations",
-      "Press and media",
-    ],
-    clientNote: "Five contacts. Five invoices.",
-    caption:
-      "Five vendors means five schedules, five reports and five invoices, and nobody is responsible for how it all fits together.",
-    emphasis: ["nobody"],
+  hub: {
+    code: "MG / Command",
+    wordmark: "Magnolia Grove",
+    sublabel: "Campaign command layer",
+    stance: ["One team", "Accountable", "End to end"],
   },
-  unified: {
-    toggleLabel: "One Magnolia Grove Team",
-    hubLabel: "Magnolia Grove",
-    ownerNote: "Accountable for the whole plan: us",
-    capabilities: ["Field", "Digital", "Print", "Web", "Data"],
-    scopes: [
-      "Doors and walk lists",
-      "Ads and video",
-      "Mail and signs",
-      "Site and donations",
-      "Targeting and reports",
-    ],
-    notes: [
-      "Field: door-knocking and walk lists, reported daily.",
-      "Digital: ads and video aimed at the same voters.",
-      "Print: mail and signs timed to the same calendar.",
-      "Web: the site and donation page every piece points to.",
-      "Data: one voter file and one report behind all of it.",
-    ],
-    clientNote: "One contact. One invoice.",
-    caption: "You get one plan, and one person who answers for all of it.",
+  layers: [
+    { label: "Strategy", modules: [0] },
+    { label: "Execution", modules: [1, 2, 3] },
+    { label: "Intelligence", modules: [4] },
+  ],
+  modules: [
+    {
+      code: "MG / Ops 01",
+      name: "Field",
+      role: "Voter contact",
+      scope: ["Doors", "Walk lists"],
+      path: ["Field", "Campaign", "Reporting"],
+      lights: [0],
+    },
+    {
+      code: "MG / Digital 02",
+      name: "Digital",
+      role: "Persuasion",
+      scope: ["Ads", "Video"],
+      path: ["Digital", "Campaign", "Performance data"],
+      lights: [1],
+    },
+    {
+      code: "MG / Production 03",
+      name: "Print",
+      role: "Production",
+      scope: ["Mail", "Signs"],
+      path: ["Print", "Mail drop", "Campaign", "Reporting"],
+      lights: [2],
+    },
+    {
+      code: "MG / Infra 04",
+      name: "Web",
+      role: "Infrastructure",
+      scope: ["Site", "Donations"],
+      path: ["Web", "Donations", "Data", "Reporting"],
+      lights: [3, 4],
+    },
+    {
+      code: "MG / Intel 05",
+      name: "Data",
+      role: "Intelligence",
+      scope: ["Targeting", "Reporting"],
+      path: ["Data", "Targeting", "Every channel"],
+      lights: [4],
+    },
+  ],
+  annotations: { top: "Coordinated", rail: "Measured", trunk: "Reported" },
+  control: {
+    code: "MG / Control",
+    label: "Campaign control",
+    status: "Campaign active · 05 channels",
+    outputs: ["Timeline", "Reporting", "Billing"],
+    idlePath: ["All channels", "Campaign control", "One report"],
+  },
+  payoff: {
+    statement: "You get one plan, and one person who answers for all of it.",
     emphasis: ["one plan", "one person"],
+    proof: "No handoffs between vendors. No five different reports. No five different invoices.",
   },
 };
 

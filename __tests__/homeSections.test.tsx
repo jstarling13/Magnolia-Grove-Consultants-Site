@@ -5,8 +5,8 @@ import path from "node:path";
 import Hero from "@/components/Hero";
 import OperationalSystemTabs from "@/components/home/OperationalSystemTabs";
 import ResultsShowcase from "@/components/home/ResultsShowcase";
-import VendorComparison from "@/components/VendorComparison";
-import { operationalSystem, resultsShowcase, vendorCollapse } from "@/config/homeConfig";
+import CampaignArchitecture from "@/components/home/CampaignArchitecture";
+import { campaignArchitecture, operationalSystem, resultsShowcase } from "@/config/homeConfig";
 import { caseStudiesPage } from "@/config/pillarsConfig";
 
 describe("Hero proof strip", () => {
@@ -83,29 +83,37 @@ describe("OperationalSystemTabs", () => {
   });
 });
 
-describe("VendorComparison", () => {
-  it("toggles between five vendors and one team, and says so in the caption", () => {
-    render(<VendorComparison section={vendorCollapse} />);
-    const fragmented = screen.getByRole("button", { name: "5 Separate Vendors" });
-    const unified = screen.getByRole("button", { name: "One Magnolia Grove Team" });
+describe("CampaignArchitecture", () => {
+  const route = () => document.getElementById("architecture-route")?.textContent;
 
-    expect(fragmented).toHaveAttribute("aria-pressed", "true");
-    expect(screen.getByText("PR")).toBeInTheDocument();
-
-    fireEvent.click(unified);
-    expect(unified).toHaveAttribute("aria-pressed", "true");
-    expect(document.querySelector('[data-caption="current"]')?.textContent).toBe(
-      vendorCollapse.unified.caption
-    );
-    expect(screen.getByText("Data")).toBeInTheDocument();
-    expect(screen.queryByText("PR")).not.toBeInTheDocument();
+  it("shows the five modules and starts quiet on the idle route", () => {
+    render(<CampaignArchitecture section={campaignArchitecture} />);
+    for (const m of campaignArchitecture.modules) {
+      expect(screen.getAllByText(m.name).length).toBeGreaterThan(0);
+    }
+    expect(route()).toBe(campaignArchitecture.control.idlePath.join(" → "));
   });
 
-  it("lights one discipline's path and says what it adds", () => {
-    render(<VendorComparison section={vendorCollapse} />);
-    fireEvent.click(screen.getByRole("button", { name: "One Magnolia Grove Team" }));
-    fireEvent.mouseEnter(screen.getByRole("button", { name: /^Print/ }));
-    expect(screen.getByText(vendorCollapse.unified.notes[2])).toBeInTheDocument();
+  it("prints a module's route when it is hovered, and resets on leave", () => {
+    render(<CampaignArchitecture section={campaignArchitecture} />);
+    const web = screen.getAllByRole("button", { name: /MG \/ Infra 04/ })[0];
+    fireEvent.mouseEnter(web);
+    expect(route()).toBe("Web → Donations → Data → Reporting");
+    fireEvent.blur(web);
+    expect(route()).toBe(campaignArchitecture.control.idlePath.join(" → "));
+  });
+
+  it("every module lights itself, and only real modules", () => {
+    campaignArchitecture.modules.forEach((m, i) => {
+      expect(m.lights).toContain(i);
+      m.lights.forEach((n) => expect(n).toBeLessThan(campaignArchitecture.modules.length));
+    });
+  });
+
+  it("ends on the payoff and the proof line", () => {
+    const { container } = render(<CampaignArchitecture section={campaignArchitecture} />);
+    expect(container.textContent).toContain(campaignArchitecture.payoff.statement);
+    expect(container.textContent).toContain(campaignArchitecture.payoff.proof);
   });
 });
 

@@ -258,36 +258,45 @@ export interface OperationalSystemSection {
   systems: OperationalSystem[];
 }
 
-export interface VendorCollapseSection {
+export interface ArchitectureModule {
+  /** Small system identifier, e.g. "MG / Ops 01". */
+  code: string;
+  name: string;
+  /** What the module is for, e.g. "Voter contact". */
+  role: string;
+  /** Two or three concrete pieces of the work. */
+  scope: string[];
+  /** Status line shown when the module is active, step by step. */
+  path: string[];
+  /** Module indexes lit along this path (always includes itself). */
+  lights: number[];
+}
+
+export interface CampaignArchitectureSection {
   eyebrow: string;
   headline: string;
-  /** Small editorial label printed at the top of the figure. */
-  figureLabel: string;
-  /** Label for the band both diagrams land on, e.g. "Campaign". */
-  clientLabel: string;
-  fragmented: {
-    toggleLabel: string;
-    ownerLabel: string;
-    ownerNote: string;
-    vendors: string[];
-    /** One short scope line per vendor, same order as vendors. */
-    scopes: string[];
-    clientNote: string;
-    caption: string;
-    /** Words in the caption to set in italic serif. */
-    emphasis: string[];
+  hub: {
+    code: string;
+    wordmark: string;
+    sublabel: string;
+    /** Short stacked statement beside the wordmark. */
+    stance: string[];
   };
-  unified: {
-    toggleLabel: string;
-    hubLabel: string;
-    ownerNote: string;
-    capabilities: string[];
-    /** One short scope line per capability, same order as capabilities. */
-    scopes: string[];
-    /** What each capability adds to the single plan; shown on hover/focus. */
-    notes: string[];
-    clientNote: string;
-    caption: string;
+  /** Three layers between the hub and the modules, by module index. */
+  layers: { label: string; modules: number[] }[];
+  modules: ArchitectureModule[];
+  annotations: { top: string; rail: string; trunk: string };
+  control: {
+    code: string;
+    label: string;
+    status: string;
+    outputs: string[];
+    /** Status line when no module is active. */
+    idlePath: string[];
+  };
+  payoff: {
+    statement: string;
     emphasis: string[];
+    proof: string;
   };
 }

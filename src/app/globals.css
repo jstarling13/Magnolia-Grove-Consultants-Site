@@ -200,15 +200,30 @@
   }
 }
 
-/* Vendor diagram: dashes travel along a connector toward the campaign. */
-.flow-dash {
-  stroke-dasharray: 2 7;
-  animation: flowDash 1.6s linear infinite;
+/* Campaign architecture: one slow signal down the center line. Each pulse
+   moves for about 1.4s of a 20s cycle; two pulses are offset by 10s, so the
+   figure carries one pulse roughly every ten seconds. Reduced motion
+   collapses this to a single invisible frame (see the rule below). */
+.signal-pulse {
+  animation: signalPulse 20s linear infinite;
+  opacity: 0;
 }
 
-@keyframes flowDash {
-  to {
-    stroke-dashoffset: -18;
+@keyframes signalPulse {
+  0% {
+    top: -2rem;
+    opacity: 0;
+  }
+  1% {
+    opacity: 1;
+  }
+  7% {
+    top: 100%;
+    opacity: 0;
+  }
+  100% {
+    top: 100%;
+    opacity: 0;
   }
 }
 
