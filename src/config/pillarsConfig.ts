@@ -416,12 +416,19 @@ export const caseStudiesPage = {
   studies: [
     {
       id: "case-1",
+      shortLabel: "State Senate",
       district: "State Senate District: High-Growth Suburb",
       pillar: "Field Execution & Ground Operations",
       challenge:
         "Trailing by 4.2 points 30 days out, with inconsistent voter outreach across the district.",
+      strategy:
+        "Put every resource behind undecided households in the target precincts, and follow each door with mail so the message landed twice.",
       execution:
         "Reached 14,000 undecided households through door-to-door canvassing, paired with daily personalized mail.",
+      channels: [
+        { channel: "Field", role: "Lead" },
+        { channel: "Direct Mail", role: "Support" },
+      ],
       result:
         "Turnout in target precincts outpaced the district average by double digits, delivering a meaningful swing on election night.",
       metric: "+7.4 PTS",
@@ -431,12 +438,19 @@ export const caseStudiesPage = {
     },
     {
       id: "case-2",
+      shortLabel: "Congressional PAC",
       district: "Congressional PAC: Multi-County Media Push",
       pillar: "Digital Marketing & Media Strategy",
       challenge:
         "Ad spend spread across multiple counties was producing low-quality donor leads and inconsistent messaging.",
+      strategy:
+        "Narrow the spend to the audiences most likely to give, and send every click to a page built only to turn visitors into donors.",
       execution:
         "Ran a location-targeted streaming and digital ad campaign, paired with donor pages built to convert visitors into givers.",
+      channels: [
+        { channel: "Digital", role: "Lead" },
+        { channel: "Web", role: "Support" },
+      ],
       result:
         "Donor conversion rates nearly tripled within the first month, extending the PAC's fundraising runway heading into the final stretch.",
       metric: "3.2x ROI",
@@ -447,12 +461,16 @@ export const caseStudiesPage = {
     },
     {
       id: "case-3",
+      shortLabel: "Ballot Initiative",
       district: "Municipal Ballot Initiative: Urban Center",
       pillar: "Web Development & Digital Automation",
       challenge:
         "An outdated website was losing registration traffic and donor conversions to slow load times and a broken mobile experience.",
+      strategy:
+        "Replace the slow site with one built for phones first, and automate follow-up so no registrant fell through the cracks.",
       execution:
         "Built a fast, custom website with automatic text messaging and a simple, mobile-friendly voter registration process.",
+      channels: [{ channel: "Web", role: "Lead" }],
       result:
         "Targeted voter reach hit turnout levels rarely seen in municipal ballot initiatives, validating the rebuild ahead of a hard election-day deadline.",
       metric: "89% Turnout",
@@ -463,12 +481,16 @@ export const caseStudiesPage = {
     },
     {
       id: "case-4",
+      shortLabel: "County Commission",
       district: "County Commission Race: Multi-Precinct Mail Program",
       pillar: "Print Media & Logistical Infrastructure",
       challenge:
         "A late entry into a crowded county commission race left no time for a traditional canvassing program to build name recognition.",
+      strategy:
+        "Use mail to build name recognition fast, with yard signs reinforcing each mail drop in the same precincts.",
       execution:
         "Sent 12 rounds of personalized direct mail alongside a matching yard sign campaign across target precincts.",
+      channels: [{ channel: "Direct Mail", role: "Lead" }],
       result:
         "Name recognition and favorability climbed steadily through each mail cycle, culminating in a margin shift that outpaced internal polling.",
       metric: "+5.1 PTS",

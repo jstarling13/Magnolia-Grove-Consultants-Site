@@ -33,7 +33,8 @@ export default function CaseStudiesPage() {
             {caseStudiesPage.studies.map((study) => (
               <div
                 key={study.id}
-                className="grid grid-cols-1 gap-8 rounded-lg border border-gold/25 bg-cream/85 p-8 shadow-card transition-colors hover:border-gold/60 hover:shadow-card-hover lg:grid-cols-[minmax(0,1fr)_260px] lg:p-10"
+                id={study.id}
+                className="grid scroll-mt-28 grid-cols-1 gap-8 rounded-lg border border-gold/25 bg-cream/85 p-8 shadow-card transition-colors hover:border-gold/60 hover:shadow-card-hover lg:grid-cols-[minmax(0,1fr)_260px] lg:p-10"
               >
                 <div>
                   <span className="text-xs font-semibold uppercase tracking-wider text-gold-text">

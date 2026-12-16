@@ -60,11 +60,24 @@ export const hero = {
     "Field, digital, print, and web, coordinated under one roof for campaigns and political organizations that can't afford a dropped ball.",
   primaryCta: "Request a Strategy Session",
   primaryCtaHref: "/booking",
-  secondaryCta: "See Our Track Record",
+  secondaryCta: "View Results",
   secondaryCtaHref: "/case-studies",
   proofPoints: ["Field", "Digital", "Print", "Web"],
-  imageAlt:
-    "Classic white marble government columns standing under high-contrast dark twilight, symbolizing institutional strength and political strategy.",
+  // Only figures that hold up next to the About page. Deliberately left out:
+  // "14+ Years Experience" (the firm was founded in 2024) and "100% Execution
+  // Rate" (not a measurable claim).
+  // TODO [NEEDS OWNER]: Ben to confirm what "14+ years" counts (e.g. combined
+  // team experience) before it is shown anywhere.
+  proofStrip: [
+    { value: "15", label: "Campaigns Served" },
+    { value: "$500K+", label: "Raised for Clients" },
+    { value: "15M", label: "Views, 2026 Cycle" },
+    { value: "+7.4 PT", label: "Top Margin Shift" },
+  ],
+  // Optional photo for the right side of the hero on desktop. Left empty on
+  // purpose: real campaign or print-shop photography goes here, not stock.
+  // Supply a .webp plus a "-828.webp" phone copy (see components/HeroImage).
+  photo: null as { src: string; alt: string } | null,
 };
 
 /* ----------------------------------------------------------------------- */
@@ -153,12 +166,13 @@ export const trustBadges = [
 /*  METRICS / SOCIAL PROOF                                                 */
 /* ----------------------------------------------------------------------- */
 
+// TODO [NEEDS OWNER]: "14+ Years Experience" and "100% Execution Rate" were
+// removed. The first conflicts with the 2024 founding date on /about, the
+// second is not measurable. Re-add only with Ben's confirmed wording.
 export const metrics: Metric[] = [
-  { id: "years", value: 14, suffix: "+", prefix: "", label: "Years Experience" },
   { id: "campaigns", value: 15, suffix: "", prefix: "", label: "Campaigns Served" },
   { id: "raised", value: 500, suffix: "K+", prefix: "$", label: "Raised for Clients" },
   { id: "views", value: 15, suffix: "M", prefix: "", label: "Views for Clients, 2026 Cycle" },
-  { id: "execution", value: 100, suffix: "%", prefix: "", label: "Execution Rate" },
 ];
 
 /* ----------------------------------------------------------------------- */

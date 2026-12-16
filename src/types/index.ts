@@ -121,12 +121,24 @@ export interface TeamMember {
   photoAlt?: string;
 }
 
+export type CaseStudyChannel = "Field" | "Direct Mail" | "Digital" | "Web";
+
+export interface CaseStudyChannelUse {
+  channel: CaseStudyChannel;
+  /** Qualitative only. We do not publish per-channel percentages. */
+  role: "Lead" | "Support";
+}
+
 export interface CaseStudy {
   id: string;
+  /** Short race label for compact readouts, e.g. "State Senate". */
+  shortLabel: string;
   district: string;
   pillar: string;
   challenge: string;
+  strategy: string;
   execution: string;
+  channels: CaseStudyChannelUse[];
   result: string;
   metric: string;
   metricLabel: string;
@@ -205,4 +217,49 @@ export interface ImprintArea {
    * instead of a misplaced logo. Set per product in imprintAreas.json.
    */
   hide?: boolean;
+}
+
+/* ----------------------------------------------------------------------- */
+/*  HOMEPAGE OPERATIONAL PRIMITIVES (reused by the business vertical)      */
+/* ----------------------------------------------------------------------- */
+
+export interface OperationalSystem {
+  /** Stable id used for tab/panel ids. */
+  id: string;
+  /** Two-digit code shown in the tab, e.g. "01". */
+  code: string;
+  /** Short uppercase tab label, e.g. "FIELD". */
+  label: string;
+  title: string;
+  summary: string;
+  /** The work as it flows, left to right. */
+  flow: string[];
+  deliverables: string[];
+  href: string;
+  linkLabel: string;
+}
+
+export interface OperationalSystemSection {
+  eyebrow: string;
+  headline: string;
+  subtitle: string;
+  systems: OperationalSystem[];
+}
+
+export interface VendorCollapseSection {
+  eyebrow: string;
+  headline: string;
+  /** Label for the client node both diagrams converge on, e.g. "Campaign". */
+  clientLabel: string;
+  fragmented: {
+    toggleLabel: string;
+    vendors: string[];
+    caption: string;
+  };
+  unified: {
+    toggleLabel: string;
+    hubLabel: string;
+    capabilities: string[];
+    caption: string;
+  };
 }

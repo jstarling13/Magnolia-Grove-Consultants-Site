@@ -1,6 +1,6 @@
 import { getSiteUrl } from "@/lib/siteUrl";
 import type { Metadata, Viewport } from "next";
-import { Inter, Oswald } from "next/font/google";
+import { Inter, JetBrains_Mono, Oswald } from "next/font/google";
 import { brand, contactDetails, socialLinks } from "@/config/siteConfig";
 import Analytics from "@/components/Analytics";
 import VerticalGate from "@/components/VerticalGate";
@@ -52,6 +52,16 @@ const oswald = Oswald({
   display: "swap",
 });
 
+// Monospace for figures, step numbers and data readouts. Not preloaded: it
+// only sets small labels, so it must never compete with the hero for LCP.
+const mono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-mono",
+  weight: ["400", "500", "700"],
+  display: "swap",
+  preload: false,
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: `${brand.name} | ${brand.tagline}`,
@@ -84,7 +94,7 @@ export default function RootLayout({
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${inter.variable} ${oswald.variable}`}
+      className={`${inter.variable} ${oswald.variable} ${mono.variable}`}
     >
       <body>
         <script
