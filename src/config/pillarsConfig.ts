@@ -384,7 +384,7 @@ export const caseStudiesPage = {
   heroImage: "/images/hero-aerial-map.webp",
   heroImageAlt: "Aerial night map of a district with illuminated roads",
   confidentialityNote:
-    "To protect our clients' privacy, we've removed specific names and district numbers from these examples. All figures are real, just not tied to a specific race.",
+    "We leave out candidate names and district numbers to protect our clients. Every figure below is the real result from a 2026 race we worked.",
   // Real 2026 races, anonymized: no candidate names on the site.
   // Sources (checked 2026-12-16):
   // - Senate Seat A: Georgia SOS results, Nov 3 2026 general,
