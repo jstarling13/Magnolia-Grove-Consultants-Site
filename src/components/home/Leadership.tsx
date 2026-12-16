@@ -22,17 +22,17 @@ export default function Leadership() {
           </div>
           <div>
             <span className="eyebrow">Leadership</span>
-            <h2 className="mt-3 text-4xl sm:text-5xl">Not Handed Off to an Account Manager.</h2>
+            <h2 className="mt-3 text-4xl sm:text-5xl">You work with Ben directly.</h2>
             <p className="mt-4 text-base leading-relaxed text-onyx/60">
-              Every engagement is led directly by founder and principal{" "}
-              <span className="font-semibold text-onyx">{ben.name}</span>, with one team
-              coordinating strategy and execution across every channel.
+              <span className="font-semibold text-onyx">{ben.name}</span> founded Magnolia Grove and
+              leads every account himself. You won&apos;t get handed to a junior account manager
+              after the first meeting.
             </p>
             <Link
               href="/about"
               className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-text transition-colors hover:text-onyx"
             >
-              Meet the Team
+              More About Ben
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
             </Link>
           </div>

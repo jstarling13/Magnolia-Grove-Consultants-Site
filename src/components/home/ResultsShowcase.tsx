@@ -102,7 +102,7 @@ export default function ResultsShowcase(props: Props) {
                   </div>
 
                   <div>
-                    <p className="mono-label text-onyx/65">Channels Deployed</p>
+                    <p className="mono-label text-onyx/65">Channels Used</p>
                     <ul className="mt-4 flex flex-col gap-4">
                       {channels.map((channel) => {
                         const use = study.channels.find((c) => c.channel === channel);
@@ -132,17 +132,18 @@ export default function ResultsShowcase(props: Props) {
                       })}
                     </ul>
                     <p className="mt-4 text-xs leading-relaxed text-onyx/65">
-                      Bars show each channel&apos;s role in the race, not a share of spend.
+                      Bars show which channel led and which backed it up. They are not shares of
+                      spending.
                     </p>
                   </div>
                 </div>
 
                 <ol className="grid grid-cols-1 border-t border-onyx/15 sm:grid-cols-2 xl:grid-cols-4">
                   {[
-                    { label: "Challenge", text: study.challenge },
-                    { label: "Strategy", text: study.strategy },
-                    { label: "Execution", text: study.execution },
-                    { label: "Result", text: study.result },
+                    { label: "The Problem", text: study.challenge },
+                    { label: "The Plan", text: study.strategy },
+                    { label: "What We Did", text: study.execution },
+                    { label: "What Happened", text: study.result },
                   ].map((stage, stageIndex) => (
                     <li
                       key={stage.label}
@@ -165,7 +166,7 @@ export default function ResultsShowcase(props: Props) {
                     href={`${props.linkHref}#${study.id}`}
                     className={`group inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-gold-text transition-colors duration-200 hover:text-onyx ${FOCUS_RING}`}
                   >
-                    Read the {study.shortLabel} Case Study
+                    Read the full case
                     <ArrowRight
                       size={16}
                       aria-hidden="true"

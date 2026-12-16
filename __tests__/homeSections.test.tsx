@@ -13,7 +13,7 @@ describe("Hero proof strip", () => {
   it("shows only verified figures and never the contradicted ones", () => {
     const { container } = render(<Hero />);
     const text = container.textContent ?? "";
-    expect(text).toContain("Campaigns Served");
+    expect(text).toContain("Campaigns");
     expect(text).toContain("+7.4 PT");
     expect(text).not.toMatch(/Years Experience/i);
     expect(text).not.toMatch(/Execution Rate/i);

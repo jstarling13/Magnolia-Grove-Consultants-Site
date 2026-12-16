@@ -13,58 +13,57 @@ function deliverablesFor(slug: string, count = 4): string[] {
 }
 
 export const operationalSystem: OperationalSystemSection = {
-  eyebrow: "How the Work Moves",
-  headline: "Four Pillars. One Operating System.",
-  subtitle:
-    "Every pillar runs on a defined flow, from the first target list to the last report. Pick one to see how the work moves through our team.",
+  eyebrow: "What We Do",
+  headline: "How each part of the work gets done",
+  subtitle: "Pick a service to see the steps we follow and what you have in hand at the end.",
   systems: [
     {
       id: "field",
       code: "01",
       label: "Field",
-      title: "Field Execution & Ground Operations",
+      title: "Field and canvassing",
       summary:
-        "We find the voters who decide the race, put a managed canvassing team on their doors, and report progress every day.",
+        "We work out which doors matter, build the walk lists, send out a canvassing team that we manage, and give you a report every day.",
       flow: ["Target", "Turf Build", "Canvass", "Daily Reporting", "Follow-Up"],
       deliverables: deliverablesFor("field-execution"),
       href: "/pillars/field-execution",
-      linkLabel: "Explore Field Execution",
+      linkLabel: "More on field work",
     },
     {
       id: "digital",
       code: "02",
       label: "Digital",
-      title: "Digital Marketing & Media Strategy",
+      title: "Digital ads and video",
       summary:
-        "We build the audience, produce the creative, and place it where those voters actually watch, then send them somewhere built to convert.",
+        "We decide who to reach, make the ads, run them on streaming TV, social and the web, and send people to a page where they can sign up or give.",
       flow: ["Audience", "Creative", "CTV / Social / Web", "Landing Page", "Conversion"],
       deliverables: deliverablesFor("digital-marketing"),
       href: "/pillars/digital-marketing",
-      linkLabel: "Explore Digital Marketing",
+      linkLabel: "More on digital",
     },
     {
       id: "print",
       code: "03",
       label: "Print",
-      title: "Print Media & Logistics",
+      title: "Mail and print",
       summary:
-        "We turn voter data into personalized mail and materials, produce them at volume, and track them all the way to the mailbox.",
+        "We take your voter file, design mail that speaks to each household, print it, and track every piece until it lands.",
       flow: ["Data", "Variable Design", "Production", "Delivery", "Tracking"],
       deliverables: deliverablesFor("print-media"),
       href: "/pillars/print-media",
-      linkLabel: "Explore Print & Logistics",
+      linkLabel: "More on mail and print",
     },
     {
       id: "web",
       code: "04",
       label: "Web",
-      title: "Web Development & Digital Automation",
+      title: "Websites and donations",
       summary:
-        "We build the campaign site and donation flow, connect them to one contact list, and automate the follow-up that keeps supporters engaged.",
+        "We build your site and donation page, connect them to your contact list, and set up the texts and emails that go out after someone signs up or gives.",
       flow: ["Campaign Site", "Donation", "CRM", "SMS / Email", "Analytics"],
       deliverables: deliverablesFor("web-development"),
       href: "/pillars/web-development",
-      linkLabel: "Explore Web & Automation",
+      linkLabel: "More on websites",
     },
   ],
 };
@@ -77,22 +76,21 @@ export const vendorCollapse: VendorCollapseSection = {
     toggleLabel: "5 Separate Vendors",
     vendors: ["Field", "Digital", "Print", "Web", "PR"],
     caption:
-      "Five vendors. Five timelines, five reports, five invoices. Everyone pulls on the campaign, and nobody owns the whole picture.",
+      "Five vendors means five schedules, five reports and five invoices, and nobody is responsible for how it all fits together.",
   },
   unified: {
     toggleLabel: "One Magnolia Grove Team",
     hubLabel: "Magnolia Grove",
     capabilities: ["Field", "Digital", "Print", "Web", "Data"],
-    caption: "One Team. One Plan. One Point of Accountability.",
+    caption: "You get one plan, and one person who answers for all of it.",
   },
 };
 
 export const resultsShowcase = {
   eyebrow: "Track Record",
-  headline: "Real Races. Real Numbers.",
-  subtitle:
-    "Four competitive races, each with a verified result. Client names and districts are withheld to protect confidentiality.",
-  linkLabel: "Read the Full Track Record",
+  headline: "Results from recent races",
+  subtitle: "We don't name our clients or their districts, but every number here is real.",
+  linkLabel: "See all results",
   linkHref: "/case-studies",
   /** The channels every readout lists, in a fixed order. */
   channels: ["Field", "Direct Mail", "Digital", "Web"] as const,

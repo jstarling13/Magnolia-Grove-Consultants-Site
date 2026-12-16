@@ -54,10 +54,10 @@ export const nav = {
 /* ----------------------------------------------------------------------- */
 
 export const hero = {
-  eyebrow: "CAMPAIGN STRATEGY & EXECUTION",
+  eyebrow: "Campaign Consulting / Columbus, GA",
   headline: "One Team. Every Part of the Campaign.",
   subtitle:
-    "Field, digital, print, and web, coordinated under one roof for campaigns and political organizations that can't afford a dropped ball.",
+    "We knock the doors, run the ads, print the mail and build the website, so you have one team to call instead of five.",
   primaryCta: "Request a Strategy Session",
   primaryCtaHref: "/booking",
   secondaryCta: "View Results",
@@ -69,10 +69,10 @@ export const hero = {
   // TODO [NEEDS OWNER]: Ben to confirm what "14+ years" counts (e.g. combined
   // team experience) before it is shown anywhere.
   proofStrip: [
-    { value: "15", label: "Campaigns Served" },
+    { value: "15", label: "Campaigns" },
     { value: "$500K+", label: "Raised for Clients" },
-    { value: "15M", label: "Views, 2026 Cycle" },
-    { value: "+7.4 PT", label: "Top Margin Shift" },
+    { value: "15M", label: "Views in 2026" },
+    { value: "+7.4 PT", label: "Best Margin Swing" },
   ],
   // Optional photo for the right side of the hero on desktop. Left empty on
   // purpose: real campaign or print-shop photography goes here, not stock.
@@ -153,13 +153,13 @@ export const servicePillars: ServicePillar[] = [
 /*  TRUST BADGES                                                           */
 /* ----------------------------------------------------------------------- */
 
-export const trustBadgesLabel = "Built For";
+export const trustBadgesLabel = "Who We Work With";
 
 export const trustBadges = [
-  { id: "campaigns", label: "Campaigns & Candidates" },
-  { id: "pacs", label: "PACs & Political Organizations" },
-  { id: "nonprofits", label: "Advocacy & Nonprofits" },
-  { id: "enterprise", label: "Organizations & Enterprise" },
+  { id: "campaigns", label: "Candidates" },
+  { id: "pacs", label: "PACs" },
+  { id: "nonprofits", label: "Advocacy groups and nonprofits" },
+  { id: "enterprise", label: "Businesses" },
 ];
 
 /* ----------------------------------------------------------------------- */
@@ -181,12 +181,12 @@ export const metrics: Metric[] = [
 
 export const about = {
   eyebrow: "Why Magnolia Grove",
-  headline: "Strategy and Execution, Under One Roof.",
-  body: "Magnolia Grove Consultants brings strategy and hands-on execution together under one roof for campaigns, PACs, and political organizations, so you're not juggling five vendors when it matters most.",
+  headline: "The same people handle your field, mail, ads and website.",
+  body: "Most campaigns end up hiring a canvassing firm, an ad agency, a print shop and a web developer, then spend the last month of the race getting them to talk to each other. Ben Garcia started Magnolia Grove in 2024 so a campaign could hire one team for all of it.",
   bullets: [
-    "One Team, Every Channel: A single point of contact for field, print, digital, and your website.",
-    "Smart Targeting: Budget goes toward the voters most likely to respond, not wasted reach.",
-    "Fast Response: When the news cycle turns, we help you respond within hours, not days.",
+    "One person to call: Ben is your contact for field, mail, digital and the website. You never have to relay messages between vendors.",
+    "Money spent where it moves votes: We aim your budget at the voters who can still be persuaded or turned out.",
+    "Quick turnaround: When the news turns against you, we help you answer in hours.",
   ],
 };
 

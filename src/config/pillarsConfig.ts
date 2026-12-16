@@ -75,7 +75,7 @@ export const pillars: Pillar[] = [
     caseStudy: {
       context: "State Senate District: Competitive Suburb",
       description:
-        "Ran targeted door-to-door canvassing alongside daily personalized mailers to win over undecided voters in a close race.",
+        "Door-knocking backed up a race won mostly on daily personalized mail, digital ads and the campaign website.",
       metric: "+7.4 PTS",
       metricLabel: "Margin Shift",
     },
@@ -418,19 +418,20 @@ export const caseStudiesPage = {
       id: "case-1",
       shortLabel: "State Senate",
       district: "State Senate District: High-Growth Suburb",
-      pillar: "Field Execution & Ground Operations",
+      pillar: "Digital, Web & Direct Mail",
       challenge:
-        "Trailing by 4.2 points 30 days out, with inconsistent voter outreach across the district.",
+        "Down 4.2 points with 30 days to go, and outreach across the district had been spotty.",
       strategy:
-        "Put every resource behind undecided households in the target precincts, and follow each door with mail so the message landed twice.",
+        "Reach undecided voters through digital ads, the campaign website and personalized mail, with a smaller door-knocking program behind them.",
       execution:
-        "Reached 14,000 undecided households through door-to-door canvassing, paired with daily personalized mail.",
+        "We reached 14,000 undecided households with daily personalized mail, digital ads and the website, plus door-knocking where it counted most.",
       channels: [
-        { channel: "Field", role: "Lead" },
-        { channel: "Direct Mail", role: "Support" },
+        { channel: "Field", role: "Support" },
+        { channel: "Direct Mail", role: "Lead" },
+        { channel: "Digital", role: "Lead" },
+        { channel: "Web", role: "Lead" },
       ],
-      result:
-        "Turnout in target precincts outpaced the district average by double digits, delivering a meaningful swing on election night.",
+      result: "Turnout in our target precincts beat the district average by double digits.",
       metric: "+7.4 PTS",
       metricLabel: "Margin Shift",
       quote: "Magnolia Grove came through when it mattered most in our ground game.",
@@ -442,17 +443,17 @@ export const caseStudiesPage = {
       district: "Congressional PAC: Multi-County Media Push",
       pillar: "Digital Marketing & Media Strategy",
       challenge:
-        "Ad spend spread across multiple counties was producing low-quality donor leads and inconsistent messaging.",
+        "The PAC's ad money was spread across several counties, bringing in weak donor leads and mixed messages.",
       strategy:
-        "Narrow the spend to the audiences most likely to give, and send every click to a page built only to turn visitors into donors.",
+        "Cut the spend down to people likely to give, and send every click to a page made for donating.",
       execution:
-        "Ran a location-targeted streaming and digital ad campaign, paired with donor pages built to convert visitors into givers.",
+        "We ran streaming and digital ads targeted by location and pointed them at new donation pages.",
       channels: [
         { channel: "Digital", role: "Lead" },
         { channel: "Web", role: "Support" },
       ],
       result:
-        "Donor conversion rates nearly tripled within the first month, extending the PAC's fundraising runway heading into the final stretch.",
+        "Donor conversion nearly tripled in the first month, which left the PAC with more money for the final stretch.",
       metric: "3.2x ROI",
       metricLabel: "Donor Conversion",
       quote:
@@ -465,14 +466,14 @@ export const caseStudiesPage = {
       district: "Municipal Ballot Initiative: Urban Center",
       pillar: "Web Development & Digital Automation",
       challenge:
-        "An outdated website was losing registration traffic and donor conversions to slow load times and a broken mobile experience.",
+        "The old website was slow and broke on phones, so people gave up before they registered or donated.",
       strategy:
-        "Replace the slow site with one built for phones first, and automate follow-up so no registrant fell through the cracks.",
+        "Rebuild the site so it works on a phone, and follow up with everyone who signed up by text.",
       execution:
-        "Built a fast, custom website with automatic text messaging and a simple, mobile-friendly voter registration process.",
+        "We built a fast new site with a short registration form and automatic text reminders.",
       channels: [{ channel: "Web", role: "Lead" }],
       result:
-        "Targeted voter reach hit turnout levels rarely seen in municipal ballot initiatives, validating the rebuild ahead of a hard election-day deadline.",
+        "Turnout among the voters we targeted hit 89%, which is rare for a city ballot measure.",
       metric: "89% Turnout",
       metricLabel: "Targeted Voter Reach",
       quote:
@@ -485,14 +486,14 @@ export const caseStudiesPage = {
       district: "County Commission Race: Multi-Precinct Mail Program",
       pillar: "Print Media & Logistical Infrastructure",
       challenge:
-        "A late entry into a crowded county commission race left no time for a traditional canvassing program to build name recognition.",
+        "The candidate got into a crowded race late, with no time to build a canvassing program.",
       strategy:
-        "Use mail to build name recognition fast, with yard signs reinforcing each mail drop in the same precincts.",
+        "Lead with mail to build name recognition fast, and put yard signs in the same precincts as each drop.",
       execution:
-        "Sent 12 rounds of personalized direct mail alongside a matching yard sign campaign across target precincts.",
+        "We sent 12 rounds of personalized mail, with matching yard signs in the target precincts.",
       channels: [{ channel: "Direct Mail", role: "Lead" }],
       result:
-        "Name recognition and favorability climbed steadily through each mail cycle, culminating in a margin shift that outpaced internal polling.",
+        "Name recognition and favorability rose with each round of mail, and the final margin beat our internal polling.",
       metric: "+5.1 PTS",
       metricLabel: "Margin Shift via Mail",
       quote: "Our mail program was one of the biggest factors in moving the numbers.",
