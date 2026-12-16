@@ -8,24 +8,23 @@ interface Props {
   section: VendorCollapseSection;
 }
 
-/* Fragmented state: five dashed lines tangling on their way to the client.
-   Coordinates are in a 100x100 box stretched to the diagram's width. */
-const TANGLED_PATHS = [
-  "M10 0 C 10 45, 78 38, 50 100",
-  "M30 0 C 30 60, 86 30, 50 100",
-  "M50 0 C 50 30, 6 62, 50 100",
-  "M70 0 C 70 55, 14 36, 50 100",
-  "M90 0 C 90 40, 24 58, 50 100",
-];
+/* Fragmented state: each vendor runs its own line into a different point on
+   the campaign, crossing the others on the way. Coordinates live in a
+   100x100 box stretched to the diagram's width; vendor columns sit at
+   10/30/50/70/90 and the campaign's top edge spans roughly 42 to 58 (ports stay inside 44 to 56). */
+const VENDOR_X = [10, 30, 50, 70, 90];
+const PORT_X = [53, 56, 44, 50, 47];
+const TANGLED_PATHS = VENDOR_X.map(
+  (x, i) => `M${x} 0 C ${x} 58, ${PORT_X[i]} 42, ${PORT_X[i]} 100`
+);
+/* Uneven speeds so the separate vendors visibly don't move together. */
+const FLOW_SPEED = ["1.9s", "1.3s", "2.4s", "1.6s", "2.1s"];
 
-/* Small offsets so the separate vendors sit out of line with each other. */
-const SCATTER = [
-  "translate(0, -6px) rotate(-1.5deg)",
-  "translate(0, 5px) rotate(1deg)",
-  "translate(0, -2px) rotate(-0.5deg)",
-  "translate(0, 7px) rotate(1.5deg)",
-  "translate(0, -5px) rotate(-1deg)",
-];
+/* Vendors sit out of line with each other; the team bar is perfectly level. */
+const STAGGER = ["-10px", "6px", "-3px", "11px", "-7px"];
+
+const EASE = "duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]";
+const TRAIL = ["Timeline", "Report", "Invoice"];
 
 /**
  * Signature interaction: five disconnected vendors pulling on a campaign,
@@ -68,22 +67,30 @@ export default function VendorComparison({ section }: Props) {
   };
 
   const { fragmented, unified: one } = section;
-  const ease = "transition-all duration-[400ms] ease-[cubic-bezier(0.22,1,0.36,1)]";
+  const show = (visible: boolean) =>
+    visible ? "opacity-100" : "pointer-events-none invisible opacity-0";
 
   return (
-    <section className="section-padding texture-grid-dark bg-onyx-100 text-white">
-      <div className="container-grove">
+    <section className="section-padding texture-grid-dark relative overflow-hidden bg-onyx-100 text-white">
+      <div className="container-grove relative">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <span className="eyebrow">{section.eyebrow}</span>
             <h2 className="mt-4 text-4xl text-white sm:text-5xl">{section.headline}</h2>
           </div>
 
+          {/* Segmented control with a sliding gold indicator. */}
           <div
             role="group"
             aria-label="Compare working models"
-            className="inline-flex w-full border border-white/30 sm:w-auto"
+            className="relative grid w-full grid-cols-2 border border-white/20 bg-black/40 p-1 sm:w-auto"
           >
+            <span
+              aria-hidden="true"
+              className={`absolute inset-y-1 left-1 w-[calc(50%-0.25rem)] bg-gradient-to-b from-gold-bright to-gold transition-transform ${EASE} ${
+                unified ? "translate-x-full" : "translate-x-0"
+              }`}
+            />
             {[
               { label: fragmented.toggleLabel, value: false },
               { label: one.toggleLabel, value: true },
@@ -95,8 +102,8 @@ export default function VendorComparison({ section }: Props) {
                   type="button"
                   aria-pressed={pressed}
                   onClick={() => choose(option.value)}
-                  className={`min-h-11 flex-1 px-4 py-3 font-sans text-xs font-bold uppercase tracking-[0.12em] transition-colors duration-200 sm:flex-none sm:px-6 ${
-                    pressed ? "bg-gold-bright text-onyx" : "text-white hover:bg-white/10"
+                  className={`relative min-h-11 px-2 py-2 text-center font-sans text-[0.65rem] font-bold uppercase leading-tight tracking-[0.12em] transition-colors duration-300 sm:whitespace-nowrap sm:px-6 sm:text-xs ${
+                    pressed ? "text-onyx" : "text-white/75 hover:text-white"
                   } ${FOCUS_RING_ON_DARK}`}
                 >
                   {option.label}
@@ -106,133 +113,191 @@ export default function VendorComparison({ section }: Props) {
           </div>
         </div>
 
-        <figure ref={figureRef} className="mt-14">
+        <figure ref={figureRef} className="relative mt-16">
+          {/* Warm light behind the team once it comes together. */}
+          <div
+            aria-hidden="true"
+            className={`pointer-events-none absolute left-1/2 top-0 h-[28rem] w-[min(60rem,100%)] -translate-x-1/2 -translate-y-24 transition-opacity ${EASE} ${
+              unified ? "opacity-100" : "opacity-0"
+            }`}
+            style={{
+              background:
+                "radial-gradient(ellipse at center, rgb(212 188 150 / 0.14), transparent 62%)",
+            }}
+          />
+
           {/* Hub slot: "no single owner" vs the Magnolia Grove team. */}
-          <div className="grid" aria-hidden="true">
+          <div className="relative grid" aria-hidden="true">
             <div
-              className={`mx-auto flex h-14 w-full max-w-md items-center justify-center border border-dashed border-white/40 [grid-area:1/1] ${ease} ${
-                unified ? "invisible opacity-0" : "opacity-100"
-              }`}
+              className={`mx-auto flex h-14 w-full max-w-md items-center justify-center gap-3 border border-dashed border-white/25 bg-black/20 transition-all [grid-area:1/1] ${EASE} ${show(
+                !unified
+              )}`}
             >
-              <span className="caps-label text-white/65">No Single Owner</span>
+              <span className="h-px w-6 bg-white/20" />
+              <span className="caps-label text-white/50">No Single Owner</span>
+              <span className="h-px w-6 bg-white/20" />
             </div>
             <div
-              className={`mx-auto flex h-14 w-full max-w-md items-center justify-center border border-gold-bright bg-gold-bright [grid-area:1/1] ${ease} ${
-                unified ? "opacity-100" : "invisible -translate-y-2 opacity-0"
+              className={`mx-auto flex h-14 w-full max-w-md items-center justify-center bg-gradient-to-b from-gold-bright to-gold shadow-[0_0_0_1px_rgb(212_188_150/0.6),0_18px_50px_-12px_rgb(212_188_150/0.55)] transition-all [grid-area:1/1] ${EASE} ${
+                unified ? "translate-y-0 opacity-100" : "invisible -translate-y-2 opacity-0"
               }`}
             >
-              <span className="font-sans text-sm font-bold uppercase tracking-[0.2em] text-onyx">
+              <span className="font-sans text-sm font-bold uppercase tracking-[0.24em] text-onyx">
                 {one.hubLabel}
               </span>
             </div>
           </div>
 
-          {/* Short stem from hub to the team bar. */}
-          <div aria-hidden="true" className="mx-auto h-6 w-px">
+          {/* Stem from hub down to the team bar. */}
+          <div aria-hidden="true" className="relative mx-auto h-7 w-px">
             <div
-              className={`h-full w-px ${ease} ${unified ? "bg-gold-bright" : "bg-transparent"}`}
+              className={`h-full w-px origin-top bg-gold-bright transition-transform ${EASE} ${
+                unified ? "scale-y-100" : "scale-y-0"
+              }`}
             />
           </div>
 
-          {/* Five nodes: scattered vendors, or one joined team bar. */}
+          {/* Five nodes: staggered separate vendors, or one level team bar. */}
           <ul
-            className={`grid grid-cols-5 ${ease}`}
+            className={`relative grid grid-cols-5 transition-[gap] ${EASE}`}
             style={{ gap: unified ? "0px" : "clamp(0.5rem, 2vw, 1.5rem)" }}
           >
             {fragmented.vendors.map((vendor, index) => (
               <li
                 key={vendor}
-                className={`flex h-14 items-center justify-center border px-1 text-center ${ease} ${
+                className={`relative flex h-16 items-center justify-center px-1 text-center transition-all ${EASE} ${
                   unified
-                    ? `border-white/40 bg-white/10 ${index > 0 ? "border-l-0" : ""}`
-                    : "border-white/40 bg-onyx"
+                    ? `border-y border-white/15 bg-white/[0.06] ${
+                        index === 0 ? "border-l" : "border-l border-l-white/10"
+                      } ${index === 4 ? "border-r" : ""}`
+                    : "border border-white/15 bg-gradient-to-b from-[#1c1c1c] to-[#0b0b0b] shadow-[inset_0_1px_0_rgb(255_255_255/0.06),0_12px_30px_-14px_rgb(0_0_0/0.9)]"
                 }`}
-                style={{ transform: unified ? "none" : SCATTER[index] }}
+                style={{ transform: `translateY(${unified ? "0px" : STAGGER[index]})` }}
               >
-                <span className="font-sans text-[0.7rem] font-bold uppercase tracking-[0.08em] text-white sm:text-sm sm:tracking-[0.14em]">
+                {/* Gold rule across the top of the joined team bar. */}
+                <span
+                  aria-hidden="true"
+                  className={`absolute inset-x-0 -top-px h-0.5 bg-gold-bright transition-opacity ${EASE} ${
+                    unified ? "opacity-100" : "opacity-0"
+                  }`}
+                />
+                <span
+                  aria-hidden="true"
+                  className={`absolute left-2.5 top-2 hidden font-sans text-[0.6rem] font-semibold tabular-nums tracking-[0.1em] transition-colors sm:block ${EASE} ${
+                    unified ? "text-gold-bright/70" : "text-white/35"
+                  }`}
+                >
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <span className="font-sans text-[0.68rem] font-bold uppercase tracking-[0.08em] text-white sm:text-sm sm:tracking-[0.16em]">
                   {unified ? one.capabilities[index] : vendor}
                 </span>
               </li>
             ))}
           </ul>
 
-          {/* Under the nodes: five separate paper trails, or one shared one. */}
-          <div className="mt-3 hidden sm:grid" aria-hidden="true">
+          {/* Paper trails and connectors share one fixed-height stage. */}
+          <div aria-hidden="true" className="relative h-36 sm:h-56">
+            {/* Five separate paper trails. */}
             <div
-              className={`grid grid-cols-5 gap-6 [grid-area:1/1] ${ease} ${
-                unified ? "invisible opacity-0" : "opacity-100"
-              }`}
+              className={`absolute inset-x-0 top-4 hidden grid-cols-5 gap-6 transition-opacity sm:grid ${EASE} ${show(
+                !unified
+              )}`}
             >
               {fragmented.vendors.map((vendor, index) => (
-                <div key={vendor} className="flex flex-col items-center gap-1">
-                  {["Timeline", "Report", "Invoice"].map((item) => (
-                    <span key={item} className="font-sans text-[0.7rem] uppercase text-white/65">
-                      {item} {String(index + 1).padStart(2, "0")}
+                <div key={vendor} className="flex flex-col items-center gap-1.5">
+                  {TRAIL.map((item) => (
+                    <span
+                      key={item}
+                      className="font-sans text-[0.65rem] uppercase tracking-[0.12em] text-white/45"
+                    >
+                      {item}{" "}
+                      <span className="tabular-nums text-white/70">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
                     </span>
                   ))}
                 </div>
               ))}
             </div>
+
+            <svg
+              viewBox="0 0 100 100"
+              preserveAspectRatio="none"
+              className="absolute inset-x-0 bottom-0 h-24 w-full sm:h-32"
+            >
+              <g className={`transition-opacity ${EASE} ${unified ? "opacity-0" : "opacity-100"}`}>
+                {TANGLED_PATHS.map((d) => (
+                  <path
+                    key={d}
+                    d={d}
+                    fill="none"
+                    stroke="rgb(255 255 255 / 0.2)"
+                    strokeWidth="1"
+                    vectorEffect="non-scaling-stroke"
+                  />
+                ))}
+                {TANGLED_PATHS.map((d, i) => (
+                  <path
+                    key={`flow-${d}`}
+                    d={d}
+                    fill="none"
+                    stroke="rgb(255 255 255 / 0.55)"
+                    strokeWidth="1.25"
+                    strokeLinecap="round"
+                    vectorEffect="non-scaling-stroke"
+                    className="flow-dash"
+                    style={{ animationDuration: FLOW_SPEED[i] }}
+                  />
+                ))}
+              </g>
+            </svg>
+
+            {/* One gold line from the team to the campaign. */}
             <div
-              className={`flex items-center justify-center gap-6 [grid-area:1/1] ${ease} ${
-                unified ? "opacity-100" : "invisible opacity-0"
+              className={`absolute inset-y-0 left-1/2 w-0.5 origin-top -translate-x-1/2 bg-gradient-to-b from-gold-bright via-gold-bright to-gold transition-transform ${EASE} ${
+                unified ? "scale-y-100" : "scale-y-0"
+              }`}
+            />
+
+            {/* The shared paper trail sits on the line. */}
+            <div
+              className={`absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 transition-all ${EASE} ${
+                unified ? "scale-100 opacity-100" : "invisible scale-95 opacity-0"
               }`}
             >
-              {["One Timeline", "One Report", "One Invoice"].map((item) => (
-                <span key={item} className="caps-label text-gold-bright">
-                  {item}
-                </span>
-              ))}
+              <ul className="flex items-center divide-x divide-gold-bright/25 border border-gold-bright/50 bg-onyx shadow-[0_10px_30px_-10px_rgb(0_0_0/0.9)]">
+                {TRAIL.map((item) => (
+                  <li
+                    key={item}
+                    className="whitespace-nowrap px-2.5 py-2 font-sans text-[0.6rem] font-semibold uppercase tracking-[0.14em] text-gold-bright sm:px-5 sm:py-2.5 sm:text-xs"
+                  >
+                    One {item}
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
 
-          {/* Connectors to the client. */}
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 100 100"
-            preserveAspectRatio="none"
-            className="mt-2 block h-24 w-full sm:h-32"
-          >
-            <g className={`${ease} ${unified ? "opacity-0" : "opacity-100"}`}>
-              {TANGLED_PATHS.map((d) => (
-                <path
-                  key={d}
-                  d={d}
-                  fill="none"
-                  stroke="rgb(255 255 255 / 0.45)"
-                  strokeWidth="1.25"
-                  strokeDasharray="4 4"
-                  vectorEffect="non-scaling-stroke"
-                />
-              ))}
-            </g>
-            <path
-              d="M50 0 L50 100"
-              fill="none"
-              stroke="#d4bc96"
-              strokeWidth="2"
-              vectorEffect="non-scaling-stroke"
-              className={`${ease} ${unified ? "opacity-100" : "opacity-0"}`}
-            />
-          </svg>
-
           <div
-            className={`mx-auto flex h-14 max-w-[14rem] items-center justify-center border ${ease} ${
-              unified ? "border-gold-bright" : "border-white/40"
+            className={`relative mx-auto flex h-16 max-w-[14rem] items-center justify-center border bg-onyx transition-all ${EASE} ${
+              unified
+                ? "border-gold-bright shadow-[0_0_0_4px_rgb(212_188_150/0.08),0_0_40px_-6px_rgb(212_188_150/0.45)]"
+                : "border-white/25"
             }`}
           >
-            <span className="font-sans text-sm font-bold uppercase tracking-[0.2em] text-white">
+            <span className="font-sans text-sm font-bold uppercase tracking-[0.24em] text-white">
               {section.clientLabel}
             </span>
           </div>
 
           <figcaption
             aria-live="polite"
-            className="mx-auto mt-10 flex min-h-[4.5rem] max-w-2xl items-start justify-center text-center"
+            className="mx-auto mt-12 flex min-h-[4.5rem] max-w-2xl items-start justify-center text-center"
           >
             <span
               className={`text-balance text-lg leading-relaxed sm:text-xl ${
-                unified ? "font-semibold text-white" : "text-white/80"
+                unified ? "font-medium text-white" : "text-white/75"
               }`}
             >
               {unified ? one.caption : fragmented.caption}
