@@ -59,11 +59,11 @@ export default function OperationalSystemTabs({ section, idBase = "ops" }: Props
                 } focus-visible:relative focus-visible:z-10`}
               >
                 <span
-                  className={`font-mono text-xs font-medium ${selected ? "text-gold-bright" : "text-gold-text"}`}
+                  className={`font-sans text-xs font-semibold tabular-nums ${selected ? "text-gold-bright" : "text-gold-text"}`}
                 >
                   {system.code}
                 </span>
-                <span className="font-mono text-xs font-bold uppercase tracking-[0.14em] sm:text-sm">
+                <span className="font-sans text-xs font-bold uppercase tracking-[0.14em] sm:text-sm">
                   {system.label}
                 </span>
               </button>
@@ -81,13 +81,13 @@ export default function OperationalSystemTabs({ section, idBase = "ops" }: Props
                 on the panel itself would override its `hidden` attribute. */}
             <div className="grid grid-cols-1 lg:grid-cols-12">
               <div className="p-6 sm:p-10 lg:col-span-5">
-                <p className="mono-label text-gold-text">
+                <p className="caps-label text-gold-text">
                   Pillar {system.code} / {system.label}
                 </p>
                 <h3 className="mt-3 text-2xl leading-snug text-onyx sm:text-3xl">{system.title}</h3>
                 <p className="mt-4 text-base leading-relaxed text-onyx/75">{system.summary}</p>
 
-                <p className="mono-label mt-8 text-onyx/65">What You Get</p>
+                <p className="caps-label mt-8 text-onyx/65">What You Get</p>
                 <ul className="hairline-rows mt-3 border-y border-onyx/10">
                   {system.deliverables.map((item) => (
                     <li key={item} className="py-3 text-sm font-medium text-onyx">
@@ -111,8 +111,8 @@ export default function OperationalSystemTabs({ section, idBase = "ops" }: Props
 
               <div className="texture-grid-dark flex flex-col bg-onyx p-6 text-white sm:p-10 lg:col-span-7">
                 <div className="flex items-center justify-between border-b border-white/15 pb-4">
-                  <p className="mono-label text-gold-bright">Workflow / {system.label}</p>
-                  <p className="mono-label text-white/65">{system.flow.length} Stages</p>
+                  <p className="caps-label text-gold-bright">Workflow / {system.label}</p>
+                  <p className="caps-label text-white/65">{system.flow.length} Stages</p>
                 </div>
 
                 <ol
@@ -135,7 +135,7 @@ export default function OperationalSystemTabs({ section, idBase = "ops" }: Props
                         )}
                         <span
                           aria-hidden="true"
-                          className={`relative z-10 flex h-9 w-9 shrink-0 items-center justify-center border font-mono text-xs font-medium ${
+                          className={`relative z-10 flex h-9 w-9 shrink-0 items-center justify-center border font-sans text-xs font-semibold tabular-nums ${
                             last
                               ? "border-gold-bright bg-gold-bright text-onyx"
                               : "border-white/50 bg-onyx text-white"
@@ -161,14 +161,14 @@ export default function OperationalSystemTabs({ section, idBase = "ops" }: Props
                         />
                       ))}
                     </div>
-                    <span className="mono-label text-white/65">
+                    <span className="caps-label text-white/65">
                       {index + 1} of {systems.length}
                     </span>
                   </div>
                   <button
                     type="button"
                     onClick={() => select(index + 1, true)}
-                    className={`group inline-flex min-h-11 items-center gap-2 font-mono text-xs font-bold uppercase tracking-[0.14em] text-white transition-colors duration-200 hover:text-gold-bright ${FOCUS_RING_ON_DARK}`}
+                    className={`group inline-flex min-h-11 items-center gap-2 font-sans text-xs font-bold uppercase tracking-[0.14em] text-white transition-colors duration-200 hover:text-gold-bright ${FOCUS_RING_ON_DARK}`}
                   >
                     Next: {systems[(index + 1) % systems.length].label}
                     <ArrowRight

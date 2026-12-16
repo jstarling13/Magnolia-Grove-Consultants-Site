@@ -23,13 +23,13 @@ export default function Hero() {
 
       <div className="container-grove relative px-6 pb-14 pt-16 sm:px-8 sm:pb-16 sm:pt-20 lg:px-12 lg:pb-20 lg:pt-28">
         <div className="max-w-4xl">
-          <p className="mono-label text-gold-bright">{hero.eyebrow}</p>
+          <p className="caps-label text-gold-bright">{hero.eyebrow}</p>
 
           <h1 className="mt-6 text-balance text-5xl leading-[1.04] text-white sm:text-6xl lg:text-7xl xl:text-[5.5rem]">
             {hero.headline}
           </h1>
 
-          <p className="mt-6 font-mono text-sm font-medium uppercase tracking-[0.2em] text-white sm:text-base">
+          <p className="mt-6 font-sans text-sm font-semibold uppercase tracking-[0.2em] text-white sm:text-base">
             {hero.proofPoints.map((point, index) => (
               <span key={point}>
                 {index > 0 && (
@@ -78,8 +78,8 @@ export default function Hero() {
               key={item.label}
               className={`flex flex-col-reverse gap-2 ${index > 0 ? "lg:border-l lg:border-white/15 lg:pl-6" : ""}`}
             >
-              <dt className="mono-label text-white/65">{item.label}</dt>
-              <dd className="font-mono text-3xl font-medium tracking-tight text-white sm:text-4xl">
+              <dt className="caps-label text-white/65">{item.label}</dt>
+              <dd className="font-heading text-4xl font-semibold tabular-nums text-white sm:text-5xl">
                 {item.value}
               </dd>
             </div>

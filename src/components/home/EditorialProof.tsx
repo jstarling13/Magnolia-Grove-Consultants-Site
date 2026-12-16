@@ -25,7 +25,7 @@ export default function EditorialProof() {
 
           <div className="mt-10">
             <div className="rule-editorial" />
-            <p className="mono-label mt-5 text-onyx/65">{trustBadgesLabel}</p>
+            <p className="caps-label mt-5 text-onyx/65">{trustBadgesLabel}</p>
             <ul className="mt-3 flex flex-wrap gap-x-2 gap-y-1 text-base font-medium text-onyx">
               {trustBadges.map((badge, index) => (
                 <li key={badge.id}>
@@ -47,7 +47,7 @@ export default function EditorialProof() {
               const { lead, text } = splitBullet(bullet);
               return (
                 <li key={bullet} className="grid grid-cols-[3rem_1fr] gap-4 py-7">
-                  <span className="pt-1 font-mono text-sm font-medium text-gold-text">
+                  <span className="pt-1 font-sans text-sm font-semibold tabular-nums text-gold-text">
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <div>

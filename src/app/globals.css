@@ -36,8 +36,7 @@
     @apply text-sm font-semibold uppercase tracking-[0.18em] text-gold-text;
   }
 
-  :where(.bg-onyx, .bg-onyx-100, .bg-onyx-200, .bg-black, .bg-forest-900, .bg-forest-950, footer)
-    .eyebrow {
+  :where(.bg-onyx, .bg-onyx-100, .bg-onyx-200, .bg-black, footer) .eyebrow {
     @apply text-gold-bright;
   }
 
@@ -45,9 +44,9 @@
      Pure CSS, zero runtime cost. Hairlines and grids give sections a
      printed, operational feel instead of floating SaaS cards. */
 
-  /* Small monospace label: step numbers, metric captions, data readouts. */
-  .mono-label {
-    @apply font-mono text-xs font-medium uppercase tracking-[0.14em];
+  /* Small tracked-caps label: step names, metric captions, data readouts. */
+  .caps-label {
+    @apply font-sans text-xs font-semibold uppercase tracking-[0.14em];
   }
 
   /* A full-width section divider with a short brass lead-in, like the rule
@@ -59,11 +58,10 @@
     content: "";
     @apply absolute left-0 top-0 h-px w-16 bg-gold-text;
   }
-  :where(.bg-onyx, .bg-onyx-100, .bg-onyx-200, .bg-forest-900, .bg-forest-950) .rule-editorial {
+  :where(.bg-onyx, .bg-onyx-100, .bg-onyx-200) .rule-editorial {
     @apply bg-white/20;
   }
-  :where(.bg-onyx, .bg-onyx-100, .bg-onyx-200, .bg-forest-900, .bg-forest-950)
-    .rule-editorial::before {
+  :where(.bg-onyx, .bg-onyx-100, .bg-onyx-200) .rule-editorial::before {
     @apply bg-gold-bright;
   }
 

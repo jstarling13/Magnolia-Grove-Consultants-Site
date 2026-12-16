@@ -71,7 +71,7 @@ export default function VendorComparison({ section }: Props) {
   const ease = "transition-all duration-[400ms] ease-[cubic-bezier(0.22,1,0.36,1)]";
 
   return (
-    <section className="section-padding texture-grid-dark bg-forest-950 text-white">
+    <section className="section-padding texture-grid-dark bg-onyx-100 text-white">
       <div className="container-grove">
         <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
           <div>
@@ -95,7 +95,7 @@ export default function VendorComparison({ section }: Props) {
                   type="button"
                   aria-pressed={pressed}
                   onClick={() => choose(option.value)}
-                  className={`min-h-11 flex-1 px-4 py-3 font-mono text-xs font-bold uppercase tracking-[0.12em] transition-colors duration-200 sm:flex-none sm:px-6 ${
+                  className={`min-h-11 flex-1 px-4 py-3 font-sans text-xs font-bold uppercase tracking-[0.12em] transition-colors duration-200 sm:flex-none sm:px-6 ${
                     pressed ? "bg-gold-bright text-onyx" : "text-white hover:bg-white/10"
                   } ${FOCUS_RING_ON_DARK}`}
                 >
@@ -114,14 +114,14 @@ export default function VendorComparison({ section }: Props) {
                 unified ? "invisible opacity-0" : "opacity-100"
               }`}
             >
-              <span className="mono-label text-white/65">No Single Owner</span>
+              <span className="caps-label text-white/65">No Single Owner</span>
             </div>
             <div
               className={`mx-auto flex h-14 w-full max-w-md items-center justify-center border border-gold-bright bg-gold-bright [grid-area:1/1] ${ease} ${
                 unified ? "opacity-100" : "invisible -translate-y-2 opacity-0"
               }`}
             >
-              <span className="font-mono text-sm font-bold uppercase tracking-[0.2em] text-onyx">
+              <span className="font-sans text-sm font-bold uppercase tracking-[0.2em] text-onyx">
                 {one.hubLabel}
               </span>
             </div>
@@ -145,11 +145,11 @@ export default function VendorComparison({ section }: Props) {
                 className={`flex h-14 items-center justify-center border px-1 text-center ${ease} ${
                   unified
                     ? `border-white/40 bg-white/10 ${index > 0 ? "border-l-0" : ""}`
-                    : "border-white/40 bg-forest-900"
+                    : "border-white/40 bg-onyx"
                 }`}
                 style={{ transform: unified ? "none" : SCATTER[index] }}
               >
-                <span className="font-mono text-[0.7rem] font-bold uppercase tracking-[0.08em] text-white sm:text-sm sm:tracking-[0.14em]">
+                <span className="font-sans text-[0.7rem] font-bold uppercase tracking-[0.08em] text-white sm:text-sm sm:tracking-[0.14em]">
                   {unified ? one.capabilities[index] : vendor}
                 </span>
               </li>
@@ -166,7 +166,7 @@ export default function VendorComparison({ section }: Props) {
               {fragmented.vendors.map((vendor, index) => (
                 <div key={vendor} className="flex flex-col items-center gap-1">
                   {["Timeline", "Report", "Invoice"].map((item) => (
-                    <span key={item} className="font-mono text-[0.7rem] uppercase text-white/65">
+                    <span key={item} className="font-sans text-[0.7rem] uppercase text-white/65">
                       {item} {String(index + 1).padStart(2, "0")}
                     </span>
                   ))}
@@ -179,7 +179,7 @@ export default function VendorComparison({ section }: Props) {
               }`}
             >
               {["One Timeline", "One Report", "One Invoice"].map((item) => (
-                <span key={item} className="mono-label text-gold-bright">
+                <span key={item} className="caps-label text-gold-bright">
                   {item}
                 </span>
               ))}
@@ -221,7 +221,7 @@ export default function VendorComparison({ section }: Props) {
               unified ? "border-gold-bright" : "border-white/40"
             }`}
           >
-            <span className="font-mono text-sm font-bold uppercase tracking-[0.2em] text-white">
+            <span className="font-sans text-sm font-bold uppercase tracking-[0.2em] text-white">
               {section.clientLabel}
             </span>
           </div>

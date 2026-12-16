@@ -9,7 +9,7 @@ import { operationalSystem, resultsShowcase, vendorCollapse } from "@/config/hom
 import { caseStudiesPage } from "@/config/pillarsConfig";
 
 // Section rhythm, top to bottom: dark hero, quiet paper positioning, the
-// pillar workflow on a drafting grid, the forest-green vendor collapse, the
+// pillar workflow on a drafting grid, the near-black vendor collapse, the
 // results readout, the founder, and a dark closing CTA. No two neighbors
 // share a composition.
 export default function Home() {

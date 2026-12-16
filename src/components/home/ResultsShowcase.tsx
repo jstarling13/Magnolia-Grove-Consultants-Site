@@ -66,11 +66,13 @@ export default function ResultsShowcase(props: Props) {
                   } ${FOCUS_RING} focus-visible:relative focus-visible:z-10`}
                 >
                   <span
-                    className={`mono-label ${selected ? "text-gold-bright" : "text-gold-text"}`}
+                    className={`caps-label ${selected ? "text-gold-bright" : "text-gold-text"}`}
                   >
                     Result {caseNumber(index)} / {study.shortLabel}
                   </span>
-                  <span className="font-mono text-xl font-medium sm:text-2xl">{study.metric}</span>
+                  <span className="font-heading text-2xl font-semibold tabular-nums sm:text-3xl">
+                    {study.metric}
+                  </span>
                 </button>
               );
             })}
@@ -84,25 +86,25 @@ export default function ResultsShowcase(props: Props) {
                 className={`border border-onyx/20 bg-cream-100 ${FOCUS_RING}`}
               >
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-onyx/15 px-6 py-3 sm:px-8">
-                  <p className="mono-label text-onyx">
+                  <p className="caps-label text-onyx">
                     Result {caseNumber(index)} / {study.shortLabel}
                   </p>
-                  <p className="mono-label text-onyx/65">Client Confidential</p>
+                  <p className="caps-label text-onyx/65">Client Confidential</p>
                 </div>
 
                 <div className="grid grid-cols-1 gap-8 px-6 py-8 sm:px-8 md:grid-cols-2">
                   <div>
-                    <p className="font-mono text-6xl font-medium leading-none tracking-tight text-onyx sm:text-7xl">
+                    <p className="font-heading text-7xl font-semibold tabular-nums leading-none text-onyx sm:text-8xl">
                       {study.metric}
                     </p>
-                    <p className="mono-label mt-3 text-gold-text">{study.metricLabel}</p>
+                    <p className="caps-label mt-3 text-gold-text">{study.metricLabel}</p>
                     <h3 className="mt-6 text-xl leading-snug text-onyx sm:text-2xl">
                       {study.district}
                     </h3>
                   </div>
 
                   <div>
-                    <p className="mono-label text-onyx/65">Channels Used</p>
+                    <p className="caps-label text-onyx/65">Channels Used</p>
                     <ul className="mt-4 flex flex-col gap-4">
                       {channels.map((channel) => {
                         const use = study.channels.find((c) => c.channel === channel);
@@ -115,13 +117,13 @@ export default function ResultsShowcase(props: Props) {
                             <span className="h-2 bg-onyx/10" aria-hidden="true">
                               {use && (
                                 <span
-                                  className={`bar-grow block h-full ${use.role === "Lead" ? "bg-forest-800" : "bg-gold-text"}`}
+                                  className={`bar-grow block h-full ${use.role === "Lead" ? "bg-onyx" : "bg-gold-text"}`}
                                   style={{ width: ROLE_WIDTH[use.role] }}
                                 />
                               )}
                             </span>
                             <span
-                              className={`text-right font-mono text-[0.7rem] font-medium uppercase tracking-[0.1em] ${
+                              className={`text-right font-sans text-[0.7rem] font-medium uppercase tracking-[0.1em] ${
                                 use ? "text-onyx" : "text-onyx/65"
                               }`}
                             >
@@ -153,7 +155,7 @@ export default function ResultsShowcase(props: Props) {
                         stageIndex > 1 ? "sm:border-t xl:border-t-0" : ""
                       } ${stageIndex === 2 ? "xl:border-l" : ""}`}
                     >
-                      <p className="mono-label text-gold-text">
+                      <p className="caps-label text-gold-text">
                         {caseNumber(stageIndex)} {stage.label}
                       </p>
                       <p className="mt-3 text-sm leading-relaxed text-onyx/80">{stage.text}</p>

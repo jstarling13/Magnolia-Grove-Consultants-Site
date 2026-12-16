@@ -9,24 +9,6 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        forest: {
-          DEFAULT: "#1b3b2b",
-          50: "#f2f6f4",
-          100: "#e0eae4",
-          200: "#c1d5c9",
-          300: "#96b6a4",
-          400: "#67927c",
-          500: "#457560",
-          600: "#335c4b",
-          700: "#294a3d",
-          800: "#1b3b2b",
-          900: "#152f23",
-          950: "#0b1a13",
-        },
-        charcoal: {
-          DEFAULT: "#26302c",
-          light: "#4a5650",
-        },
         // Light system — the site's base surface. Mirrors the onyx tiers
         // (DEFAULT = page bg, 100 = card/panel, 200 = deeper well) so the
         // two systems can swap 1:1 in components that flip light/dark.
@@ -74,7 +56,6 @@ const config: Config = {
           "Segoe UI",
           "sans-serif",
         ],
-        mono: ["var(--font-mono)", "ui-monospace", "SFMono-Regular", "Menlo", "monospace"],
       },
       boxShadow: {
         card: "0 1px 2px rgba(20, 17, 12, 0.04), 0 8px 24px -8px rgba(20, 17, 12, 0.12)",
