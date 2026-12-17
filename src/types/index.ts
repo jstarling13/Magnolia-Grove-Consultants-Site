@@ -121,13 +121,7 @@ export interface TeamMember {
   photoAlt?: string;
 }
 
-export type CaseStudyChannel = "Field" | "Direct Mail" | "Digital" | "Web";
-
-export interface CaseStudyChannelUse {
-  channel: CaseStudyChannel;
-  /** Qualitative only. We do not publish per-channel percentages. */
-  role: "Lead" | "Support";
-}
+export type CaseStudyChannel = "Direct Mail" | "Social Media" | "Yard Signs";
 
 export interface CaseStudyFact {
   label: string;
@@ -148,7 +142,7 @@ export interface CaseStudy {
   /** What we did. Only from Ben's own account; omit rather than guess. */
   execution?: string;
   /** Channels we ran. Only from Ben's own account; omit rather than guess. */
-  channels?: CaseStudyChannelUse[];
+  channels?: CaseStudyChannel[];
   result: string;
   metric: string;
   metricLabel: string;

@@ -15,31 +15,41 @@ import VerticalSwitch from "@/components/VerticalSwitch";
 describe("VerticalGate", () => {
   beforeEach(() => {
     window.localStorage.clear();
+    window.sessionStorage.clear();
     replace.mockClear();
     push.mockClear();
   });
 
-  it("sends a returning business visitor from the home page to /business", () => {
-    window.localStorage.setItem("mg-vertical-choice", "business");
-    pathname = "/";
-    const { container } = render(<VerticalGate />);
-    expect(replace).toHaveBeenCalledWith("/business");
-    expect(container.textContent).not.toContain("Which one are you?");
-  });
-
-  it("leaves a returning political visitor on the home page without asking again", () => {
-    window.localStorage.setItem("mg-vertical-choice", "political");
+  it("never redirects, even if the visitor picked business earlier in the visit", () => {
+    window.sessionStorage.setItem("mg-vertical-choice", "business");
     pathname = "/";
     const { container } = render(<VerticalGate />);
     expect(replace).not.toHaveBeenCalled();
+    expect(push).not.toHaveBeenCalled();
     expect(container.textContent).not.toContain("Which one are you?");
   });
 
+  it("doesn't ask twice in the same visit", () => {
+    window.sessionStorage.setItem("mg-vertical-choice", "political");
+    pathname = "/";
+    const { container } = render(<VerticalGate />);
+    expect(container.textContent).not.toContain("Which one are you?");
+  });
+
+  it("asks again on a new visit and drops the old permanent choice", async () => {
+    window.localStorage.setItem("mg-vertical-choice", "business");
+    pathname = "/";
+    render(<VerticalGate />);
+    expect(await screen.findByRole("dialog")).toBeTruthy();
+    expect(replace).not.toHaveBeenCalled();
+    expect(window.localStorage.getItem("mg-vertical-choice")).toBeNull();
+  });
+
   it("the header switch records the side the visitor moves to", () => {
-    window.localStorage.setItem("mg-vertical-choice", "political");
+    window.sessionStorage.setItem("mg-vertical-choice", "political");
     render(<VerticalSwitch to="business" />);
     fireEvent.click(screen.getByText(/For Businesses/));
-    expect(window.localStorage.getItem("mg-vertical-choice")).toBe("business");
+    expect(window.sessionStorage.getItem("mg-vertical-choice")).toBe("business");
   });
 
   it("asks first-time visitors on the home page inside an accessible dialog", async () => {
@@ -61,7 +71,7 @@ describe("VerticalGate", () => {
     const closeBtn = await screen.findByRole("button", { name: /Close/i });
     fireEvent.click(closeBtn);
     expect(screen.queryByRole("dialog")).toBeNull();
-    expect(window.localStorage.getItem("mg-vertical-choice")).toBe("political");
+    expect(window.sessionStorage.getItem("mg-vertical-choice")).toBe("political");
   });
 
   it("never interrupts any non-homepage route", () => {

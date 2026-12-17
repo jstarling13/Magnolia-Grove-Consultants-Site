@@ -113,7 +113,7 @@ export const campaignArchitecture: CampaignArchitectureSection = {
       role: "Infrastructure",
       scope: ["Site", "Donations"],
       path: ["Web", "Donations", "Data", "Reporting"],
-      lights: [3, 4],
+      lights: [3],
     },
     {
       code: "MG / Intel 05",
@@ -133,8 +133,8 @@ export const campaignArchitecture: CampaignArchitectureSection = {
     idlePath: ["All channels", "Campaign control", "One report"],
   },
   payoff: {
-    statement: "You get one plan, and one person who answers for all of it.",
-    emphasis: ["one plan", "one person"],
+    statement: "You get one plan, and one team that answers for all of it.",
+    emphasis: ["one plan", "one team"],
     proof: "No handoffs between vendors. No five different reports. No five different invoices.",
   },
 };
@@ -146,5 +146,5 @@ export const resultsShowcase = {
   linkLabel: "See all results",
   linkHref: "/case-studies",
   /** The channels every readout lists, in a fixed order. */
-  channels: ["Field", "Direct Mail", "Digital", "Web"] as const,
+  channels: ["Direct Mail", "Social Media", "Yard Signs"] as const,
 };

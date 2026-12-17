@@ -396,8 +396,10 @@ export const caseStudiesPage = {
   //   https://www.wtvm.com/2026/06/17/hugley-wins-columbus-mayoral-runoff-becomes-citys-first-black-mayor/
   //   (first round May 19: 25.2%, 9,188 votes; runoff June 16: 48.42%,
   //   15,312 votes; election day 10,071 to 6,523; lost runoff by 997 votes)
-  // TODO [NEEDS OWNER]: Ben to supply what we planned and did in each race
-  // (strategy, execution, channels). Leave them out until then.
+  // Plan, work and channels per the owner (2026-12-17): the team planned and
+  // ran each race's direct mail, social media marketing and yard signs.
+  // Seat A challenger's grassroots pitch: The Citizen, 2026-03-17,
+  // https://thecitizen.com/2026/03/17/jermarkus-jacobs-launches-campaign-for-georgia-state-senate-district-6/
   studies: [
     {
       id: "senate-seat-a",
@@ -405,7 +407,12 @@ export const caseStudiesPage = {
       district: "State Senate: West Georgia District",
       electionLabel: "2026 General Election",
       challenge:
-        "Holding a State Senate seat in the 2026 general election against a Democratic challenger.",
+        "Holding a State Senate seat in the 2026 general election against a challenger running a grassroots campaign.",
+      strategy:
+        "Stay in front of every likely voter for the whole general election: in the mailbox, in their social feeds and along the roads they drive.",
+      execution:
+        "We planned and ran the direct mail, the social media marketing and the yard signs.",
+      channels: ["Direct Mail", "Social Media", "Yard Signs"],
       result: "Won re-election with 66.1% of the vote, a 32-point margin.",
       metric: "+32.2 PTS",
       metricLabel: "Margin of Victory",
@@ -422,6 +429,11 @@ export const caseStudiesPage = {
       electionLabel: "2026 General Election",
       challenge:
         "Re-election in a district that runs from three rural counties into part of a metro area, against a Democratic challenger.",
+      strategy:
+        "Reach rural and suburban voters the same way and on the same schedule: steady mail, targeted social media, and signs where people drive.",
+      execution:
+        "We planned and ran the direct mail, the social media marketing and the yard signs.",
+      channels: ["Direct Mail", "Social Media", "Yard Signs"],
       result: "Won re-election with 57.8% of the vote, a 15-point margin.",
       metric: "+15.5 PTS",
       metricLabel: "Margin of Victory",
@@ -438,6 +450,11 @@ export const caseStudiesPage = {
       electionLabel: "2026 Primary and Runoff",
       challenge:
         "A crowded open race for mayor. Our candidate finished second in the first round with 25% and went to a runoff against an opponent who had taken 45%.",
+      strategy:
+        "Build our candidate's name and message fast enough to close a 20-point gap in four weeks, then turn supporters out on election day.",
+      execution:
+        "We planned and ran the direct mail, the social media marketing and the yard signs.",
+      channels: ["Direct Mail", "Social Media", "Yard Signs"],
       result:
         "In four weeks our candidate went from 25.2% to 48.4% and won election-day voting 61% to 39%. Early voting decided it: the runoff was lost by 997 votes.",
       metric: "+23.2 PTS",

@@ -16,8 +16,6 @@ interface Props {
   studies: CaseStudy[];
 }
 
-const ROLE_WIDTH = { Lead: "100%", Support: "45%" } as const;
-
 /** The race as a story. Stages Ben hasn't described yet are left out. */
 function StageList({ study }: { study: CaseStudy }) {
   const stages = [
@@ -55,8 +53,8 @@ function caseNumber(index: number) {
 /**
  * Results as an editorial data readout: pick a race, read its figure, the
  * channels it ran on, and how it moved from challenge to result.
- * Channel bars show each channel's role (lead or support), never a share of
- * spend: we do not have verified per-channel splits, so we do not draw them.
+ * Channels are listed plainly, never as shares of spend: we do not have
+ * verified per-channel splits, so we do not draw them.
  */
 export default function ResultsShowcase(props: Props) {
   const { studies, channels } = props;
@@ -151,39 +149,19 @@ export default function ResultsShowcase(props: Props) {
 
                     {study.channels && study.channels.length > 0 && (
                       <div className="mt-8" data-channels>
-                        <p className="caps-label text-onyx/65">Channels Used</p>
-                        <ul className="mt-4 flex flex-col gap-4">
-                          {channels.map((channel) => {
-                            const use = study.channels?.find((c) => c.channel === channel);
-                            return (
+                        <p className="caps-label text-onyx/65">Channels We Ran</p>
+                        <ul className="mt-3 flex flex-wrap gap-2">
+                          {channels
+                            .filter((channel) => study.channels?.includes(channel))
+                            .map((channel) => (
                               <li
                                 key={channel}
-                                className="grid grid-cols-[6.5rem_1fr_4.5rem] items-center gap-3"
+                                className="border border-onyx/20 bg-white px-3 py-1.5 text-sm font-medium text-onyx"
                               >
-                                <span className="text-sm font-medium text-onyx">{channel}</span>
-                                <span className="h-2 bg-onyx/10" aria-hidden="true">
-                                  {use && (
-                                    <span
-                                      className={`bar-grow block h-full ${use.role === "Lead" ? "bg-onyx" : "bg-gold-text"}`}
-                                      style={{ width: ROLE_WIDTH[use.role] }}
-                                    />
-                                  )}
-                                </span>
-                                <span
-                                  className={`text-right font-sans text-[0.7rem] font-medium uppercase tracking-[0.1em] ${
-                                    use ? "text-onyx" : "text-onyx/65"
-                                  }`}
-                                >
-                                  {use ? use.role : "Not Used"}
-                                </span>
+                                {channel}
                               </li>
-                            );
-                          })}
+                            ))}
                         </ul>
-                        <p className="mt-4 text-xs leading-relaxed text-onyx/65">
-                          Bars show which channel led and which backed it up. They are not shares of
-                          spending.
-                        </p>
                       </div>
                     )}
                   </div>

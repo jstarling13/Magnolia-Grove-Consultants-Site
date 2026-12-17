@@ -8,8 +8,8 @@ const TARGET: Record<Vertical, { href: string; label: string }> = {
   political: { href: "/", label: "For Campaigns" },
 };
 
-// Lets a visitor move to the other side of the site at any time. It also
-// records the choice, so the home page sends them to the side they picked.
+// Lets a visitor move to the other side of the site at any time. It records
+// the choice for this visit, so the homepage doesn't ask again.
 export default function VerticalSwitch({
   to,
   className = "",

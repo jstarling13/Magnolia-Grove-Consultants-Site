@@ -8,11 +8,11 @@ import { X } from "lucide-react";
 import { FOCUS_RING_ON_DARK } from "@/components/global/focusRing";
 import { readVertical, saveVertical } from "@/lib/verticalChoice";
 
-// Shown once, only on the homepage (`/`), so a first-time visitor can
-// self-select the political or business track. Every other page (invoices,
-// login, legal, booking, merchandise, orders, 404) loads directly and relies
-// on the header switch (VerticalSwitch). A returning visitor who chose
-// business is sent from `/` to `/business`.
+// Shown on the homepage (`/`) once per visit, so a visitor can pick the
+// political or business side. The choice only lasts for that visit and never
+// redirects anyone: the header switch (VerticalSwitch) moves them between the
+// two sides at any time, and the next visit asks again. Every other page
+// (invoices, login, legal, booking, merchandise, orders, 404) loads directly.
 export default function VerticalGate() {
   const pathname = usePathname();
   const router = useRouter();
@@ -24,13 +24,8 @@ export default function VerticalGate() {
       return;
     }
 
-    const chosen = readVertical();
-    if (chosen === "business") {
-      router.replace("/business");
-      return;
-    }
-    if (!chosen) setVisible(true);
-  }, [pathname, router]);
+    if (!readVertical()) setVisible(true);
+  }, [pathname]);
 
   useEffect(() => {
     const shell = document.getElementById("app-shell");

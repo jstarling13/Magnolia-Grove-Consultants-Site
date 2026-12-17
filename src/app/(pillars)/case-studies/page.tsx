@@ -101,6 +101,14 @@ export default function CaseStudiesPage() {
                       </div>
                     ))}
                   </dl>
+                  {study.channels && study.channels.length > 0 && (
+                    <p className="mt-4 text-xs leading-relaxed text-onyx/70">
+                      <span className="font-semibold uppercase tracking-[0.14em] text-onyx/60">
+                        Channels:{" "}
+                      </span>
+                      {study.channels.join(", ")}
+                    </p>
+                  )}
                 </div>
               </div>
             ))}
