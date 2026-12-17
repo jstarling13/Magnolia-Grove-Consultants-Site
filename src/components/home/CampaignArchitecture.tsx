@@ -161,14 +161,14 @@ function Pulse({ delay }: { delay: string }) {
   );
 }
 
-/** Sets chosen words of a sentence in italic brass. */
+/** Sets chosen words of a sentence in brass. */
 function emphasize(text: string, words: string[]): ReactNode[] {
   if (words.length === 0) return [text];
   const escaped = words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
   const pattern = new RegExp(`(${escaped.join("|")})`, "gi");
   return text.split(pattern).map((part, i) =>
     i % 2 === 1 ? (
-      <em key={i} className="italic" style={{ color: BRASS }}>
+      <em key={i} className="not-italic" style={{ color: BRASS }}>
         {part}
       </em>
     ) : (
@@ -216,7 +216,7 @@ export default function CampaignArchitecture({ section }: Props) {
         >
           {m.name}
         </span>
-        <span className="mt-1 font-serif text-xl italic leading-tight text-[#E8DEC5]/85 lg:text-2xl">
+        <span className="mt-1 font-sans text-base font-medium leading-snug text-[#E8DEC5]/85 lg:text-lg">
           {m.role}
         </span>
         <span className="mt-2 font-sans text-xs text-[#E8DEC5]/60">{m.scope.join(" · ")}</span>
@@ -252,7 +252,7 @@ export default function CampaignArchitecture({ section }: Props) {
           <div className="flex flex-col gap-6 px-6 pb-2 pt-8 sm:px-10 sm:pt-10 md:flex-row md:items-end md:justify-between">
             <div>
               <span className={`${LABEL} text-[#E8DEC5]/55`}>{hub.code}</span>
-              <p className="mt-2 whitespace-nowrap font-serif text-5xl leading-[0.95] tracking-[-0.015em] text-[#E8DEC5] sm:text-7xl lg:text-8xl">
+              <p className="mt-2 whitespace-nowrap font-heading text-[2.6rem] font-semibold uppercase leading-[0.95] text-[#E8DEC5] sm:text-7xl lg:text-8xl">
                 {hub.wordmark}
               </p>
               <p className={`${LABEL} mt-3 text-[#E8DEC5]/55`}>{hub.sublabel}</p>
@@ -392,7 +392,7 @@ export default function CampaignArchitecture({ section }: Props) {
               <span aria-hidden="true" className="h-1 w-1" style={{ background: BRASS }} />
               {control.status}
             </p>
-            <p className="mt-4 font-serif text-2xl italic text-[#E8DEC5]/85">
+            <p className="mt-4 font-sans text-lg font-medium text-[#E8DEC5]/85">
               {control.outputs.join(" · ")}
             </p>
             <p
@@ -408,7 +408,7 @@ export default function CampaignArchitecture({ section }: Props) {
 
         {/* The payoff. */}
         <div className="mt-16 max-w-5xl sm:mt-20">
-          <p className="text-balance font-serif text-4xl leading-[1.08] text-[#E8DEC5] sm:text-5xl lg:text-[4rem]">
+          <p className="text-balance font-heading text-4xl font-semibold leading-[1.08] text-[#E8DEC5] sm:text-5xl lg:text-[4rem]">
             {emphasize(payoff.statement, payoff.emphasis)}
           </p>
           <p className={`${LABEL} mt-6 max-w-3xl leading-relaxed text-[#E8DEC5]/60`}>

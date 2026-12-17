@@ -1,6 +1,6 @@
 import { getSiteUrl } from "@/lib/siteUrl";
 import type { Metadata, Viewport } from "next";
-import { Instrument_Serif, Inter, Oswald } from "next/font/google";
+import { Inter, Oswald } from "next/font/google";
 import { brand, contactDetails, socialLinks } from "@/config/siteConfig";
 import Analytics from "@/components/Analytics";
 import VerticalGate from "@/components/VerticalGate";
@@ -45,16 +45,6 @@ const inter = Inter({
   display: "swap",
 });
 
-/* Editorial serif, used sparingly (homepage vendor figure). Not preloaded. */
-const serif = Instrument_Serif({
-  subsets: ["latin"],
-  variable: "--font-serif",
-  weight: "400",
-  style: ["normal", "italic"],
-  display: "swap",
-  preload: false,
-});
-
 const oswald = Oswald({
   subsets: ["latin"],
   variable: "--font-heading",
@@ -94,7 +84,7 @@ export default function RootLayout({
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${inter.variable} ${oswald.variable} ${serif.variable}`}
+      className={`${inter.variable} ${oswald.variable}`}
     >
       <body>
         <script
