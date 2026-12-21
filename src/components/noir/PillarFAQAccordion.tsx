@@ -12,7 +12,7 @@ export default function PillarFAQAccordion({ faqs }: PillarFAQAccordionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="border-t border-gold/15 bg-cream px-6 py-16 sm:px-8 lg:px-12 lg:py-20">
+    <section className="border-t border-line bg-cream px-6 py-16 sm:px-8 lg:px-12 lg:py-20">
       <div className="mx-auto max-w-4xl">
         <span className="eyebrow">Frequently Asked</span>
         <h2 className="mt-3 text-2xl text-onyx sm:text-3xl">Common Questions</h2>
@@ -23,7 +23,7 @@ export default function PillarFAQAccordion({ faqs }: PillarFAQAccordionProps) {
             return (
               <div
                 key={faq.question}
-                className="rounded-lg border border-gold/20 bg-cream-200 shadow-card transition-colors hover:border-gold/40"
+                className="rounded-lg border border-line bg-cream-200 transition-colors hover:border-gold"
               >
                 <button
                   type="button"

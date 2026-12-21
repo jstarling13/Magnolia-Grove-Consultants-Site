@@ -68,8 +68,8 @@ function ProductCard({
   const colorQuery = selectedColor ? `?color=${encodeURIComponent(selectedColor)}` : "";
 
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-lg border border-gold/25 bg-cream-100/85 shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:border-gold/50 hover:shadow-[0_16px_40px_-12px_rgba(197,160,89,0.35)] motion-reduce:transition-none motion-reduce:hover:translate-y-0">
-      <div className="relative aspect-[4/3] w-full overflow-hidden border-b border-gold/15 bg-cream-100 sm:aspect-square">
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-lg border border-line bg-cream-100/85 transition-all duration-300 hover:border-gold motion-reduce:transition-none">
+      <div className="relative aspect-[4/3] w-full overflow-hidden border-b border-line bg-cream-100 sm:aspect-square">
         <CardImage
           product={product}
           imageSrc={imageSrc}
@@ -124,7 +124,7 @@ function ProductCard({
           </>
         )}
 
-        <div className={`${compact ? "mt-3" : "mt-auto"} border-t border-gold/15 pt-3`}>
+        <div className={`${compact ? "mt-3" : "mt-auto"} border-t border-line pt-3`}>
           <p className="flex flex-wrap items-baseline gap-x-1.5 text-xs text-onyx/60">
             {product.tiers.length > 1 && <span>From</span>}
             <span className="font-heading text-xl font-bold text-onyx">

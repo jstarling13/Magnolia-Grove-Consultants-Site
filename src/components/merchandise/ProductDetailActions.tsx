@@ -123,7 +123,7 @@ export default function ProductDetailActions({ product }: { product: CatalogProd
   return (
     <div
       id="order"
-      className="mt-8 scroll-mt-28 rounded-lg border border-gold/25 bg-cream-100/60 p-5 sm:p-6"
+      className="mt-8 scroll-mt-28 rounded-lg border border-line bg-cream-100/60 p-5 sm:p-6"
     >
       <h2 className="font-heading text-lg text-onyx">Add to your order</h2>
 
@@ -148,7 +148,7 @@ export default function ProductDetailActions({ product }: { product: CatalogProd
                 .filter(Boolean)
                 .join(" ") || undefined
             }
-            className="mt-2 w-28 rounded-md border border-gold/25 bg-cream px-3 py-2.5 text-sm text-onyx focus:outline-none focus:ring-2 focus:ring-gold/60"
+            className="mt-2 w-28 rounded-md border border-line-strong bg-cream px-3 py-2.5 text-sm text-onyx focus:outline-none focus:ring-2 focus:ring-gold-text"
           />
           {minQuantity > 1 && (
             <p id="quantity-minimum" className="mt-1.5 text-xs font-medium text-onyx/80">
@@ -201,7 +201,7 @@ export default function ProductDetailActions({ product }: { product: CatalogProd
       <button
         type="button"
         onClick={handleAddToCart}
-        className="mt-4 inline-flex w-full items-center justify-center rounded-md bg-gold px-6 py-3.5 text-sm font-semibold text-onyx transition-colors hover:bg-gold-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-dark"
+        className="mt-4 inline-flex w-full items-center justify-center rounded-md bg-cta px-6 py-3.5 text-sm font-semibold text-cta-ink transition-colors hover:bg-cta-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-dark"
       >
         Add to Cart
       </button>

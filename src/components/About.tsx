@@ -25,7 +25,7 @@ export default function About() {
           <ul className="mt-8 flex flex-col gap-4">
             {about.bullets.map((bullet) => (
               <li key={bullet} className="flex items-start gap-3 text-sm text-onyx sm:text-base">
-                <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-bright" />
+                <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-gold-bright" />
                 <span>{bullet}</span>
               </li>
             ))}

@@ -74,7 +74,7 @@ export default function VerticalGate() {
           aria-modal="true"
           aria-labelledby="vertical-gate-title"
           tabIndex={-1}
-          className="relative w-full max-w-2xl rounded-lg border border-gold/25 bg-onyx px-6 py-10 text-center shadow-2xl sm:px-10"
+          className="relative w-full max-w-2xl rounded-lg border border-line bg-onyx px-6 py-10 text-center shadow-2xl sm:px-10"
         >
           <button
             type="button"
@@ -103,7 +103,7 @@ export default function VerticalGate() {
             <button
               type="button"
               onClick={() => choose("political")}
-              className={`group flex flex-col items-center gap-3 rounded-lg border border-gold/30 bg-onyx px-6 py-10 text-center transition-all hover:-translate-y-1 hover:border-gold/70 hover:shadow-[0_16px_40px_-12px_rgba(197,160,89,0.35)] ${FOCUS_RING_ON_DARK}`}
+              className={`group flex flex-col items-center gap-3 rounded-lg border border-line bg-onyx px-6 py-10 text-center transition-all hover:border-gold ${FOCUS_RING_ON_DARK}`}
             >
               <span className="text-lg font-semibold text-white">Political Campaigns</span>
               <span className="text-sm text-muted-light">
@@ -114,7 +114,7 @@ export default function VerticalGate() {
             <button
               type="button"
               onClick={() => choose("business")}
-              className={`group flex flex-col items-center gap-3 rounded-lg border border-gold/30 bg-onyx px-6 py-10 text-center transition-all hover:-translate-y-1 hover:border-gold/70 hover:shadow-[0_16px_40px_-12px_rgba(197,160,89,0.35)] ${FOCUS_RING_ON_DARK}`}
+              className={`group flex flex-col items-center gap-3 rounded-lg border border-line bg-onyx px-6 py-10 text-center transition-all hover:border-gold ${FOCUS_RING_ON_DARK}`}
             >
               <span className="text-lg font-semibold text-white">Business & Organizations</span>
               <span className="text-sm text-muted-light">

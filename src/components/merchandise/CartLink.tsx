@@ -11,7 +11,7 @@ export default function CartLink() {
   return (
     <Link
       href="/merchandise/cart"
-      className={`inline-flex min-h-11 items-center gap-2 rounded-md border border-gold/40 px-4 py-2 text-sm font-semibold text-white transition-colors hover:border-gold hover:text-gold-bright ${FOCUS_RING_ON_DARK}`}
+      className={`inline-flex min-h-11 items-center gap-2 rounded-md border border-line-strong px-4 py-2 text-sm font-semibold text-white transition-colors hover:border-gold hover:text-gold-bright ${FOCUS_RING_ON_DARK}`}
     >
       Cart{lineCount > 0 ? ` (${lineCount})` : ""}
     </Link>

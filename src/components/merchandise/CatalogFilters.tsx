@@ -19,7 +19,7 @@ import {
 
 /** Every control is at least 44px tall, the touch target size on a phone. */
 const controlClasses =
-  "min-h-[44px] rounded-md border border-gold/25 bg-cream px-3 py-2.5 text-sm text-onyx focus:outline-none focus:ring-2 focus:ring-gold/60";
+  "min-h-[44px] rounded-md border border-line-strong bg-cream px-3 py-2.5 text-sm text-onyx focus:outline-none focus:ring-2 focus:ring-gold-text";
 const focusRing =
   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-dark";
 const choiceClasses = "flex min-h-[44px] cursor-pointer items-center gap-3 text-sm text-onyx";
@@ -183,7 +183,7 @@ export function FilterToolbar({
         aria-label="Product filters"
         hidden={!open}
         onKeyDown={onPanelKeyDown}
-        className="mt-3 rounded-lg border border-gold/25 bg-cream-100/60 p-4 sm:p-5"
+        className="mt-3 rounded-lg border border-line bg-cream-100/60 p-4 sm:p-5"
       >
         <div className="grid grid-cols-1 gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
           <fieldset>
@@ -296,7 +296,7 @@ export function FilterToolbar({
           <button
             type="button"
             onClick={close}
-            className={`min-h-[44px] rounded-md border border-gold/40 px-6 py-2.5 text-sm font-semibold text-onyx transition-colors hover:border-gold hover:bg-gold/10 ${focusRing}`}
+            className={`min-h-[44px] rounded-md border border-line-strong px-6 py-2.5 text-sm font-semibold text-onyx transition-colors hover:border-gold hover:bg-tint ${focusRing}`}
           >
             Done
           </button>

@@ -74,7 +74,7 @@ const STEPS: Step[] = [
 ];
 
 const inputClasses =
-  "w-full rounded-md border bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold/60 transition-colors";
+  "w-full rounded-md border bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold-text transition-colors";
 
 function fieldError(errors: Partial<Record<FieldKey, string>>, key: FieldKey): string | undefined {
   return errors[key];
@@ -120,7 +120,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
 
   if (status === "success") {
     return (
-      <div className="flex flex-col items-center justify-center rounded-lg border border-gold/25 bg-cream/85 px-8 py-16 text-center">
+      <div className="flex flex-col items-center justify-center rounded-lg border border-line bg-cream px-8 py-16 text-center">
         <span className="eyebrow">Confirmed</span>
         <h3 className="mt-3 font-heading text-2xl font-semibold text-onyx">
           {bookingPage.successTitle}
@@ -131,7 +131,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
         <button
           type="button"
           onClick={resetToIdle}
-          className="mt-8 inline-flex items-center rounded-md border border-gold/60 px-6 py-3 text-xs font-semibold uppercase tracking-wider text-gold-text transition-colors hover:bg-gold/10"
+          className="mt-8 inline-flex items-center rounded-md border border-line-strong px-6 py-3 text-xs font-semibold uppercase tracking-wider text-gold-text transition-colors hover:bg-tint"
         >
           Submit another request
         </button>
@@ -182,7 +182,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
       ref={formRef}
       noValidate
       onSubmit={onSubmit}
-      className="relative rounded-lg border border-gold/25 bg-cream/85 p-6 sm:p-10"
+      className="relative rounded-lg border border-line bg-cream p-6 sm:p-10"
     >
       {/* Honeypot — hidden from real users, catches naive bots */}
       <input
@@ -231,7 +231,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
               placeholder="Jane Doe"
               aria-invalid={Boolean(fieldError(stepErrors, "contactName"))}
               className={`${inputClasses} ${
-                fieldError(stepErrors, "contactName") ? "border-red-500" : "border-gold/25"
+                fieldError(stepErrors, "contactName") ? "border-red-500" : "border-line"
               }`}
             />
             {fieldError(stepErrors, "contactName") && (
@@ -252,7 +252,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
               placeholder="e.g. Campaign Manager"
               aria-invalid={Boolean(fieldError(stepErrors, "role"))}
               className={`${inputClasses} ${
-                fieldError(stepErrors, "role") ? "border-red-500" : "border-gold/25"
+                fieldError(stepErrors, "role") ? "border-red-500" : "border-line"
               }`}
             />
             {fieldError(stepErrors, "role") && (
@@ -274,7 +274,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
               placeholder="jane@example.com"
               aria-invalid={Boolean(fieldError(stepErrors, "email"))}
               className={`${inputClasses} ${
-                fieldError(stepErrors, "email") ? "border-red-500" : "border-gold/25"
+                fieldError(stepErrors, "email") ? "border-red-500" : "border-line"
               }`}
             />
             {fieldError(stepErrors, "email") && (
@@ -296,7 +296,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
               placeholder="(555) 123-4567"
               aria-invalid={Boolean(fieldError(stepErrors, "phone"))}
               className={`${inputClasses} ${
-                fieldError(stepErrors, "phone") ? "border-red-500" : "border-gold/25"
+                fieldError(stepErrors, "phone") ? "border-red-500" : "border-line"
               }`}
             />
             {fieldError(stepErrors, "phone") && (
@@ -321,7 +321,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
               placeholder="[Organization / Campaign Name]"
               aria-invalid={Boolean(fieldError(stepErrors, "orgName"))}
               className={`${inputClasses} ${
-                fieldError(stepErrors, "orgName") ? "border-red-500" : "border-gold/25"
+                fieldError(stepErrors, "orgName") ? "border-red-500" : "border-line"
               }`}
             />
             {fieldError(stepErrors, "orgName") && (
@@ -342,7 +342,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
               placeholder={bookingPage.messagePlaceholder}
               aria-invalid={Boolean(fieldError(stepErrors, "message"))}
               className={`${inputClasses} resize-none ${
-                fieldError(stepErrors, "message") ? "border-red-500" : "border-gold/25"
+                fieldError(stepErrors, "message") ? "border-red-500" : "border-line"
               }`}
             />
             {fieldError(stepErrors, "message") && (
@@ -372,7 +372,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
                   className={`rounded-md border px-5 py-4 text-left text-sm font-medium transition-colors ${
                     selected
                       ? "border-gold bg-gold/10 text-onyx"
-                      : "border-gold/25 text-onyx/80 hover:border-gold/50"
+                      : "border-line text-onyx/80 hover:border-gold"
                   }`}
                 >
                   {option}
@@ -399,7 +399,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
               onChange={handleChange}
               aria-invalid={Boolean(fieldError(stepErrors, "budget"))}
               className={`${inputClasses} ${
-                fieldError(stepErrors, "budget") ? "border-red-500" : "border-gold/25"
+                fieldError(stepErrors, "budget") ? "border-red-500" : "border-line"
               }`}
             >
               <option value="" disabled>
@@ -427,7 +427,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
               onChange={handleChange}
               aria-invalid={Boolean(fieldError(stepErrors, "timeline"))}
               className={`${inputClasses} ${
-                fieldError(stepErrors, "timeline") ? "border-red-500" : "border-gold/25"
+                fieldError(stepErrors, "timeline") ? "border-red-500" : "border-line"
               }`}
             >
               <option value="" disabled>
@@ -461,7 +461,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
           <button
             type="button"
             onClick={goBack}
-            className="inline-flex items-center gap-2 rounded-md border border-gold/40 px-6 py-4 text-xs font-semibold uppercase tracking-wider text-onyx/80 transition-all hover:bg-cream/5"
+            className="inline-flex items-center gap-2 rounded-md border border-line-strong px-6 py-4 text-xs font-semibold uppercase tracking-wider text-onyx/80 transition-all hover:bg-cream/5"
           >
             <ArrowLeft size={16} />
             Back
@@ -475,7 +475,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
             type="button"
             disabled={status === "submitting"}
             onClick={() => formRef.current?.requestSubmit()}
-            className="inline-flex items-center justify-center gap-2 rounded-md bg-gold px-6 py-4 text-xs font-semibold uppercase tracking-wider text-onyx transition-all hover:bg-gold-bright disabled:cursor-not-allowed disabled:opacity-70"
+            className="inline-flex items-center justify-center gap-2 rounded-md bg-cta px-6 py-4 text-xs font-semibold uppercase tracking-wider text-cta-ink transition-all hover:bg-cta-hover disabled:cursor-not-allowed disabled:opacity-70"
           >
             {status === "submitting" ? (
               <>
@@ -493,7 +493,7 @@ export default function StrategySessionForm({ initialPillar }: StrategySessionFo
           <button
             type="button"
             onClick={goNext}
-            className="group inline-flex items-center gap-2 rounded-md bg-gold px-6 py-4 text-xs font-semibold uppercase tracking-wider text-onyx transition-all hover:bg-gold-bright"
+            className="group inline-flex items-center gap-2 rounded-md bg-cta px-6 py-4 text-xs font-semibold uppercase tracking-wider text-cta-ink transition-all hover:bg-cta-hover"
           >
             Next
             <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />

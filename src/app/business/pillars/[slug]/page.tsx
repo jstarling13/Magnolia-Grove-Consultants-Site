@@ -63,7 +63,7 @@ export default async function BusinessPillarPage({ params }: BusinessPillarPageP
 
       <BusinessCrossSellCallout items={pillar.crossSell} />
 
-      <section className="border-t border-gold/15 bg-cream px-6 py-16 sm:px-8 lg:px-12">
+      <section className="border-t border-line bg-cream px-6 py-16 sm:px-8 lg:px-12">
         <div className="mx-auto flex max-w-8xl flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
           <div>
             <span className="text-xs font-semibold uppercase tracking-[0.18em] text-onyx/60">
@@ -75,7 +75,7 @@ export default async function BusinessPillarPage({ params }: BusinessPillarPageP
           </div>
           <Link
             href={`/business/pillars/${nextPillar.slug}`}
-            className="group inline-flex items-center gap-2 rounded-md border border-gold/40 px-6 py-3 text-xs font-semibold uppercase tracking-wider text-gold-text transition-all hover:bg-gold hover:text-onyx"
+            className="group inline-flex items-center gap-2 rounded-md border border-line-strong px-6 py-3 text-xs font-semibold uppercase tracking-wider text-gold-text transition-all hover:bg-cta hover:text-cta-ink"
           >
             Continue
             <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />

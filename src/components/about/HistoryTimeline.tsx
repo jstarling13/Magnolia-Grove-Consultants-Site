@@ -13,10 +13,10 @@ export default function HistoryTimeline() {
           </p>
         </Reveal>
 
-        <div className="mt-16 flex flex-col gap-10 border-l border-gold/25 pl-8 sm:pl-10">
+        <div className="mt-16 flex flex-col gap-10 border-l border-line pl-8 sm:pl-10">
           {historySection.milestones.map((milestone, index) => (
             <Reveal key={`${milestone.year}-${index}`} delayMs={index * 100} className="relative">
-              <span className="absolute -left-[calc(2rem+5px)] top-1 h-2.5 w-2.5 rounded-full bg-gold-bright sm:-left-[calc(2.5rem+5px)]" />
+              <span className="absolute -left-[calc(2rem+5px)] top-1 h-2.5 w-2.5 bg-gold-bright sm:-left-[calc(2.5rem+5px)]" />
               <span className="font-heading text-sm font-bold tracking-wider text-gold-text">
                 {milestone.year}
               </span>

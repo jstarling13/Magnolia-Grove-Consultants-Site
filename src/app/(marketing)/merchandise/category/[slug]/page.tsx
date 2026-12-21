@@ -168,10 +168,10 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       </section>
 
       {copy && (
-        <section className="border-t border-gold/15 bg-cream px-6 py-16 sm:px-8 lg:px-12 lg:py-20">
+        <section className="border-t border-line bg-cream px-6 py-16 sm:px-8 lg:px-12 lg:py-20">
           <div className="mx-auto grid max-w-8xl gap-12 lg:grid-cols-[2fr_3fr] lg:gap-16">
             <div>
-              <h2 className="border-b border-gold/20 pb-2 font-heading text-lg uppercase tracking-wide text-onyx/80">
+              <h2 className="border-b border-line pb-2 font-heading text-lg uppercase tracking-wide text-onyx/80">
                 Good to know
               </h2>
               <ul className="mt-6 space-y-4 text-base leading-relaxed text-onyx/80">
@@ -183,14 +183,14 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
               </ul>
             </div>
             <div>
-              <h2 className="border-b border-gold/20 pb-2 font-heading text-lg uppercase tracking-wide text-onyx/80">
+              <h2 className="border-b border-line pb-2 font-heading text-lg uppercase tracking-wide text-onyx/80">
                 Common questions
               </h2>
               <div className="mt-6 space-y-3">
                 {copy.faqs.map((faq) => (
                   <details
                     key={faq.question}
-                    className="group rounded-lg border border-gold/20 bg-cream-200 transition-colors hover:border-gold/40"
+                    className="group rounded-lg border border-line bg-cream-200 transition-colors hover:border-gold"
                   >
                     <summary
                       className={`flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 rounded-lg px-5 py-4 text-base font-semibold text-onyx [&::-webkit-details-marker]:hidden ${FOCUS_RING}`}
@@ -215,7 +215,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
           <RecentlyViewed />
 
           <div>
-            <h2 className="border-b border-gold/20 pb-2 font-heading text-lg uppercase tracking-wide text-onyx/80">
+            <h2 className="border-b border-line pb-2 font-heading text-lg uppercase tracking-wide text-onyx/80">
               More categories
             </h2>
             <ul className="mt-6 flex flex-wrap gap-2">

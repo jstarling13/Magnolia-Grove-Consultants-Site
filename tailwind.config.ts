@@ -9,42 +9,46 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Light system — the site's base surface. Mirrors the onyx tiers
-        // (DEFAULT = page bg, 100 = card/panel, 200 = deeper well) so the
-        // two systems can swap 1:1 in components that flip light/dark.
-        // Neutral off-whites, not cream/tan — depth comes from shadow and
-        // tonal steps, not warmth.
+        // Off-white replaces true white everywhere: page surfaces use the cream
+        // tiers and light ink on the dark bands uses this one.
+        white: "#f5f3ee",
+        // Light system, the site's base surface: DEFAULT = page, 100 = panel,
+        // 200 = deeper well.
         cream: {
-          DEFAULT: "#ffffff",
-          100: "#f6f5f3",
-          200: "#eae8e3",
-          dark: "#eeece4",
+          DEFAULT: "#f7f5f0",
+          100: "#efece4",
+          200: "#e6e2d8",
         },
-        accent: {
-          DEFAULT: "#c9a45c",
-          light: "#e0c384",
-          dark: "#a9832f",
-        },
-        // Dark accent system — header, footer, hero bands, and closing CTAs.
-        // Also doubles as the site's ink color (text-onyx) for dark text on
-        // light/gold surfaces.
+        // Dark system: header, footer, hero bands, closing CTAs, and the ink
+        // color (text-onyx) on light surfaces.
         onyx: {
-          DEFAULT: "#000000",
-          100: "#181818",
-          200: "#121212",
+          DEFAULT: "#0b0b0b",
+          100: "#1a1a1a",
+          200: "#131313",
         },
+        // One gold, used only as an accent, plus a darker text version.
         gold: {
-          DEFAULT: "#c4a878",
-          bright: "#d4bc96",
-          dark: "#a48a5e",
-          // Small-text gold for light surfaces: gold-dark is only 3.0-3.3:1
-          // on cream, so eyebrows and text links use this one (4.7:1 or
-          // better on every cream tier). Decorative uses keep gold-dark.
-          text: "#7d6228",
+          DEFAULT: "#c9a24d",
+          bright: "#c9a24d",
+          dark: "#a8842f",
+          // Small-text gold for light surfaces (AA on every cream tier).
+          text: "#7a5a12",
         },
+        // Context tokens. The values live in globals.css and flip inside the
+        // dark bands, so one class works on both surfaces.
+        line: {
+          DEFAULT: "var(--line)",
+          strong: "var(--line-strong)",
+        },
+        cta: {
+          DEFAULT: "var(--cta)",
+          ink: "var(--cta-ink)",
+          hover: "var(--cta-hover)",
+        },
+        tint: "var(--tint)",
         muted: {
-          DEFAULT: "#cccccc",
-          light: "#e5e5e5",
+          DEFAULT: "#cfcbc3",
+          light: "#e8e5de",
         },
       },
       fontFamily: {
@@ -57,9 +61,11 @@ const config: Config = {
           "sans-serif",
         ],
       },
-      boxShadow: {
-        card: "0 1px 2px rgba(20, 17, 12, 0.04), 0 8px 24px -8px rgba(20, 17, 12, 0.12)",
-        "card-hover": "0 4px 8px rgba(20, 17, 12, 0.06), 0 16px 40px -10px rgba(20, 17, 12, 0.18)",
+      // Squared corners sitewide; pills and dots still use rounded-full.
+      borderRadius: {
+        DEFAULT: "2px",
+        md: "2px",
+        lg: "2px",
       },
       maxWidth: {
         "8xl": "90rem",

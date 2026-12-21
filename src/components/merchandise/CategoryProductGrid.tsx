@@ -252,7 +252,7 @@ export default function CategoryProductGrid({
       )}
 
       {resultCount === 0 ? (
-        <div className="mt-8 rounded-lg border border-dashed border-gold/40 px-6 py-14 text-center">
+        <div className="mt-8 rounded-lg border border-dashed border-line-strong px-6 py-14 text-center">
           <p className="text-base font-semibold text-onyx">No products match your filters.</p>
           <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-onyx/60">
             Try a different search, or clear all filters.
@@ -264,7 +264,7 @@ export default function CategoryProductGrid({
                 clearFilters();
                 focusFilterToggle("category");
               }}
-              className="mt-6 min-h-[44px] rounded-md border border-gold/40 px-5 py-2.5 text-sm font-semibold text-onyx transition-colors hover:border-gold hover:bg-gold/10"
+              className="mt-6 min-h-[44px] rounded-md border border-line-strong px-5 py-2.5 text-sm font-semibold text-onyx transition-colors hover:border-gold hover:bg-tint"
             >
               Clear all
             </button>
@@ -306,7 +306,7 @@ export default function CategoryProductGrid({
                     onPointerEnter={warm}
                     onFocus={warm}
                     onClick={() => void showMore()}
-                    className="rounded-md border border-gold/40 px-6 py-2.5 text-sm font-semibold text-onyx transition-colors hover:border-gold hover:bg-gold/10 disabled:cursor-wait disabled:opacity-60"
+                    className="rounded-md border border-line-strong px-6 py-2.5 text-sm font-semibold text-onyx transition-colors hover:border-gold hover:bg-tint disabled:cursor-wait disabled:opacity-60"
                   >
                     {busy ? "Loading…" : `Show ${batch} more`}
                   </button>

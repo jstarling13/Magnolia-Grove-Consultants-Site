@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
-import { Loader2, User } from "lucide-react";
+import { Loader2 } from "lucide-react";
 
 export default function ClientLoginPage() {
   const router = useRouter();
@@ -43,12 +43,9 @@ export default function ClientLoginPage() {
     <div className="flex min-h-[70vh] items-center justify-center px-6 py-20">
       <form
         onSubmit={handleSubmit}
-        className="w-full max-w-sm rounded-lg border border-gold/25 bg-cream-100 p-8 shadow-card"
+        className="w-full max-w-sm rounded-lg border border-line bg-cream-100 p-8"
       >
-        <div className="flex h-12 w-12 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-text">
-          <User size={20} />
-        </div>
-        <h1 className="mt-6 text-xl font-semibold text-onyx">Client Login</h1>
+        <h1 className="text-xl font-semibold text-onyx">Client Login</h1>
         <p className="mt-2 text-sm text-onyx/60">
           Track your requests and speed up future submissions.
         </p>
@@ -63,7 +60,7 @@ export default function ClientLoginPage() {
           autoFocus
           value={email}
           onChange={(event) => setEmail(event.target.value)}
-          className="mt-2 w-full rounded-md border border-gold/25 bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold/60"
+          className="mt-2 w-full rounded-md border border-line-strong bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold-text"
         />
 
         <label htmlFor="password" className="mt-4 block text-sm font-medium text-onyx/80">
@@ -75,7 +72,7 @@ export default function ClientLoginPage() {
           autoComplete="current-password"
           value={password}
           onChange={(event) => setPassword(event.target.value)}
-          className="mt-2 w-full rounded-md border border-gold/25 bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold/60"
+          className="mt-2 w-full rounded-md border border-line-strong bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold-text"
         />
 
         {error && (
@@ -87,7 +84,7 @@ export default function ClientLoginPage() {
         <button
           type="submit"
           disabled={submitting || !email || !password}
-          className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-md bg-gold px-6 py-3 text-sm font-semibold text-onyx transition-all hover:bg-gold-bright disabled:cursor-not-allowed disabled:opacity-70"
+          className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-md bg-cta px-6 py-3 text-sm font-semibold text-cta-ink transition-all hover:bg-cta-hover disabled:cursor-not-allowed disabled:opacity-70"
         >
           {submitting ? <Loader2 size={18} className="animate-spin" /> : "Log In"}
         </button>

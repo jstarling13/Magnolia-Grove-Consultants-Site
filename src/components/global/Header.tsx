@@ -54,7 +54,7 @@ export default function Header() {
       </a>
       <header
         className={`sticky top-0 z-50 w-full border-b transition-all duration-300 motion-reduce:transition-none ${
-          isScrolled ? "border-gold/20 bg-onyx" : "border-transparent bg-onyx"
+          isScrolled ? "border-line bg-onyx" : "border-transparent bg-onyx"
         }`}
       >
         <div className="container-grove flex items-center justify-between px-6 py-4 sm:px-8 lg:px-12">
@@ -89,7 +89,7 @@ export default function Header() {
             />
             <Link
               href={nav.primaryCtaHref}
-              className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-md bg-gold px-6 py-3 font-heading text-sm font-semibold text-onyx transition-all hover:bg-gold-bright motion-reduce:transition-none ${FOCUS_RING_ON_DARK}`}
+              className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-md bg-cta px-6 py-3 font-heading text-sm font-semibold text-cta-ink transition-all hover:bg-cta-hover motion-reduce:transition-none ${FOCUS_RING_ON_DARK}`}
             >
               {nav.primaryCta}
             </Link>
@@ -120,7 +120,7 @@ export default function Header() {
         >
           <div
             id={MOBILE_MENU_ID}
-            className={`border-t border-gold/20 bg-onyx px-6 pb-8 pt-4 xl:hidden ${
+            className={`border-t border-line bg-onyx px-6 pb-8 pt-4 xl:hidden ${
               isOpen ? "block" : "hidden"
             }`}
           >
@@ -151,14 +151,14 @@ export default function Header() {
               <Link
                 href="/payment"
                 onClick={() => setIsOpen(false)}
-                className={`mt-3 inline-flex min-h-11 items-center justify-center rounded-md border border-gold/40 px-6 py-3 font-heading text-sm font-semibold text-gold-bright ${FOCUS_RING_ON_DARK}`}
+                className={`mt-3 inline-flex min-h-11 items-center justify-center rounded-md border border-line-strong px-6 py-3 font-heading text-sm font-semibold text-gold-bright ${FOCUS_RING_ON_DARK}`}
               >
                 Pay an Invoice
               </Link>
               <Link
                 href={nav.primaryCtaHref}
                 onClick={() => setIsOpen(false)}
-                className={`mt-3 inline-flex min-h-11 items-center justify-center rounded-md bg-gold px-6 py-3 font-heading text-sm font-semibold text-onyx ${FOCUS_RING_ON_DARK}`}
+                className={`mt-3 inline-flex min-h-11 items-center justify-center rounded-md bg-cta px-6 py-3 font-heading text-sm font-semibold text-cta-ink ${FOCUS_RING_ON_DARK}`}
               >
                 {nav.primaryCta}
               </Link>

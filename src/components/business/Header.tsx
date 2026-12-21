@@ -30,7 +30,7 @@ export default function BusinessHeader() {
   return (
     <header
       className={`sticky top-0 z-50 w-full border-b transition-all duration-300 motion-reduce:transition-none ${
-        isScrolled ? "border-gold/20 bg-onyx" : "border-transparent bg-onyx"
+        isScrolled ? "border-line bg-onyx" : "border-transparent bg-onyx"
       }`}
     >
       <div className="container-grove flex items-center justify-between px-6 py-4 sm:px-8 lg:px-12">
@@ -64,7 +64,7 @@ export default function BusinessHeader() {
           />
           <Link
             href={businessNav.primaryCtaHref}
-            className="inline-flex items-center rounded-md bg-gold px-5 py-2.5 font-heading text-sm font-semibold text-onyx transition-all hover:bg-gold-bright motion-reduce:transition-none lg:px-6 lg:py-3"
+            className="inline-flex items-center rounded-md bg-cta px-5 py-2.5 font-heading text-sm font-semibold text-cta-ink transition-all hover:bg-cta-hover motion-reduce:transition-none lg:px-6 lg:py-3"
           >
             {businessNav.primaryCta}
           </Link>
@@ -93,7 +93,7 @@ export default function BusinessHeader() {
         }}
       >
         <div
-          className={`border-t border-gold/20 bg-onyx px-6 pb-8 pt-4 xl:hidden ${
+          className={`border-t border-line bg-onyx px-6 pb-8 pt-4 xl:hidden ${
             isOpen ? "block" : "hidden"
           }`}
         >
@@ -116,7 +116,7 @@ export default function BusinessHeader() {
             <Link
               href={businessNav.primaryCtaHref}
               onClick={() => setIsOpen(false)}
-              className="mt-3 inline-flex items-center justify-center rounded-md bg-gold px-6 py-3 font-heading text-sm font-semibold text-onyx"
+              className="mt-3 inline-flex items-center justify-center rounded-md bg-cta px-6 py-3 font-heading text-sm font-semibold text-cta-ink"
             >
               {businessNav.primaryCta}
             </Link>

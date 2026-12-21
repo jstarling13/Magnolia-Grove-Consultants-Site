@@ -3,8 +3,8 @@
  * Tailwind only sees complete class names, so these live as literals here and
  * are composed into className strings by the components.
  *
- * On light surfaces the ring is gold-text (5.7:1 on white, 4.7:1 on the
- * deepest cream tier); on the onyx bands it is gold-bright (11.4:1). Both
+ * On light surfaces the ring is gold-text (4.9:1 or better on every
+ * cream tier); on the onyx bands it is gold (8:1). Both
  * clear the 3:1 minimum for focus indicators.
  */
 export const FOCUS_RING =

@@ -135,7 +135,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                   </p>
                   <Link
                     href="/merchandise#request"
-                    className="mt-4 inline-flex rounded-md bg-gold px-6 py-3 text-sm font-semibold text-onyx hover:bg-gold-bright"
+                    className="mt-4 inline-flex rounded-md bg-cta px-6 py-3 text-sm font-semibold text-cta-ink hover:bg-cta-hover"
                   >
                     Request a quote
                   </Link>
@@ -189,7 +189,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                     <h2 className="text-xs font-semibold uppercase tracking-wide text-onyx/60">
                       Pricing by Quantity
                     </h2>
-                    <table className="mt-3 w-full max-w-sm overflow-hidden rounded-md border border-gold/25 text-sm">
+                    <table className="mt-3 w-full max-w-sm overflow-hidden rounded-md border border-line text-sm">
                       <caption className="sr-only">
                         All-in price per unit by order quantity, including shipping and a one-time
                         setup charge spread across the order
@@ -206,7 +206,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                       </thead>
                       <tbody>
                         {product.tiers.map((tier) => (
-                          <tr key={tier.quantity} className="border-t border-gold/15">
+                          <tr key={tier.quantity} className="border-t border-line">
                             <th
                               scope="row"
                               className="px-4 py-2.5 text-left font-normal text-onyx/80"
@@ -248,7 +248,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
           className="bg-cream-100 px-6 py-14 sm:px-8 lg:px-12"
         >
           <div className="mx-auto max-w-6xl">
-            <div className="flex items-baseline justify-between gap-4 border-b border-gold/20 pb-2">
+            <div className="flex items-baseline justify-between gap-4 border-b border-line pb-2">
               <h2
                 id="related-heading"
                 className="font-heading text-lg uppercase tracking-wide text-onyx/80"

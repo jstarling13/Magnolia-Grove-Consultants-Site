@@ -60,7 +60,7 @@ function StatusBadge({ status }: { status: PaymentStatus | null }) {
   }
   if (status === "pending") {
     return (
-      <span className="inline-flex items-center gap-1 rounded-full border border-gold/40 bg-gold/10 px-3 py-1 text-xs font-medium text-gold-text">
+      <span className="inline-flex items-center gap-1 rounded-full border border-line-strong bg-gold/10 px-3 py-1 text-xs font-medium text-gold-text">
         <Clock size={12} /> Pending
       </span>
     );
@@ -97,7 +97,7 @@ export default function AccountPortal({
         </div>
         <button
           onClick={handleLogout}
-          className="inline-flex items-center gap-2 rounded-md border border-gold/25 px-4 py-2 text-sm text-onyx/80 transition-colors hover:border-gold/50 hover:text-onyx"
+          className="inline-flex items-center gap-2 rounded-md border border-line px-4 py-2 text-sm text-onyx/80 transition-colors hover:border-gold hover:text-onyx"
         >
           <LogOut size={16} />
           Log Out
@@ -111,7 +111,7 @@ export default function AccountPortal({
 
         <div className="mt-4 space-y-3">
           {submissions.length === 0 && (
-            <p className="rounded-lg border border-gold/15 bg-cream-100 p-8 text-center text-sm text-onyx/60">
+            <p className="rounded-lg border border-line bg-cream-100 p-8 text-center text-sm text-onyx/60">
               No requests yet — submit a form and it&apos;ll show up here.
             </p>
           )}
@@ -119,7 +119,7 @@ export default function AccountPortal({
           {submissions.map((row) => {
             const isExpanded = expandedId === row.id;
             return (
-              <div key={row.id} className="rounded-lg border border-gold/15 bg-cream-100">
+              <div key={row.id} className="rounded-lg border border-line bg-cream-100">
                 <button
                   onClick={() => setExpandedId(isExpanded ? null : row.id)}
                   className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
@@ -132,7 +132,7 @@ export default function AccountPortal({
                   </div>
                   <div className="flex shrink-0 items-center gap-3 text-xs text-onyx/60">
                     {row.deliverables.length > 0 && (
-                      <span className="inline-flex items-center gap-1 rounded-full border border-gold/40 bg-gold/10 px-3 py-1 text-xs font-medium text-gold-text">
+                      <span className="inline-flex items-center gap-1 rounded-full border border-line-strong bg-gold/10 px-3 py-1 text-xs font-medium text-gold-text">
                         <FileDown size={12} /> {row.deliverables.length} File
                         {row.deliverables.length === 1 ? "" : "s"}
                       </span>
@@ -147,7 +147,7 @@ export default function AccountPortal({
                 </button>
 
                 {isExpanded && (
-                  <div className="border-t border-gold/15 px-5 py-4">
+                  <div className="border-t border-line px-5 py-4">
                     {row.deliverables.length > 0 && (
                       <div className="mb-5">
                         <span className="text-xs font-semibold uppercase tracking-wide text-gold-text">
@@ -160,7 +160,7 @@ export default function AccountPortal({
                               href={d.url}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="flex items-center justify-between gap-3 rounded-md border border-gold/25 bg-cream px-4 py-3 text-sm text-onyx transition-colors hover:border-gold/50"
+                              className="flex items-center justify-between gap-3 rounded-md border border-line bg-cream px-4 py-3 text-sm text-onyx transition-colors hover:border-gold"
                             >
                               <span className="truncate">{d.label}</span>
                               <FileDown size={16} className="shrink-0 text-gold-text" />
@@ -214,7 +214,7 @@ export default function AccountPortal({
               <Link
                 key={pillar.slug}
                 href={`/booking?pillar=${pillar.slug}`}
-                className="group flex items-center justify-between rounded-lg border border-gold/25 bg-cream-100 px-5 py-4 transition-colors hover:border-gold/50"
+                className="group flex items-center justify-between rounded-lg border border-line bg-cream-100 px-5 py-4 transition-colors hover:border-gold"
               >
                 <span className="text-sm font-medium text-onyx">{pillar.navLabel}</span>
                 <ArrowRight

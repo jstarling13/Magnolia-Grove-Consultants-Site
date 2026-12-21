@@ -34,7 +34,7 @@ export default function LogoDropzone() {
   }
 
   return (
-    <div className="rounded-lg border border-gold/25 bg-cream-100/85 p-6 sm:p-8">
+    <div className="rounded-lg border border-line bg-cream-100/85 p-6 sm:p-8">
       <h2 className="text-lg text-onyx">See Your Logo On Our Products</h2>
       <p className="mt-1 text-sm text-onyx/60">
         Upload your logo and we&apos;ll preview it on every item below — no commitment, just a quick
@@ -50,7 +50,7 @@ export default function LogoDropzone() {
         onDrop={handleDrop}
         data-testid="logo-dropzone"
         className={`mt-4 flex flex-col items-center justify-center rounded-md border-2 border-dashed text-center transition-colors focus-within:border-gold-dark focus-within:ring-2 focus-within:ring-gold-dark/40 ${
-          isDragging ? "border-gold bg-gold/10" : "border-gold/40 hover:border-gold/70"
+          isDragging ? "border-gold bg-gold/10" : "border-line-strong hover:border-gold"
         }`}
       >
         <input

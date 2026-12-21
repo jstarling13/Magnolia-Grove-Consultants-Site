@@ -384,7 +384,7 @@ export default function CartPageContent({
       <section className="bg-cream px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
         <div
           role="status"
-          className="mx-auto flex max-w-2xl flex-col items-center rounded-lg border border-gold/25 bg-cream-100/85 px-8 py-16 text-center"
+          className="mx-auto flex max-w-2xl flex-col items-center rounded-lg border border-line bg-cream-100/85 px-8 py-16 text-center"
         >
           <h1
             ref={successHeadingRef}
@@ -426,7 +426,7 @@ export default function CartPageContent({
           </p>
           <Link
             href="/merchandise"
-            className={`mt-8 inline-flex min-h-11 items-center rounded-md border border-gold-text px-6 py-3 text-sm font-semibold text-gold-text transition-colors hover:bg-gold/10 ${FOCUS_RING}`}
+            className={`mt-8 inline-flex min-h-11 items-center rounded-md border border-gold-text px-6 py-3 text-sm font-semibold text-gold-text transition-colors hover:bg-tint ${FOCUS_RING}`}
           >
             Back to Merchandise
           </Link>
@@ -454,7 +454,7 @@ export default function CartPageContent({
           {removedUnavailableCount > 0 && (
             <p
               role="status"
-              className="mb-6 rounded-md border border-gold/40 bg-gold/10 px-4 py-3 text-sm text-onyx"
+              className="mb-6 rounded-md border border-line-strong bg-gold/10 px-4 py-3 text-sm text-onyx"
             >
               {removedUnavailableCount === 1
                 ? "An item in your cart is no longer available and was removed."
@@ -466,7 +466,7 @@ export default function CartPageContent({
           ) : loaded.status === "error" ? (
             <div
               role="alert"
-              className="rounded-lg border border-gold/25 bg-cream-100/85 px-8 py-12 text-center"
+              className="rounded-lg border border-line bg-cream-100/85 px-8 py-12 text-center"
             >
               <p className="text-base text-onyx/80">
                 We couldn&apos;t load your cart items. Your cart is saved; check your connection and
@@ -475,17 +475,17 @@ export default function CartPageContent({
               <button
                 type="button"
                 onClick={loaded.retry}
-                className={`mt-6 inline-flex min-h-11 items-center rounded-md bg-gold px-6 py-3 text-sm font-semibold text-onyx transition-colors hover:bg-gold-bright ${FOCUS_RING}`}
+                className={`mt-6 inline-flex min-h-11 items-center rounded-md bg-cta px-6 py-3 text-sm font-semibold text-cta-ink transition-colors hover:bg-cta-hover ${FOCUS_RING}`}
               >
                 Try again
               </button>
             </div>
           ) : lines.length === 0 ? (
-            <div className="rounded-lg border border-gold/25 bg-cream-100/85 px-8 py-16 text-center">
+            <div className="rounded-lg border border-line bg-cream-100/85 px-8 py-16 text-center">
               <p className="text-base text-onyx/60">Your cart is empty.</p>
               <Link
                 href="/merchandise"
-                className={`mt-6 inline-flex min-h-11 items-center rounded-md bg-gold px-6 py-3 text-sm font-semibold text-onyx transition-colors hover:bg-gold-bright ${FOCUS_RING}`}
+                className={`mt-6 inline-flex min-h-11 items-center rounded-md bg-cta px-6 py-3 text-sm font-semibold text-cta-ink transition-colors hover:bg-cta-hover ${FOCUS_RING}`}
               >
                 Browse Merchandise
               </Link>
@@ -506,7 +506,7 @@ export default function CartPageContent({
                 ))}
               </ul>
 
-              <div className="mt-4 rounded-lg border border-gold/25 bg-cream-100/85 px-6 py-5">
+              <div className="mt-4 rounded-lg border border-line bg-cream-100/85 px-6 py-5">
                 <div className="flex items-baseline justify-between gap-4">
                   <div>
                     <p className="text-sm font-semibold uppercase tracking-wide text-onyx/60">
@@ -525,7 +525,7 @@ export default function CartPageContent({
                     {formatPrice(subtotal)}
                   </p>
                 </div>
-                <div className="mt-4 space-y-1 border-t border-gold/15 pt-4 text-xs leading-relaxed text-onyx/60">
+                <div className="mt-4 space-y-1 border-t border-line pt-4 text-xs leading-relaxed text-onyx/60">
                   <p>{pricingDisclaimer}</p>
                   <p>{deliveryEstimate}</p>
                 </div>
@@ -535,7 +535,7 @@ export default function CartPageContent({
                 noValidate
                 onSubmit={handleSubmit}
                 onFocus={handleFormFocus}
-                className="relative mt-10 rounded-lg border border-gold/25 bg-cream-100/85 p-6 sm:p-10"
+                className="relative mt-10 rounded-lg border border-line bg-cream-100/85 p-6 sm:p-10"
               >
                 <h2 className="text-xl text-onyx">Submit Your Order Request</h2>
                 <p className="mt-2 text-sm text-onyx/60">{LOGO_CART_INTRO}</p>
@@ -698,7 +698,7 @@ export default function CartPageContent({
                   type="submit"
                   disabled={status === "submitting" || blockedReason !== ""}
                   aria-describedby={blockedReason ? "submit-blocked" : undefined}
-                  className={`mt-8 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md bg-gold px-6 py-4 text-sm font-semibold text-onyx transition-all hover:bg-gold-bright disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto ${FOCUS_RING}`}
+                  className={`mt-8 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md bg-cta px-6 py-4 text-sm font-semibold text-cta-ink transition-all hover:bg-cta-hover disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto ${FOCUS_RING}`}
                 >
                   {status === "submitting" ? (
                     <>
@@ -737,7 +737,7 @@ function CartSkeleton() {
       {[0, 1].map((row) => (
         <div
           key={row}
-          className="flex items-center gap-4 rounded-lg border border-gold/25 bg-cream-100/85 p-4 sm:gap-5 sm:p-6"
+          className="flex items-center gap-4 rounded-lg border border-line bg-cream-100/85 p-4 sm:gap-5 sm:p-6"
         >
           <div className="h-20 w-20 shrink-0 animate-pulse rounded-md bg-cream motion-reduce:animate-none sm:h-24 sm:w-24" />
           <div className="flex-1 space-y-3">
@@ -768,8 +768,8 @@ function CartProductGroup({
   const colorOptions = normalizeColors(product.colors);
 
   return (
-    <div className="rounded-lg border border-gold/25 bg-cream-100/85">
-      <ul className="divide-y divide-gold/15">
+    <div className="rounded-lg border border-line bg-cream-100/85">
+      <ul className="divide-y divide-line">
         {lines.map((line) => (
           <CartLine
             key={cartLineKey(line.item.productId, line.item.color)}
@@ -784,7 +784,7 @@ function CartProductGroup({
         ))}
       </ul>
 
-      <div className="space-y-1 border-t border-gold/15 px-4 py-3 text-xs sm:px-6">
+      <div className="space-y-1 border-t border-line px-4 py-3 text-xs sm:px-6">
         <p className="text-onyx/70" data-testid="cart-breakdown">
           {breakdownLine(summary.quote)}
           {summary.quote.estimated && " (shipping and setup estimated)"}
@@ -797,7 +797,7 @@ function CartProductGroup({
         )}
       </div>
       {summary.belowMinimum && (
-        <div className="space-y-1 border-t border-gold/15 px-4 py-3 text-xs sm:px-6">
+        <div className="space-y-1 border-t border-line px-4 py-3 text-xs sm:px-6">
           <p role="alert" className="font-semibold text-red-700">
             Minimum order is {summary.minimum} units. You have {summary.totalQuantity}.
           </p>
@@ -841,7 +841,7 @@ function CartLine({
         href={href}
         tabIndex={-1}
         aria-hidden="true"
-        className="relative block h-20 w-20 shrink-0 overflow-hidden rounded-md border border-gold/15 bg-cream sm:h-24 sm:w-24"
+        className="relative block h-20 w-20 shrink-0 overflow-hidden rounded-md border border-line bg-cream sm:h-24 sm:w-24"
       >
         {thumbnail ? (
           <Image

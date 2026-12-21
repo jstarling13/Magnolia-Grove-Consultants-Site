@@ -8,7 +8,7 @@ export default function BusinessFooter() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-gold/40 bg-onyx text-muted">
+    <footer className="border-t border-line-strong bg-onyx text-muted">
       <div className="container-grove px-6 py-16 sm:px-8 lg:px-12">
         <div className="grid grid-cols-1 items-start gap-10 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-[1.3fr_0.85fr_0.85fr] lg:gap-8">
           <div>
@@ -99,7 +99,7 @@ export default function BusinessFooter() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-gold/15 pt-8 text-xs text-muted sm:flex-row">
+        <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-line pt-8 text-xs text-muted sm:flex-row">
           <p>
             &copy; {year} {businessFooter.legalDisclaimer}
           </p>

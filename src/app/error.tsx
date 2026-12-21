@@ -29,13 +29,13 @@ export default function GlobalError({
       <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
         <button
           onClick={reset}
-          className="inline-flex items-center gap-2 rounded-full bg-gold px-8 py-3 text-sm font-semibold uppercase tracking-wide text-onyx transition hover:bg-gold-bright"
+          className="inline-flex items-center gap-2 rounded-md bg-cta px-8 py-3 text-sm font-semibold uppercase tracking-wide text-cta-ink transition hover:bg-cta-hover"
         >
           Try Again
         </button>
         <Link
           href="/"
-          className="inline-flex items-center gap-2 rounded-full border border-gold px-8 py-3 text-sm font-semibold uppercase tracking-wide text-gold-text transition hover:bg-gold hover:text-onyx"
+          className="inline-flex items-center gap-2 rounded-md border border-gold px-8 py-3 text-sm font-semibold uppercase tracking-wide text-gold-text transition hover:bg-cta hover:text-cta-ink"
         >
           Return Home
         </Link>

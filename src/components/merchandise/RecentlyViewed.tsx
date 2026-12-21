@@ -90,7 +90,7 @@ export default function RecentlyViewed({
       <div className={innerClassName}>
         <h2
           id="recently-viewed-heading"
-          className="border-b border-gold/20 pb-2 font-heading text-lg uppercase tracking-wide text-onyx/80"
+          className="border-b border-line pb-2 font-heading text-lg uppercase tracking-wide text-onyx/80"
         >
           Recently viewed
         </h2>
@@ -99,9 +99,9 @@ export default function RecentlyViewed({
             <li key={item.id} className="w-36 shrink-0 sm:w-40">
               <Link
                 href={`/merchandise/${item.id}`}
-                className="group block h-full overflow-hidden rounded-lg border border-gold/25 bg-cream-100/85 transition-colors hover:border-gold/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-dark"
+                className="group block h-full overflow-hidden rounded-lg border border-line bg-cream-100/85 transition-colors hover:border-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-dark"
               >
-                <div className="relative aspect-square w-full border-b border-gold/15 bg-cream-100">
+                <div className="relative aspect-square w-full border-b border-line bg-cream-100">
                   {/* Decorative on purpose: the product name sits in the same link, so
                       alt text here would make a screen reader read the name twice. */}
                   {item.image ? (
@@ -110,7 +110,7 @@ export default function RecentlyViewed({
                       alt=""
                       fill
                       sizes={THUMBNAIL_SIZES}
-                      className="object-contain object-center p-3"
+                      className="object-contain object-center p-3 mix-blend-multiply"
                     />
                   ) : null}
                 </div>

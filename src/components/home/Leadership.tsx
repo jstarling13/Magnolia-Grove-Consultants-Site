@@ -11,7 +11,7 @@ export default function Leadership() {
     <section className="section-padding bg-cream-100">
       <div className="container-grove">
         <Reveal className="mx-auto flex max-w-3xl flex-col items-center gap-8 text-center sm:flex-row sm:items-start sm:text-left">
-          <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border border-gold/40 sm:h-36 sm:w-36">
+          <div className="relative h-32 w-32 shrink-0 overflow-hidden rounded-full border border-line-strong sm:h-36 sm:w-36">
             <Image
               src={ben.photo!}
               alt={ben.photoAlt ?? ben.name}

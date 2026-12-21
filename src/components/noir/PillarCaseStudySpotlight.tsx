@@ -8,12 +8,12 @@ interface PillarCaseStudySpotlightProps {
 
 export default function PillarCaseStudySpotlight({ caseStudy }: PillarCaseStudySpotlightProps) {
   return (
-    <section className="border-t border-gold/15 bg-cream px-6 py-16 sm:px-8 lg:px-12 lg:py-20">
+    <section className="border-t border-line bg-cream px-6 py-16 sm:px-8 lg:px-12 lg:py-20">
       <div className="mx-auto max-w-8xl">
         <span className="eyebrow">Case Study Spotlight</span>
         <h2 className="mt-3 text-2xl text-onyx sm:text-3xl">Proven in the Field</h2>
 
-        <div className="mt-10 flex flex-col items-start gap-8 rounded-lg border border-gold/25 bg-cream-200 p-8 shadow-card sm:p-10 lg:flex-row lg:items-center lg:justify-between">
+        <div className="mt-10 flex flex-col items-start gap-8 rounded-lg border border-line bg-cream-200 p-8 sm:p-10 lg:flex-row lg:items-center lg:justify-between">
           <div className="max-w-2xl">
             <span className="text-xs font-semibold uppercase tracking-[0.16em] text-onyx/60">
               {caseStudy.context}
@@ -26,7 +26,7 @@ export default function PillarCaseStudySpotlight({ caseStudy }: PillarCaseStudyS
             </p>
           </div>
 
-          <div className="flex shrink-0 flex-col items-start gap-2 border-t border-gold/20 pt-6 lg:items-end lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
+          <div className="flex shrink-0 flex-col items-start gap-2 border-t border-line pt-6 lg:items-end lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
             <span className="font-heading text-4xl font-bold text-gold-text sm:text-5xl">
               {caseStudy.metric}
             </span>

@@ -156,7 +156,7 @@ export default function ResultsShowcase(props: Props) {
                             .map((channel) => (
                               <li
                                 key={channel}
-                                className="border border-onyx/20 bg-white px-3 py-1.5 text-sm font-medium text-onyx"
+                                className="border border-onyx/20 bg-cream px-3 py-1.5 text-sm font-medium text-onyx"
                               >
                                 {channel}
                               </li>

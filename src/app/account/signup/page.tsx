@@ -6,7 +6,7 @@ import Link from "next/link";
 import { Loader2 } from "lucide-react";
 
 const inputClasses =
-  "mt-2 w-full rounded-md border border-gold/25 bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold/60";
+  "mt-2 w-full rounded-md border border-line-strong bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold-text";
 const labelClasses = "mt-4 block text-sm font-medium text-onyx/80";
 
 function SignupForm() {
@@ -59,7 +59,7 @@ function SignupForm() {
     <div className="flex min-h-[70vh] items-center justify-center px-6 py-20">
       <form
         onSubmit={handleSubmit}
-        className="w-full max-w-sm rounded-lg border border-gold/25 bg-cream-100 p-8 shadow-card"
+        className="w-full max-w-sm rounded-lg border border-line bg-cream-100 p-8"
       >
         <span className="eyebrow">Client Portal</span>
         <h1 className="mt-2 text-xl font-semibold text-onyx">Create an Account</h1>
@@ -149,7 +149,7 @@ function SignupForm() {
           disabled={
             submitting || !fields.firstName || !fields.lastName || !fields.email || !fields.password
           }
-          className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-md bg-gold px-6 py-3 text-sm font-semibold text-onyx transition-all hover:bg-gold-bright disabled:cursor-not-allowed disabled:opacity-70"
+          className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-md bg-cta px-6 py-3 text-sm font-semibold text-cta-ink transition-all hover:bg-cta-hover disabled:cursor-not-allowed disabled:opacity-70"
         >
           {submitting ? <Loader2 size={18} className="animate-spin" /> : "Create Account"}
         </button>

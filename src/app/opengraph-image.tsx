@@ -15,8 +15,8 @@ export default function OpengraphImage() {
         flexDirection: "column",
         alignItems: "center",
         justifyContent: "center",
-        backgroundColor: "#000000",
-        backgroundImage: "radial-gradient(circle at 50% 0%, #181818 0%, #000000 70%)",
+        backgroundColor: "#0b0b0b",
+        backgroundImage: "radial-gradient(circle at 50% 0%, #181818 0%, #0b0b0b 70%)",
         padding: "80px",
       }}
     >
@@ -26,7 +26,7 @@ export default function OpengraphImage() {
           fontSize: 32,
           letterSpacing: 8,
           textTransform: "uppercase",
-          color: "#c4a878",
+          color: "#c9a24d",
           marginBottom: 24,
         }}
       >
@@ -37,7 +37,7 @@ export default function OpengraphImage() {
           display: "flex",
           fontSize: 56,
           fontWeight: 700,
-          color: "#ffffff",
+          color: "#f5f3ee",
           textAlign: "center",
           lineHeight: 1.2,
           maxWidth: 900,
@@ -51,7 +51,7 @@ export default function OpengraphImage() {
           marginTop: 48,
           width: 120,
           height: 4,
-          backgroundColor: "#d4bc96",
+          backgroundColor: "#c9a24d",
         }}
       />
     </div>,

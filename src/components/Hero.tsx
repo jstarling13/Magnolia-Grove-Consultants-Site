@@ -49,7 +49,7 @@ export default function Hero() {
           <div className="mt-10 flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:gap-8">
             <Link
               href={hero.primaryCtaHref}
-              className="group inline-flex w-full items-center justify-center gap-2 rounded-md bg-gold px-8 py-4 text-sm font-semibold text-onyx transition-colors duration-200 hover:bg-gold-bright sm:w-auto"
+              className="group inline-flex w-full items-center justify-center gap-2 rounded-md bg-cta px-8 py-4 text-sm font-semibold text-cta-ink transition-colors duration-200 hover:bg-cta-hover sm:w-auto"
             >
               {hero.primaryCta}
               <ArrowRight

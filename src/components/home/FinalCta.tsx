@@ -13,7 +13,7 @@ export default function FinalCta() {
         </p>
         <Link
           href="/booking"
-          className="group mt-8 inline-flex items-center gap-2 rounded-md bg-gold px-8 py-4 text-sm font-semibold uppercase tracking-wider text-onyx transition-all hover:bg-gold-bright"
+          className="group mt-8 inline-flex items-center gap-2 rounded-md bg-cta px-8 py-4 text-sm font-semibold uppercase tracking-wider text-cta-ink transition-all hover:bg-cta-hover"
         >
           Request a Strategy Session
           <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />

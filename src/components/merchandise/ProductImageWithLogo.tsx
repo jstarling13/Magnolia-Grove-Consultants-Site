@@ -128,7 +128,7 @@ export default function ProductImageWithLogo({
         fill
         sizes={sizes}
         priority={priority}
-        className="object-contain object-center p-5"
+        className="object-contain object-center p-5 mix-blend-multiply"
         ref={imgRef}
         onLoad={(event) => {
           if (!showOverlay) return;

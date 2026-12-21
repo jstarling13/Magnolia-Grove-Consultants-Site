@@ -57,7 +57,7 @@ export default function BusinessAboutPage() {
           <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {values.map((item, index) => (
               <Reveal key={item.title} delayMs={index * 100}>
-                <div className="group h-full rounded-lg border border-gold/25 bg-cream-100/70 p-8 shadow-card backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-gold/50 hover:shadow-[0_16px_40px_-12px_rgba(197,160,89,0.35)]">
+                <div className="group h-full rounded-lg border border-line bg-cream-100 p-8 transition-all duration-300 hover:border-gold">
                   <span className="font-heading text-3xl font-bold text-gold-text">
                     0{index + 1}
                   </span>
@@ -85,8 +85,8 @@ export default function BusinessAboutPage() {
           </Reveal>
 
           <Reveal className="mx-auto mt-14 max-w-3xl">
-            <div className="flex flex-col items-center gap-6 rounded-lg border border-gold/25 bg-cream/70 p-8 text-center backdrop-blur-sm sm:flex-row sm:items-start sm:text-left">
-              <div className="flex h-28 w-28 shrink-0 items-center justify-center rounded-full border border-gold/40 bg-cream font-heading text-3xl font-bold text-gold-text sm:h-32 sm:w-32">
+            <div className="flex flex-col items-center gap-6 rounded-lg border border-line bg-cream p-8 text-center sm:flex-row sm:items-start sm:text-left">
+              <div className="flex h-28 w-28 shrink-0 items-center justify-center rounded-full border border-line-strong bg-cream font-heading text-3xl font-bold text-gold-text sm:h-32 sm:w-32">
                 BG
               </div>
               <div>
@@ -117,7 +117,7 @@ export default function BusinessAboutPage() {
           </p>
           <Link
             href={businessNav.primaryCtaHref}
-            className="group mt-8 inline-flex items-center gap-2 rounded-md bg-gold px-8 py-4 text-sm font-semibold text-onyx shadow-card transition-all hover:bg-gold-bright hover:shadow-card-hover"
+            className="group mt-8 inline-flex items-center gap-2 rounded-md bg-cta px-8 py-4 text-sm font-semibold text-cta-ink transition-all hover:bg-cta-hover"
           >
             {businessNav.primaryCta}
             <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />

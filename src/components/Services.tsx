@@ -22,7 +22,7 @@ export default function Services() {
               <Reveal key={pillar.id} delayMs={index * 100} variant="scale-up">
                 <div
                   id={pillar.id}
-                  className="group flex h-full flex-col overflow-hidden rounded-lg border border-gold/25 bg-cream-100/85 shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:rotate-[0.3deg] hover:border-gold/60 hover:shadow-[0_16px_40px_-8px_rgba(197,160,89,0.3)]"
+                  className="group flex h-full flex-col overflow-hidden rounded-lg border border-line bg-cream-100 transition-all duration-300 hover:border-gold"
                 >
                   <div className="relative h-40 w-full overflow-hidden">
                     <Image
@@ -45,10 +45,10 @@ export default function Services() {
                       {pillar.description}
                     </p>
 
-                    <ul className="mt-6 flex flex-1 flex-col gap-3 border-t border-gold/15 pt-6">
+                    <ul className="mt-6 flex flex-1 flex-col gap-3 border-t border-line pt-6">
                       {pillar.subItems.map((item) => (
                         <li key={item} className="flex items-start gap-3 text-sm text-onyx/80">
-                          <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-bright" />
+                          <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-gold-bright" />
                           <span>{item}</span>
                         </li>
                       ))}

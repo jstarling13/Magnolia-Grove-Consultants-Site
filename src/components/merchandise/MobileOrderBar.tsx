@@ -38,7 +38,7 @@ export default function MobileOrderBar({ targetId, priceLabel }: MobileOrderBarP
 
   return (
     <div
-      className={`fixed inset-x-0 bottom-0 z-40 border-t border-gold/25 bg-cream/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 shadow-[0_-8px_24px_-12px_rgba(0,0,0,0.25)] backdrop-blur transition-transform duration-200 motion-reduce:transition-none lg:hidden ${
+      className={`fixed inset-x-0 bottom-0 z-40 border-t border-line bg-cream/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 shadow-[0_-8px_24px_-12px_rgba(0,0,0,0.25)] backdrop-blur transition-transform duration-200 motion-reduce:transition-none lg:hidden ${
         show ? "translate-y-0" : "pointer-events-none translate-y-full"
       }`}
       aria-hidden={!show}
@@ -49,7 +49,7 @@ export default function MobileOrderBar({ targetId, priceLabel }: MobileOrderBarP
           type="button"
           onClick={jump}
           tabIndex={show ? 0 : -1}
-          className={`shrink-0 rounded-md bg-gold px-5 py-3 text-sm font-semibold text-onyx hover:bg-gold-bright ${FOCUS_RING}`}
+          className={`shrink-0 rounded-md bg-cta px-5 py-3 text-sm font-semibold text-cta-ink hover:bg-cta-hover ${FOCUS_RING}`}
         >
           Order now
         </button>

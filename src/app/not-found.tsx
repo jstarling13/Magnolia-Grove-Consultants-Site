@@ -16,7 +16,7 @@ export default function NotFound() {
       </p>
       <Link
         href="/"
-        className="mt-10 inline-flex items-center gap-2 rounded-full bg-gold px-8 py-3 text-sm font-semibold uppercase tracking-wide text-onyx transition hover:bg-gold-bright"
+        className="mt-10 inline-flex items-center gap-2 rounded-md bg-cta px-8 py-3 text-sm font-semibold uppercase tracking-wide text-cta-ink transition hover:bg-cta-hover"
       >
         Return to War Room →
       </Link>

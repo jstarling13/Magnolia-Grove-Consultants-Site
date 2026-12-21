@@ -17,7 +17,7 @@ export default function BusinessHubPillarGrid() {
             <Link
               key={pillar.slug}
               href={`/business/pillars/${pillar.slug}`}
-              className="group flex h-full flex-col rounded-lg border border-gold/25 bg-cream/85 p-8 shadow-card transition-all hover:border-gold/70 hover:bg-cream hover:shadow-card-hover"
+              className="group flex h-full flex-col rounded-lg border border-line bg-cream p-8 transition-all hover:border-gold hover:bg-cream"
             >
               <span className="font-heading text-3xl font-bold text-gold-text">0{index + 1}</span>
 

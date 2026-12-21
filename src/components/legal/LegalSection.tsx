@@ -7,10 +7,7 @@ interface LegalSectionProps {
 
 export default function LegalSection({ id, index, title, children }: LegalSectionProps) {
   return (
-    <section
-      id={id}
-      className="scroll-mt-28 border-t border-gold/15 pt-8 first:border-t-0 first:pt-0"
-    >
+    <section id={id} className="scroll-mt-28 border-t border-line pt-8 first:border-t-0 first:pt-0">
       <div className="flex items-baseline gap-3">
         <span className="font-heading text-sm font-bold tracking-wider text-gold-text">
           {index}

@@ -490,7 +490,7 @@ export default function ProductCatalog({
       {/* Category chips: sticky below the site header so they stay reachable at 500 products. */}
       <div
         style={{ top: headerHeight }}
-        className="sticky z-30 -mx-6 mt-4 border-b border-gold/20 bg-cream/95 px-6 backdrop-blur sm:-mx-8 sm:px-8 lg:-mx-12 lg:px-12"
+        className="sticky z-30 -mx-6 mt-4 border-b border-line bg-cream/95 px-6 backdrop-blur sm:-mx-8 sm:px-8 lg:-mx-12 lg:px-12"
       >
         <div
           role="group"
@@ -539,7 +539,7 @@ export default function ProductCatalog({
       )}
 
       {resultCount === 0 ? (
-        <div className="mt-8 rounded-lg border border-dashed border-gold/40 px-6 py-14 text-center">
+        <div className="mt-8 rounded-lg border border-dashed border-line-strong px-6 py-14 text-center">
           <p className="text-base font-semibold text-onyx">No products match your filters.</p>
           <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-onyx/60">
             Try a different search, or clear all filters. If it still isn&apos;t here, request it
@@ -553,14 +553,14 @@ export default function ProductCatalog({
                   clearFilters();
                   focusFilterToggle("catalog");
                 }}
-                className="rounded-md border border-gold/40 px-5 py-2.5 text-sm font-semibold text-onyx transition-colors hover:border-gold hover:bg-gold/10"
+                className="rounded-md border border-line-strong px-5 py-2.5 text-sm font-semibold text-onyx transition-colors hover:border-gold hover:bg-tint"
               >
                 Clear all
               </button>
             )}
             <a
               href="#request"
-              className="rounded-md bg-gold px-5 py-2.5 text-sm font-semibold text-onyx transition-colors hover:bg-gold-bright"
+              className="rounded-md bg-cta px-5 py-2.5 text-sm font-semibold text-cta-ink transition-colors hover:bg-cta-hover"
             >
               Request a product
             </a>
@@ -628,7 +628,7 @@ const CatalogSections = memo(function CatalogSections({
               aria-labelledby={`${slug(name)}-heading`}
               className="scroll-mt-44"
             >
-              <div className="flex items-baseline justify-between border-b border-gold/20 pb-2">
+              <div className="flex items-baseline justify-between border-b border-line pb-2">
                 <h2
                   id={`${slug(name)}-heading`}
                   className="font-heading text-lg uppercase tracking-wide text-onyx/80"
@@ -714,7 +714,7 @@ const CatalogSections = memo(function CatalogSections({
                         onPointerEnter={() => onIntent([name])}
                         onFocus={() => onIntent([name])}
                         onClick={() => onShowMore(name, shown, total)}
-                        className="rounded-md border border-gold/40 px-6 py-2.5 text-sm font-semibold text-onyx transition-colors hover:border-gold hover:bg-gold/10 disabled:cursor-wait disabled:opacity-60"
+                        className="rounded-md border border-line-strong px-6 py-2.5 text-sm font-semibold text-onyx transition-colors hover:border-gold hover:bg-tint disabled:cursor-wait disabled:opacity-60"
                       >
                         {busy === name ? "Loading…" : `Show ${batch} more`}
                       </button>
@@ -765,7 +765,7 @@ function CategoryChip({
       className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3.5 py-1.5 text-sm font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-dark disabled:cursor-not-allowed disabled:opacity-40 ${
         active
           ? "border-onyx bg-onyx text-white"
-          : "border-gold/30 bg-cream text-onyx/80 hover:border-gold hover:text-onyx"
+          : "border-line bg-cream text-onyx/80 hover:border-gold hover:text-onyx"
       }`}
     >
       {label}

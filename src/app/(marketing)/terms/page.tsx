@@ -527,7 +527,7 @@ export default function TermsPage() {
         </p>
       </LegalSection>
 
-      <div className="mt-10 border-t border-gold/15 pt-8">
+      <div className="mt-10 border-t border-line pt-8">
         <h2 className="text-lg text-onyx">Acknowledgment</h2>
         <p className="mt-3 text-sm font-semibold text-onyx">
           By engaging Magnolia Grove Consultants&apos; services, executing a Statement of Work, or

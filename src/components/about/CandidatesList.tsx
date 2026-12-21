@@ -5,7 +5,7 @@ export default function CandidatesList() {
   const { clients } = candidatesSection;
 
   return (
-    <section className="border-t border-gold/15 bg-cream-100 px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
+    <section className="border-t border-line bg-cream-100 px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
       <div className="mx-auto max-w-4xl text-center">
         <Reveal>
           <span className="eyebrow">{candidatesSection.eyebrow}</span>
@@ -23,7 +23,7 @@ export default function CandidatesList() {
               ))}
             </div>
           ) : (
-            <p className="mx-auto mt-6 max-w-lg rounded-lg border border-dashed border-gold/25 px-6 py-5 text-base leading-relaxed text-onyx/60">
+            <p className="mx-auto mt-6 max-w-lg rounded-lg border border-dashed border-line px-6 py-5 text-base leading-relaxed text-onyx/60">
               {candidatesSection.note}
             </p>
           )}

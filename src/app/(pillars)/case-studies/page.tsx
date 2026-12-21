@@ -22,7 +22,7 @@ export default function CaseStudiesPage() {
 
       <section className="bg-cream-100 px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
         <div className="mx-auto max-w-8xl">
-          <div className="mb-14 flex items-start gap-3 rounded-lg border border-gold/25 bg-cream/85 px-6 py-5 shadow-card">
+          <div className="mb-14 flex items-start gap-3 rounded-lg border border-line bg-cream px-6 py-5">
             <ShieldCheck size={20} className="mt-0.5 shrink-0 text-gold-text" />
             <p className="text-left text-base leading-relaxed text-onyx/60">
               {caseStudiesPage.confidentialityNote}
@@ -34,7 +34,7 @@ export default function CaseStudiesPage() {
               <div
                 key={study.id}
                 id={study.id}
-                className="grid scroll-mt-28 grid-cols-1 gap-8 rounded-lg border border-gold/25 bg-cream/85 p-8 shadow-card transition-colors hover:border-gold/60 hover:shadow-card-hover lg:grid-cols-[minmax(0,1fr)_260px] lg:p-10"
+                className="grid scroll-mt-28 grid-cols-1 gap-8 rounded-lg border border-line bg-cream p-8 transition-colors hover:border-gold lg:grid-cols-[minmax(0,1fr)_260px] lg:p-10"
               >
                 <div>
                   <span className="text-xs font-semibold uppercase tracking-wider text-gold-text">
@@ -65,7 +65,7 @@ export default function CaseStudiesPage() {
                   </div>
 
                   {study.quote && (
-                    <blockquote className="mt-8 flex items-start gap-3 border-t border-gold/15 pt-6">
+                    <blockquote className="mt-8 flex items-start gap-3 border-t border-line pt-6">
                       <Quote size={20} className="mt-0.5 shrink-0 text-gold/40" />
                       <div>
                         <p className="text-left text-sm italic leading-relaxed text-onyx/80 sm:text-base">
@@ -81,7 +81,7 @@ export default function CaseStudiesPage() {
                   )}
                 </div>
 
-                <div className="flex flex-col justify-center rounded-lg border border-gold/20 bg-cream-200 p-6 shadow-card">
+                <div className="flex flex-col justify-center rounded-lg border border-line bg-cream-200 p-6">
                   <span className="font-heading text-4xl font-bold text-onyx sm:text-5xl">
                     {study.metric}
                   </span>
@@ -117,7 +117,7 @@ export default function CaseStudiesPage() {
           <div className="mt-16 flex justify-center">
             <Link
               href={caseStudiesPage.ctaHref}
-              className="group inline-flex items-center gap-2 rounded-md bg-gold px-7 py-4 text-xs font-semibold uppercase tracking-wider text-onyx transition-all hover:bg-gold-bright"
+              className="group inline-flex items-center gap-2 rounded-md bg-cta px-7 py-4 text-xs font-semibold uppercase tracking-wider text-cta-ink transition-all hover:bg-cta-hover"
             >
               {caseStudiesPage.ctaLabel}
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />

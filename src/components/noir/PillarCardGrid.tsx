@@ -53,7 +53,7 @@ export default function PillarCardGrid({ cards, eyebrow, title }: PillarCardGrid
                 className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full border font-heading text-xs font-bold transition-colors duration-500 ${
                   index < activeCount
                     ? "border-gold-bright bg-gold text-onyx"
-                    : "border-gold/25 bg-cream text-onyx/60"
+                    : "border-line bg-cream text-onyx/60"
                 }`}
               >
                 {card.index}
@@ -61,7 +61,7 @@ export default function PillarCardGrid({ cards, eyebrow, title }: PillarCardGrid
               {index < cards.length - 1 && (
                 <div
                   className={`mx-2 h-px flex-1 transition-colors duration-700 ${
-                    index < activeCount - 1 ? "bg-gold-bright" : "bg-gold/20"
+                    index < activeCount - 1 ? "bg-gold-bright" : "bg-line"
                   }`}
                 />
               )}
@@ -78,7 +78,7 @@ export default function PillarCardGrid({ cards, eyebrow, title }: PillarCardGrid
               }}
               onMouseEnter={() => setHoverIndex(index)}
               onMouseLeave={() => setHoverIndex(null)}
-              className="group rounded-lg border border-gold/25 bg-cream/70 p-8 shadow-card backdrop-blur-sm transition-all duration-300 will-change-transform hover:-translate-y-1 hover:border-gold/50 hover:shadow-[0_16px_40px_-12px_rgba(197,160,89,0.35)]"
+              className="group rounded-lg border border-line bg-cream p-8 transition-all duration-300 hover:border-gold"
             >
               <span className="font-heading text-sm font-bold tracking-wider text-gold-text">
                 {card.index}

@@ -47,7 +47,7 @@ function validate(fields: FormFields): Partial<Record<keyof FormFields, string>>
 }
 
 const inputClasses =
-  "w-full rounded-md border bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold/60 transition-colors";
+  "w-full rounded-md border bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold-text transition-colors";
 
 export default function BusinessLeadForm() {
   const {
@@ -68,7 +68,7 @@ export default function BusinessLeadForm() {
 
   if (status === "success") {
     return (
-      <div className="flex flex-col items-center justify-center rounded-lg border border-gold/25 bg-cream/85 px-8 py-16 text-center">
+      <div className="flex flex-col items-center justify-center rounded-lg border border-line bg-cream px-8 py-16 text-center">
         <span className="eyebrow">Confirmed</span>
         <h3 className="mt-3 text-2xl text-onyx">{businessLeadForm.successTitle}</h3>
         <p className="mt-3 max-w-md text-base leading-relaxed text-onyx/60">
@@ -77,7 +77,7 @@ export default function BusinessLeadForm() {
         <button
           type="button"
           onClick={resetToIdle}
-          className="mt-8 inline-flex items-center rounded-md border border-gold/60 px-6 py-3 text-sm font-semibold text-gold-text transition-colors hover:bg-gold/10"
+          className="mt-8 inline-flex items-center rounded-md border border-line-strong px-6 py-3 text-sm font-semibold text-gold-text transition-colors hover:bg-tint"
         >
           Submit another request
         </button>
@@ -89,7 +89,7 @@ export default function BusinessLeadForm() {
     <form
       noValidate
       onSubmit={handleSubmit}
-      className="relative rounded-lg border border-gold/25 bg-cream/85 p-6 sm:p-10"
+      className="relative rounded-lg border border-line bg-cream p-6 sm:p-10"
     >
       <input
         type="text"
@@ -117,7 +117,7 @@ export default function BusinessLeadForm() {
             placeholder="Jane"
             aria-invalid={Boolean(errors.firstName)}
             aria-describedby={errors.firstName ? "firstName-error" : undefined}
-            className={`${inputClasses} ${errors.firstName ? "border-red-500" : "border-gold/25"}`}
+            className={`${inputClasses} ${errors.firstName ? "border-red-500" : "border-line"}`}
           />
           {errors.firstName && (
             <p id="firstName-error" className="mt-1.5 text-xs text-red-500">
@@ -140,7 +140,7 @@ export default function BusinessLeadForm() {
             placeholder="Doe"
             aria-invalid={Boolean(errors.lastName)}
             aria-describedby={errors.lastName ? "lastName-error" : undefined}
-            className={`${inputClasses} ${errors.lastName ? "border-red-500" : "border-gold/25"}`}
+            className={`${inputClasses} ${errors.lastName ? "border-red-500" : "border-line"}`}
           />
           {errors.lastName && (
             <p id="lastName-error" className="mt-1.5 text-xs text-red-500">
@@ -163,7 +163,7 @@ export default function BusinessLeadForm() {
             placeholder="jane@example.com"
             aria-invalid={Boolean(errors.email)}
             aria-describedby={errors.email ? "email-error" : undefined}
-            className={`${inputClasses} ${errors.email ? "border-red-500" : "border-gold/25"}`}
+            className={`${inputClasses} ${errors.email ? "border-red-500" : "border-line"}`}
           />
           {errors.email && (
             <p id="email-error" className="mt-1.5 text-xs text-red-500">
@@ -186,7 +186,7 @@ export default function BusinessLeadForm() {
             placeholder="(555) 123-4567"
             aria-invalid={Boolean(errors.phone)}
             aria-describedby={errors.phone ? "phone-error" : undefined}
-            className={`${inputClasses} ${errors.phone ? "border-red-500" : "border-gold/25"}`}
+            className={`${inputClasses} ${errors.phone ? "border-red-500" : "border-line"}`}
           />
           {errors.phone && (
             <p id="phone-error" className="mt-1.5 text-xs text-red-500">
@@ -206,7 +206,7 @@ export default function BusinessLeadForm() {
             onChange={handleChange}
             aria-invalid={Boolean(errors.service)}
             aria-describedby={errors.service ? "service-error" : undefined}
-            className={`${inputClasses} ${errors.service ? "border-red-500" : "border-gold/25"}`}
+            className={`${inputClasses} ${errors.service ? "border-red-500" : "border-line"}`}
           >
             <option value="" disabled>
               Select a service
@@ -238,7 +238,7 @@ export default function BusinessLeadForm() {
             aria-invalid={Boolean(errors.message)}
             aria-describedby={errors.message ? "message-error" : undefined}
             className={`${inputClasses} resize-none ${
-              errors.message ? "border-red-500" : "border-gold/25"
+              errors.message ? "border-red-500" : "border-line"
             }`}
           />
           {errors.message && (
@@ -262,7 +262,7 @@ export default function BusinessLeadForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-md bg-gold px-6 py-4 text-sm font-semibold text-onyx transition-all hover:bg-gold-bright disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
+        className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-md bg-cta px-6 py-4 text-sm font-semibold text-cta-ink transition-all hover:bg-cta-hover disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
       >
         {status === "submitting" ? (
           <>

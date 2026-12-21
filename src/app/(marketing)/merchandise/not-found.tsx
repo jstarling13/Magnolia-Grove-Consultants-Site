@@ -28,13 +28,13 @@ export default function MerchandiseNotFound() {
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/merchandise"
-              className={`inline-flex min-h-11 items-center rounded-md bg-gold px-6 py-3 text-sm font-semibold text-onyx transition-colors hover:bg-gold-bright ${FOCUS_RING_ON_DARK}`}
+              className={`inline-flex min-h-11 items-center rounded-md bg-cta px-6 py-3 text-sm font-semibold text-cta-ink transition-colors hover:bg-cta-hover ${FOCUS_RING_ON_DARK}`}
             >
               Browse all merchandise
             </Link>
             <Link
               href="/merchandise#request"
-              className={`inline-flex min-h-11 items-center rounded-md border border-gold/40 px-6 py-3 text-sm font-semibold text-white transition-colors hover:border-gold hover:text-gold-bright ${FOCUS_RING_ON_DARK}`}
+              className={`inline-flex min-h-11 items-center rounded-md border border-line-strong px-6 py-3 text-sm font-semibold text-white transition-colors hover:border-gold hover:text-gold-bright ${FOCUS_RING_ON_DARK}`}
             >
               Request a product
             </Link>
@@ -44,7 +44,7 @@ export default function MerchandiseNotFound() {
 
       <section className="bg-cream px-6 py-16 sm:px-8 lg:px-12">
         <div className="mx-auto max-w-4xl">
-          <h2 className="border-b border-gold/20 pb-2 font-heading text-lg uppercase tracking-wide text-onyx/80">
+          <h2 className="border-b border-line pb-2 font-heading text-lg uppercase tracking-wide text-onyx/80">
             Shop by category
           </h2>
           <ul className="mt-6 flex flex-wrap gap-2">

@@ -39,7 +39,7 @@ export default function LegalLayout({ title, lastUpdated, sections, children }: 
             <span className="text-xs font-semibold uppercase tracking-[0.16em] text-onyx/60">
               On This Page
             </span>
-            <ul className="mt-4 flex flex-col gap-3 border-l border-gold/20 pl-4">
+            <ul className="mt-4 flex flex-col gap-3 border-l border-line pl-4">
               {sections.map((section) => (
                 <li key={section.id}>
                   <a
@@ -53,7 +53,7 @@ export default function LegalLayout({ title, lastUpdated, sections, children }: 
             </ul>
           </nav>
 
-          <div className="min-w-0 max-w-3xl rounded-lg border border-gold/15 bg-cream-200 p-8 sm:p-10">
+          <div className="min-w-0 max-w-3xl rounded-lg border border-line bg-cream-200 p-8 sm:p-10">
             {children}
           </div>
         </div>

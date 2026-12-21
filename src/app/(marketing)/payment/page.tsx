@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { ShieldCheck } from "lucide-react";
 import PaymentForm from "@/components/PaymentForm";
 import Reveal from "@/components/Reveal";
 
@@ -23,9 +22,6 @@ export default function PaymentPage() {
           </p>
 
           <div className="mt-10 flex items-start gap-4">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-gold/40 bg-gold/10 text-gold-text">
-              <ShieldCheck size={18} />
-            </div>
             <div>
               <p className="text-xs font-semibold uppercase tracking-wide text-onyx/60">
                 Secure Checkout

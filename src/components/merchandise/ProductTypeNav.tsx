@@ -74,7 +74,7 @@ export function TypeChips({
                 className={`inline-flex min-h-[44px] items-center gap-1.5 whitespace-nowrap rounded-full border px-4 py-2 text-sm font-medium transition-colors ${focusRing} ${
                   pressed
                     ? "border-onyx bg-onyx text-white"
-                    : "border-gold/40 bg-cream text-onyx/80 hover:border-gold hover:text-onyx"
+                    : "border-line-strong bg-cream text-onyx/80 hover:border-gold hover:text-onyx"
                 }`}
               >
                 {type.label}
@@ -147,7 +147,7 @@ export function TypeSections({
               {
                 id,
                 className:
-                  "border-b border-gold/20 pb-2 font-heading text-base uppercase tracking-wide text-onyx",
+                  "border-b border-line pb-2 font-heading text-base uppercase tracking-wide text-onyx",
               },
               <>
                 {group.type}{" "}

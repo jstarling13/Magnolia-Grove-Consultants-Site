@@ -48,26 +48,26 @@ export default function BusinessHome() {
             <div className="mt-10 flex w-full flex-col items-center gap-4 sm:w-auto sm:flex-row">
               <Link
                 href={businessHero.primaryCtaHref}
-                className="group inline-flex w-full items-center justify-center gap-2 rounded-md bg-gold px-8 py-4 text-sm font-semibold text-onyx shadow-card transition-all hover:bg-gold-bright hover:shadow-card-hover sm:w-auto"
+                className="group inline-flex w-full items-center justify-center gap-2 rounded-md bg-cta px-8 py-4 text-sm font-semibold text-cta-ink transition-all hover:bg-cta-hover sm:w-auto"
               >
                 {businessHero.primaryCta}
                 <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
               </Link>
               <Link
                 href={businessHero.secondaryCtaHref}
-                className="inline-flex w-full items-center justify-center gap-2 rounded-md border border-gold/40 px-8 py-4 text-sm font-semibold text-white transition-all hover:bg-white/5 sm:w-auto"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-md border border-line-strong px-8 py-4 text-sm font-semibold text-white transition-all hover:bg-white/5 sm:w-auto"
               >
                 {businessHero.secondaryCta}
               </Link>
             </div>
 
-            <div className="mt-14 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 border-t border-gold/15 pt-8">
+            <div className="mt-14 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 border-t border-line pt-8">
               {businessHero.proofPoints.map((point) => (
                 <div
                   key={point}
                   className="flex items-center gap-2 text-sm font-medium text-muted-light"
                 >
-                  <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-gold-bright" />
+                  <span className="h-1.5 w-1.5 shrink-0 bg-gold-bright" />
                   {point}
                 </div>
               ))}
@@ -76,7 +76,7 @@ export default function BusinessHome() {
         </div>
       </section>
 
-      <section className="border-y border-gold/15 bg-cream-200 px-6 py-8 sm:px-8 lg:px-12">
+      <section className="border-y border-line bg-cream-200 px-6 py-8 sm:px-8 lg:px-12">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-center gap-5 sm:flex-row sm:justify-between">
           <span className="text-xs font-semibold uppercase tracking-[0.16em] text-onyx/60">
             {businessTrustBadgesLabel}
@@ -87,10 +87,7 @@ export default function BusinessHome() {
                 key={badge.id}
                 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-onyx/80"
               >
-                <span
-                  className="h-1.5 w-1.5 shrink-0 rounded-full bg-gold-text"
-                  aria-hidden="true"
-                />
+                <span className="h-1.5 w-1.5 shrink-0 bg-gold-text" aria-hidden="true" />
                 {badge.label}
               </li>
             ))}
@@ -113,7 +110,7 @@ export default function BusinessHome() {
               <Link
                 key={pillar.id}
                 href={`/business/pillars/${pillar.pillarSlug}`}
-                className="group flex h-full flex-col rounded-lg border border-gold/25 bg-cream-200/70 p-8 shadow-card transition-all hover:border-gold/70 hover:bg-cream-200 hover:shadow-card-hover"
+                className="group flex h-full flex-col rounded-lg border border-line bg-cream-200 p-8 transition-all hover:border-gold hover:bg-cream-200"
               >
                 <span className="font-heading text-3xl font-bold text-gold-text">0{index + 1}</span>
                 <h3 className="mt-6 text-xl text-onyx">{pillar.title}</h3>
@@ -123,7 +120,7 @@ export default function BusinessHome() {
                 <ul className="mt-5 flex flex-col gap-2">
                   {pillar.subItems.map((item) => (
                     <li key={item} className="flex items-start gap-2 text-xs text-onyx/60">
-                      <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-gold-bright" />
+                      <span className="mt-1.5 h-1 w-1 shrink-0 bg-gold-bright" />
                       {item}
                     </li>
                   ))}
@@ -153,7 +150,7 @@ export default function BusinessHome() {
             <ul className="mt-8 flex flex-col gap-4">
               {businessAbout.bullets.map((bullet) => (
                 <li key={bullet} className="flex items-start gap-3 text-sm text-onyx sm:text-base">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-bright" />
+                  <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-gold-bright" />
                   <span>{bullet}</span>
                 </li>
               ))}
@@ -178,7 +175,7 @@ export default function BusinessHome() {
           </p>
           <Link
             href={businessNav.primaryCtaHref}
-            className="group mt-8 inline-flex items-center gap-2 rounded-md bg-gold px-8 py-4 text-sm font-semibold text-onyx shadow-card transition-all hover:bg-gold-bright hover:shadow-card-hover"
+            className="group mt-8 inline-flex items-center gap-2 rounded-md bg-cta px-8 py-4 text-sm font-semibold text-cta-ink transition-all hover:bg-cta-hover"
           >
             {businessNav.primaryCta}
             <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />

@@ -14,7 +14,7 @@ function getInitials(name: string) {
 function MemberAvatar({ member }: { member: (typeof teamSection.members)[number] }) {
   if (member.photo) {
     return (
-      <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-full border border-gold/40 sm:h-32 sm:w-32">
+      <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-full border border-line-strong sm:h-32 sm:w-32">
         <Image
           src={member.photo}
           alt={member.photoAlt ?? member.name}
@@ -26,7 +26,7 @@ function MemberAvatar({ member }: { member: (typeof teamSection.members)[number]
     );
   }
   return (
-    <div className="flex h-28 w-28 shrink-0 items-center justify-center rounded-full border border-gold/40 bg-cream font-heading text-3xl font-bold text-gold-text sm:h-32 sm:w-32">
+    <div className="flex h-28 w-28 shrink-0 items-center justify-center rounded-full border border-line-strong bg-cream font-heading text-3xl font-bold text-gold-text sm:h-32 sm:w-32">
       {getInitials(member.name)}
     </div>
   );
@@ -51,7 +51,7 @@ export default function LeadershipTeam() {
             {teamSection.members.map((member) => (
               <div
                 key={member.name}
-                className="flex flex-col items-center gap-6 rounded-lg border border-gold/25 bg-cream/70 p-8 text-center backdrop-blur-sm sm:flex-row sm:items-start sm:text-left"
+                className="flex flex-col items-center gap-6 rounded-lg border border-line bg-cream p-8 text-center sm:flex-row sm:items-start sm:text-left"
               >
                 <MemberAvatar member={member} />
                 <div>
@@ -70,7 +70,7 @@ export default function LeadershipTeam() {
           <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {teamSection.members.map((member, index) => (
               <Reveal key={member.name} delayMs={index * 100}>
-                <div className="flex h-full flex-col items-center rounded-lg border border-gold/25 bg-cream/70 p-8 text-center shadow-card backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-gold/50 hover:shadow-[0_16px_40px_-12px_rgba(197,160,89,0.35)]">
+                <div className="flex h-full flex-col items-center rounded-lg border border-line bg-cream p-8 text-center transition-all duration-300 hover:border-gold">
                   <MemberAvatar member={member} />
                   <h3 className="mt-5 font-heading text-xl font-semibold text-onyx">
                     {member.name}

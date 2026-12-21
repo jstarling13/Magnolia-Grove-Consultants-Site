@@ -64,7 +64,7 @@ export default function OrderStatusView({ order }: { order: OrderView }) {
         </p>
 
         {order.cancelled ? (
-          <div className="mt-8 rounded-lg border border-gold/30 bg-cream p-6 shadow-card">
+          <div className="mt-8 rounded-lg border border-line bg-cream p-6">
             <h2 className="text-xl">This order has been cancelled</h2>
             <p className="mt-2 text-sm leading-relaxed text-onyx/80">
               No further action is needed. If you were not expecting this, or you would like to
@@ -76,7 +76,7 @@ export default function OrderStatusView({ order }: { order: OrderView }) {
             <p className="mt-8 text-base leading-relaxed text-onyx/80">
               {STEP_MESSAGES[order.currentStep]}
             </p>
-            <ol className="mt-6 rounded-lg border border-gold/20 bg-cream p-6 shadow-card">
+            <ol className="mt-6 rounded-lg border border-line bg-cream p-6">
               {TIMELINE_STEPS.map((step, index) => {
                 const done = index < order.currentStep;
                 const current = index === order.currentStep;
@@ -129,7 +129,7 @@ export default function OrderStatusView({ order }: { order: OrderView }) {
         )}
 
         {order.shipment && (
-          <div className="mt-6 rounded-lg border border-gold/20 bg-cream p-6 shadow-card">
+          <div className="mt-6 rounded-lg border border-line bg-cream p-6">
             <h2 className="text-xl">Shipping</h2>
             <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-6 gap-y-1 text-sm">
               <dt className="text-onyx/60">Carrier</dt>
@@ -142,7 +142,7 @@ export default function OrderStatusView({ order }: { order: OrderView }) {
                 href={order.shipment.trackingUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-5 inline-block rounded-full bg-gold px-6 py-2.5 text-sm font-semibold uppercase tracking-wide text-onyx transition hover:bg-gold-bright"
+                className="mt-5 inline-block rounded-md bg-cta px-6 py-2.5 text-sm font-semibold uppercase tracking-wide text-cta-ink transition hover:bg-cta-hover"
               >
                 Track your package
               </a>
@@ -156,11 +156,11 @@ export default function OrderStatusView({ order }: { order: OrderView }) {
         )}
 
         {order.items.length > 0 && (
-          <div className="mt-6 rounded-lg border border-gold/20 bg-cream p-6 shadow-card">
+          <div className="mt-6 rounded-lg border border-line bg-cream p-6">
             <h2 className="text-xl">Items</h2>
             <table className="mt-3 w-full border-collapse text-sm">
               <thead>
-                <tr className="border-b border-gold/25 text-left text-xs uppercase tracking-wide text-onyx/60">
+                <tr className="border-b border-line text-left text-xs uppercase tracking-wide text-onyx/60">
                   <th className="pb-2 font-semibold">Item</th>
                   <th className="pb-2 text-right font-semibold">Qty</th>
                   <th className="pb-2 text-right font-semibold">Line total</th>
@@ -182,7 +182,7 @@ export default function OrderStatusView({ order }: { order: OrderView }) {
               </tbody>
             </table>
             {order.total && (
-              <div className="mt-4 border-t border-gold/25 pt-4">
+              <div className="mt-4 border-t border-line pt-4">
                 <p className="flex justify-between text-sm font-semibold text-onyx">
                   <span>{order.total.kind === "quoted" ? "Quoted total" : "Total"}</span>
                   <span>{money.format(order.total.amount)}</span>

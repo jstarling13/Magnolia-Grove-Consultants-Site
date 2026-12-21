@@ -67,7 +67,7 @@ export default async function ThankYouPage({ searchParams }: ThankYouPageProps) 
       </p>
 
       {source !== "merch" && (
-        <div className="mt-8 flex max-w-md items-start gap-3 rounded-lg border border-gold/20 bg-cream-200 px-5 py-4 text-left shadow-card">
+        <div className="mt-8 flex max-w-md items-start gap-3 rounded-lg border border-line bg-cream-200 px-5 py-4 text-left">
           <CalendarClock size={18} className="mt-0.5 shrink-0 text-gold-text" />
           <p className="text-xs leading-relaxed text-onyx/60">
             A calendar invite with your advisory call details will arrive in your inbox shortly.
@@ -82,14 +82,14 @@ export default async function ThankYouPage({ searchParams }: ThankYouPageProps) 
       <div className="mt-10 flex flex-col gap-4 sm:flex-row">
         <Link
           href="/case-studies"
-          className="group inline-flex items-center justify-center gap-2 rounded-md bg-gold px-8 py-3 text-sm font-semibold uppercase tracking-wide text-onyx transition hover:bg-gold-bright"
+          className="group inline-flex items-center justify-center gap-2 rounded-md bg-cta px-8 py-3 text-sm font-semibold uppercase tracking-wide text-cta-ink transition hover:bg-cta-hover"
         >
           View Our Track Record
           <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
         </Link>
         <Link
           href="/"
-          className="inline-flex items-center justify-center gap-2 rounded-md border border-gold/40 px-8 py-3 text-sm font-semibold uppercase tracking-wide text-gold-text transition hover:bg-gold hover:text-onyx"
+          className="inline-flex items-center justify-center gap-2 rounded-md border border-line-strong px-8 py-3 text-sm font-semibold uppercase tracking-wide text-gold-text transition hover:bg-cta hover:text-cta-ink"
         >
           Return to War Room
         </Link>

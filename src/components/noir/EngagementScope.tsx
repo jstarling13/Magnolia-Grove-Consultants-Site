@@ -6,7 +6,7 @@ interface EngagementScopeProps {
 
 export default function EngagementScope({ options }: EngagementScopeProps) {
   return (
-    <section className="border-t border-gold/15 bg-cream-200 px-6 py-16 sm:px-8 lg:px-12 lg:py-20">
+    <section className="border-t border-line bg-cream-200 px-6 py-16 sm:px-8 lg:px-12 lg:py-20">
       <div className="mx-auto max-w-8xl">
         <span className="eyebrow">Timeline</span>
         <h2 className="mt-3 text-2xl text-onyx sm:text-3xl">How Long a Typical Project Takes</h2>
@@ -15,7 +15,7 @@ export default function EngagementScope({ options }: EngagementScopeProps) {
           {options.map((option) => (
             <div
               key={option.label}
-              className="flex flex-col items-start gap-3 rounded-lg border border-gold/25 bg-cream p-6"
+              className="flex flex-col items-start gap-3 rounded-lg border border-line bg-cream p-6"
             >
               <span className="text-xs font-semibold uppercase tracking-[0.16em] text-onyx/60">
                 {option.label}

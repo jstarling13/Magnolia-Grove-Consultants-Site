@@ -52,7 +52,7 @@ export default function PillarHero({
             <button
               type="button"
               onClick={() => openConsultationDrawer(pillarTitle)}
-              className="group mt-10 inline-flex items-center gap-2 rounded-md bg-gold px-7 py-4 text-xs font-semibold uppercase tracking-wider text-onyx transition-all hover:bg-gold-bright"
+              className="group mt-10 inline-flex items-center gap-2 rounded-md bg-cta px-7 py-4 text-xs font-semibold uppercase tracking-wider text-cta-ink transition-all hover:bg-cta-hover"
             >
               {ctaLabel}
               <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
@@ -61,7 +61,7 @@ export default function PillarHero({
             ctaHref && (
               <Link
                 href={ctaHref}
-                className="group mt-10 inline-flex items-center gap-2 rounded-md bg-gold px-7 py-4 text-xs font-semibold uppercase tracking-wider text-onyx transition-all hover:bg-gold-bright"
+                className="group mt-10 inline-flex items-center gap-2 rounded-md bg-cta px-7 py-4 text-xs font-semibold uppercase tracking-wider text-cta-ink transition-all hover:bg-cta-hover"
               >
                 {ctaLabel}
                 <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
@@ -70,7 +70,7 @@ export default function PillarHero({
           ))}
 
         {stat && (
-          <div className="mt-6 inline-flex items-center rounded-md border border-gold/40 bg-onyx/80 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-gold-bright">
+          <div className="mt-6 inline-flex items-center rounded-md border border-line-strong bg-onyx/80 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-gold-bright">
             {stat}
           </div>
         )}

@@ -37,7 +37,7 @@ export default function ProductGallery({ product }: { product: CatalogProduct })
 
   return (
     <div>
-      <div className="relative aspect-square w-full overflow-hidden rounded-lg border border-gold/25 bg-cream-100">
+      <div className="relative aspect-square w-full overflow-hidden rounded-lg border border-line bg-cream-100">
         <ProductImageWithLogo
           product={product}
           imageSrc={imageSrc}

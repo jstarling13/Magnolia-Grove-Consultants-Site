@@ -33,7 +33,7 @@ export default function BusinessPillarTabSwitcher() {
           Toggle between pillars to compare execution steps side by side, without leaving the page.
         </p>
 
-        <div className="relative mt-10 flex flex-wrap gap-x-2 gap-y-3 border-b border-gold/15">
+        <div className="relative mt-10 flex flex-wrap gap-x-2 gap-y-3 border-b border-line">
           {businessPillars.map((pillar, index) => (
             <button
               key={pillar.slug}
@@ -60,7 +60,7 @@ export default function BusinessPillarTabSwitcher() {
           key={activePillar.slug}
           className="animate-tab-fade mt-10 grid grid-cols-1 gap-8 lg:grid-cols-[auto_1fr] lg:gap-10"
         >
-          <div className="flex h-16 w-16 items-center justify-center rounded-md border border-gold/40 bg-gold/10 font-heading text-2xl font-bold text-gold-text">
+          <div className="flex h-16 w-16 items-center justify-center rounded-md border border-line-strong font-heading text-2xl font-bold text-gold-text">
             0{activeIndex + 1}
           </div>
 
@@ -76,7 +76,7 @@ export default function BusinessPillarTabSwitcher() {
               {activePillar.cards.map((card) => (
                 <li
                   key={card.index}
-                  className="flex items-start gap-3 rounded-md border border-gold/15 bg-cream-100/60 p-4 text-sm text-onyx/80"
+                  className="flex items-start gap-3 rounded-md border border-line bg-cream-100/60 p-4 text-sm text-onyx/80"
                 >
                   <span className="font-heading text-xs font-bold text-gold-text">
                     {card.index}

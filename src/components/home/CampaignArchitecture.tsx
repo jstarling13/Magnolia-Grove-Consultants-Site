@@ -10,10 +10,10 @@ interface Props {
 
 /* Console palette. Canvas and surface are one step apart; brass is the only
    accent and only appears on an active path, the nodes and the pulse. */
-const CANVAS = "#10120F";
-const SURFACE = "#151713";
-const BRASS = "#C5A059";
-const LINE = "rgb(232 222 197 / 0.10)";
+const CANVAS = "#0b0b0b";
+const SURFACE = "#131313";
+const BRASS = "#c9a24d";
+const LINE = "rgb(245 243 238 / 0.10)";
 
 const PAPER_GRAIN =
   "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E\")";
@@ -206,27 +206,27 @@ export default function CampaignArchitecture({ section }: Props) {
     return (
       <>
         <span
-          className={`${LABEL} whitespace-nowrap text-[#E8DEC5]/55 md:tracking-[0.12em] lg:tracking-[0.2em]`}
+          className={`${LABEL} whitespace-nowrap text-white/55 md:tracking-[0.12em] lg:tracking-[0.2em]`}
         >
           {m.code}
         </span>
         <span
           className={`mt-3 font-sans text-base font-semibold uppercase tracking-[0.16em] transition-colors ${HOVER} lg:text-lg`}
-          style={{ color: on ? BRASS : "#E8DEC5" }}
+          style={{ color: on ? BRASS : "#f5f3ee" }}
         >
           {m.name}
         </span>
-        <span className="mt-1 font-sans text-base font-medium leading-snug text-[#E8DEC5]/85 lg:text-lg">
+        <span className="mt-1 font-sans text-base font-medium leading-snug text-white/85 lg:text-lg">
           {m.role}
         </span>
-        <span className="mt-2 font-sans text-xs text-[#E8DEC5]/60">{m.scope.join(" · ")}</span>
+        <span className="mt-2 font-sans text-xs text-white/60">{m.scope.join(" · ")}</span>
       </>
     );
   };
 
   return (
     <section
-      className="section-padding relative overflow-hidden text-[#E8DEC5]"
+      className="section-padding relative overflow-hidden text-white"
       style={{ background: CANVAS }}
     >
       <div
@@ -236,32 +236,32 @@ export default function CampaignArchitecture({ section }: Props) {
       />
 
       <div className="container-grove relative">
-        <span className={`${LABEL} text-[#C5A059]`}>{section.eyebrow}</span>
-        <h2 className="mt-4 text-4xl text-[#E8DEC5] sm:text-5xl">{section.headline}</h2>
+        <span className={`${LABEL} text-[#c9a24d]`}>{section.eyebrow}</span>
+        <h2 className="mt-4 text-4xl text-white sm:text-5xl">{section.headline}</h2>
 
         {/* The console. */}
         <div
           className="mt-12 border"
           style={{
             background: SURFACE,
-            borderColor: "rgb(232 222 197 / 0.10)",
+            borderColor: "rgb(245 243 238 / 0.10)",
             boxShadow: "0 30px 80px rgba(0,0,0,.22), inset 0 1px rgba(255,255,255,.025)",
           }}
         >
           {/* Command layer. */}
           <div className="flex flex-col gap-6 px-6 pb-2 pt-8 sm:px-10 sm:pt-10 md:flex-row md:items-end md:justify-between">
             <div>
-              <span className={`${LABEL} text-[#E8DEC5]/55`}>{hub.code}</span>
-              <p className="mt-2 whitespace-nowrap font-heading text-[2.6rem] font-semibold uppercase leading-[0.95] text-[#E8DEC5] sm:text-7xl lg:text-8xl">
+              <span className={`${LABEL} text-white/55`}>{hub.code}</span>
+              <p className="mt-2 whitespace-nowrap font-heading text-[2.6rem] font-semibold uppercase leading-[0.95] text-white sm:text-7xl lg:text-8xl">
                 {hub.wordmark}
               </p>
-              <p className={`${LABEL} mt-3 text-[#E8DEC5]/55`}>{hub.sublabel}</p>
+              <p className={`${LABEL} mt-3 text-white/55`}>{hub.sublabel}</p>
             </div>
             <ul className="flex flex-wrap gap-x-5 gap-y-1 md:flex-col md:items-end md:gap-1 md:pb-8">
               {hub.stance.map((line) => (
                 <li
                   key={line}
-                  className="whitespace-nowrap font-sans text-xs font-semibold uppercase tracking-[0.22em] text-[#E8DEC5]/80 md:text-sm"
+                  className="whitespace-nowrap font-sans text-xs font-semibold uppercase tracking-[0.22em] text-white/80 md:text-sm"
                 >
                   {line}
                 </li>
@@ -286,7 +286,7 @@ export default function CampaignArchitecture({ section }: Props) {
                       left: `${x}%`,
                       top: `${y}%`,
                       background: SURFACE,
-                      color: layerLit(layer.modules) ? BRASS : "rgb(232 222 197 / 0.6)",
+                      color: layerLit(layer.modules) ? BRASS : "rgb(245 243 238 / 0.6)",
                     }}
                   >
                     {layer.label}
@@ -294,7 +294,7 @@ export default function CampaignArchitecture({ section }: Props) {
                 );
               })}
               <span
-                className={`${LABEL} absolute text-[#E8DEC5]/55`}
+                className={`${LABEL} absolute text-white/55`}
                 style={{ left: "calc(50% + 12px)", top: "calc(22% - 1.4rem)" }}
               >
                 {annotations.top}
@@ -324,13 +324,13 @@ export default function CampaignArchitecture({ section }: Props) {
               <Nodes points={BOTTOM_NODES} />
               <Pulse delay="10s" />
               <span
-                className={`${LABEL} absolute text-[#E8DEC5]/55`}
+                className={`${LABEL} absolute text-white/55`}
                 style={{ left: "calc(10% + 12px)", top: "calc(46% - 1.4rem)" }}
               >
                 {annotations.rail}
               </span>
               <span
-                className={`${LABEL} absolute text-[#E8DEC5]/55`}
+                className={`${LABEL} absolute text-white/55`}
                 style={{ left: "calc(50% + 12px)", top: "66%" }}
               >
                 {annotations.trunk}
@@ -346,7 +346,7 @@ export default function CampaignArchitecture({ section }: Props) {
                   <span
                     className={`${LABEL} transition-colors ${HOVER}`}
                     style={{
-                      color: layerLit(layer.modules) ? BRASS : "rgb(232 222 197 / 0.6)",
+                      color: layerLit(layer.modules) ? BRASS : "rgb(245 243 238 / 0.6)",
                     }}
                   >
                     {layer.label}
@@ -384,22 +384,22 @@ export default function CampaignArchitecture({ section }: Props) {
 
           {/* Campaign control and the live route. */}
           <div className="flex flex-col items-center px-6 pb-10 pt-6 text-center sm:px-10 md:pt-5">
-            <span className={`${LABEL} text-[#E8DEC5]/55`}>{control.code}</span>
-            <p className="mt-2 font-sans text-sm font-semibold uppercase tracking-[0.24em] text-[#E8DEC5]">
+            <span className={`${LABEL} text-white/55`}>{control.code}</span>
+            <p className="mt-2 font-sans text-sm font-semibold uppercase tracking-[0.24em] text-white">
               {control.label}
             </p>
-            <p className={`${LABEL} mt-2 flex items-center gap-2 text-[#E8DEC5]/60`}>
+            <p className={`${LABEL} mt-2 flex items-center gap-2 text-white/60`}>
               <span aria-hidden="true" className="h-1 w-1" style={{ background: BRASS }} />
               {control.status}
             </p>
-            <p className="mt-4 font-sans text-lg font-medium text-[#E8DEC5]/85">
+            <p className="mt-4 font-sans text-lg font-medium text-white/85">
               {control.outputs.join(" · ")}
             </p>
             <p
               id="architecture-route"
               aria-live="polite"
               className={`${LABEL} mt-6 min-h-[1rem] transition-colors ${HOVER}`}
-              style={{ color: active === null ? "rgb(232 222 197 / 0.6)" : BRASS }}
+              style={{ color: active === null ? "rgb(245 243 238 / 0.6)" : BRASS }}
             >
               {route.join(" → ")}
             </p>
@@ -408,12 +408,10 @@ export default function CampaignArchitecture({ section }: Props) {
 
         {/* The payoff. */}
         <div className="mt-16 max-w-5xl sm:mt-20">
-          <p className="text-balance font-heading text-4xl font-semibold leading-[1.08] text-[#E8DEC5] sm:text-5xl lg:text-[4rem]">
+          <p className="text-balance font-heading text-4xl font-semibold leading-[1.08] text-white sm:text-5xl lg:text-[4rem]">
             {emphasize(payoff.statement, payoff.emphasis)}
           </p>
-          <p className={`${LABEL} mt-6 max-w-3xl leading-relaxed text-[#E8DEC5]/60`}>
-            {payoff.proof}
-          </p>
+          <p className={`${LABEL} mt-6 max-w-3xl leading-relaxed text-white/60`}>{payoff.proof}</p>
         </div>
       </div>
     </section>

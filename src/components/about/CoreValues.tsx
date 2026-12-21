@@ -13,7 +13,7 @@ export default function CoreValues() {
         <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {valuesSection.items.map((item, index) => (
             <Reveal key={item.title} delayMs={index * 100}>
-              <div className="group h-full rounded-lg border border-gold/25 bg-cream-100/70 p-8 shadow-card backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-gold/50 hover:shadow-[0_16px_40px_-12px_rgba(197,160,89,0.35)]">
+              <div className="group h-full rounded-lg border border-line bg-cream-100 p-8 transition-all duration-300 hover:border-gold">
                 <span className="font-heading text-3xl font-bold text-gold-text">0{index + 1}</span>
                 <h3 className="mt-5 font-heading text-xl font-semibold text-onyx">{item.title}</h3>
                 <p className="mt-3 text-base leading-relaxed text-onyx/60">{item.description}</p>

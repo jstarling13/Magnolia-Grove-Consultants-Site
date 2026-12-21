@@ -130,7 +130,7 @@ export default function MerchRequestForm() {
     return (
       <div
         role="status"
-        className="flex flex-col items-center justify-center rounded-lg border border-gold/25 bg-cream/85 px-8 py-16 text-center"
+        className="flex flex-col items-center justify-center rounded-lg border border-line bg-cream/85 px-8 py-16 text-center"
       >
         <h3 ref={successRef} tabIndex={-1} className="text-2xl text-onyx focus:outline-none">
           Request Received
@@ -141,7 +141,7 @@ export default function MerchRequestForm() {
         <button
           type="button"
           onClick={() => setStatus("idle")}
-          className={`mt-8 inline-flex min-h-11 items-center rounded-md border border-gold-text px-6 py-3 text-sm font-semibold text-gold-text transition-colors hover:bg-gold/10 ${FOCUS_RING}`}
+          className={`mt-8 inline-flex min-h-11 items-center rounded-md border border-gold-text px-6 py-3 text-sm font-semibold text-gold-text transition-colors hover:bg-tint ${FOCUS_RING}`}
         >
           Submit another request
         </button>
@@ -153,7 +153,7 @@ export default function MerchRequestForm() {
     <form
       noValidate
       onSubmit={handleSubmit}
-      className="relative rounded-lg border border-gold/25 bg-cream/85 p-6 sm:p-10"
+      className="relative rounded-lg border border-line bg-cream/85 p-6 sm:p-10"
     >
       <input
         type="text"
@@ -369,7 +369,7 @@ export default function MerchRequestForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className={`mt-8 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md bg-gold px-6 py-4 text-sm font-semibold text-onyx transition-all hover:bg-gold-bright disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto ${FOCUS_RING}`}
+        className={`mt-8 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md bg-cta px-6 py-4 text-sm font-semibold text-cta-ink transition-all hover:bg-cta-hover disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto ${FOCUS_RING}`}
       >
         {status === "submitting" ? (
           <>

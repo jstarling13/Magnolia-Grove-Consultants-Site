@@ -51,7 +51,7 @@ function validate(fields: FormFields): Partial<Record<keyof FormFields, string>>
 }
 
 const inputClasses =
-  "w-full rounded-md border bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold/60 transition-colors";
+  "w-full rounded-md border bg-cream px-4 py-3 text-sm text-onyx placeholder:text-onyx/60 focus:outline-none focus:ring-2 focus:ring-gold-text transition-colors";
 
 const DEFAULT_ERROR_MESSAGE =
   "Something went wrong creating your payment link. Please try again or contact us directly.";
@@ -126,7 +126,7 @@ export default function PaymentForm() {
     <form
       noValidate
       onSubmit={handleSubmit}
-      className="relative rounded-lg border border-gold/25 bg-cream/85 p-6 shadow-card sm:p-10"
+      className="relative rounded-lg border border-line bg-cream p-6 sm:p-10"
     >
       {/* Honeypot — hidden from real users, catches naive bots */}
       <input
@@ -156,7 +156,7 @@ export default function PaymentForm() {
             aria-invalid={Boolean(errors.organizationName)}
             aria-describedby={errors.organizationName ? "organizationName-error" : undefined}
             className={`${inputClasses} ${
-              errors.organizationName ? "border-red-500" : "border-gold/25"
+              errors.organizationName ? "border-red-500" : "border-line"
             }`}
           />
           {errors.organizationName && (
@@ -180,7 +180,7 @@ export default function PaymentForm() {
             placeholder="Jane"
             aria-invalid={Boolean(errors.firstName)}
             aria-describedby={errors.firstName ? "firstName-error" : undefined}
-            className={`${inputClasses} ${errors.firstName ? "border-red-500" : "border-gold/25"}`}
+            className={`${inputClasses} ${errors.firstName ? "border-red-500" : "border-line"}`}
           />
           {errors.firstName && (
             <p id="firstName-error" className="mt-1.5 text-xs text-red-500">
@@ -203,7 +203,7 @@ export default function PaymentForm() {
             placeholder="Doe"
             aria-invalid={Boolean(errors.lastName)}
             aria-describedby={errors.lastName ? "lastName-error" : undefined}
-            className={`${inputClasses} ${errors.lastName ? "border-red-500" : "border-gold/25"}`}
+            className={`${inputClasses} ${errors.lastName ? "border-red-500" : "border-line"}`}
           />
           {errors.lastName && (
             <p id="lastName-error" className="mt-1.5 text-xs text-red-500">
@@ -226,7 +226,7 @@ export default function PaymentForm() {
             placeholder="jane@example.com"
             aria-invalid={Boolean(errors.email)}
             aria-describedby={errors.email ? "email-error" : undefined}
-            className={`${inputClasses} ${errors.email ? "border-red-500" : "border-gold/25"}`}
+            className={`${inputClasses} ${errors.email ? "border-red-500" : "border-line"}`}
           />
           {errors.email && (
             <p id="email-error" className="mt-1.5 text-xs text-red-500">
@@ -251,7 +251,7 @@ export default function PaymentForm() {
             placeholder="500.00"
             aria-invalid={Boolean(errors.amount)}
             aria-describedby={errors.amount ? "amount-error" : undefined}
-            className={`${inputClasses} ${errors.amount ? "border-red-500" : "border-gold/25"}`}
+            className={`${inputClasses} ${errors.amount ? "border-red-500" : "border-line"}`}
           />
           {errors.amount && (
             <p id="amount-error" className="mt-1.5 text-xs text-red-500">
@@ -273,7 +273,7 @@ export default function PaymentForm() {
             placeholder="Invoice #1042"
             aria-invalid={Boolean(errors.memo)}
             aria-describedby={errors.memo ? "memo-error" : undefined}
-            className={`${inputClasses} ${errors.memo ? "border-red-500" : "border-gold/25"}`}
+            className={`${inputClasses} ${errors.memo ? "border-red-500" : "border-line"}`}
           />
           {errors.memo && (
             <p id="memo-error" className="mt-1.5 text-xs text-red-500">
@@ -296,7 +296,7 @@ export default function PaymentForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-md bg-gold px-6 py-4 text-sm font-semibold text-onyx transition-all hover:bg-gold-bright disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
+        className="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-md bg-cta px-6 py-4 text-sm font-semibold text-cta-ink transition-all hover:bg-cta-hover disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
       >
         {status === "submitting" ? (
           <>

@@ -160,7 +160,7 @@ export default function OrderLogoField({ file, onFileChange }: OrderLogoFieldPro
           <div className="text-sm text-onyx/80">
             <label
               htmlFor={inputId}
-              className={`inline-flex min-h-11 cursor-pointer items-center rounded border border-gold-text px-4 py-2 font-semibold text-gold-text hover:bg-gold/10 ${FOCUS_RING}`}
+              className={`inline-flex min-h-11 cursor-pointer items-center rounded border border-gold-text px-4 py-2 font-semibold text-gold-text hover:bg-tint ${FOCUS_RING}`}
             >
               Choose a file
             </label>

@@ -26,7 +26,7 @@ export default function OrderPrintSheet({
     <section
       aria-label="Backend order sheet"
       data-print-sheet
-      className="hidden bg-white text-[11px] leading-snug text-black print:block"
+      className="hidden bg-[#fff] text-[11px] leading-snug text-black print:block"
     >
       <style>{`@media print { @page { size: letter; margin: 0.5in; } html, body { background: #fff !important; } }`}</style>
       <header className="flex items-end justify-between border-b-2 border-black pb-2">
