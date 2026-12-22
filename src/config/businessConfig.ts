@@ -25,7 +25,7 @@ export const businessNavLinks: NavLink[] = [
   { label: "Home", href: "/business" },
   { label: "Services", href: "/business/pillars" },
   { label: "About", href: "/business/about" },
-  { label: "Shop", href: "/merchandise" },
+  { label: "Shop", href: "https://magnoliagrove.espwebsites.com/" },
   { label: "Contact", href: "/business/contact" },
 ];
 

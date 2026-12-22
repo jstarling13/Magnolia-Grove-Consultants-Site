@@ -40,7 +40,7 @@ export const navLinks: NavLink[] = [
   { label: "Services", href: "/pillars" },
   { label: "Results", href: "/case-studies" },
   { label: "About", href: "/about" },
-  { label: "Shop", href: "/merchandise" },
+  { label: "Shop", href: "https://magnoliagrove.espwebsites.com/" },
   { label: "Contact", href: "/booking" },
 ];
 
@@ -249,7 +249,7 @@ export const footer = {
       links: [
         { label: "About", href: "/about" },
         { label: "Results", href: "/case-studies" },
-        { label: "Shop", href: "/merchandise" },
+        { label: "Shop", href: "https://magnoliagrove.espwebsites.com/" },
         { label: "Contact", href: "/booking" },
         { label: "Pay an Invoice", href: "/payment" },
         { label: "Log In", href: "/login" },

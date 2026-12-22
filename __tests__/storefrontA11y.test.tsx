@@ -121,7 +121,7 @@ describe("Header", () => {
   });
 
   it("labels its landmarks and the icon-only controls, and marks the current page", () => {
-    pathname = "/merchandise/cart";
+    pathname = "/case-studies";
     render(<Header />);
     expect(screen.getByRole("navigation", { name: "Primary" })).toBeInTheDocument();
     expect(screen.getByRole("navigation", { name: "Mobile" })).toBeInTheDocument();
@@ -131,9 +131,13 @@ describe("Header", () => {
     expect(toggle.className).toContain("h-11");
     expect(toggle.className).toContain("w-11");
     const current = screen
-      .getAllByRole("link", { name: "Shop" })
+      .getAllByRole("link", { name: "Results" })
       .filter((link) => link.getAttribute("aria-current") === "page");
     expect(current.length).toBeGreaterThan(0);
+    // Shop goes to the external store.
+    for (const link of screen.getAllByRole("link", { name: "Shop" })) {
+      expect(link).toHaveAttribute("href", "https://magnoliagrove.espwebsites.com/");
+    }
   });
 });
 
