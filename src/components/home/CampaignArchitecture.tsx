@@ -12,7 +12,7 @@ interface Props {
    accent and only appears on an active path, the nodes and the pulse. */
 const CANVAS = "#0b0b0b";
 const SURFACE = "#131313";
-const BRASS = "#c9a24d";
+const BRASS = "#c4a878";
 const LINE = "rgb(245 243 238 / 0.10)";
 
 const PAPER_GRAIN =
@@ -236,7 +236,7 @@ export default function CampaignArchitecture({ section }: Props) {
       />
 
       <div className="container-grove relative">
-        <span className={`${LABEL} text-[#c9a24d]`}>{section.eyebrow}</span>
+        <span className={`${LABEL} text-[#c4a878]`}>{section.eyebrow}</span>
         <h2 className="mt-4 text-4xl text-white sm:text-5xl">{section.headline}</h2>
 
         {/* The console. */}

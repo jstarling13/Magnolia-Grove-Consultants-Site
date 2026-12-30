@@ -26,7 +26,7 @@ export default function OpengraphImage() {
           fontSize: 32,
           letterSpacing: 8,
           textTransform: "uppercase",
-          color: "#c9a24d",
+          color: "#c4a878",
           marginBottom: 24,
         }}
       >
@@ -51,7 +51,7 @@ export default function OpengraphImage() {
           marginTop: 48,
           width: 120,
           height: 4,
-          backgroundColor: "#c9a24d",
+          backgroundColor: "#c4a878",
         }}
       />
     </div>,
