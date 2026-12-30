@@ -1,4 +1,8 @@
-import { about, trustBadges, trustBadgesLabel } from "@/config/siteConfig";
+import {
+  about as politicalAbout,
+  trustBadges as politicalBadges,
+  trustBadgesLabel as politicalBadgesLabel,
+} from "@/config/siteConfig";
 import Reveal from "@/components/Reveal";
 
 /** "Label: text" bullets from config, split for typographic treatment. */
@@ -14,7 +18,17 @@ function splitBullet(bullet: string) {
  * editorial standfirst, with the three working principles as a ruled list.
  * No cards, no pills: rules and type only.
  */
-export default function EditorialProof() {
+type Props = {
+  about?: { eyebrow: string; headline: string; body: string; bullets: string[] };
+  trustBadges?: { id: string; label: string }[];
+  trustBadgesLabel?: string;
+};
+
+export default function EditorialProof({
+  about = politicalAbout,
+  trustBadges = politicalBadges,
+  trustBadgesLabel = politicalBadgesLabel,
+}: Props = {}) {
   return (
     <section className="section-padding border-b border-onyx/10 bg-cream-100">
       <div className="container-grove grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">

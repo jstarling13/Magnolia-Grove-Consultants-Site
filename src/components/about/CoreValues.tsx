@@ -1,7 +1,9 @@
-import { valuesSection } from "@/config/aboutConfig";
+import { valuesSection as politicalValues } from "@/config/aboutConfig";
 import Reveal from "@/components/Reveal";
 
-export default function CoreValues() {
+export default function CoreValues({
+  valuesSection = politicalValues,
+}: { valuesSection?: typeof politicalValues } = {}) {
   return (
     <section className="bg-cream px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
       <div className="mx-auto max-w-6xl">

@@ -1,187 +1,75 @@
 import type { Metadata } from "next";
-import Image from "next/image";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
+import Hero from "@/components/Hero";
+import EditorialProof from "@/components/home/EditorialProof";
+import OperationalSystemTabs from "@/components/home/OperationalSystemTabs";
+import CampaignArchitecture from "@/components/home/CampaignArchitecture";
+import Leadership from "@/components/home/Leadership";
+import FinalCta from "@/components/home/FinalCta";
+import Reveal from "@/components/Reveal";
 import {
+  businessAbout,
   businessHero,
-  businessServicesIntro,
-  businessServicePillars,
+  businessNav,
   businessTrustBadges,
   businessTrustBadgesLabel,
-  businessAbout,
-  businessNav,
 } from "@/config/businessConfig";
-import Reveal from "@/components/Reveal";
+import {
+  businessArchitecture,
+  businessFinalCta,
+  businessHomeHero,
+  businessOperationalSystem,
+  businessShopBand,
+} from "@/config/businessHomeConfig";
 
 export const metadata: Metadata = {
   title: "Marketing & Growth Execution | Magnolia Grove Consultants",
   description: businessHero.subtitle,
 };
 
+// Same section rhythm as the political homepage: dark hero, paper
+// positioning, the service workflow, the one-team console, a store band in
+// place of the results readout (no business results yet), Ben, dark CTA.
 export default function BusinessHome() {
   return (
     <>
-      <section className="relative overflow-hidden bg-onyx">
-        <Image
-          src="/images/hero-columns.webp"
-          alt="Classic white marble government columns standing under high-contrast dark twilight"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-center"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-onyx/70 via-onyx/80 to-onyx" />
-        <div className="absolute inset-0 bg-onyx/40" />
+      <Hero content={businessHomeHero} />
+      <EditorialProof
+        about={businessAbout}
+        trustBadges={businessTrustBadges}
+        trustBadgesLabel={businessTrustBadgesLabel}
+      />
+      <OperationalSystemTabs section={businessOperationalSystem} />
+      <CampaignArchitecture section={businessArchitecture} />
 
-        <div className="container-grove relative px-6 pb-20 pt-16 sm:px-8 sm:pb-28 sm:pt-20 lg:px-12 lg:pb-36 lg:pt-24">
-          <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
-            <span className="eyebrow mb-6">{businessHero.eyebrow}</span>
-
-            <h1 className="text-4xl font-semibold leading-tight text-white sm:text-5xl lg:text-6xl lg:leading-tight">
-              {businessHero.headline}
-            </h1>
-
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-light sm:text-xl">
-              {businessHero.subtitle}
-            </p>
-
-            <div className="mt-10 flex w-full flex-col items-center gap-4 sm:w-auto sm:flex-row">
-              <Link
-                href={businessHero.primaryCtaHref}
-                className="group inline-flex w-full items-center justify-center gap-2 rounded-md bg-cta px-8 py-4 text-sm font-semibold text-cta-ink transition-all hover:bg-cta-hover sm:w-auto"
-              >
-                {businessHero.primaryCta}
-                <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
-              </Link>
-              <Link
-                href={businessHero.secondaryCtaHref}
-                className="inline-flex w-full items-center justify-center gap-2 rounded-md border border-line-strong px-8 py-4 text-sm font-semibold text-white transition-all hover:bg-white/5 sm:w-auto"
-              >
-                {businessHero.secondaryCta}
-              </Link>
-            </div>
-
-            <div className="mt-14 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 border-t border-line pt-8">
-              {businessHero.proofPoints.map((point) => (
-                <div
-                  key={point}
-                  className="flex items-center gap-2 text-sm font-medium text-muted-light"
-                >
-                  <span className="h-1.5 w-1.5 shrink-0 bg-gold-bright" />
-                  {point}
-                </div>
-              ))}
-            </div>
+      <section className="border-y border-onyx/10 bg-cream-200 px-6 py-16 sm:px-8 lg:px-12">
+        <Reveal className="container-grove flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+          <div className="max-w-2xl">
+            <span className="eyebrow">{businessShopBand.eyebrow}</span>
+            <h2 className="mt-3 text-3xl sm:text-4xl">{businessShopBand.headline}</h2>
+            <p className="mt-4 text-base leading-relaxed text-onyx/75">{businessShopBand.body}</p>
           </div>
-        </div>
-      </section>
-
-      <section className="border-y border-line bg-cream-200 px-6 py-8 sm:px-8 lg:px-12">
-        <div className="mx-auto flex max-w-6xl flex-col items-center justify-center gap-5 sm:flex-row sm:justify-between">
-          <span className="text-xs font-semibold uppercase tracking-[0.16em] text-onyx/60">
-            {businessTrustBadgesLabel}
-          </span>
-          <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
-            {businessTrustBadges.map((badge) => (
-              <li
-                key={badge.id}
-                className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-onyx/80"
-              >
-                <span className="h-1.5 w-1.5 shrink-0 bg-gold-text" aria-hidden="true" />
-                {badge.label}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="bg-cream px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
-        <div className="mx-auto max-w-8xl">
-          <Reveal className="max-w-2xl">
-            <span className="eyebrow">{businessServicesIntro.eyebrow}</span>
-            <h2 className="mt-3 text-4xl sm:text-5xl">{businessServicesIntro.headline}</h2>
-            <p className="mt-4 text-base leading-relaxed text-onyx/60">
-              {businessServicesIntro.subtitle}
-            </p>
-          </Reveal>
-
-          <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
-            {businessServicePillars.map((pillar, index) => (
-              <Link
-                key={pillar.id}
-                href={`/business/pillars/${pillar.pillarSlug}`}
-                className="group flex h-full flex-col rounded-lg border border-line bg-cream-200 p-8 transition-all hover:border-gold hover:bg-cream-200"
-              >
-                <span className="font-heading text-3xl font-bold text-gold-text">0{index + 1}</span>
-                <h3 className="mt-6 text-xl text-onyx">{pillar.title}</h3>
-                <p className="mt-3 flex-1 text-base leading-relaxed text-onyx/60">
-                  {pillar.description}
-                </p>
-                <ul className="mt-5 flex flex-col gap-2">
-                  {pillar.subItems.map((item) => (
-                    <li key={item} className="flex items-start gap-2 text-xs text-onyx/60">
-                      <span className="mt-1.5 h-1 w-1 shrink-0 bg-gold-bright" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-                <span className="mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold-text">
-                  View Pillar Details
-                  <ArrowRight
-                    size={14}
-                    className="transition-transform group-hover:translate-x-1"
-                  />
-                </span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="relative overflow-hidden bg-cream-100 py-24 sm:py-32">
-        <div className="container-grove relative px-6 sm:px-8 lg:px-12">
-          <Reveal className="mx-auto max-w-2xl text-left">
-            <span className="eyebrow">{businessAbout.eyebrow}</span>
-            <h2 className="mt-3 text-4xl sm:text-5xl">{businessAbout.headline}</h2>
-            <p className="mt-5 text-base leading-relaxed text-onyx/80 sm:text-lg">
-              {businessAbout.body}
-            </p>
-
-            <ul className="mt-8 flex flex-col gap-4">
-              {businessAbout.bullets.map((bullet) => (
-                <li key={bullet} className="flex items-start gap-3 text-sm text-onyx sm:text-base">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 bg-gold-bright" />
-                  <span>{bullet}</span>
-                </li>
-              ))}
-            </ul>
-
-            <Link
-              href="/business/about"
-              className="group mt-8 inline-flex items-center gap-2 text-sm font-semibold text-gold-text transition-colors hover:text-onyx"
-            >
-              Meet the Team
-              <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
-            </Link>
-          </Reveal>
-        </div>
-      </section>
-
-      <section className="bg-onyx px-6 py-24 text-center sm:px-8 lg:px-12">
-        <div className="mx-auto max-w-2xl">
-          <h2 className="text-3xl text-white sm:text-4xl">Let&apos;s Talk About Your Growth.</h2>
-          <p className="mt-4 text-base leading-relaxed text-muted-light sm:text-lg">
-            Tell us where things stand. We&apos;ll tell you what it takes to move forward.
-          </p>
-          <Link
-            href={businessNav.primaryCtaHref}
-            className="group mt-8 inline-flex items-center gap-2 rounded-md bg-cta px-8 py-4 text-sm font-semibold text-cta-ink transition-all hover:bg-cta-hover"
+          <a
+            href={businessShopBand.href}
+            className="group inline-flex shrink-0 items-center justify-center gap-2 rounded-md bg-cta px-8 py-4 text-sm font-semibold text-cta-ink transition-colors hover:bg-cta-hover"
           >
-            {businessNav.primaryCta}
-            <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
-          </Link>
-        </div>
+            {businessShopBand.ctaLabel}
+            <ArrowUpRight
+              size={16}
+              aria-hidden="true"
+              className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+            />
+          </a>
+        </Reveal>
       </section>
+
+      <Leadership aboutHref="/business/about" />
+      <FinalCta
+        headline={businessFinalCta.headline}
+        body={businessFinalCta.body}
+        ctaLabel={businessNav.primaryCta}
+        ctaHref={businessNav.primaryCtaHref}
+      />
     </>
   );
 }

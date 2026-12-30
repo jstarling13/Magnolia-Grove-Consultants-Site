@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { teamSection } from "@/config/aboutConfig";
 import Reveal from "@/components/Reveal";
 
-export default function Leadership() {
+export default function Leadership({ aboutHref = "/about" }: { aboutHref?: string } = {}) {
   const ben = teamSection.members[0];
 
   return (
@@ -29,7 +29,7 @@ export default function Leadership() {
               after the first meeting.
             </p>
             <Link
-              href="/about"
+              href={aboutHref}
               className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-text transition-colors hover:text-onyx"
             >
               More About Ben

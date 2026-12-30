@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { aboutClosingCta } from "@/config/aboutConfig";
+import { aboutClosingCta as politicalCta } from "@/config/aboutConfig";
 import Reveal from "@/components/Reveal";
 
-export default function AboutClosingCta() {
+export default function AboutClosingCta({
+  aboutClosingCta = politicalCta,
+}: { aboutClosingCta?: typeof politicalCta } = {}) {
   return (
     <section className="border-t border-line bg-onyx px-6 py-20 text-center sm:px-8 lg:px-12 lg:py-28">
       <Reveal className="mx-auto max-w-2xl">

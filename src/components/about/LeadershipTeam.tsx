@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { teamSection } from "@/config/aboutConfig";
+import { teamSection as politicalTeam } from "@/config/aboutConfig";
 import Reveal from "@/components/Reveal";
 
 function getInitials(name: string) {
@@ -11,7 +11,7 @@ function getInitials(name: string) {
     .join("");
 }
 
-function MemberAvatar({ member }: { member: (typeof teamSection.members)[number] }) {
+function MemberAvatar({ member }: { member: (typeof politicalTeam.members)[number] }) {
   if (member.photo) {
     return (
       <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-full border border-line-strong sm:h-32 sm:w-32">
@@ -32,7 +32,9 @@ function MemberAvatar({ member }: { member: (typeof teamSection.members)[number]
   );
 }
 
-export default function LeadershipTeam() {
+export default function LeadershipTeam({
+  teamSection = politicalTeam,
+}: { teamSection?: typeof politicalTeam } = {}) {
   const isSingle = teamSection.members.length === 1;
 
   return (

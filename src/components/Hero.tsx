@@ -1,7 +1,12 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import HeroImage from "@/components/HeroImage";
-import { hero } from "@/config/siteConfig";
+import { hero as politicalHero } from "@/config/siteConfig";
+
+export type HeroContent = Omit<typeof politicalHero, "proofStrip" | "photo"> & {
+  proofStrip?: { value: string; label: string }[];
+  photo?: { src: string; alt: string } | null;
+};
 
 /**
  * Editorial hero. Type carries the page, so the largest paint is the
@@ -9,8 +14,10 @@ import { hero } from "@/config/siteConfig";
  * When real campaign or print-shop photography exists, set `hero.photo` in
  * siteConfig and it renders on the right at full strength on desktop.
  */
-export default function Hero() {
-  const photo = hero.photo;
+export default function Hero({ content }: { content?: HeroContent } = {}) {
+  const hero: HeroContent = content ?? politicalHero;
+  const photo = hero.photo ?? null;
+  const stats = hero.proofStrip ?? [];
 
   return (
     <section id="top" className="texture-grid-dark relative overflow-hidden bg-onyx">
@@ -72,19 +79,21 @@ export default function Hero() {
           </div>
         </div>
 
-        <dl className="mt-14 grid grid-cols-2 gap-x-6 gap-y-8 border-t border-white/15 pt-8 lg:mt-20 lg:grid-cols-4">
-          {hero.proofStrip.map((item, index) => (
-            <div
-              key={item.label}
-              className={`flex flex-col-reverse gap-2 ${index > 0 ? "lg:border-l lg:border-white/15 lg:pl-6" : ""}`}
-            >
-              <dt className="caps-label text-white/65">{item.label}</dt>
-              <dd className="font-heading text-4xl font-semibold tabular-nums text-white sm:text-5xl">
-                {item.value}
-              </dd>
-            </div>
-          ))}
-        </dl>
+        {stats.length > 0 && (
+          <dl className="mt-14 grid grid-cols-2 gap-x-6 gap-y-8 border-t border-white/15 pt-8 lg:mt-20 lg:grid-cols-4">
+            {stats.map((item, index) => (
+              <div
+                key={item.label}
+                className={`flex flex-col-reverse gap-2 ${index > 0 ? "lg:border-l lg:border-white/15 lg:pl-6" : ""}`}
+              >
+                <dt className="caps-label text-white/65">{item.label}</dt>
+                <dd className="font-heading text-4xl font-semibold tabular-nums text-white sm:text-5xl">
+                  {item.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )}
       </div>
     </section>
   );

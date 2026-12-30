@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function BusinessContactPage() {
   return (
     <section className="bg-cream-100 px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
-      <div className="mx-auto grid max-w-6xl grid-cols-1 items-start gap-12 lg:grid-cols-2">
+      <div className="container-grove grid grid-cols-1 items-start gap-14 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-20">
         <div>
           <span className="eyebrow">{businessLeadForm.eyebrow}</span>
           <h1 className="mt-3 text-4xl sm:text-5xl">{businessLeadForm.headline}</h1>
@@ -18,22 +18,26 @@ export default function BusinessContactPage() {
             {businessLeadForm.subtitle}
           </p>
 
-          <ul className="mt-10 flex flex-col gap-3">
-            {businessContactDetails.map((detail) => (
-              <li key={detail.label} className="flex items-baseline gap-3">
-                <span className="text-xs font-semibold uppercase tracking-[0.14em] text-onyx/60">
-                  {detail.label}
-                </span>
-                {detail.href ? (
-                  <a href={detail.href} className="text-sm font-semibold text-onyx">
-                    {detail.value}
-                  </a>
-                ) : (
-                  <span className="text-sm font-semibold text-onyx">{detail.value}</span>
-                )}
-              </li>
-            ))}
-          </ul>
+          <div className="mt-10 flex flex-col gap-5">
+            {businessContactDetails.map((detail) => {
+              const content = (
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-wide text-onyx/60">
+                    {detail.label}
+                  </p>
+                  <p className="mt-1 text-sm font-medium text-onyx">{detail.value}</p>
+                </div>
+              );
+
+              return detail.href ? (
+                <a key={detail.label} href={detail.href} className="group">
+                  {content}
+                </a>
+              ) : (
+                <div key={detail.label}>{content}</div>
+              );
+            })}
+          </div>
         </div>
 
         <BusinessLeadForm />

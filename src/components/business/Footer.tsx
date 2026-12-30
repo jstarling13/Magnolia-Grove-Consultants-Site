@@ -4,13 +4,15 @@ import { FOCUS_RING_ON_DARK } from "@/components/global/focusRing";
 import { businessBrand, businessContactDetails, businessFooter } from "@/config/businessConfig";
 import { businessPillars } from "@/config/businessPillarsConfig";
 
+const LINK = `inline-block rounded py-1.5 text-sm transition-colors hover:text-gold-bright motion-reduce:transition-none ${FOCUS_RING_ON_DARK}`;
+
 export default function BusinessFooter() {
   const year = new Date().getFullYear();
 
   return (
     <footer className="border-t border-line-strong bg-onyx text-muted">
       <div className="container-grove px-6 py-16 sm:px-8 lg:px-12">
-        <div className="grid grid-cols-1 items-start gap-10 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-[1.3fr_0.85fr_0.85fr] lg:gap-8">
+        <div className="grid grid-cols-1 items-start gap-10 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-[1.4fr_0.9fr_0.9fr_1fr] lg:gap-8">
           <div>
             <Image
               src={businessBrand.logoImage}
@@ -23,62 +25,53 @@ export default function BusinessFooter() {
           </div>
 
           {businessFooter.columns.map((column) => (
-            <div key={column.title}>
+            <nav key={column.title} aria-label={column.title}>
               <h2 className="font-heading text-sm font-semibold uppercase tracking-wide text-white">
                 {column.title}
               </h2>
-              <ul className="mt-4 flex flex-col gap-3">
+              <ul className="mt-3 flex flex-col">
                 {column.links.map((link) => (
                   <li key={link.label}>
-                    <Link
-                      href={link.href}
-                      className="text-sm transition-colors hover:text-gold-bright motion-reduce:transition-none"
-                    >
+                    <Link href={link.href} className={LINK}>
                       {link.label}
                     </Link>
                   </li>
                 ))}
               </ul>
-            </div>
+            </nav>
           ))}
 
-          <div>
+          <nav aria-label="Services">
             <h2 className="font-heading text-sm font-semibold uppercase tracking-wide text-white">
-              4 Pillars
+              Services
             </h2>
-            <ul className="mt-4 flex flex-col gap-3">
+            <ul className="mt-3 flex flex-col">
               <li>
-                <Link
-                  href="/business/pillars"
-                  className="text-sm transition-colors hover:text-gold-bright motion-reduce:transition-none"
-                >
-                  All Pillars
+                <Link href="/business/pillars" className={LINK}>
+                  All Services
                 </Link>
               </li>
               {businessPillars.map((pillar) => (
                 <li key={pillar.slug}>
-                  <Link
-                    href={`/business/pillars/${pillar.slug}`}
-                    className="text-sm transition-colors hover:text-gold-bright motion-reduce:transition-none"
-                  >
+                  <Link href={`/business/pillars/${pillar.slug}`} className={LINK}>
                     {pillar.navLabel}
                   </Link>
                 </li>
               ))}
             </ul>
-          </div>
+          </nav>
 
           <div>
             <h2 className="font-heading text-sm font-semibold uppercase tracking-wide text-white">
               Contact
             </h2>
-            <ul className="mt-4 flex flex-col gap-3">
+            <ul className="mt-3 flex flex-col gap-1">
               {businessContactDetails.map((detail) => (
                 <li key={detail.label} className="text-base leading-relaxed">
                   {detail.href ? (
                     <a
                       href={detail.href}
-                      className="transition-colors hover:text-gold-bright motion-reduce:transition-none"
+                      className={`inline-block rounded py-1 transition-colors hover:text-gold-bright motion-reduce:transition-none ${FOCUS_RING_ON_DARK}`}
                     >
                       {detail.value}
                     </a>
@@ -90,9 +83,9 @@ export default function BusinessFooter() {
               <li>
                 <Link
                   href="/business/contact"
-                  className="text-sm font-semibold text-gold-bright transition-colors hover:text-white motion-reduce:transition-none"
+                  className={`inline-block rounded py-1.5 text-sm font-semibold text-gold-bright transition-colors hover:text-white motion-reduce:transition-none ${FOCUS_RING_ON_DARK}`}
                 >
-                  Schedule a Consultation →
+                  Schedule a Consultation <span aria-hidden="true">→</span>
                 </Link>
               </li>
             </ul>

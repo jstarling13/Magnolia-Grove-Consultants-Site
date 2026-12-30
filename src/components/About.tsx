@@ -1,8 +1,15 @@
 import Image from "next/image";
-import { about } from "@/config/siteConfig";
+import { about as politicalAbout } from "@/config/siteConfig";
 import Reveal from "./Reveal";
 
-export default function About() {
+type Props = {
+  about?: { eyebrow: string; headline: string; body: string; bullets: string[] };
+  /** h1 when this section opens the page. */
+  headingLevel?: "h1" | "h2";
+};
+
+export default function About({ about = politicalAbout, headingLevel = "h2" }: Props = {}) {
+  const Heading = headingLevel;
   return (
     <section id="about" className="relative overflow-hidden bg-cream py-24 sm:py-32">
       <Image
@@ -19,7 +26,7 @@ export default function About() {
       <div className="container-grove relative px-6 sm:px-8 lg:px-12">
         <Reveal className="max-w-2xl text-left">
           <span className="eyebrow">{about.eyebrow}</span>
-          <h2 className="mt-3 text-4xl sm:text-5xl">{about.headline}</h2>
+          <Heading className="mt-3 text-4xl sm:text-5xl">{about.headline}</Heading>
           <p className="mt-5 text-base leading-relaxed text-onyx/80 sm:text-lg">{about.body}</p>
 
           <ul className="mt-8 flex flex-col gap-4">
