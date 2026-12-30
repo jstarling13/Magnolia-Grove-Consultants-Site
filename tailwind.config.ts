@@ -26,11 +26,11 @@ const config: Config = {
           100: "#1a1a1a",
           200: "#131313",
         },
-        // The gold matches the online store (#c4a878); bright is its hover
-        // shade and text is the dark version for small text on light surfaces.
+        // The gold matches the online store (#c4a878). The text shade is the
+        // dark version for small text on light surfaces.
         gold: {
           DEFAULT: "#c4a878",
-          bright: "#d4bc96",
+          bright: "#c4a878",
           dark: "#a48a5e",
           // Small-text gold for light surfaces (AA on every cream tier).
           text: "#7a5a12",
